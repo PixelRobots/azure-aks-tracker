@@ -100,10 +100,11 @@ Verify that the feature registration state is `Registered`.
 az feature show \--namespace Microsoft.ContainerService \--name NetworkingMultiNICPreview \--query properties.state \--output tsv
 ```
 
-Refresh the `Microsoft.ContainerService` resource provider.
+Refresh the `Microsoft.ContainerService` and `Microsoft.KubernetesConfiguration` resource providers.
 
 ```azurecli
 az provider register --namespace Microsoft.ContainerService
+az provider register --namespace Microsoft.KubernetesConfiguration
 ```
 
 ## Create virtual network and subnets
