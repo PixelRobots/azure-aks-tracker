@@ -19,7 +19,7 @@ learn_banner_products:
 - azure
 services: kubernetes-fleet
 ms.service: azure-kubernetes-fleet-manager
-ms.date: 2026-10-19T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00.0000000Z
 ms.topic: overview
 author: sjwaight
 ms.author: simonwaight
@@ -56,12 +56,12 @@ Azure Kubernetes Fleet Manager enables at-scale management of multiple [supporte
 Fleet Manager supports the following scenarios:
 
 - Join AKS clusters across regions and subscriptions, as well as Arc-enabled Kubernetes clusters across clouds and on-premises as member clusters. Read [Azure Kubernetes Fleet Manager member cluster types](concepts-member-cluster-types) to understand more.
-- Use [Managed Fleet Namespaces](concepts-fleet-managed-namespace) to grant application teams access to a namespace across multiple clusters. Enforce resource quotas, network policies, and assign user access at the namespace level across multiple clusters.
 - Safely and consistently apply Kubernetes version and node image upgrades across multiple clusters with [update runs](concepts-update-orchestration), attaching reusable update strategies to control the order and timing of cluster updates.
 - Include optional [manual or automated approvals](update-strategies-gates-approvals) for update groups and stages to provide more fine-grained control over when updates are applied.
 - Automatically trigger version upgrades when new Kubernetes or node image versions are published by defining one or more [auto-upgrade profile](concepts-update-orchestration#auto-upgrade-profiles-overview).
-- Deploy a hub cluster to enable intelligent placing of Kubernetes resources across member clusters based on cluster labels and properties using Fleet Manager [cluster resource placement](concepts-resource-placement) and [namespace-scoped resource placement](concepts-namespace-scoped-resource-propagation).
-- Stage Kubernetes resources from Git repositories to Fleet Manager's hub cluster using [Automated Deployments](concepts-automated-deployments) (preview).
+- Deploy a hub cluster to enable rollouts of Kubernetes resources across member clusters based on cluster labels and properties using [cluster resource placement](concepts-resource-placement) and [namespace-scoped resource placement](concepts-namespace-scoped-resource-propagation).
+- Stage Kubernetes resources from Git repositories to Fleet Manager's hub cluster using [GitOps extensions](howto-gitops-fleet-flux) (preview).
+- Use [Managed Fleet Namespaces](concepts-fleet-managed-namespace) to grant application teams access to a namespace across multiple clusters. Enforce resource quotas, network policies, and assign user access at the namespace level across multiple clusters.
 - Simplify creating globally available services by configuring [cross-cluster networking](concepts-cross-cluster-networking) for your member clusters.
 - Load balance incoming public traffic across service endpoints on multiple AKS clusters using [DNS-based load balancing](concepts-dns-load-balancing) (preview).
 - Configure workload identity once for multiple member clusters using [identity binding profiles](concepts-fleet-identity-binding) (preview).
