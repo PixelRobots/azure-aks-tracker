@@ -618,6 +618,10 @@ To use the Azure portal to enable application routing with Gateway API implement
 
 - An existing standard Kubernetes cluster.
 
+Note
+
+Portal support for Gateway API is currently available in the Azure public cloud. It is not yet available in Azure China operated by 21Vianet or Azure Government.
+
 ### Enable for an existing cluster
 
 To enable application routing with Gateway API for an existing cluster, open the Azure portal, select your cluster, and go to the **Networking** menu &gt; **Ingress profile**. Select **Manage** to enable Application routing with Gateway API.
