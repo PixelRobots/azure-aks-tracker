@@ -67,7 +67,7 @@ You can also download and install it from the [AKS desktop GitHub repository](ht
 
 Note
 
-AKS desktop supports the following operating systems (OS): Windows (x64), Linux (x64 and arm64), and macOS (x64 and arm64).
+AKS desktop supports Windows, Linux, and macOS on x64 and arm64. Windows arm64 requires AKS desktop version [0.11.0](https://github.com/Azure/aks-desktop/releases/tag/v0.11.0) or later.
 
 ## Check your installed version
 
