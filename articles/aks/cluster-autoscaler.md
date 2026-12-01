@@ -22,10 +22,10 @@ ms.service: azure-kubernetes-service
 description: Learn how to use the cluster autoscaler to automatically scale your Azure Kubernetes Service (AKS) workloads to meet application demands.
 ms.topic: how-to
 ms.custom: devx-track-azurecli, biannual, aks-scaling
-ms.date: 2026-07-30T00:00:00.0000000Z
+ms.date: 2026-08-30T00:00:00.0000000Z
+ai-usage: ai-assisted
 author: schaffererin
 ms.author: schaffererin
-ai-usage: ai-assisted
 locale: en-us
 document_id: 412232ea-2891-5631-7cc8-95418735f7b7
 document_version_independent_id: 3b8c867d-68f6-8cde-314e-d874178e3f6c
@@ -42,8 +42,12 @@ item_type: Content
 source_path: articles/aks/cluster-autoscaler.md
 cmProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
+- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
 spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
+- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
 platformId: f0d0fac1-e648-90d5-e684-3bc51db0316b
 ---
 
@@ -55,13 +59,13 @@ This article shows you how to enable and manage the cluster autoscaler in AKS, w
 
 ## Before you begin
 
-This article requires Azure CLI version 2.0.76 or later. Run `az --version` to find the version. If you need to install or upgrade, see [Install Azure CLI](/en-us/cli/azure/install-azure-cli).
+This article requires Azure CLI version 2.0.76 or later for [Virtual Machine Scale Set] backed node pools, or Azure CLI version 2.90.0 or later for [Virtual Machines](virtual-machines-node-pools) backed node pools. Run `az --version` to find the version. If you need to install or upgrade, see [Install Azure CLI](/en-us/cli/azure/install-azure-cli). Managing the cluster autoscaler on node pools backed by Virtual Machines (`--vm-set-type VirtualMachines`) with the `az aks nodepool auto-scale` command group requires Azure CLI version 2.90.0 or later.
 
 ## Enable or disable the cluster autoscaler on a cluster
 
 Important
 
-The cluster autoscaler is a Kubernetes component. Although the AKS cluster uses Virtual Machine Scale Sets for the nodes, don't manually enable or edit settings for scale set autoscaling. Let the Kubernetes cluster autoscaler manage the required scale settings. For more information, see [Can I modify the AKS resources in the node resource group?](faq)
+The cluster autoscaler is a Kubernetes component. Not all AKS node pools use Virtual Machine Scale Sets: node pools backed by Virtual Machines (`--vm-set-type VirtualMachines`) are also supported. Regardless of the backing compute type, don't manually enable or edit settings for scale set or virtual machine autoscaling. Let the Kubernetes cluster autoscaler manage the required scale settings. For more information, see [Can I modify the AKS resources in the node resource group?](faq)
 
 ### Enable the cluster autoscaler on a new cluster
 
@@ -70,7 +74,7 @@ The cluster autoscaler is a Kubernetes component. Although the AKS cluster uses 
     ```azurecli
     az group create --name myResourceGroup --location eastus
     ```
-2. Create an AKS cluster using the [`az aks create`](/en-us/cli/azure/aks#az-aks-create) command and enable and configure the cluster autoscaler on the node pool for the cluster using the `--enable-cluster-autoscaler` parameter and specifying a node `--min-count` and `--max-count`. The following example command creates a cluster with a single node backed by a Virtual Machine Scale Set, enables the cluster autoscaler, sets a minimum of one and maximum of three nodes:
+2. Create an AKS cluster using the [`az aks create`](/en-us/cli/azure/aks#az-aks-create) command and enable and configure the cluster autoscaler on the node pool for the cluster using the `--enable-cluster-autoscaler` parameter and specifying a node `--min-count` and `--max-count`. The following example command creates a cluster with a single node, enables the cluster autoscaler, and sets a minimum of one and maximum of three nodes. This example uses `--vm-set-type VirtualMachineScaleSets`, but the cluster autoscaler also supports node pools backed by Virtual Machines (`--vm-set-type VirtualMachines`):
 
     ```azurecli
     az aks create \
@@ -125,7 +129,7 @@ You can re-enable the cluster autoscaler on an existing cluster using the [`az a
 
 ## Enable or disable the cluster autoscaler on node pools
 
-### Use the cluster autoscaler on multiple node pools
+### Use the cluster autoscaler on multiple VMSS node pools
 
 You can use the cluster autoscaler with [multiple node pools](create-node-pools) and can enable the cluster autoscaler on each individual node pool and pass unique autoscaling rules to them.
 
@@ -139,6 +143,23 @@ az aks nodepool update \
     --update-cluster-autoscaler \
     --min-count 1 \
     --max-count 5
+```
+
+Note
+
+The `--update-cluster-autoscaler` parameter on `az aks nodepool update` is supported only for node pools backed by Virtual Machine Scale Sets.
+
+### Use the cluster autoscaler on Virtual Machines node pools
+
+For node pools that use `--vm-set-type VirtualMachines`, use the `az aks nodepool auto-scale` command to change a node pool from `manual` mode to `auto`.
+
+```azurecli
+ az aks nodepool auto-scale update \
+     --resource-group myResourceGroup \
+     --cluster-name myAKSCluster \
+     --name nodepool1 \
+     --min-count 1 \
+     --max-count 5
 ```
 
 ### Disable the cluster autoscaler on a node pool

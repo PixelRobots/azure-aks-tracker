@@ -21,10 +21,11 @@ learn_banner_products:
 ms.service: azure-kubernetes-service
 description: Learn how to manually and automatically scale node pools in Azure Kubernetes Service (AKS).
 ms.topic: how-to
-ms.date: 2023-07-19T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
+ms.date: 2023-08-19T00:00:00.0000000Z
+author: davidsmatlak
+ms.author: davidsmatlak
 ms.subservice: aks-nodes
+ai-usage: ai-assisted
 locale: en-us
 document_id: cb26992c-540d-2750-1a63-c4ed067ad742
 document_version_independent_id: 43b99352-8f50-1a0d-83bd-8feb07532eef
@@ -110,7 +111,9 @@ As your application workload demands change, you might need to scale the number 
 
 You can use the [cluster autoscaler](cluster-autoscaler-overview) with multiple node pools, and you can enable it on individual node pools and pass unique autoscaling rules to them.
 
-- Enable the cluster autoscaler on an existing node pool using the [`az aks nodepool update`][az-aks-nodepool-update] command with the `--update-cluster-autoscaler` flag. The `--min-count` and `--max-count` flags specify the minimum and maximum number of nodes in the node pool. In this example, the cluster autoscaler is enabled with a minimum count of one node and a maximum count of five nodes:
+### Scale a VMSS-backed node pool automatically with the cluster autoscaler
+
+- Enable the cluster autoscaler on an existing Virtual Machine Scale Set-backed node pool by using the [`az aks nodepool update`][az-aks-nodepool-update] command with the `--update-cluster-autoscaler` flag. Use the `--min-count` and `--max-count` flags to set the minimum and maximum number of nodes in the node pool. In this example, the cluster autoscaler is enabled with a minimum count of one node and a maximum count of five nodes:
 
     ```azurecli
     az aks nodepool update \
@@ -122,9 +125,26 @@ You can use the [cluster autoscaler](cluster-autoscaler-overview) with multiple 
       --max-count 5
     ```
 
+### Scale a Virtual Machines-backed node pool automatically with the cluster autoscaler
+
+Important
+
+The `--update-cluster-autoscaler` flag is only supported for node pools backed by Virtual Machine Scale Sets.
+
+For [Virtual Machines](virtual-machines-node-pools) node pools, use the `az aks nodepool auto-scale update` command group, which requires Azure CLI version 2.90.0 or later:
+
+```azurecli
+az aks nodepool auto-scale update \
+   --resource-group <resource-group-name> \
+   --cluster-name <cluster-name> \
+   --name <node-pool-name> \
+   --min-count 1 \
+   --max-count 5
+```
+
 Note
 
-If you want to disable the cluster autoscaler on a node pool, use the [`az aks nodepool update`][az-aks-nodepool-update] command with the `--disable-cluster-autoscaler` flag instead of `--update-cluster-autoscaler`.
+If you want to disable the cluster autoscaler on a node pool, use the [`az aks nodepool update`][az-aks-nodepool-update] command with the `--disable-cluster-autoscaler` flag instead of `--update-cluster-autoscaler`. For Virtual Machines node pools, use `az aks nodepool auto-scale delete` instead.
 
 ## Next steps: Manage node pools in AKS
 

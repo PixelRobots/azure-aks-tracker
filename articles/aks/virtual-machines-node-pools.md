@@ -143,7 +143,7 @@ Important
 ## Prerequisites
 
 - An Azure subscription. If you don't have one, you can [create a free account](https://azure.microsoft.com/pricing/purchase-options/azure-account?cid=msft_learn).
-- Azure CLI version 2.85.0 or later installed and configured. To find the version, run `az --version`. For more information about installing or upgrading the Azure CLI, see [Install Azure CLI](/en-us/cli/azure/install-azure-cli#install-azure-cli).
+- Azure CLI version 2.90.0 or later installed and configured. This version includes the `az aks nodepool auto-scale` command group, which is required to manage the cluster autoscaler on Virtual Machines node pools. To find the version, run `az --version`. For more information about installing or upgrading the Azure CLI, see [Install Azure CLI](/en-us/cli/azure/install-azure-cli#install-azure-cli).
 - This feature requires Kubernetes version 1.27 or greater. To upgrade your Kubernetes version, see [Upgrade AKS cluster](tutorial-kubernetes-upgrade-cluster).
 
 Important

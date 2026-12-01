@@ -25,6 +25,7 @@ ms.topic: how-to
 ms.subservice: aks-security
 ms.custom: devx-track-azurecli
 ms.date: 2025-11-10T00:00:00.0000000Z
+ai-usage: ai-assisted
 author: shashankbarsin
 ms.author: shasb
 zone_pivot_groups: aks-ssh-access-type
@@ -453,16 +454,20 @@ az group create --name $RESOURCE_GROUP --location $LOCATION
 
 Use the [az aks create](/en-us/cli/azure/aks#az-aks-create) command to deploy an AKS cluster with an SSH public key. You can either specify the key or a key file using the `--ssh-key-value` argument, or use `--ssh-access localuser` to explicitly set local user SSH access.
 
+Important
+
+SSH key configuration isn't supported when you create a cluster with `--sku automatic`. Azure CLI doesn't read or automatically generate the default SSH key for AKS Automatic clusters. Attempting to specify `--ssh-key-value` or `--generate-ssh-key` together with `--sku automatic` causes the `az aks create` command to fail. If you need SSH access to node VMs, don't use `--sku automatic`, or configure SSH access after cluster creation by using a supported method.
+
 | SSH parameter | Description | Default value |
 | --- | --- | --- |
-| `--generate-ssh-key` | If you don't have your own SSH keys, specify `--generate-ssh-key`. The Azure CLI automatically generates a set of SSH keys and saves them in the default directory `~/.ssh/`. |  |
-| `--ssh-key-value` | Public key path or key contents to install on node VMs for SSH access. For example, `ssh-rsa AAAAB...snip...UcyupgH azureuser@linuxvm`. | `~/.ssh/id_rsa.pub` |
+| `--generate-ssh-key` | If you don't have your own SSH keys, specify `--generate-ssh-key`. The Azure CLI automatically generates a set of SSH keys and saves them in the default directory `~/.ssh/`. Not supported with `--sku automatic`. |  |
+| `--ssh-key-value` | Public key path or key contents to install on node VMs for SSH access. For example, `ssh-rsa AAAAB...snip...UcyupgH azureuser@linuxvm`. Not supported with `--sku automatic`. | `~/.ssh/id_rsa.pub` |
 | `--ssh-access localuser` | Explicitly enable local user SSH access with key-based authentication. |  |
 | `--no-ssh-key` | If you don't require SSH keys, specify this argument. However, AKS automatically generates a set of SSH keys because the Azure Virtual Machine resource dependency doesn't support an empty SSH keys file. As a result, the keys aren't returned and can't be used to SSH into the node VMs. The private key is discarded and not saved. |  |
 
 Note
 
-If no parameters are specified, the Azure CLI defaults to referencing the SSH keys stored in the `~/.ssh/id_rsa.pub` file. If the keys aren't found, the command returns the message `An RSA key file or key value must be supplied to SSH Key Value`.
+If you don't specify any parameters, the Azure CLI defaults to referencing the SSH keys stored in the `~/.ssh/id_rsa.pub` file. If the keys aren't found, the command returns the message `An RSA key file or key value must be supplied to SSH Key Value`. This default behavior doesn't apply to clusters created with `--sku automatic`, since SSH key configuration isn't supported for those clusters.
 
 **Examples:**
 
@@ -480,6 +485,11 @@ If no parameters are specified, the Azure CLI defaults to referencing the SSH ke
 
     ```azurecli
     az aks create --name $CLUSTER_NAME --resource-group $RESOURCE_GROUP --ssh-access localuser --generate-ssh-key
+    ```
+- To create an AKS Automatic cluster, omit any SSH key parameters, since they aren't supported with `--sku automatic`:
+
+    ```azurecli
+    az aks create --name $CLUSTER_NAME --resource-group $RESOURCE_GROUP --sku automatic
     ```
 
 ### Enable local user SSH for a new node pool
