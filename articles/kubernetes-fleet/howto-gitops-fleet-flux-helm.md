@@ -18,7 +18,7 @@ adobe-target: true
 learn_banner_products:
 - azure
 description: Learn how to use Fleet Manager and Flux Helm resources to deploy a Helm chart across member clusters and override the chart version on a selected cluster.
-ms.date: 2026-11-03T00:00:00.0000000Z
+ms.date: 2026-12-02T00:00:00.0000000Z
 ms.topic: how-to
 author: sjwaight
 ms.author: simonwaight
@@ -119,6 +119,18 @@ Azure Kubernetes Fleet Manager preview features are available on a self-service,
     Note
 
     You can only install one instance of the Flux extension on a Fleet Manager.
+
+- Member clusters must have Flux installed. You can install Flux by using the Microsoft Flux extension as shown, or define it as part of your Terraform or Bicep deployment.
+
+    ```azurecli
+    az k8s-extension create \
+        --name flux \
+        --extension-type microsoft.flux \
+        --cluster-name ${MEMBER_CLUSTER} \
+        --resource-group ${GROUP} \
+        --cluster-type managedClusters \
+        --scope cluster
+    ```
 
 ## Stage resources on Fleet Manager hub cluster
 

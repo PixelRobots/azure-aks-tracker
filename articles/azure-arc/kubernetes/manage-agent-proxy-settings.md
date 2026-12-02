@@ -84,7 +84,13 @@ To clear the proxy bypass, run the following command:
 az connectedk8s update --name <cluster-name> --resource-group <resource-group> --clear-proxy-bypass Arc,Microsoft.AzureMonitor.Containers
 ```
 
-Clearing `Arc` removes only the Azure Arc endpoints that the CLI added. Entries that you set with `--proxy-skip-range` stay in place. Clearing `Microsoft.AzureMonitor.Containers` sets `ignore_proxy_settings` back to `"false"` only if the CLI set it to `"true"`. The CLI doesn't delete the ConfigMap. Removing the Container insights extension doesn't clear this bypass.
+Clearing `Arc` removes only the Azure Arc endpoints that the CLI added. Entries that you set with `--proxy-skip-range` stay in place. Clearing `Microsoft.AzureMonitor.Containers` or running `az connectedk8s delete` sets `ignore_proxy_settings` back to `"false"` only if the CLI set it to `"true"`. The CLI doesn't delete the ConfigMap. Removing the Container insights extension doesn't clear this bypass.
+
+Note
+
+Once Azure Arc endpoint bypass is enabled using `--add-proxy-bypass Arc`, you can update the proxy skip range using `az connectedk8s update --proxy-skip-range` without affecting the Azure Arc endpoint bypass configuration.
+
+If the proxy skip range is updated outside the Azure CLI, such as directly through Helm, subsequent commands using `--add-proxy-bypass Arc`, `--clear-proxy-bypass Arc`, or `--proxy-skip-range` will fail with error AZK8S0107 without changing the proxy settings. To resolve this error, revert the external modification and retry the command.
 
 When you add `Arc`, the command output lists the Azure Arc endpoints that bypass the proxy. To view the Container insights setting, run the following command:
 

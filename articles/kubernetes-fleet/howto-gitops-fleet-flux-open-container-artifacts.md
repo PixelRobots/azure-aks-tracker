@@ -18,7 +18,7 @@ adobe-target: true
 learn_banner_products:
 - azure
 description: Learn how to use Fleet Manager and Flux OCIRepository resources to deploy an OCI artifact across member clusters and override the artifact tag on a selected cluster.
-ms.date: 2026-11-03T00:00:00.0000000Z
+ms.date: 2026-12-02T00:00:00.0000000Z
 ms.topic: how-to
 author: sjwaight
 ms.author: simonwaight
@@ -42,9 +42,11 @@ source_path: articles/kubernetes-fleet/howto-gitops-fleet-flux-open-container-ar
 cmProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
 - https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
+- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
 spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
 - https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
 platformId: c935ee46-57fe-2637-df71-ff1a7df44846
 ---
 
@@ -117,6 +119,18 @@ Azure Kubernetes Fleet Manager preview features are available on a self-service,
     Note
 
     You can only install one instance of the Flux extension on a Fleet Manager.
+
+- Member clusters must have Flux installed. You can install Flux by using the Microsoft Flux extension as shown, or define it as part of your Terraform or Bicep deployment.
+
+    ```azurecli
+    az k8s-extension create \
+        --name flux \
+        --extension-type microsoft.flux \
+        --cluster-name ${MEMBER_CLUSTER} \
+        --resource-group ${GROUP} \
+        --cluster-type managedClusters \
+        --scope cluster
+    ```
 
 ## Stage resources on Fleet Manager hub cluster
 
