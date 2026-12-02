@@ -23,7 +23,7 @@ ms.author: kumud
 ms.service: azure-container-registry
 description: Learn how to rotate, update, and revoke a customer-managed key on Azure Container Registry to ensure secure and continuous access to your registry data.
 ms.topic: tutorial
-ms.date: 2026-10-30T00:00:00.0000000Z
+ms.date: 2026-12-01T00:00:00.0000000Z
 ai-usage: ai-assisted
 ms.custom: subject-rbac-steps, devx-track-azurecli
 locale: en-us
@@ -96,7 +96,7 @@ If you configure the registry for manual updating for a new key version, run the
 
 Tip
 
-When you run `az-acr-encryption-rotate-key`, you can pass either a versioned key ID or an unversioned key ID. If you use an unversioned key ID, the registry is then configured to automatically detect later key version updates.
+When you run `az-acr-encryption-rotate-key`, you can pass either a versioned key ID or an unversioned key ID. If you use an unversioned key ID, the registry automatically detects new key versions within an hour.
 
 To update a customer-managed key version manually, you have three options:
 

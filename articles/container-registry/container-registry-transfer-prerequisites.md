@@ -23,7 +23,7 @@ ms.author: kumud
 ms.service: azure-container-registry
 description: Get an in-depth overview of ACR Transfer, including essential prerequisites and key features for managing and transferring container images in Azure Container Registry.
 ms.topic: how-to
-ms.date: 2026-02-11T00:00:00.0000000Z
+ms.date: 2026-12-01T00:00:00.0000000Z
 locale: en-us
 document_id: 4da2f000-cba2-45f1-2acd-21e94c0775b1
 document_version_independent_id: d24d5e94-06b5-b9e3-b574-e043e52c88c6
@@ -59,6 +59,10 @@ ACR Transfer is an Azure Container Registry feature for transferring container i
 - The blob in the target storage account is imported as artifacts in the target registry
 
 You can set up the import pipeline to trigger automatically whenever an artifact blob arrives in the target storage. This makes ACR Transfer ideal for air-gapped or cross-cloud scenarios where direct registry-to-registry connectivity is not available.
+
+Important
+
+ACR Transfer currently doesn't support registries that use **RBAC Registry + ABAC Repository Permissions**. In these registries, you can't create or update pipelines or pipeline runs, and pipeline runs fail without transferring any artifacts. For details, see [Effect on ACR Transfer](container-registry-rbac-abac-repository-permissions#effect-on-acr-transfer).
 
 ## How it works - pipelines and pipeline runs
 
@@ -180,7 +184,7 @@ For other scenarios, consider these alternatives:
 
 The following resources are required regardless of which storage access mode you choose:
 
-- **Container registries** - You need an existing source registry with artifacts to transfer, and a target registry. Both registries must be in the **Premium** service tier. ACR transfer is intended for movement across physically disconnected clouds. For testing, the source and target registries can be in the same or a different Azure subscription, Microsoft Entra tenant, or cloud.
+- **Container registries** - You need an existing source registry with artifacts to transfer, and a target registry. Both registries must be in the **Premium** service tier and set to **RBAC Registry Permissions** mode. ACR transfer is intended for movement across physically disconnected clouds. For testing, the source and target registries can be in the same or a different Azure subscription, Microsoft Entra tenant, or cloud.
 
     For information about registry service tiers and limits, see [Azure Container Registry tiers](container-registry-skus). If you need to create a registry, see [Quickstart: Create a private container registry using the Azure CLI](container-registry-get-started-azure-cli).
 - **Storage accounts** - Create source and target storage accounts in a subscription and location of your choice. For testing purposes, you can use the same subscription or subscriptions as your source and target registries. For cross-cloud scenarios, typically you create a separate storage account in each cloud.

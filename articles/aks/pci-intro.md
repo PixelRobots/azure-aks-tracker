@@ -95,7 +95,7 @@ Before you begin this series, ensure that:
 
 - You're familiar with Kubernetes concepts and workings of an [AKS cluster](/en-us/azure/aks).
 - You've read the [AKS baseline reference architecture](/en-us/azure/architecture/reference-architectures/containers/aks/baseline-aks).
-- You've deployed the [AKS baseline reference implementation](https://github.com/mspnp/aks-secure-baseline).
+- You've deployed the [AKS baseline reference implementation](https://github.com/Azure/aks-secure-baseline).
 - You're familiar with the official [PCI DSS 4.0.1 specification](https://www.pcisecuritystandards.org/document_library?category=pcidss)
 - You've read the [Azure security baseline for Azure Kubernetes Service](/en-us/security/benchmark/azure/baselines/aks-security-baseline).
 

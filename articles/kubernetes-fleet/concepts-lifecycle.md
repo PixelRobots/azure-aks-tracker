@@ -18,7 +18,7 @@ adobe-target: true
 learn_banner_products:
 - azure
 description: This article provides an overview on the Azure Kubernetes Fleet Manager hub cluster.
-ms.date: 2026-10-19T00:00:00.0000000Z
+ms.date: 2026-12-01T00:00:00.0000000Z
 author: sjwaight
 ms.author: simonwaight
 ms.service: azure-kubernetes-fleet-manager
@@ -39,12 +39,12 @@ item_type: Content
 source_path: articles/kubernetes-fleet/concepts-lifecycle.md
 cmProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
 - https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
 spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
 - https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
 platformId: a1b01667-090b-5973-c008-600e3c657437
 ---
 
@@ -92,7 +92,7 @@ The hub cluster has the following restrictions that ensure it functions as requi
 
 Important
 
-Starting January 31, 2027, Fleet Manager hub clusters deny access to protected service-managed resources and privileged interfaces. These restrictions apply in addition to Azure role-based access control (Azure RBAC). An Azure role assignment that previously allowed a request doesn't override these restrictions.
+Starting March 1, 2027, Fleet Manager hub clusters deny access to protected service-managed resources and privileged interfaces. These restrictions apply in addition to Azure role-based access control (Azure RBAC). An Azure role assignment that previously allowed a request doesn't override these restrictions.
 
 The following Kubernetes API requests are denied:
 
@@ -132,7 +132,7 @@ Review automation that accesses the hub cluster for:
 
 #### Update affected automation
 
-Before January 31, 2027:
+Before March 1, 2027:
 
 - Move customer-owned resources and automation out of namespaces with names that begin with `fleet-` or `kube-`.
 - Scope list and watch requests for pods, secrets, service accounts, roles, and role bindings to customer-managed namespaces.
@@ -143,7 +143,92 @@ Before January 31, 2027:
 - Replace collection deletion of validation resources with requests scoped to customer-managed resources.
 - Test the updated automation before the enforcement date.
 
-If you don't update affected automation before January 31, 2027, its restricted requests receive authorization-denied responses. Scripts, controllers, deployments, or operational workflows that depend on those requests might fail or repeatedly retry. If you don't use any restricted operations, no action is required.
+If you don't update affected automation before March 1, 2027, its restricted requests receive authorization-denied responses. Scripts, controllers, deployments, or operational workflows that depend on those requests might fail or repeatedly retry. If you don't use any restricted operations, no action is required.
+
+### Placement and override authorization
+
+Important
+
+Starting April 1, 2027, Fleet Manager checks the requesting identity's permissions on selected hub-cluster resources before accepting create or update requests for placements and overrides. Requests that previously succeeded might be rejected if the requester doesn't have the required permissions.
+
+The checks apply to `ClusterResourcePlacement`, `ResourcePlacement`, `ClusterResourceOverride`, and `ResourceOverride`. They use the authenticated identity submitting the request, including identities used by scripts, controllers, and continuous integration and continuous delivery (CI/CD) pipelines. Permissions held by Fleet controllers don't grant those permissions to the requester.
+
+Fleet rejects requests when required access isn't granted or authorization can't be established. Having permission to create or update a placement or override object isn't sufficient by itself. The requester also needs the applicable permissions on the resources that the object selects.
+
+#### Identify affected placements, overrides, and identities
+
+Use the Azure Resource Graph query for hub-enabled Fleet Manager resources to inventory potentially affected resources, including their subscription IDs and regions. The query identifies hub-enabled fleets, not missing permissions or affected Kubernetes objects.
+
+For each hub cluster, review:
+
+- Users and automation that create or update placements and overrides.
+- Resource selectors, including resource names, label selectors, namespaces, and namespace selection scopes.
+- Override rules that patch or delete resources.
+- Overrides of roles and role bindings.
+- Envelope objects selected for placement or override.
+
+You need to take action only where a requesting identity lacks the required access. No API migration is required.
+
+#### Required permissions on selected resources
+
+The checks evaluate Kubernetes API verbs on hub-cluster resources, not permissions on the propagated copies in member clusters.
+
+| Selection or operation | Required permission |
+| --- | --- |
+| Placement selects a resource by name. | `get` on that resource. |
+| Placement enumerates resources, including through a label selector or a selector without a name. | `list` on the selected resource type in the selected scope. |
+| Placement selects a namespace and its contents. | `get` on a named namespace, or `list` when enumerating namespaces, plus `list` on eligible resource types propagated from each selected namespace. |
+| Override uses a JSON patch rule. | `patch` on selected targets. |
+| Override uses a whole-resource delete rule. | `delete` on selected targets. |
+| Override changes role rules, or cluster-role aggregation rules or labels. | Applicable `patch` access plus `escalate` on the selected role or cluster role. |
+| Override patches a role binding or cluster role binding. | Applicable `patch` access plus `bind` checks on role types that the binding can reference. |
+
+If an override contains both patch and delete rules, the requester needs both permissions. An override selecting a namespace also checks the applicable mutation permissions on namespaced resource types in that namespace.
+
+Label selectors don't narrow the scope of a `list` permission check. A name-scoped permission alone doesn't authorize enumeration. When possible, use a named resource selector or a narrower supported namespace selection scope instead of granting broader access.
+
+Envelope objects are authorized as the selected resources without inspecting their wrapped manifests. For example, a placement selecting a named `ClusterResourceEnvelope` requires `get` on that envelope. An override patching an envelope requires `patch` on the envelope, rather than mutation permissions on its wrapped objects. See [Use envelope objects to safely place resources](quickstart-envelope-reserved-resources).
+
+Note
+
+These admission checks don't bypass protected-resource access restrictions. In particular, don't attempt to grant access by creating or modifying cluster roles or cluster role bindings on managed hub clusters, where those writes are restricted.
+
+#### Update permissions and validate automation
+
+Complete these steps before April 1, 2027:
+
+1. Connect to each affected hub cluster using the identity that submits production requests. Follow [Access the Fleet Manager hub cluster Kubernetes API](access-fleet-hub-cluster-kubernetes-api). Don't use impersonation options such as `--as` or `--as-group`, which hub clusters restrict.
+2. Check the exact resource types, names, verbs, and namespaces used by your placements and overrides. For example, for a named ConfigMap in the `app` namespace:
+
+    ```bash
+    # A placement selects this ConfigMap by name.
+    kubectl auth can-i get configmaps/example-config --namespace app
+    
+    # A placement enumerates ConfigMaps in this namespace.
+    kubectl auth can-i list configmaps --namespace app
+    
+    # An override patches this ConfigMap.
+    kubectl auth can-i patch configmaps/example-config --namespace app
+    
+    # A delete override removes this ConfigMap from placement.
+    kubectl auth can-i delete configmaps/example-config --namespace app
+    ```
+
+    These examples check individual permissions, not every permission that a placement or override might require. Repeat the checks for each selected resource type and scope. See the [kubectl auth can-i reference](https://kubernetes.io/docs/reference/kubectl/generated/kubectl_auth/kubectl_auth_can-i/).
+3. Ask your access administrator to grant only the missing permissions through the authorization mechanism used by your identity. For Microsoft Entra identities using Azure RBAC, review the Fleet Manager role assignments described in [Access the Fleet Manager hub cluster Kubernetes API](access-fleet-hub-cluster-kubernetes-api). Where Kubernetes RBAC applies, review the supported Roles and RoleBindings in customer-managed namespaces. Don't grant blanket administrator access to avoid a specific permission check.
+4. Validate representative create and update requests with the same identities and manifests used in production. You can use a server-side dry run to invoke admission without persisting the change:
+
+    ```bash
+    kubectl apply --dry-run=server --filename placement.yaml
+    kubectl apply --dry-run=server --filename override.yaml
+    ```
+
+    Replace the file names with your manifests. A dry run checks the authorization behavior currently deployed on the hub; a successful request before enforcement doesn't prove compliance with checks that aren't enabled yet. Individual permission checks also don't prove that every admission check succeeds.
+5. If access is denied, review the reported resource, verb, and scope with your access administrator. If authorization can't be established, investigate the reported error rather than granting broader permissions. Retest after resolving the cause.
+
+If affected automation isn't updated, its placement or override create and update requests might fail or repeatedly retry starting at the enforcement time. Identities already holding the required access need no permission changes.
+
+These checks evaluate selections at admission time. Continuous authorization of resources that match dynamic selectors later isn't part of this change.
 
 ## Requirements from customers
 

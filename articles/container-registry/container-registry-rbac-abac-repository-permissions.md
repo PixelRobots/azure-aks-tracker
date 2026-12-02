@@ -23,7 +23,7 @@ ms.author: kumud
 ms.service: azure-container-registry
 description: Use Azure ABAC to manage repository permissions for an Azure Container Registry.
 ms.topic: how-to
-ms.date: 2025-12-11T00:00:00.0000000Z
+ms.date: 2026-12-01T00:00:00.0000000Z
 locale: en-us
 document_id: 5be8412f-a015-d1b8-17c5-0622c22e3d33
 document_version_independent_id: bcb30d49-04fd-62ed-505d-dfbc095f4500
@@ -68,7 +68,7 @@ To use Azure ABAC to manage repository permissions, set the **Role assignment pe
 
 You can configure the **Role assignment permissions mode** when creating your registry, or you can update the setting on any existing registry. You can set this configuration through the [Azure portal](container-registry-get-started-portal#create-a-container-registry) or the [Azure CLI](container-registry-get-started-azure-cli#configure-role-assignment-permissions-mode).
 
-If you change the setting for an existing registry, be sure to understand the effects on existing role assignments and tasks as described in the following sections.
+If you change the setting for an existing registry, be sure to understand the effects on existing role assignments, tasks, and ACR Transfer as described in the following sections.
 
 Note
 
@@ -89,6 +89,18 @@ For more information on these roles, see [Azure Container Registry permissions a
 If you configure a registry to use **RBAC Registry + ABAC Repository Permissions**, new and existing ACR Tasks, as well as Quick Tasks, Quick Builds, and Quick Runs, are affected. They no longer have default data plane access to an ABAC-enabled source registry and its content.
 
 To understand the effects of this change—and how to grant data plane access for ACR Tasks, Quick Tasks, Quick Builds, and Quick Runs in ABAC-enabled source registries—see Effects of enabling ABAC on ACR Tasks, Quick Tasks, Quick Builds, and Quick Runs.
+
+### Effect on ACR Transfer
+
+[ACR Transfer](container-registry-transfer-prerequisites) currently doesn't support registries that use **RBAC Registry + ABAC Repository Permissions**. This applies to both the source registry you export from and the target registry you import into.
+
+In an ABAC-enabled registry:
+
+- You can't create or update export pipelines, import pipelines, or pipeline runs. These requests fail with a `PipelineCreationBlocked` error.
+- Pipeline runs fail without transferring any artifacts. This includes runs that were queued before you enabled ABAC, and runs that an import pipeline's source trigger starts automatically.
+- You can still view and delete existing pipelines and pipeline runs.
+
+If you use ACR Transfer, keep your source and target registries in **RBAC Registry Permissions** mode.
 
 ### Create a registry with ABAC enabled
 

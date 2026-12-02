@@ -22,7 +22,7 @@ ms.author: davidsmatlak
 ms.service: azure-arc
 ms.subservice: azure-arc-kubernetes
 description: Learn about supported versions of the microsoft.flux extension, along with important changes and improvements.
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-12-01T00:00:00.0000000Z
 ms.topic: release-notes
 ai-usage: ai-assisted
 locale: en-us
@@ -93,16 +93,16 @@ Note that the `ImageUpdateAutomation` commit template should use the fields `.Ch
 
 Once the manifests are updated in the sources, Flux will reconcile the new API versions.
 
-## November 2026 - `microsoft.flux` version 1.26.5
+## November 2026 - `microsoft.flux` version 1.26.6
 
 Flux version: [v2.9.6](https://github.com/fluxcd/flux2/releases/tag/v2.9.6)
 
-- source-controller: v1.9.6-10
-- kustomize-controller: v1.9.6-9
-- helm-controller: v1.6.5-10
-- notification-controller: v1.9.4-9
-- image-automation-controller: v1.2.5-9
-- image-reflector-controller: v1.2.5-9
+- source-controller: v1.9.6-12
+- kustomize-controller: v1.9.6-11
+- helm-controller: v1.6.5-12
+- notification-controller: v1.9.4-11
+- image-automation-controller: v1.2.5-11
+- image-reflector-controller: v1.2.5-11
 
 Changes in this version include:
 
