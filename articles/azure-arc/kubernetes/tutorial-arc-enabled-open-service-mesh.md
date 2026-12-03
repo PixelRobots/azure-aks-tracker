@@ -18,7 +18,7 @@ author: davidsmatlak
 learn_banner_products:
 - azure
 ms.reviewer: davidsmatlak
-ms.author: davidsmatlak
+ms.author: ponatara
 ms.service: azure-arc
 ms.subservice: azure-arc-kubernetes
 description: Deploy the Open Service Mesh (OSM) extension on Azure Arc-enabled Kubernetes cluster

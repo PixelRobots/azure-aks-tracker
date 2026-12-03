@@ -18,7 +18,7 @@ author: davidsmatlak
 learn_banner_products:
 - azure
 ms.reviewer: davidsmatlak
-ms.author: davidsmatlak
+ms.author: ponatara
 ms.service: azure-arc
 ms.subservice: azure-arc-kubernetes
 ms.date: 2026-09-14T00:00:00.0000000Z

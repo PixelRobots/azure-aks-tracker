@@ -18,7 +18,7 @@ author: ponatara
 learn_banner_products:
 - azure
 ms.reviewer: davidsmatlak
-ms.author: davidsmatlak
+ms.author: ponatara
 ms.service: azure-arc
 ms.subservice: azure-arc-kubernetes
 description: Provides overview on GitOps managed offerings for AKS and Azure Arc enabled Kubernetes

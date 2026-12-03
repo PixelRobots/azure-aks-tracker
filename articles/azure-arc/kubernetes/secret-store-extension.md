@@ -18,7 +18,7 @@ author: davidsmatlak
 learn_banner_products:
 - azure
 ms.reviewer: davidsmatlak
-ms.author: davidsmatlak
+ms.author: ponatara
 ms.service: azure-arc
 ms.subservice: azure-arc-kubernetes
 description: The Azure Key Vault Secret Store extension for Kubernetes ("SSE") automatically synchronizes secrets from an Azure Key Vault to a Kubernetes cluster for offline access.

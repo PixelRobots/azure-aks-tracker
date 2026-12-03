@@ -18,7 +18,7 @@ author: davidsmatlak
 learn_banner_products:
 - azure
 ms.reviewer: davidsmatlak
-ms.author: davidsmatlak
+ms.author: ponatara
 ms.service: azure-arc
 ms.subservice: azure-arc-kubernetes
 description: Learn how to set up proxy bypass so Azure Arc and Container insights traffic from Azure Arc-enabled Kubernetes clusters skips the proxy server.

@@ -18,7 +18,7 @@ author: davidsmatlak
 learn_banner_products:
 - azure
 ms.reviewer: davidsmatlak
-ms.author: davidsmatlak
+ms.author: ponatara
 ms.service: azure-arc
 ms.subservice: azure-arc-kubernetes
 ms.date: 2026-03-30T00:00:00.0000000Z
@@ -78,6 +78,10 @@ The following high-level steps are involved in [connecting a Kubernetes cluster 
     | `deployment.apps/kube-aad-proxy` | Used for authentication of requests sent to the cluster using cluster connect. |
     | `deployment.apps/clusterconnect-agent` | Reverse proxy agent that enables the cluster connect feature to provide access to `apiserver` of the cluster. Optional component deployed only if the [cluster connect](conceptual-cluster-connect) feature is enabled. |
     | `deployment.apps/guard` | Authentication and authorization webhook server used for Microsoft Entra RBAC. Optional component deployed only if [Azure RBAC](conceptual-azure-rbac) is enabled on the cluster. |
+
+    Note
+
+    Azure Arc-enabled Kubernetes requires a system-assigned managed identity. Removing or disabling this identity on an existing connected cluster by setting `identity.type` to `None` is not supported.
 3. When all the Azure Arc-enabled Kubernetes agent pods are in `Running` state, verify that your cluster is connected to Azure Arc. You should see:
 
     - An Azure Arc-enabled Kubernetes `connectedClusters` resource in [Azure Resource Manager](/en-us/azure/azure-resource-manager/management/overview). Azure tracks this resource as a projection of the customer-managed Kubernetes cluster, rather than tracking the actual Kubernetes cluster itself.

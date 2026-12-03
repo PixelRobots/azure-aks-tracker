@@ -18,7 +18,7 @@ author: davidsmatlak
 learn_banner_products:
 - azure
 ms.reviewer: davidsmatlak
-ms.author: davidsmatlak
+ms.author: ponatara
 ms.service: azure-arc
 ms.subservice: azure-arc-kubernetes
 description: This article provides a conceptual overview of GitOps with Flux v2 for use in Azure Arc-enabled Kubernetes and Azure Kubernetes Service (AKS) clusters.

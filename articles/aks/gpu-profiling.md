@@ -23,9 +23,9 @@ description: Learn how to set up GPU memory profiling with Inspektor Gadget, Pyr
 ms.topic: how-to
 ms.custom: devx-track-azurecli
 ms.subservice: aks-developer
-ms.date: 2026-08-25T00:00:00.0000000Z
-author: mayasingh17
-ms.author: mayasingh
+ms.date: 2026-12-01T00:00:00.0000000Z
+author: mqasimsarfraz
+ms.author: qasimsarfraz
 ai-usage: ai-assisted
 locale: en-us
 document_id: 5fc9ca92-ec6c-7bc7-d1b2-17a8cdc7a6c5
@@ -68,16 +68,19 @@ Microsoft takes responsibility for building the open-source packages that we dep
 
 ## Prerequisites
 
-- An AKS cluster with at least one GPU-enabled node pool.
+- An AKS cluster with at least one Linux, NVIDIA GPU-enabled node pool and NVIDIA driver version 545 or later. The GPU bridge requires Linux kernel version 5.8 or later; per-process GPU metrics require version 6.0 or later.
 - [Azure CLI](/en-us/cli/azure/install-azure-cli) version 2.72.0 or later. Run `az --version` to check your version.
 - The `k8s-extension` Azure CLI extension. Run `az extension add --name k8s-extension` to install it.
 - [Helm](https://helm.sh/docs/intro/install/) version 3.x or later. Run `helm version` to check your version.
 - Azure Monitor, unless you use your own monitoring setup.
 - Azure Managed Grafana, unless you use your own Grafana instance.
+- A default Kubernetes storage class that supports dynamic provisioning for the Pyroscope persistent volume claim (PVC). For more information, see [Storage options for applications in AKS](concepts-storage).
 
 ## Step 1: Enable GPU profiling via the Inspektor Gadget extension
 
 [Inspektor Gadget](https://inspektor-gadget.io/) is an open-source eBPF-based observability framework for Kubernetes. For GPU profiling, it traces Compute Unified Device Architecture (CUDA) memory allocation calls without code changes, sidecars, or pod restarts.
+
+The GPU bridge runs as a sidecar in the Inspektor Gadget pod, not in your workload pods. It polls the NVIDIA Management Library (NVML) and makes device-level and per-process GPU telemetry available to the gadgets. Enable the bridge with the following command and leave its other settings at their defaults. For requirements and limitations, see the [GPU profiling FAQ](gpu-profiling-faq).
 
 Enable GPU profiling on your AKS cluster:
 
@@ -95,6 +98,7 @@ az k8s-extension create \
   --release-train preview \
   --name inspektor-gadget \
   --configuration-settings gpuObservability.enabled=true \
+  --configuration-settings inspektor-gadget.bridges.gpu.enabled=true \
   --configuration-settings azureMonitor.enabled=true
 ```
 
@@ -102,6 +106,19 @@ Verify that the Inspektor Gadget pods are running:
 
 ```bash
 kubectl get pods -n gadget -l k8s-app=gadget
+```
+
+Confirm that the pods include both the `gadget` and `gpu-ebpf-bridge` containers:
+
+```bash
+kubectl get pods -n gadget -l k8s-app=gadget \
+  -o jsonpath='{range .items[*]}{.metadata.name}{"\t"}{.spec.containers[*].name}{"\n"}{end}'
+```
+
+Check the bridge logs on a GPU node if device-level or per-process metrics are missing:
+
+```bash
+kubectl logs -n gadget <gadget-pod-on-gpu-node> -c gpu-ebpf-bridge
 ```
 
 Tip
@@ -116,7 +133,7 @@ If you have an existing Grafana and Pyroscope stack in your cluster, skip this s
 
 [Pyroscope](https://pyroscope.io/) is an open-source project that visualizes and stores performance profiles for memory optimization and troubleshooting.
 
-Deploy a single [Pyroscope instance](https://grafana.com/docs/pyroscope/latest/deploy-kubernetes/helm/) to your cluster:
+Deploy a single [Pyroscope instance](https://grafana.com/docs/pyroscope/latest/deploy-kubernetes/helm/) to your cluster. The following command pins both the chart and image to version 1.15.0 and requests a 10-GiB persistent volume through the cluster's default storage class:
 
 ```bash
 helm install pyroscope -n gadget \
@@ -127,6 +144,8 @@ helm install pyroscope -n gadget \
   --set pyroscope.replicaCount=1 \
   --set pyroscope.structuredConfig.self_profiling.disable_push=true \
   --set pyroscope.structuredConfig.storage.backend=filesystem \
+  --set pyroscope.persistence.enabled=true \
+  --set pyroscope.persistence.size=10Gi \
   --set pyroscope.service.type=LoadBalancer \
   --set pyroscope.service.port=4040 \
   --set-string pyroscope.service.annotations."service\.beta\.kubernetes\.io/azure-load-balancer-internal"=true \
@@ -138,10 +157,15 @@ helm install pyroscope -n gadget \
   --set minio.enabled=false
 ```
 
-Verify that the Pyroscope pod is running:
+Note
+
+Adjust `pyroscope.persistence.size` from `10Gi` to meet your storage requirements.
+
+Verify that the Pyroscope pod is running and its PVC has a status of `Bound`:
 
 ```bash
 kubectl get pods -n gadget pyroscope-0
+kubectl get pvc -n gadget data-pyroscope-0
 ```
 
 Note
@@ -150,9 +174,13 @@ For a highly available deployment, see the [Pyroscope microservices documentatio
 
 Note
 
-This command stores profiles on the local filesystem, so profiling data is lost if the pod is recreated. To persist profiles across pod restarts, see the [GPU profiling FAQ](gpu-profiling-faq).
+This deployment stores profile files on a PVC so they persist when the pod is recreated. A single replica and PVC don't provide high availability or a backup. For an Azure Blob Storage backend, see the [GPU profiling FAQ](gpu-profiling-faq).
 
 ## Step 3: Connect Pyroscope to Azure Managed Grafana
+
+Tip
+
+To view GPU metrics in the [Azure portal](https://portal.azure.com/), open your AKS cluster, select **Monitoring** &gt; **Dashboards with Grafana**, and open **Advanced GPU Metrics**. This dashboard displays metrics only, not profiles. For more information, see [Use dashboards with Grafana with AKS](/en-us/azure/azure-monitor/visualize/grafana-kubernetes). To visualize profiles, connect Pyroscope to Azure Managed Grafana as described in this step.
 
 Note
 
@@ -364,6 +392,10 @@ To interpret the profiling data, see [Analyze GPU profiling flame graphs](analyz
 
 Remove the in-cluster GPU observability stack:
 
+Warning
+
+Deleting the `gadget` namespace also deletes the Pyroscope PVC. Depending on the persistent volume's reclaim policy, this action can delete the backing disk and stored profiles. Back up any profiles you need before you delete the namespace.
+
 ```bash
 helm uninstall pyroscope -n gadget
 az k8s-extension delete \
@@ -381,4 +413,4 @@ To interpret profiling results and identify GPU memory hotspots, see [Analyze GP
 
 ## FAQ
 
-For custom Prometheus and Grafana integrations and persistent Pyroscope storage, see the [GPU profiling FAQ](gpu-profiling-faq).
+For GPU bridge limitations, custom Prometheus and Grafana integrations, and an Azure Blob Storage backend for Pyroscope, see the [GPU profiling FAQ](gpu-profiling-faq).
