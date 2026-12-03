@@ -19,12 +19,13 @@ manager: kumud
 learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service
-description: Learn how AKS node auto-repair works, including health detection, repair actions, limitations, and monitoring guidance for production workloads.
+description: Learn how AKS node auto-repair works, including health detection, repair configuration, limitations, and monitoring guidance for production workloads.
 ms.topic: concept-article
 ms.subservice: aks-nodes
-ms.date: 2026-07-01T00:00:00.0000000Z
+ms.date: 2026-11-18T00:00:00.0000000Z
 author: schaffererin
 ms.author: schaffererin
+ai-usage: ai-assisted
 locale: en-us
 document_id: d6e03959-4b56-0b9a-e6e1-1518e0006056
 document_version_independent_id: 37bd998a-df9a-8423-3466-3d87a5efb29b
@@ -53,7 +54,7 @@ Azure Kubernetes Service (AKS) continuously monitors the health state of worker 
 
 For most production workloads, AKS Automatic is the recommended production-ready default experience for AKS. Both AKS Automatic and AKS Standard clusters come preconfigured with node auto-repair.
 
-In this article, you learn how node auto-repair works, when repair actions trigger, what limitations apply, and how to monitor repair events.
+In this article, you learn how node auto-repair works, how to configure repair actions (preview), what limitations apply, and how to monitor repair events.
 
 ## Node auto-repair behavior by cluster mode
 
@@ -88,6 +89,133 @@ If AKS identifies an unhealthy node that stays unhealthy for at least five minut
 3. If the node stays unhealthy after reimage and it's a Linux node, AKS redeploys the node.
 
 AKS retries the restart, reimage, and redeploy sequence up to three times if the node stays unhealthy. The overall auto-repair process can take up to one hour to complete.
+
+## Configure node auto-repair (preview)
+
+Node auto-repair is enabled by default. If the default behavior meets your needs, you don't need to configure it. Configuring node auto-repair is in preview.
+
+Important
+
+AKS preview features are available on a self-service, opt-in basis. Previews are provided "as is" and "as available," and they're excluded from the service-level agreements and limited warranty. AKS previews are partially covered by customer support on a best-effort basis. As such, these features aren't meant for production use. For more information, see the following support articles:
+
+- [AKS support policies](/en-us/azure/aks/support-policies)
+- [Azure support FAQ](/en-us/azure/aks/faq)
+
+To change the repair behavior for `NotReady` nodes, set the JSON in the `data.appConfig` field of the `remediator-config` ConfigMap in the `kube-system` namespace. AKS reads the configuration at an interval controlled by the platform. The configuration doesn't change the health detection thresholds or retry counts described earlier in this article.
+
+Warning
+
+Repair actions can interrupt workloads. Reimage and node deletion can destroy node-local data. Before proceeding, review workload availability, storage dependencies, and capacity on other nodes.
+
+### Prerequisites
+
+- `kubectl`, configured to access the cluster.
+- Sufficient replicas and appropriate [Pod Disruption Budgets (PDBs)](best-practices-app-cluster-reliability#pod-disruption-budgets-pdbs) for critical workloads.
+
+Your Kubernetes permissions must allow the following:
+
+| Task | Permissions |
+| --- | --- |
+| Configure repairs | Create or update `remediator-config` in `kube-system`. |
+
+Confirm the current Kubernetes context and check for an existing configuration before making changes:
+
+```bash
+kubectl config current-context
+kubectl get configmap remediator-config -n kube-system -o yaml
+```
+
+### Create the configuration
+
+Create a file named `remediator-config.yaml` with the following content. This example drains the node and uses only reimage for VM repair:
+
+```yaml
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: remediator-config
+  namespace: kube-system
+data:
+  appConfig: |
+    {
+      "cluster": {
+        "nodeNotReady": {
+          "enabled": true,
+          "repair": {
+            "cordonAndDrain": true,
+            "reimage": true
+          }
+        }
+      }
+    }
+```
+
+Apply the configuration:
+
+```bash
+kubectl apply -f remediator-config.yaml
+```
+
+If the ConfigMap already exists, merge your changes with its configuration. `appConfig` is one JSON string, so replacing it with a partial example removes settings for other features. If GitOps manages the ConfigMap, update its source of truth. Allow time for updates to take effect.
+
+Invalid JSON or configuration updates are logged and leave the last valid configuration in effect. If AKS hasn't loaded a valid configuration, defaults apply. Removing the ConfigMap or `appConfig` also restores the defaults.
+
+### Repair actions
+
+By default, node auto-repair tries reboot, reimage, and then redeploy. It checks node readiness after each action and skips the remaining actions if the node recovers.
+
+The action defaults depend on how you configure `repair`:
+
+- If you omit `repair`, or set it to `{}` or `null`, AKS uses reboot, reimage, and redeploy.
+- If you configure any action in `repair`, every omitted action is `false`.
+- An explicit `false` counts as configuration. A `null` action value is unset.
+
+The following table lists the available actions in the order in which AKS runs them. The **Default** column applies when `repair` has no action configuration.
+
+| Action | What it does | Default | Available options |
+| --- | --- | --- | --- |
+| `cordonAndDrain` | Cordons the node and drains all pods before VM repair. | `false` | None. Drain options used by scheduled-event features aren't supported. |
+| `reboot` | Reboots the VM. | `true` | None. |
+| `reimage` | Reimages the VM if the node isn't ready. | `true` | None. |
+| `redeploy` | Redeploys the VM when the platform supports it. | `true` | None. |
+| `deallocate` | Deallocates and then allocates the VM again. | `false` | None. Nodes with ephemeral OS disks can't be deallocated; AKS records a Warning event instead. |
+| `delete` | Deletes the node when the platform supports it. | `false` | `deleteOptions.scaleUp`: scale up a replacement immediately before deletion. Defaults to `true`.`deleteOptions.deleteIfScaleUpFailed`: delete the old node even if replacement scale-up fails. Defaults to `false` and requires `scaleUp: true`. |
+
+Select at least one VM repair action: `reboot`, `reimage`, `redeploy`, `deallocate`, or `delete`. Selecting only `cordonAndDrain`, or setting every VM repair action to `false`, is invalid.
+
+Node deletion is supported only for virtual machine scale set (VMSS) nodes, not standalone VMs. If you select both `deallocate` and `delete`, scale-up occurs after deallocation and immediately before deletion. Delete options alone don't select a repair action, and `deleteIfScaleUpFailed: false` is equivalent to omission.
+
+The following examples show the `repair` object to use in `cluster.nodeNotReady`.
+
+**Use the default reboot, reimage, and redeploy sequence:**
+
+```json
+{}
+```
+
+**Drain the node, then reimage only:**
+
+```json
+{"cordonAndDrain": true, "reimage": true}
+```
+
+Because this example configures `cordonAndDrain` and `reimage`, the omitted `reboot`, `redeploy`, `deallocate`, and `delete` actions are `false`.
+
+**Delete the node after scaling up a replacement, and stop deletion if scale-up fails:**
+
+```json
+{
+  "delete": true,
+  "deleteOptions": {
+    "scaleUp": true,
+    "deleteIfScaleUpFailed": false
+  }
+}
+```
+
+Warning
+
+Scaling up first doesn't guarantee that replacement capacity is Ready. Allowing deletion after a scale-up failure can reduce workload availability. Configure a PodDisruptionBudget (PDB) that requires replacement pods to be Ready before eviction so node deletion waits for that readiness.
 
 ## Production considerations
 
