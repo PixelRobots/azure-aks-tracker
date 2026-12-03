@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-03T06:14:16.084Z",
-  "complete": true,
-  "errors": 0,
+  "checked_at": "2026-12-03T07:06:37.979Z",
+  "complete": false,
+  "errors": 2,
   "unreached": 0,
   "article_count": 1511,
   "products": [
@@ -18,8 +18,17 @@
     "Azure Linux",
     "Fleet"
   ],
-  "run_url": "https://github.com/PixelRobots/azure-aks-tracker/actions/runs/47047619868",
+  "run_url": "https://github.com/PixelRobots/azure-aks-tracker/actions/runs/47053472490",
   "attempted": 1551,
-  "failed_pages": [],
+  "failed_pages": [
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/aks/app-routing-nginx-to-gateway-api-migration",
+      "error": "HTTP 200 text/html"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/aks/enable-fips-nodes",
+      "error": "HTTP 200 text/html"
+    }
+  ],
   "publishable": true
 }
