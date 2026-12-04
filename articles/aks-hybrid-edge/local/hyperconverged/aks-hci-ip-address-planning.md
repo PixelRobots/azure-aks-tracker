@@ -20,8 +20,8 @@ ms.service: azure-kubernetes-service-hybrid
 description: Learn about how to plan for IP addresses and reservation, to deploy AKS in production.
 ms.topic: concept-article
 ms.date: 2026-09-01T00:00:00.0000000Z
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.reviewer: srikantsarwa
 ms.lastreviewed: 2024-10-08T00:00:00.0000000Z
 ms.custom: hyperconverged

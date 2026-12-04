@@ -20,9 +20,9 @@ ms.service: azure-kubernetes-service-hybrid
 description: Learn how to create Kubernetes clusters in Azure Local using Azure CLI.
 ms.topic: how-to
 ms.custom: devx-track-azurecli, local
-author: davidsmatlak
+author: schaffererin
 ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.lastreviewed: 2024-01-25T00:00:00.0000000Z
 ms.reviewer: srikantsarwa
 locale: en-us

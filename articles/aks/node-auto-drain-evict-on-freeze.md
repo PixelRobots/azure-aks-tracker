@@ -22,8 +22,8 @@ ms.service: azure-kubernetes-service
 description: Learn how to configure AKS node auto-drain to evict specific pods before freeze events occur on underlying virtual machines.
 ms.topic: how-to
 ms.date: 2026-11-18T00:00:00.0000000Z
-author: varora24
-ms.author: vaibhavarora
+author: allyford
+ms.author: allyford
 ai-usage: ai-assisted
 locale: en-us
 document_id: 0c48353e-e7de-6d9b-6b30-0ab4b0634fb0

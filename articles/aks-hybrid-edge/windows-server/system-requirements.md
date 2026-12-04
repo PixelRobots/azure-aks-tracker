@@ -20,8 +20,8 @@ ms.service: azure-kubernetes-service-hybrid
 description: Learn about system requirements for Azure Kubernetes Service (AKS) on Windows Server.
 ms.date: 2026-09-01T00:00:00.0000000Z
 ms.topic: concept-article
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.custom: windows-server
 locale: en-us
 document_id: e7d16238-96f6-038e-627f-5bd187beb400

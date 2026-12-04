@@ -19,8 +19,8 @@ learn_banner_products:
 ms.service: azure-kubernetes-service-hybrid
 description: Learn how to troubleshoot and resolve an issue where new AKS cluster creation fails after upgrading Azure Local from version 2510 to 2511 or 2512.
 ms.topic: troubleshooting
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.date: 2026-09-01T00:00:00.0000000Z
 ms.lastreviewed: 2026-01-26T00:00:00.0000000Z
 ms.custom: hyperconverged

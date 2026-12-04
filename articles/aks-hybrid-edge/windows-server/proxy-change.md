@@ -20,11 +20,11 @@ ms.service: azure-kubernetes-service-hybrid
 description: Learn how to update proxy settings and certificates in AKS on Windows Server.
 ms.topic: how-to
 ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.lastreviewed: 2022-05-31T00:00:00.0000000Z
 ms.reviewer: srikantsarwa
 ms.custom: windows-server
-author: davidsmatlak
+author: schaffererin
 locale: en-us
 document_id: 849571be-bcfa-910d-6c9a-bb879d42686a
 document_version_independent_id: d604abd9-113b-78e3-8cf6-4ee49e0c8cea

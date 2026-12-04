@@ -19,8 +19,8 @@ learn_banner_products:
 ms.service: azure-kubernetes-service-hybrid
 description: Learn how to use the Key Manager for Kubernetes extension to rotate service account keys in Azure Kubernetes Service (AKS) Edge Essentials clusters.
 ms.topic: how-to
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.date: 2026-09-01T00:00:00.0000000Z
 ms.reviewer: leslielin
 ms.custom: edge-essentials

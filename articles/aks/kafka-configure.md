@@ -22,8 +22,8 @@ ms.service: azure-kubernetes-service
 description: In this article, we provide guidance for configuring monitoring and networking for a Kafka cluster on Azure Kubernetes Service (AKS) deployed using Strimzi.
 ms.topic: how-to
 ms.date: 2025-09-15T00:00:00.0000000Z
-author: carols
-ms.author: carols
+author: allyford
+ms.author: allyford
 ms.custom: stateful-workloads
 locale: en-us
 document_id: 736b5f48-9b97-b101-344b-902e704e675b

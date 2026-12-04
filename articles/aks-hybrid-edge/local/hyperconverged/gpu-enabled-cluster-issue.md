@@ -19,8 +19,8 @@ learn_banner_products:
 ms.service: azure-kubernetes-service-hybrid
 description: Learn how to troubleshoot and mitigate an issue that causes AKS cluster creation to fail.
 ms.topic: troubleshooting
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.date: 2026-09-01T00:00:00.0000000Z
 ms.lastreviewed: 2026-05-27T00:00:00.0000000Z
 ms.custom: hyperconverged

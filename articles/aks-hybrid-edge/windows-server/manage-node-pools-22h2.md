@@ -21,8 +21,8 @@ description: Learn how to manage multiple node pools in AKS on Windows Server.
 ms.topic: how-to
 ms.custom: windows-server
 ms.date: 2026-09-01T00:00:00.0000000Z
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.reviewer: rbaziwane
 ms.lastreviewed: 2024-01-30T00:00:00.0000000Z
 locale: en-us

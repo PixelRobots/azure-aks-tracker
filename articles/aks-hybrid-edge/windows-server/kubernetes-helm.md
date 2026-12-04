@@ -19,11 +19,11 @@ learn_banner_products:
 ms.service: azure-kubernetes-service-hybrid
 description: Learn how to use the Helm packaging tool to deploy containers on Azure Kubernetes Service (AKS) clusters in AKS on Windows Server.
 services: container-service
-author: davidsmatlak
+author: schaffererin
 ms.topic: how-to
 ms.custom: linux-related-content, windows-server
 ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.lastreviewed: 2022-01-14T00:00:00.0000000Z
 ms.reviewer: scooley
 locale: en-us

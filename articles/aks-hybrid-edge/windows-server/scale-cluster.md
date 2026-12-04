@@ -20,8 +20,8 @@ ms.service: azure-kubernetes-service-hybrid
 description: Learn how to scale the number of nodes in a Kubernetes cluster in AKS on Windows Server.
 ms.topic: how-to
 ms.date: 2026-09-01T00:00:00.0000000Z
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.custom: windows-server
 locale: en-us
 document_id: 54fb658f-6559-c475-7849-b657d044deba

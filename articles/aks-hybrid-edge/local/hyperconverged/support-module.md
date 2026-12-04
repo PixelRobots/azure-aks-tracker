@@ -19,8 +19,8 @@ learn_banner_products:
 ms.service: azure-kubernetes-service-hybrid
 description: Learn how to run commands in the Support.AksArc PowerShell module to diagnose and remediate issues in AKS environments.
 ms.topic: troubleshooting
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.date: 2026-09-01T00:00:00.0000000Z
 ms.reviewer: sumsmith
 ms.lastreviewed: 2025-07-22T00:00:00.0000000Z

@@ -18,10 +18,10 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Learn about options in access and identity management on a Kubernetes cluster in AKS on Azure Local.
-author: davidsmatlak
+author: schaffererin
 ms.topic: how-to
 ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.lastreviewed: 2024-07-30T00:00:00.0000000Z
 ms.reviewer: leslielin
 ms.custom: hyperconverged

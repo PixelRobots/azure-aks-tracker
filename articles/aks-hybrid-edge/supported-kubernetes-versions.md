@@ -21,8 +21,8 @@ description: Understand the Kubernetes version support policy and lifecycle of c
 services: container-service
 ms.topic: feature-availability
 ms.date: 2026-10-24T00:00:00.0000000Z
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.reviewer: srikantsarwa
 ms.lastreviewed: 2026-07-23T00:00:00.0000000Z
 ms.custom: overview

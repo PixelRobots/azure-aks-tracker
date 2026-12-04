@@ -19,8 +19,8 @@ learn_banner_products:
 ms.service: azure-kubernetes-service-hybrid
 description: Learn how to troubleshoot the "failed to either reach kube-apiserver or control plane IP of Kubernetes cluster from Arc Resource Bridge IP error" when you try to create and deploy an AKS Hybrid and Edge cluster.
 ms.topic: troubleshooting
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.date: 2026-09-01T00:00:00.0000000Z
 ms.reviewer: srikantsarwa
 ms.custom: hyperconverged

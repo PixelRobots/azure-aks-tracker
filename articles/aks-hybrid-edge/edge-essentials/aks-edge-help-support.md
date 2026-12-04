@@ -18,10 +18,10 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Learn about how to get support and open a support request for AKS Edge Essentials.
-author: davidsmatlak
+author: schaffererin
 ms.topic: how-to
 ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.custom: edge-essentials
 locale: en-us
 document_id: 421414a5-d665-8f98-9c44-e848424b39ec

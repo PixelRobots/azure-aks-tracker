@@ -21,10 +21,10 @@ description: Learn about using Windows Admin Center to update the Azure Kubernet
 ms.topic: how-to
 ms.date: 2026-09-01T00:00:00.0000000Z
 ms.custom: fasttrack-edit, windows-server
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.lastreviewed: 2022-01-14T00:00:00.0000000Z
 ms.reviewer: mikek
-author: davidsmatlak
+author: schaffererin
 locale: en-us
 document_id: 233d4e02-112d-a1fe-3c59-fb8f479da9c6
 document_version_independent_id: 003dfc64-e005-1420-962d-bf06a1a21fe3

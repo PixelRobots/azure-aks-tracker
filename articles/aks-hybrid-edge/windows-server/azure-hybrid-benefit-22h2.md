@@ -18,8 +18,8 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Activate Azure Hybrid Benefit for AKS on Windows Server.
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.date: 2026-09-01T00:00:00.0000000Z
 ms.topic: how-to
 ms.reviewer: rbaziwane

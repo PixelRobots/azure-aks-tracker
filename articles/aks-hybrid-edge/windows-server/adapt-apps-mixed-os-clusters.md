@@ -18,10 +18,10 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Learn how to use node selectors or taints and tolerations on Azure Kubernetes Service to ensure applications in mixed OS Kubernetes clusters running on AKS on Windows Server are scheduled on the correct worker node operating system.
-author: davidsmatlak
+author: schaffererin
 ms.topic: how-to
 ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.lastreviewed: 2022-01-14T00:00:00.0000000Z
 ms.reviewer: srikantsarwa
 ms.custom: windows-server

@@ -22,8 +22,8 @@ ms.service: azure-kubernetes-service
 description: In this Azure Kubernetes Service (AKS) tutorial, you learn how to deploy Azure Container Storage on an AKS cluster and create volumes.
 ms.topic: tutorial
 ms.date: 2026-06-23T00:00:00.0000000Z
-author: khdownie
-ms.author: kendownie
+author: allyford
+ms.author: allyford
 ms.custom: mvc, devx-track-azurecli
 locale: en-us
 document_id: 55348666-de61-fb50-07c3-aee1a6c7a19c

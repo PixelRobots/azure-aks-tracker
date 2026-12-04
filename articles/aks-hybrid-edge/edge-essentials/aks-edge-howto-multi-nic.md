@@ -18,8 +18,8 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Learn how to attach multiple network interfaces to an AKS Edge Essentials Linux virtual machine.
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.topic: how-to
 ms.date: 2026-09-01T00:00:00.0000000Z
 ms.custom: template-how-to, linux-related-content, edge-essentials

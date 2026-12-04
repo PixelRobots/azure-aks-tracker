@@ -18,10 +18,10 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: An overview for troubleshooting issues encountered when using Azure Kubernetes Service on Windows Server.
-author: davidsmatlak
+author: schaffererin
 ms.topic: troubleshooting
 ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.lastreviewed: 2026-07-27T00:00:00.0000000Z
 ms.reviewer: srikantsarwa
 ms.custom: windows-server

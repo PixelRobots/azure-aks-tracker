@@ -22,8 +22,8 @@ ms.service: azure-kubernetes-service
 description: In this article, we provide an overview of deploying a Kafka cluster on Azure Kubernetes Service (AKS) using the Strimzi Operator.
 ms.topic: overview
 ms.date: 2025-09-15T00:00:00.0000000Z
-author: carols
-ms.author: carols
+author: allyford
+ms.author: allyford
 ms.custom: stateful-workloads
 locale: en-us
 document_id: 3233750b-f638-653b-24c1-1f8c0ab20d41

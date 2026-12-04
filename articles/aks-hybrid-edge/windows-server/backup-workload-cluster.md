@@ -18,10 +18,10 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Learn how to back up and restore workload clusters to Azure Blob Storage or MinIO using Velero in AKS.
-author: davidsmatlak
+author: schaffererin
 ms.topic: how-to
 ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.custom: windows-server
 locale: en-us
 document_id: d8eecab0-d686-8ab6-875b-26762a6ca9fb

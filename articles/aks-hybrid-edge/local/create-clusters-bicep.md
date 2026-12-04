@@ -21,8 +21,8 @@ description: Learn how to create Kubernetes clusters in Azure Local using Bicep.
 ms.topic: how-to
 ms.custom: devx-track-azurecli, local
 ms.date: 2026-09-01T00:00:00.0000000Z
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.reviewer: haojiehang
 ms.lastreviewed: 2026-01-09T00:00:00.0000000Z
 locale: en-us

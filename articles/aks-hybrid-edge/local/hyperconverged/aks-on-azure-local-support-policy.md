@@ -18,10 +18,10 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Learn about technical support policies, limitations, shared responsibilities, and version support for Azure Kubernetes Service (AKS) on Azure Local clusters.
-author: davidsmatlak
+author: schaffererin
 ms.topic: concept-article
 ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.reviewer: sumsmith
 ms.lastreviewed: 2025-06-30T00:00:00.0000000Z
 ms.custom: hyperconverged

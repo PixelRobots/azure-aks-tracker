@@ -19,8 +19,8 @@ learn_banner_products:
 ms.service: azure-kubernetes-service-hybrid
 description: Learn about system storage requirements for Azure Kubernetes Service (AKS) for Azure Local.
 ms.topic: concept-article
-author: Xelu86
-ms.author: alalve
+author: schaffererin
+ms.author: schaffererin
 ms.date: 2026-09-01T00:00:00.0000000Z
 ms.custom: local
 locale: en-us

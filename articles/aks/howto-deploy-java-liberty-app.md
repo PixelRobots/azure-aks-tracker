@@ -20,8 +20,8 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service
 description: Deploy a Java application with Open Liberty or WebSphere Liberty on an AKS cluster by using the Azure Marketplace offer, which automatically provisions resources.
-author: KarlErickson
-ms.author: karler
+author: allyford
+ms.author: allyford
 ms.reviewer: edburns
 ms.topic: how-to
 ms.date: 2026-03-26T00:00:00.0000000Z

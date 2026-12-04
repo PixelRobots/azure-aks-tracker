@@ -21,8 +21,8 @@ description: Learn how to deploy extension for MetalLB for Azure Arc enabled Kub
 ms.topic: how-to
 ms.custom: devx-track-azurecli, hyperconverged
 ms.date: 2026-09-01T00:00:00.0000000Z
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.reviewer: srikantsarwa
 ms.lastreviewed: 2024-04-02T00:00:00.0000000Z
 locale: en-us

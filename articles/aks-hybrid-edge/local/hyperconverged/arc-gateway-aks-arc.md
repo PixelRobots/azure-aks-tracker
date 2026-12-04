@@ -20,8 +20,8 @@ ms.service: azure-kubernetes-service-hybrid
 description: Learn how to enable Arc gateway on AKS on Azure Local clusters to simplify network configuration requirements
 ms.topic: how-to
 ms.date: 2026-09-01T00:00:00.0000000Z
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.reviewer: srikantsarwa
 ms.lastreviewed: 2026-04-20T00:00:00.0000000Z
 ms.custom: hyperconverged

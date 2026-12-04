@@ -20,8 +20,8 @@ ms.service: azure-kubernetes-service-hybrid
 description: Learn about what's new in AKS Edge Essentials releases.
 ms.topic: overview
 ms.date: 2026-09-01T00:00:00.0000000Z
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.reviewer: sumsmith
 ms.lastreviewed: 2026-04-17T00:00:00.0000000Z
 ms.custom: edge-essentials

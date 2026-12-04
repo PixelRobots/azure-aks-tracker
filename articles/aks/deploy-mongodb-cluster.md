@@ -23,8 +23,8 @@ ms.service: azure-kubernetes-service
 description: In this article, you learn how to configure and deploy a MongoDB cluster on AKS.
 ms.topic: how-to
 ms.date: 2025-09-15T00:00:00.0000000Z
-author: fossygirl
-ms.author: carols
+author: allyford
+ms.author: allyford
 ms.custom: aks-related-content, stateful-workloads
 zone_pivot_groups: azure-cli-or-terraform
 locale: en-us

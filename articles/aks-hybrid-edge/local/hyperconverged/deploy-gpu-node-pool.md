@@ -18,10 +18,10 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Learn how to deploy GPU-enabled node pools in AKS Hybrid and Edge on Azure Local.
-author: davidsmatlak
+author: schaffererin
 ms.topic: how-to
 ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.lastreviewed: 2025-03-21T00:00:00.0000000Z
 ms.reviewer: srikantsarwa
 ms.custom: hyperconverged

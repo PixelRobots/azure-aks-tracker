@@ -22,10 +22,10 @@ ms.service: azure-kubernetes-service
 description: Use the Application Routing add-on to automatically manage Azure DNS records and Azure Key Vault TLS certificates for ingress traffic on Azure Kubernetes Service (AKS) with the Kubernetes Gateway API.
 ms.subservice: aks-networking
 ms.custom: devx-track-azurecli, biannual
-author: jaiveerk
+author: allyford
 ms.topic: how-to
 ms.date: 2026-08-06T00:00:00.0000000Z
-ms.author: jkatariya
+ms.author: allyford
 locale: en-us
 document_id: 1daa8d42-b17b-ab43-74fe-4e82c519a449
 document_version_independent_id: 20ba0139-6513-f69e-9aa0-d5104f34f9e4

@@ -19,9 +19,9 @@ learn_banner_products:
 ms.service: azure-kubernetes-service-hybrid
 description: Learn how to enable availability sets in AKS to improve the availability and distribution of your Kubernetes workloads.
 ms.topic: how-to
-author: davidsmatlak
+author: schaffererin
 ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.reviewer: rbaziwane
 ms.lastreviewed: 2024-08-15T00:00:00.0000000Z
 ms.custom: hyperconverged

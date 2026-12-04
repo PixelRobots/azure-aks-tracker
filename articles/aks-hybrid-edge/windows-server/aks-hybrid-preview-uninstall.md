@@ -21,8 +21,8 @@ description: Learn how to uninstall the AKS cluster provisioning from Azure prev
 ms.topic: overview
 ms.custom: devx-track-azurecli, windows-server
 ms.date: 2026-09-01T00:00:00.0000000Z
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.reviewer: guanghu
 ms.lastreviewed: 2024-01-30T00:00:00.0000000Z
 locale: en-us

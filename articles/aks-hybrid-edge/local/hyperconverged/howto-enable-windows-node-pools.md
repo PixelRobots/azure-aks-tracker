@@ -20,8 +20,8 @@ ms.service: azure-kubernetes-service-hybrid
 description: Learn how to enable the Windows node pool feature in AKS on Azure Local.
 ms.topic: how-to
 ms.date: 2026-09-01T00:00:00.0000000Z
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.lastreviewed: 2025-09-24T00:00:00.0000000Z
 ms.custom: hyperconverged
 locale: en-us

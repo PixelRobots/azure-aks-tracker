@@ -20,8 +20,8 @@ ms.service: azure-kubernetes-service-hybrid
 description: Use Azure RBAC with Microsoft Entra ID to control access to AKS clusters.
 ms.topic: how-to
 ms.custom: devx-track-azurecli, windows-server
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.date: 2026-09-01T00:00:00.0000000Z
 ms.reviewer: leslielin
 ms.lastreviewed: 2024-06-28T00:00:00.0000000Z

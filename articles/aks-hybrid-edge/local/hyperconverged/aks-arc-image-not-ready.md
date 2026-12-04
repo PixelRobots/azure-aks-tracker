@@ -19,8 +19,8 @@ learn_banner_products:
 ms.service: azure-kubernetes-service-hybrid
 description: Learn how to mitigate cluster and node pool issues when a Kubernetes version reports image not ready on AKS Hybrid and Edge on Azure Local.
 ms.topic: troubleshooting
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.date: 2026-09-01T00:00:00.0000000Z
 ms.reviewer: srikantsarwa
 ms.custom: hyperconverged

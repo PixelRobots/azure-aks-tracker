@@ -20,8 +20,8 @@ ms.service: azure-kubernetes-service-hybrid
 description: Learn how to disable the Windows node pool feature on the 2509 release and earlier.
 ms.topic: how-to
 ms.date: 2026-09-01T00:00:00.0000000Z
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.lastreviewed: 2025-09-25T00:00:00.0000000Z
 ms.custom: hyperconverged
 locale: en-us

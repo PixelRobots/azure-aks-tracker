@@ -20,11 +20,11 @@ ms.service: azure-kubernetes-service-hybrid
 description: Learn about proxy server settings in Azure Kubernetes Service (AKS) on Windows Server.
 ms.topic: how-to
 ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.lastreviewed: 2022-05-25T00:00:00.0000000Z
 ms.reviewer: srikantsarwa
 ms.custom: windows-server
-author: davidsmatlak
+author: schaffererin
 locale: en-us
 document_id: 5aeb599c-938d-3216-6ca9-5950714baf45
 document_version_independent_id: 20afdbdb-b6ee-3c66-f1f1-efda84c75dfa

@@ -20,8 +20,8 @@ ms.service: azure-kubernetes-service-hybrid
 description: Learn about AKS on Windows Server support policies, shared responsibility, and features that are in preview.
 ms.topic: concept-article
 ms.date: 2026-09-01T00:00:00.0000000Z
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.lastreviewed: 2023-05-03T00:00:00.0000000Z
 ms.reviewer: rbaziwane
 ms.custom: windows-server

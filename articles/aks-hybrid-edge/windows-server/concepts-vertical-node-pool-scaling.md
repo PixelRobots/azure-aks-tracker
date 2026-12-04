@@ -19,8 +19,8 @@ learn_banner_products:
 ms.service: azure-kubernetes-service-hybrid
 description: Learn about the vertical scaling of node pools in AKS on Windows Server.
 ms.topic: concept-article
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.lastreviewed: 2025-04-07T00:00:00.0000000Z
 ms.date: 2026-09-01T00:00:00.0000000Z
 ms.custom: windows-server

@@ -20,8 +20,8 @@ ms.service: azure-kubernetes-service-hybrid
 description: Learn how to use offline download in AKS on Windows Server.
 ms.topic: reference
 ms.date: 2026-09-01T00:00:00.0000000Z
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.custom: windows-server
 locale: en-us
 document_id: d64e2068-18dd-9e9b-62ba-e6ac572632c7

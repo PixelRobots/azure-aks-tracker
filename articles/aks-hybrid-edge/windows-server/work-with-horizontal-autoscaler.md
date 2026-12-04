@@ -19,8 +19,8 @@ learn_banner_products:
 ms.service: azure-kubernetes-service-hybrid
 description: Learn how to use PowerShell for cluster autoscaling in AKS on Windows Server.
 ms.topic: how-to
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.lastreviewed: 2024-06-27T00:00:00.0000000Z
 ms.reviewer: mikek
 ms.date: 2026-09-01T00:00:00.0000000Z

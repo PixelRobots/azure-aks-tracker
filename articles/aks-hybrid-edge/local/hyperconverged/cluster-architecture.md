@@ -20,8 +20,8 @@ ms.service: azure-kubernetes-service-hybrid
 description: Learn about AKS and workload cluster architecture.
 ms.topic: overview
 ms.date: 2026-09-01T00:00:00.0000000Z
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.reviewer: rbaziwane
 ms.lastreviewed: 2024-05-29T00:00:00.0000000Z
 ms.custom: references_regions, hyperconverged

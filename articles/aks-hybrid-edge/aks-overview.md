@@ -21,8 +21,8 @@ description: Learn about AKS Hybrid and Edge and available deployment options.
 ms.topic: overview
 ms.date: 2026-09-14T00:00:00.0000000Z
 ai-usage: ai-assisted
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.reviewer: srikantsarwa
 ms.lastreviewed: 2026-08-12T00:00:00.0000000Z
 ms.custom: overview

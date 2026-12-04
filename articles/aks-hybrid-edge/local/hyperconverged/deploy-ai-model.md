@@ -18,8 +18,8 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Learn how to deploy an AI model on AKS Hybrid and Edge with the Kubernetes AI toolchain operator (KAITO).
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.topic: how-to
 ms.date: 2026-09-01T00:00:00.0000000Z
 ms.reviewer: haojiehang

@@ -20,8 +20,8 @@ ms.service: azure-kubernetes-service-hybrid
 description: Learn about AKS on Windows Server.
 ms.topic: overview
 ms.custom: linux-related-content, windows-server
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.date: 2026-09-01T00:00:00.0000000Z
 locale: en-us
 document_id: 2a3e7991-f532-62bd-37c5-66893d210fac

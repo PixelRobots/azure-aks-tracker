@@ -18,8 +18,8 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Describes how to deploy a containerized application to a Kubernetes cluster.
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.topic: how-to
 ms.date: 2026-09-01T00:00:00.0000000Z
 ms.custom: template-how-to, linux-related-content, edge-essentials

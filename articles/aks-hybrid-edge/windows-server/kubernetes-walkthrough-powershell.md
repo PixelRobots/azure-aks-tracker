@@ -18,10 +18,10 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Learn how to set up an AKS host and create Kubernetes clusters using Windows PowerShell.
-author: davidsmatlak
+author: schaffererin
 ms.topic: quickstart
 ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.lastreviewed: 2022-05-02T00:00:00.0000000Z
 ms.reviewer: srikantsarwa
 ms.custom: windows-server - mode-api - kr2b-contr-experiment - devx-track-azurepowershell

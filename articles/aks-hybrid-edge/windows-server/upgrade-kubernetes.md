@@ -20,8 +20,8 @@ ms.service: azure-kubernetes-service-hybrid
 description: Learn how to upgrade the Kubernetes version of AKS workload clusters in AKS on Windows Server.
 ms.topic: upgrade-and-migration-article
 ms.date: 2026-09-01T00:00:00.0000000Z
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.lastreviewed: 2022-01-14T00:00:00.0000000Z
 ms.reviewer: srikantsarwa
 ms.custom: windows-server

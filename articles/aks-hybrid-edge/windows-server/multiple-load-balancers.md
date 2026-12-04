@@ -18,8 +18,8 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: How to use multiple load balancer instances and scale the numbers of instances on your AKS deployment in AKS on Windows Server.
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.date: 2026-09-01T00:00:00.0000000Z
 ms.reviewer: rbaziwane
 ms.lastreviewed: 2022-07-29T00:00:00.0000000Z

@@ -18,10 +18,10 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Learn how to restart, remove, or reinstall AKS on Windows Server.
-author: davidsmatlak
+author: schaffererin
 ms.topic: how-to
 ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.custom: windows-server
 locale: en-us
 document_id: 4db0db9e-88f5-dece-c6b0-3e3db68d84f7

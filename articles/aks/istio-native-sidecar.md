@@ -23,8 +23,8 @@ description: Enable native sidecar mode for Istio-based service mesh add-on in A
 ms.topic: how-to
 ms.custom: devx-track-azurecli
 ms.date: 2024-05-07T00:00:00.0000000Z
-ms.author: fuyuanbie
-author: biefy
+ms.author: allyford
+author: allyford
 locale: en-us
 document_id: 51cc15b6-1aa9-241e-a5bd-ec7de5a86582
 document_version_independent_id: 1760dca2-057d-5a3d-bfcf-dc5b4d4c6c94

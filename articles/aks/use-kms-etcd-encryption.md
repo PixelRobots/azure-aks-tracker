@@ -21,7 +21,7 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service
 description: Learn how to use Key Management Service (KMS) etcd encryption for a public or private key vault with AKS using the legacy KMS experience.
-ms.date: 2025-12-22T00:00:00.0000000Z
+ms.date: 2026-11-09T00:00:00.0000000Z
 ms.subservice: aks-security
 ms.topic: how-to
 ms.custom:
@@ -58,18 +58,18 @@ platformId: 4584b8b2-3ef9-85ca-3424-6ccec450caf0
 
 Important
 
-This article describes the legacy KMS experience for AKS. For new clusters running Kubernetes version 1.33 or later, we recommend using the new [KMS data encryption](kms-data-encryption) experience, which offers platform-managed keys, customer-managed keys with automatic key rotation, and a simplified configuration experience.
+This article describes the legacy KMS experience for AKS. For new clusters running Kubernetes version 1.33 or later, use the new [KMS data encryption](kms-data-encryption) experience, which offers platform-managed keys, customer-managed keys with automatic key rotation, and a simplified configuration experience. New clusters that run Kubernetes 1.37 or later always use KMS data encryption. To move an existing cluster, see [Migrate from legacy KMS to KMS data encryption](migrate-key-management-service-platform-managed-key-customer-managed-key).
 
 For conceptual information about data encryption options, see [Data encryption at rest concepts for AKS](kms-data-encryption-concepts).
 
-This article shows you how to turn on encryption at rest for a public or private key vault using Azure Key Vault and the Key Management Service (KMS) plugin on AKS. You can use the KMS plugin to:
+This article shows you how to turn on encryption at rest for a public or private key vault by using Azure Key Vault and the Key Management Service (KMS) plugin on AKS. You can use the KMS plugin to:
 
 - Use a key in a key vault for etcd encryption.
 - Bring your own keys.
 - Provide encryption at rest for secrets stored in etcd.
 - Rotate the keys in a key vault.
 
-For more information on using KMS, see [Using a KMS provider for data encryption](https://kubernetes.io/docs/tasks/administer-cluster/kms-provider/).
+For more information about using KMS, see [Using a KMS provider for data encryption](https://kubernetes.io/docs/tasks/administer-cluster/kms-provider/).
 
 ## Prerequisites
 
@@ -78,7 +78,7 @@ For more information on using KMS, see [Using a KMS provider for data encryption
 
 Warning
 
-Starting on September 15, 2024, Konnectivity is no longer supported for private key vaults for new subscriptions or subscriptions that didn't previously use this configuration. For subscriptions currently using this configuration or used it in the past 60 days, support continues until AKS version 1.30 reaches end of life for community support.
+Starting on September 15, 2024, Konnectivity isn't supported for private key vaults for new subscriptions or subscriptions that didn't previously use this configuration. For subscriptions currently using this configuration or used it in the past 60 days, support continues until AKS version 1.30 reaches end of life for community support.
 
 KMS supports Konnectivity or [API Server VNet Integration](api-server-vnet-integration) for public key vaults.
 
@@ -90,16 +90,16 @@ You can use `kubectl get pods -n kube-system` to verify the results and show tha
 
 The following limitations apply when you integrate KMS etcd encryption with AKS:
 
-- If the key has been deleted, first verify whether it is in a soft-deleted state. If so, recover the key to allow KMS to continue using it. If the key has been permanently deleted, the KMS component cannot be running because the key is no longer available. Also, previously encrypted secret resources can no longer be decrypted and accessed. Due to this impact, cluster recreation may be required.
-- KMS etcd encryption doesn't work with system-assigned managed identity. The key vault access policy must be set before the feature is turned on. System-assigned managed identity isn't available until after the cluster is created. Consider the cycle dependency.
-- Because the firewall blocks traffic from the KMS plugin to Key Vault, two scenarios aren't supported. First, Azure Key Vault can't be configured with the firewall option *Allow public access from specific virtual networks and IP addresses*. Second, Azure Key Vault can't be configured with *Disable public access* unless [API Server VNet Integration](api-server-vnet-integration) is enabled.
-- The maximum number of secrets supported by a cluster with KMS turned on is *2,000*. However, it's important to note that [KMS v2](use-kms-v2) isn't limited by this restriction and can handle a higher number of secrets.
-- Bring your own (BYO) Azure key vault from another tenant isn't supported.
+- If the key is deleted, first verify whether it's in a soft-deleted state. If so, recover the key to allow KMS to continue using it. If the key is permanently deleted, the KMS component can't run because the key is no longer available. Also, previously encrypted secret resources can no longer be decrypted and accessed. Due to this impact, cluster recreation might be required.
+- KMS etcd encryption doesn't work with system-assigned managed identity. Set the key vault access policy before turning on the feature. System-assigned managed identity isn't available until after the cluster is created. Consider the cycle dependency.
+- Because the firewall blocks traffic from the KMS plugin to Key Vault, two scenarios aren't supported. First, you can't configure Azure Key Vault with the firewall option **Allow public access from specific virtual networks and IP addresses**. Second, you can't configure Azure Key Vault with **Disable public access** unless you enable [API Server VNet Integration](api-server-vnet-integration).
+- The maximum number of secrets supported by a cluster with KMS turned on is 2,000. However, [KMS v2](use-kms-v2) isn't limited by this restriction and can handle a higher number of secrets.
+- You can't bring your own (BYO) Azure key vault from another tenant.
 - With KMS turned on, you can't change the associated key vault mode (public versus private). To [update a key vault mode](update-kms-key-vault), you must first turn off KMS, and then turn it on again.
 - If a cluster has KMS turned on and has a private key vault, it must use the [API Server VNet Integration](api-server-vnet-integration) tunnel. Konnectivity isn't supported.
 - Using the Virtual Machine Scale Sets API to scale the nodes in the cluster down to zero deallocates the nodes. The cluster then goes down and becomes unrecoverable.
 - After you turn off KMS, you can't delete or expire the keys. Such behaviors would cause the API server to stop working.
-- For a private cluster with KMS enabled and virtual network integration that uses a private key vault, the network security group (NSG) must allow TCP port 443 from the API server to the private key vault's private endpoint IP address. This limitation needs to be considered when using other rules in the API subnet NSG or cluster subnet NSG.
+- For a private cluster with KMS enabled and virtual network integration that uses a private key vault, the network security group (NSG) must allow TCP port 443 from the API server to the private key vault's private endpoint IP address. Consider this limitation when using other rules in the API subnet NSG or cluster subnet NSG.
 
 ::: zone pivot="public-kv"
 
@@ -111,25 +111,25 @@ Warning
 
 Deleting the key or the key vault isn't supported and causes the secrets in the cluster to be unrecoverable.
 
-If you need to recover your key vault or your key, see [Azure Key Vault recovery management with soft delete and purge protection](/en-us/azure/key-vault/general/key-vault-recovery?tabs=azure-cli).
+To recover your key vault or your key, see [Azure Key Vault recovery management with soft delete and purge protection](/en-us/azure/key-vault/general/key-vault-recovery?tabs=azure-cli).
 
 # [Create a key vault and key with Azure RBAC](#tab/rbac-kv)
-1. Create a key vault with Azure RBAC using the [`az keyvault create`](/en-us/cli/azure/keyvault#az-keyvault-create) command. This example command also exports the key vault resource ID to an environment variable.
+1. Create a key vault with Azure RBAC by using the [`az keyvault create`](/en-us/cli/azure/keyvault#az-keyvault-create) command. This example command also exports the key vault resource ID to an environment variable.
 
     ```azurecli
     export KEY_VAULT_RESOURCE_ID=$(az keyvault create --name $KEY_VAULT --resource-group $RESOURCE_GROUP  --enable-rbac-authorization true --query id -o tsv)
     ```
-2. Assign yourself permissions to create a key using the [`az role assignment create`](/en-us/cli/azure/role/assignment#az-role-assignment-create) command. This example assigns the Key Vault Crypto Officer role to the signed-in user.
+2. Assign yourself permissions to create a key by using the [`az role assignment create`](/en-us/cli/azure/role/assignment#az-role-assignment-create) command. This example assigns the Key Vault Crypto Officer role to the signed-in user.
 
     ```azurecli
     az role assignment create --role "Key Vault Crypto Officer" --assignee-object-id $(az ad signed-in-user show --query id -o tsv) --assignee-principal-type "User" --scope $KEY_VAULT_RESOURCE_ID
     ```
-3. Create a key using the [`az keyvault key create`](/en-us/cli/azure/keyvault/key#az-keyvault-key-create) command. Ensure `encrypt` and `decrypt` key operations are enabled.
+3. Create a key by using the [`az keyvault key create`](/en-us/cli/azure/keyvault/key#az-keyvault-key-create) command. Ensure `encrypt` and `decrypt` key operations are enabled.
 
     ```azurecli
     az keyvault key create --name $KEY_NAME --vault-name $KEY_VAULT
     ```
-4. Get the key ID and save it as an environment variable using the [`az keyvault key show`](/en-us/cli/azure/keyvault/key#az-keyvault-key-show) command.
+4. Get the key ID and save it as an environment variable by using the [`az keyvault key show`](/en-us/cli/azure/keyvault/key#az-keyvault-key-show) command.
 
     ```azurecli
     export KEY_ID=$(az keyvault key show --name $KEY_NAME --vault-name $KEY_VAULT --query 'key.kid' -o tsv)
@@ -137,17 +137,17 @@ If you need to recover your key vault or your key, see [Azure Key Vault recovery
     ```
 
 # [Create a key vault and key without Azure RBAC](#tab/non-rbac-kv)
-1. Create a key vault without Azure RBAC using the [`az keyvault create`](/en-us/cli/azure/keyvault#az-keyvault-create) command.
+1. Create a key vault without Azure RBAC by using the [`az keyvault create`](/en-us/cli/azure/keyvault#az-keyvault-create) command.
 
     ```azurecli
     az keyvault create --name $KEY_VAULT --resource-group $RESOURCE_GROUP
     ```
-2. Create a key using the [`az keyvault key create`](/en-us/cli/azure/keyvault/key#az-keyvault-key-create) command. Ensure `encrypt` and `decrypt` key operations are enabled.
+2. Create a key by using the [`az keyvault key create`](/en-us/cli/azure/keyvault/key#az-keyvault-key-create) command. Ensure `encrypt` and `decrypt` key operations are enabled.
 
     ```azurecli
     az keyvault key create --name $KEY_NAME --vault-name $KEY_VAULT
     ```
-3. Export the key ID to an environment variable using the [`az keyvault key show`](/en-us/cli/azure/keyvault/key#az-keyvault-key-show) command.
+3. Export the key ID to an environment variable by using the [`az keyvault key show`](/en-us/cli/azure/keyvault/key#az-keyvault-key-show) command.
 
     ```azurecli
     export KEY_ID=$(az keyvault key show --name $KEY_NAME --vault-name $KEY_VAULT --query 'key.kid' -o tsv)
@@ -158,18 +158,18 @@ If you need to recover your key vault or your key, see [Azure Key Vault recovery
 
 ## Create a user-assigned managed identity for a public key vault
 
-1. Create a user-assigned managed identity using the [`az identity create`](/en-us/cli/azure/identity#az-identity-create) command.
+1. Create a user-assigned managed identity by running the [`az identity create`](/en-us/cli/azure/identity#az-identity-create) command.
 
     ```azurecli
     az identity create --name $IDENTITY_NAME --resource-group $RESOURCE_GROUP
     ```
-2. Get the identity object ID and save it as an environment variable using the [`az identity show`](/en-us/cli/azure/identity#az-identity-show) command.
+2. Get the identity object ID and save it as an environment variable by running the [`az identity show`](/en-us/cli/azure/identity#az-identity-show) command.
 
     ```azurecli
     export IDENTITY_OBJECT_ID=$(az identity show --name $IDENTITY_NAME --resource-group $RESOURCE_GROUP --query 'principalId' -o tsv)
     echo $IDENTITY_OBJECT_ID
     ```
-3. Get the identity resource ID and save it as an environment variable using the [`az identity show`](/en-us/cli/azure/identity#az-identity-show) command.
+3. Get the identity resource ID and save it as an environment variable by running the [`az identity show`](/en-us/cli/azure/identity#az-identity-show) command.
 
     ```azurecli
     export IDENTITY_RESOURCE_ID=$(az identity show --name $IDENTITY_NAME --resource-group $RESOURCE_GROUP --query 'id' -o tsv)
@@ -181,14 +181,14 @@ If you need to recover your key vault or your key, see [Azure Key Vault recovery
 The following sections describe how to assign decrypt and encrypt permissions for a public key vault with or without Azure RBAC.
 
 # [Assign permissions for a public key vault with Azure RBAC](#tab/rbac-kv)
-- Assign the Key Vault Crypto User role to give decrypt and encrypt permissions using the [`az role assignment create`](/en-us/cli/azure/role/assignment#az-role-assignment-create) command.
+- Assign the Key Vault Crypto User role to give decrypt and encrypt permissions by running the [`az role assignment create`](/en-us/cli/azure/role/assignment#az-role-assignment-create) command.
 
     ```azurecli
     az role assignment create --role "Key Vault Crypto User" --assignee-object-id $IDENTITY_OBJECT_ID --assignee-principal-type "ServicePrincipal" --scope $KEY_VAULT_RESOURCE_ID
     ```
 
 # [Assign permissions for a public key vault without Azure RBAC](#tab/non-rbac-kv)
-- Create an Azure Key Vault policy to give decrypt and encrypt permissions using the [`az keyvault set-policy`](/en-us/cli/azure/keyvault#az-keyvault-set-policy) command.
+- Create an Azure Key Vault policy to give decrypt and encrypt permissions by running the [`az keyvault set-policy`](/en-us/cli/azure/keyvault#az-keyvault-set-policy) command.
 
     ```azurecli
     az keyvault set-policy --name $KEY_VAULT --key-permissions decrypt encrypt --object-id $IDENTITY_OBJECT_ID
@@ -217,7 +217,7 @@ The following sections describe how to turn on KMS for a public key vault on a n
 
 ### Enable a public key vault and KMS on an existing AKS cluster
 
-1. Enable KMS on a public key vault on an existing cluster using the [`az aks update`](/en-us/cli/azure/aks#az-aks-update) command with the `--enable-azure-keyvault-kms`, `--azure-keyvault-kms-key-vault-network-access`, and `--azure-keyvault-kms-key-id` parameters.
+1. Enable KMS on a public key vault on an existing cluster by using the [`az aks update`](/en-us/cli/azure/aks#az-aks-update) command with the `--enable-azure-keyvault-kms`, `--azure-keyvault-kms-key-vault-network-access`, and `--azure-keyvault-kms-key-id` parameters.
 
     ```azurecli
     az aks update \
@@ -227,7 +227,7 @@ The following sections describe how to turn on KMS for a public key vault on a n
         --azure-keyvault-kms-key-vault-network-access "Public" \
         --azure-keyvault-kms-key-id $KEY_ID
     ```
-2. Update all secrets by using the `kubectl get secrets` command. For larger clusters, you might want to subdivide the secrets by namespace or create an update script. If the previous command to update KMS fails, still run the following command to avoid unexpected state for KMS plugin.
+2. Update all secrets by using the `kubectl get secrets` command. For larger clusters, consider subdividing the secrets by namespace or creating an update script. If the previous command to update KMS fails, still run the following command to avoid unexpected state for KMS plugin.
 
     ```bash
     kubectl get secrets --all-namespaces -o json | kubectl replace -f -
@@ -245,13 +245,13 @@ After you change the key ID (including changing either the key name or the key v
 
 Warning
 
-Remember to update all secrets after key rotation. If you don't update all secrets, the secrets are inaccessible if the keys that were created earlier don't exist or no longer work.
+Remember to update all secrets after key rotation. If you don't update all secrets, the secrets are inaccessible if the keys that you created earlier don't exist or no longer work.
 
-KMS uses two keys at the same time. After the first key rotation, you need to ensure both the old and new keys are valid (not expired) until the next key rotation. After the second key rotation, the oldest key can be safely removed/expired.
+KMS uses two keys at the same time. After the first key rotation, you need to ensure both the old and new keys are valid (not expired) until the next key rotation. After the second key rotation, the oldest key can be safely removed or expired.
 
-After rotating KMS key version with the new `keyId`, check `securityProfile.azureKeyVaultKms.keyId` in AKS resource json. Ensure the new key version is in use.
+After rotating KMS key version with the new `keyId`, check `securityProfile.azureKeyVaultKms.keyId` in AKS resource JSON. Ensure the new key version is in use.
 
-1. Rotate existing keys using the [`az aks update`](/en-us/cli/azure/aks#az-aks-update) command with the `--enable-azure-keyvault-kms`, `--azure-keyvault-kms-key-vault-network-access`, and `--azure-keyvault-kms-key-id` parameters.
+1. Rotate existing keys by using the [`az aks update`](/en-us/cli/azure/aks#az-aks-update) command with the `--enable-azure-keyvault-kms`, `--azure-keyvault-kms-key-vault-network-access`, and `--azure-keyvault-kms-key-id` parameters.
 
     ```azurecli
     az aks update \
@@ -261,7 +261,7 @@ After rotating KMS key version with the new `keyId`, check `securityProfile.azur
         --azure-keyvault-kms-key-vault-network-access "Public" \
         --azure-keyvault-kms-key-id $NEW_KEY_ID
     ```
-2. Update all secrets by using the `kubectl get secrets` command. For larger clusters, you might want to subdivide the secrets by namespace or create an update script. If the previous command to update KMS fails, still run the following command to avoid unexpected state for KMS plugin.
+2. Update all secrets by using the `kubectl get secrets` command. For larger clusters, consider subdividing the secrets by namespace or creating an update script. If the previous command to update KMS fails, still run the following command to avoid unexpected state for KMS plugin.
 
     ```bash
     kubectl get secrets --all-namespaces -o json | kubectl replace -f -
@@ -289,12 +289,12 @@ Keep the following information in mind when using a private key vault:
 - Creating or updating keys in a private key vault that doesn't have a private endpoint isn't supported. To learn how to manage private key vaults, see [Integrate a key vault by using Azure Private Link](/en-us/azure/key-vault/general/private-link-service).
 - Deleting the key or the key vault isn't supported and causes the secrets in the cluster to be unrecoverable. If you need to recover your key vault or your key, see [Azure Key Vault recovery management with soft delete and purge protection](/en-us/azure/key-vault/general/key-vault-recovery?tabs=azure-cli).
 
-1. Create a private key vault using the [`az keyvault create`](/en-us/cli/azure/keyvault#az-keyvault-create) command with the `--public-network-access Disabled` parameter.
+1. Create a private key vault by using the [`az keyvault create`](/en-us/cli/azure/keyvault#az-keyvault-create) command with the `--public-network-access Disabled` parameter.
 
     ```azurecli
     az keyvault create --name $KEY_VAULT --resource-group $RESOURCE_GROUP --public-network-access Disabled
     ```
-2. Create a key using the [`az keyvault key create`](/en-us/cli/azure/keyvault/key#az-keyvault-key-create) command. Ensure `encrypt` and `decrypt` key operations are enabled.
+2. Create a key by using the [`az keyvault key create`](/en-us/cli/azure/keyvault/key#az-keyvault-key-create) command. Ensure `encrypt` and `decrypt` key operations are enabled.
 
     ```azurecli
     az keyvault key create --name $KEY_NAME --vault-name $KEY_VAULT
@@ -302,18 +302,18 @@ Keep the following information in mind when using a private key vault:
 
 ## Create a user-assigned managed identity for a private key vault
 
-1. Create a user-assigned managed identity using the [`az identity create`](/en-us/cli/azure/identity#az-identity-create) command.
+1. Create a user-assigned managed identity by using the [`az identity create`](/en-us/cli/azure/identity#az-identity-create) command.
 
     ```azurecli
     az identity create --name $IDENTITY_NAME --resource-group $RESOURCE_GROUP
     ```
-2. Get the identity object ID and save it as an environment variable using the [`az identity show`](/en-us/cli/azure/identity#az-identity-show) command.
+2. Get the identity object ID and save it as an environment variable by using the [`az identity show`](/en-us/cli/azure/identity#az-identity-show) command.
 
     ```azurecli
     export IDENTITY_OBJECT_ID=$(az identity show --name $IDENTITY_NAME --resource-group $RESOURCE_GROUP --query 'principalId' -o tsv)
     echo $IDENTITY_OBJECT_ID
     ```
-3. Get the identity resource ID and save it as an environment variable using the [`az identity show`](/en-us/cli/azure/identity#az-identity-show) command.
+3. Get the identity resource ID and save it as an environment variable by using the [`az identity show`](/en-us/cli/azure/identity#az-identity-show) command.
 
     ```azurecli
     export IDENTITY_RESOURCE_ID=$(az identity show --name $IDENTITY_NAME --resource-group $RESOURCE_GROUP --query 'id' -o tsv)
@@ -325,7 +325,7 @@ Keep the following information in mind when using a private key vault:
 The following sections describe how to assign decrypt and encrypt permissions for a private key vault with or without Azure RBAC.
 
 # [Assign permissions for a private key vault with Azure RBAC](#tab/rbac-kv)
-- Assign the Key Vault Crypto User role to give decrypt and encrypt permissions using the [`az role assignment create`](/en-us/cli/azure/role/assignment#az-role-assignment-create) command.
+- Assign the Key Vault Crypto User role to give decrypt and encrypt permissions by using the [`az role assignment create`](/en-us/cli/azure/role/assignment#az-role-assignment-create) command.
 
     ```azurecli
     az role assignment create --role "Key Vault Crypto User" --assignee-object-id $IDENTITY_OBJECT_ID --assignee-principal-type "ServicePrincipal" --scope $KEY_VAULT_RESOURCE_ID
@@ -336,7 +336,7 @@ Note
 
 With a private key vault, AKS can't validate the permissions of the identity. Verify the identity has permission to access the key vault before enabling KMS.
 
-- Create an Azure Key Vault policy to give decrypt and encrypt permissions using the [`az keyvault set-policy`](/en-us/cli/azure/keyvault#az-keyvault-set-policy) command.
+- Create an Azure Key Vault policy to give decrypt and encrypt permissions by using the [`az keyvault set-policy`](/en-us/cli/azure/keyvault#az-keyvault-set-policy) command.
 
     ```azurecli
     az keyvault set-policy --name $KEY_VAULT --key-permissions decrypt encrypt --object-id $IDENTITY_OBJECT_ID
@@ -346,9 +346,9 @@ With a private key vault, AKS can't validate the permissions of the identity. Ve
 
 ## Assign permissions to create a private link
 
-For private key vaults, the Key Vault Contributor role is required to create a private link between the private key vault and the cluster.
+For private key vaults, you need the Key Vault Contributor role to create a private link between the private key vault and the cluster.
 
-- Assign the Key Vault Contributor role using the [`az role assignment create`](/en-us/cli/azure/role/assignment#az-role-assignment-create) command.
+- Assign the Key Vault Contributor role by using the [`az role assignment create`](/en-us/cli/azure/role/assignment#az-role-assignment-create) command.
 
     ```azurecli
     az role assignment create --role "Key Vault Contributor" --assignee-object-id $IDENTITY_OBJECT_ID --assignee-principal-type "ServicePrincipal" --scope $KEY_VAULT_RESOURCE_ID
@@ -387,7 +387,7 @@ The following sections describe how to turn on KMS for a private key vault on a 
 
 ### Update an existing AKS cluster to turn on KMS etcd encryption for a private key vault
 
-1. Enable KMS on a private key vault on an existing cluster using the [`az aks update`](/en-us/cli/azure/aks#az-aks-update) command with the `--enable-azure-keyvault-kms`, `--azure-keyvault-kms-key-id`, `--azure-keyvault-kms-key-vault-network-access`, and `--azure-keyvault-kms-key-vault-resource-id` parameters.
+1. Enable KMS on a private key vault on an existing cluster by using the [`az aks update`](/en-us/cli/azure/aks#az-aks-update) command with the `--enable-azure-keyvault-kms`, `--azure-keyvault-kms-key-id`, `--azure-keyvault-kms-key-vault-network-access`, and `--azure-keyvault-kms-key-vault-resource-id` parameters.
 
     ```azurecli
     az aks update \
@@ -398,7 +398,7 @@ The following sections describe how to turn on KMS for a private key vault on a 
         --azure-keyvault-kms-key-vault-network-access "Private" \
         --azure-keyvault-kms-key-vault-resource-id $KEY_VAULT_RESOURCE_ID
     ```
-2. Update all secrets by using the `kubectl get secrets` command. For larger clusters, you might want to subdivide the secrets by namespace or create an update script. If the previous command to update KMS fails, still run the following command to avoid unexpected state for KMS plugin.
+2. Update all secrets by using the `kubectl get secrets` command. For larger clusters, consider subdividing the secrets by namespace or creating an update script. If the previous command to update KMS fails, still run the following command to avoid unexpected state for KMS plugin.
 
     ```bash
     kubectl get secrets --all-namespaces -o json | kubectl replace -f -
@@ -416,13 +416,13 @@ After you change the key ID (including changing either the key name or the key v
 
 Warning
 
-Remember to update all secrets after key rotation. If you don't update all secrets, the secrets are inaccessible if the keys that were created earlier don't exist or no longer work.
+Remember to update all secrets after key rotation. If you don't update all secrets, the secrets become inaccessible if the keys that were created earlier don't exist or no longer work.
 
 After you rotate the key, the previous key (key1) is still cached and shouldn't be deleted. If you want to delete the previous key (key1) immediately, you need to rotate the key twice. Then key2 and key3 are cached, and key1 can be deleted without affecting the existing cluster.
 
-After rotating KMS key version with the new `keyId`, check `securityProfile.azureKeyVaultKms.keyId` in AKS resource json. Ensure the new key version is in use.
+After rotating KMS key version with the new `keyId`, check `securityProfile.azureKeyVaultKms.keyId` in AKS resource JSON. Ensure the new key version is in use.
 
-1. Rotate existing keys in a private key vault using the [`az aks update`](/en-us/cli/azure/aks#az-aks-update) command with the `--enable-azure-keyvault-kms`, `--azure-keyvault-kms-key-id`, `--azure-keyvault-kms-key-vault-network-access`, and `--azure-keyvault-kms-key-vault-resource-id` parameters.
+1. Rotate existing keys in a private key vault by using the [`az aks update`](/en-us/cli/azure/aks#az-aks-update) command with the `--enable-azure-keyvault-kms`, `--azure-keyvault-kms-key-id`, `--azure-keyvault-kms-key-vault-network-access`, and `--azure-keyvault-kms-key-vault-resource-id` parameters.
 
     ```azurecli
     az aks update \
@@ -433,7 +433,7 @@ After rotating KMS key version with the new `keyId`, check `securityProfile.azur
         --azure-keyvault-kms-key-vault-network-access "Private" \
         --azure-keyvault-kms-key-vault-resource-id $KEY_VAULT_RESOURCE_ID
     ```
-2. Update all secrets by using the `kubectl get secrets` command. For larger clusters, you might want to subdivide the secrets by namespace or create an update script. If the previous command to update KMS fails, still run the following command to avoid unexpected state for KMS plugin.
+2. Update all secrets by using the `kubectl get secrets` command. For larger clusters, consider subdividing the secrets by namespace or creating an update script. If the previous command to update KMS fails, still run the following command to avoid unexpected state for KMS plugin.
 
     ```bash
     kubectl get secrets --all-namespaces -o json | kubectl replace -f -
@@ -449,17 +449,17 @@ After rotating KMS key version with the new `keyId`, check `securityProfile.azur
 
 ## Disable KMS on an AKS cluster
 
-1. Before you turn off KMS, verify that KMS is enabled on the cluster using the [`az aks list`](/en-us/cli/azure/aks#az-aks-list) command.
+1. Before you turn off KMS, verify that KMS is enabled on the cluster by using the [`az aks list`](/en-us/cli/azure/aks#az-aks-list) command.
 
     ```azurecli
     az aks list --query "[].{Name:name, KmsEnabled:securityProfile.azureKeyVaultKms.enabled, KeyId:securityProfile.azureKeyVaultKms.keyId}" -o table
     ```
-2. Once confirmed, you can disable KMS using the [`az aks update`](/en-us/cli/azure/aks#az-aks-update) command with the `--disable-azure-keyvault-kms` parameter.
+2. After you confirm, disable KMS by using the [`az aks update`](/en-us/cli/azure/aks#az-aks-update) command with the `--disable-azure-keyvault-kms` parameter.
 
     ```azurecli
     az aks update --name $CLUSTER_NAME --resource-group $RESOURCE_GROUP --disable-azure-keyvault-kms
     ```
-3. Update all secrets using the `kubectl get secrets` command to ensure the secrets created earlier are no longer encrypted. For larger clusters, you might want to subdivide the secrets by namespace or create an update script. If the previous command to update KMS fails, still run the following command to avoid unexpected state for KMS plugin.
+3. Update all secrets by using the `kubectl get secrets` command to ensure the secrets you created earlier are no longer encrypted. For larger clusters, consider subdividing the secrets by namespace or creating an update script. If the previous command to update KMS fails, still run the following command to avoid unexpected state for KMS plugin.
 
     ```bash
     kubectl get secrets --all-namespaces -o json | kubectl replace -f -

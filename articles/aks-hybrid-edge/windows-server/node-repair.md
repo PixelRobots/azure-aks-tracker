@@ -18,11 +18,11 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Learn about automatic node repair of Windows and Linux nodes in AKS on Windows Server.
-author: davidsmatlak
+author: schaffererin
 ms.topic: how-to
 ms.custom: linux-related-content, windows-server
 ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.lastreviewed: 2023-01-10T00:00:00.0000000Z
 ms.reviewer: oadeniji
 locale: en-us

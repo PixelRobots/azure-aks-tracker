@@ -18,11 +18,11 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Learn how to deploy a multi-container Linux app to your Kubernetes cluster in AKS on Windows Server using a custom image stored in Azure Container Registry.
-author: davidsmatlak
+author: schaffererin
 ms.topic: how-to
 ms.custom: linux-related-content, windows-server
 ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.lastreviewed: 2022-06-27T00:00:00.0000000Z
 ms.reviewer: srikantsarwa
 locale: en-us

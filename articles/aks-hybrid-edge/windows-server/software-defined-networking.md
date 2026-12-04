@@ -18,10 +18,10 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Learn how to use AKS on Windows Server with software defined networking and virtual networking infrastructure.
-author: davidsmatlak
+author: schaffererin
 ms.topic: how-to
 ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.lastreviewed: 2022-10-07T00:00:00.0000000Z
 ms.reviewer: anpaul
 ms.custom: windows-server

@@ -18,11 +18,11 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Connect an Azure Kubernetes Service (AKS) cluster to Kubernetes.
-author: davidsmatlak
+author: schaffererin
 ms.topic: how-to
 ms.custom: windows-server - devx-track-azurepowershell
 ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.lastreviewed: 2022-01-14T00:00:00.0000000Z
 ms.reviewer: srikantsarwa
 locale: en-us

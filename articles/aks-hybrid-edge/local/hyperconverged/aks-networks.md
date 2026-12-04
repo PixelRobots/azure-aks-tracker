@@ -19,9 +19,9 @@ learn_banner_products:
 ms.service: azure-kubernetes-service-hybrid
 description: Learn how to create Arc-enabled logical networks for AKS Hybrid and Edge.
 ms.topic: how-to
-author: davidsmatlak
+author: schaffererin
 ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.lastreviewed: 2024-04-01T00:00:00.0000000Z
 ms.reviewer: srikantsarwa
 ms.custom: hyperconverged

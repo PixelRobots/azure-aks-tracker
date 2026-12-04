@@ -19,9 +19,9 @@ learn_banner_products:
 ms.service: azure-kubernetes-service-hybrid
 description: Learn how to upgrade the Windows Server version on your node pools in AKS Hybrid and Edge.
 ms.topic: how-to
-author: davidsmatlak
+author: schaffererin
 ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.lastreviewed: 2025-09-24T00:00:00.0000000Z
 ms.custom: hyperconverged
 locale: en-us

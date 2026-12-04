@@ -20,11 +20,11 @@ ms.service: azure-kubernetes-service-hybrid
 description: Learn about using PowerShell to upgrade the AKS host in AKS on Windows Server.
 ms.topic: how-to
 ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.lastreviewed: 2022-01-14T00:00:00.0000000Z
 ms.reviewer: mikek
 ms.custom: windows-server
-author: davidsmatlak
+author: schaffererin
 locale: en-us
 document_id: aaad4ded-8055-1766-d93a-4eaeeeaefcb8
 document_version_independent_id: 7f97a725-a7ea-5ea0-6b69-399e78fc3d5e

@@ -18,8 +18,8 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Learn how to bring up an AKS Edge Essentials cluster and connect it to Azure Arc.
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.topic: quickstart
 ms.date: 2026-09-01T00:00:00.0000000Z
 ms.custom: template-how-to, edge-essentials

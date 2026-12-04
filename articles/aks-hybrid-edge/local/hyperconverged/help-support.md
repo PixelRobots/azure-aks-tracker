@@ -18,11 +18,11 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Learn about how to get support and open a support request for AKS on Azure Local.
-author: davidsmatlak
+author: schaffererin
 ms.topic: how-to
 ms.date: 2026-09-01T00:00:00.0000000Z
 ms.custom: fasttrack-edit, hyperconverged
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.reviewer: srikantsarwa
 ms.lastreviewed: 2025-06-30T00:00:00.0000000Z
 locale: en-us

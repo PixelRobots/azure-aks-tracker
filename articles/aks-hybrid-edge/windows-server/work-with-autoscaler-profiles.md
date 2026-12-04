@@ -19,9 +19,9 @@ learn_banner_products:
 ms.service: azure-kubernetes-service-hybrid
 description: Learn how to use the autoscaler profile to configure Cluster autoscaler in Azure Kubernetes Service (AKS) on Windows Server.
 ms.topic: how-to
-author: davidsmatlak
+author: schaffererin
 ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.lastreviewed: 2024-06-27T00:00:00.0000000Z
 ms.custom: windows-server
 locale: en-us

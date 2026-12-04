@@ -18,10 +18,10 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Learn how to set up AKS on Windows Server using Windows Admin Center
-author: davidsmatlak
+author: schaffererin
 ms.topic: quickstart
 ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.lastreviewed: 2022-03-16T00:00:00.0000000Z
 ms.reviewer: dawhite
 ms.custom: mode-portal, windows-server

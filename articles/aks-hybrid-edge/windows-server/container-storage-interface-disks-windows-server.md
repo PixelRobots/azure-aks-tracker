@@ -18,10 +18,10 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Learn how to use Container Storage Interface (CSI) drivers to manage disks in AKS Hybrid and Edge on Windows Server.
-author: davidsmatlak
+author: schaffererin
 ms.topic: how-to
 ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.custom: windows-server
 locale: en-us
 document_id: 43cb448b-60c9-652c-5c8a-8aecea3b2e7f

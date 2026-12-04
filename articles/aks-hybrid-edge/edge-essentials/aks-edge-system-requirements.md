@@ -18,8 +18,8 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Requirements and supported versions for AKS Edge Essentials.
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.topic: limits-and-quotas
 ms.date: 2026-09-01T00:00:00.0000000Z
 ms.custom: template-concept, edge-essentials

@@ -23,8 +23,8 @@ description: Learn how to use Azure CLI to deploy and manage extensions for Azur
 ms.date: 2023-05-15T00:00:00.0000000Z
 ms.topic: how-to
 ms.custom: devx-track-azurecli
-author: JnHs
-ms.author: jenhayes
+author: allyford
+ms.author: allyford
 locale: en-us
 document_id: fc98e5d3-c422-4eb9-5390-76879a0ec79f
 document_version_independent_id: 3ea7a3e3-4698-16ef-9492-6bf77b354f5e

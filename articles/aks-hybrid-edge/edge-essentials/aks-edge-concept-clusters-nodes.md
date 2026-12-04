@@ -18,8 +18,8 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Learn about clusters and nodes running on AKS Edge Essentials.
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.topic: concept-article
 ms.date: 2026-09-01T00:00:00.0000000Z
 ms.custom: template-concept, edge-essentials

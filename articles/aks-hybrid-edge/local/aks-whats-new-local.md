@@ -20,8 +20,8 @@ ms.service: azure-kubernetes-service-hybrid
 description: Learn about what's new in AKS Hybrid and Edge on Azure Local.
 ms.topic: overview
 ms.date: 2026-10-24T00:00:00.0000000Z
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.lastreviewed: 2026-08-13T00:00:00.0000000Z
 ms.custom: local
 locale: en-us

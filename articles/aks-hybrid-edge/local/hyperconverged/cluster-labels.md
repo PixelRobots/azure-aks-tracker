@@ -20,8 +20,8 @@ ms.service: azure-kubernetes-service-hybrid
 description: Learn how to use labels in Kubernetes clusters in AKS Hybrid and Edge.
 ms.topic: how-to
 ms.date: 2026-09-01T00:00:00.0000000Z
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.lastreviewed: 2024-08-01T00:00:00.0000000Z
 ms.reviewer: guanghu
 ms.custom: hyperconverged

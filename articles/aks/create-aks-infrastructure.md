@@ -21,8 +21,8 @@ learn_banner_products:
 ms.service: azure-kubernetes-service
 description: Learn how to build the foundational Azure infrastructure for a generic AKS cluster that can host any containerized workload.
 ms.topic: how-to
-ms.author: carols
-author: fossygirl
+ms.author: allyford
+author: allyford
 ms.reviewer: rogardle
 ms.date: 2025-11-20T00:00:00.0000000Z
 locale: en-us

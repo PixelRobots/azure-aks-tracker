@@ -18,8 +18,8 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Learn the basic cluster and workload components of Kubernetes and how they relate to features of AKS on Windows Server.
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.date: 2026-09-01T00:00:00.0000000Z
 ms.reviewer: srikantsarwa
 ms.lastreviewed: 2025-03-28T00:00:00.0000000Z

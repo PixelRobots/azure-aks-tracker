@@ -18,10 +18,10 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Use a persistent volume in a Windows container and prepare Windows nodes for group Managed Service Accounts
-author: davidsmatlak
+author: schaffererin
 ms.topic: how-to
 ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.lastreviewed: 2024-07-03T00:00:00.0000000Z
 ms.reviewer: srikantsarwa
 ms.custom: windows-server

@@ -18,10 +18,10 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Resource limits, VM sizes, regions for Azure Kubernetes Service (AKS) on Windows Server.
-author: davidsmatlak
+author: schaffererin
 ms.topic: limits-and-quotas
 ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.custom: references_regions, windows-server
 locale: en-us
 document_id: 3249e698-1d2c-89d5-824d-f7a4629187e3

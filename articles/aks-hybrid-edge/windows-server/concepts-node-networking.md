@@ -18,10 +18,10 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Learn about virtual machine networking in AKS, including static IP and DHCP networking and load balancers.
-author: davidsmatlak
+author: schaffererin
 ms.topic: concept-article
 ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.lastreviewed: 2022-01-14T00:00:00.0000000Z
 ms.custom: windows-server
 locale: en-us

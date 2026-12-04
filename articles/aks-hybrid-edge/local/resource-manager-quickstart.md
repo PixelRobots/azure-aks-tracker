@@ -21,8 +21,8 @@ description: Learn how to deploy a Kubernetes cluster in Azure Kubernetes Servic
 ms.topic: quickstart-arm
 ms.custom: devx-track-arm-template, devx-track-azurecli, local
 ms.date: 2026-09-01T00:00:00.0000000Z
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.lastreviewed: 2026-01-09T00:00:00.0000000Z
 ms.reviewer: rbaziwane
 locale: en-us

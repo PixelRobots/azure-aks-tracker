@@ -21,8 +21,8 @@ learn_banner_products:
 ms.service: azure-kubernetes-service
 description: Learn how to do an end-to-end, variable-driven AKS deployment of the Open-WebSearch MCP server managed by KMCP.
 ms.topic: how-to
-ms.author: carols
-author: fossygirl
+ms.author: allyford
+author: allyford
 ms.reviewer: rogardle
 ms.date: 2025-11-20T00:00:00.0000000Z
 locale: en-us

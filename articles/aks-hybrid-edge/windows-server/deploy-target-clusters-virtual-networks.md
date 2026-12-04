@@ -18,10 +18,10 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Learn how to deploy AKS Kubernetes target clusters on different software defined networking (SDN) virtual networks.
-author: davidsmatlak
+author: schaffererin
 ms.topic: how-to
 ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.lastreviewed: 2023-06-07T00:00:00.0000000Z
 ms.reviewer: kybisnet
 ms.custom: windows-server

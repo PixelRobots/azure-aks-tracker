@@ -18,9 +18,9 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Learn how to troubleshoot BGP connectivity issues when using MetalLB with FRR in AKS deployments.
-author: davidsmatlak
+author: schaffererin
 ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.topic: troubleshooting
 ms.reviewer: srikantsarwa
 ms.lastreviewed: 2025-06-19T00:00:00.0000000Z

@@ -20,8 +20,8 @@ ms.service: azure-kubernetes-service-hybrid
 description: Learn how to configure SSH keys for an AKS cluster.
 ms.date: 2026-09-01T00:00:00.0000000Z
 ms.topic: how-to
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.reviewer: leslielin
 ms.lastreviewed: 2025-01-10T00:00:00.0000000Z
 ms.custom: hyperconverged

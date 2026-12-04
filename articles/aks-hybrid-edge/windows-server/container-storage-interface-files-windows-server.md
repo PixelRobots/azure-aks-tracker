@@ -18,10 +18,10 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Learn how to use Container Storage Interface (CSI) drivers to manage files in AKS on Windows Server.
-author: davidsmatlak
+author: schaffererin
 ms.topic: how-to
 ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.custom: sfi-ropc-nochange, windows-server
 locale: en-us
 document_id: 52bc48a7-0103-8622-1e94-52c58e048bd4

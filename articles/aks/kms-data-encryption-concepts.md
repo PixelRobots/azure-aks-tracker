@@ -20,11 +20,12 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service
 description: Learn about encryption at rest for Kubernetes secrets in Azure Kubernetes Service (AKS) using Azure Key Vault and the KMS provider.
-ms.date: 2025-12-19T00:00:00.0000000Z
+ms.date: 2026-11-09T00:00:00.0000000Z
 ms.subservice: aks-security
 ms.topic: concept-article
 author: shashankbarsin
 ms.author: shasb
+ai-usage: ai-assisted
 locale: en-us
 document_id: f187940b-513e-6eee-8b54-e6d235ed8f53
 document_version_independent_id: 1f9aee0b-e0f4-e8d8-66ba-3494c249d1f5
@@ -76,10 +77,10 @@ The [Kubernetes KMS provider](https://kubernetes.io/docs/tasks/administer-cluste
 
 When you enable KMS for an AKS cluster:
 
-1. **Secret creation**: When a secret is created, the Kubernetes API server sends the secret data to the KMS provider plugin.
-2. **Encryption**: The KMS plugin encrypts the secret data using a Data Encryption Key (DEK), which is itself encrypted using a Key Encryption Key (KEK) stored in Azure Key Vault.
-3. **Storage**: The encrypted secret is stored in etcd.
-4. **Secret retrieval**: When a secret is read, the KMS plugin decrypts the DEK using the KEK from Azure Key Vault, then uses the DEK to decrypt the secret data.
+1. **Secret creation**: When you create a secret, the Kubernetes API server sends the secret data to the KMS provider plugin.
+2. **Encryption**: The KMS plugin encrypts the secret data by using a Data Encryption Key (DEK). The DEK is encrypted by using a Key Encryption Key (KEK) stored in Azure Key Vault.
+3. **Storage**: The system stores the encrypted secret in etcd.
+4. **Secret retrieval**: When you read a secret, the KMS plugin decrypts the DEK by using the KEK from Azure Key Vault. Then it uses the DEK to decrypt the secret data.
 
 This envelope encryption approach provides both security and performance benefits. The DEK handles frequent encryption operations locally while the KEK in Azure Key Vault provides the security of a hardware-backed key management system.
 
@@ -92,8 +93,8 @@ AKS offers two key management options for KMS encryption:
 With platform-managed keys, AKS automatically manages the encryption keys for you:
 
 - AKS creates and manages the encryption keys.
-- Key rotation is handled automatically by the platform.
-- No additional configuration or key vault setup is required.
+- The platform automatically handles key rotation.
+- You don't need to configure anything else or set up a key vault.
 
 **When to use platform-managed keys:**
 
@@ -134,11 +135,11 @@ When using customer-managed keys, you can configure the network access for your 
 
 ## Requirements
 
-- The new [KMS encryption with platform-managed keys or customer-managed keys with automatic key rotation](kms-data-encryption) experience requires **Kubernetes version 1.33 or later**.
+- The new [KMS encryption with platform-managed keys or customer-managed keys with automatic key rotation](kms-data-encryption) experience requires **Kubernetes version 1.33 or later**. New clusters that run Kubernetes 1.37 or later always use it. To move an existing cluster from the legacy KMS experience, see [Migrate from legacy KMS to KMS data encryption](migrate-key-management-service-platform-managed-key-customer-managed-key).
 - The new [KMS encryption with platform-managed keys or customer-managed keys with automatic key rotation](kms-data-encryption) experience is only supported on AKS clusters where [managed identity is used for the cluster's identity](use-managed-identity).
 
 ## Limitations
 
 - **No downgrade**: After enabling the new KMS encryption experience, you can't disable the feature.
 - **Key deletion**: Deleting the encryption key or key vault makes your secrets unrecoverable.
-- **Private endpoint access**: Key vault access using [private link/endpoint](/en-us/azure/key-vault/general/private-link-service) isn't yet supported. For private key vaults, use the [trusted services firewall exception](/en-us/azure/key-vault/general/network-security#key-vault-firewall-enabled-trusted-services-only).
+- **Private endpoint access**: Key vault access by using [private link/endpoint](/en-us/azure/key-vault/general/private-link-service) isn't supported yet. For private key vaults, use the [trusted services firewall exception](/en-us/azure/key-vault/general/network-security#key-vault-firewall-enabled-trusted-services-only).

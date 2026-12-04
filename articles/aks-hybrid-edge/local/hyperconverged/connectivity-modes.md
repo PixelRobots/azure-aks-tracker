@@ -20,8 +20,8 @@ ms.service: azure-kubernetes-service-hybrid
 description: Learn about running AKS on Azure Local in disconnected and semi-connected mode.
 ms.topic: overview
 ms.date: 2026-09-01T00:00:00.0000000Z
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.reviewer: srikantsarwa
 ms.lastreviewed: 2025-04-08T00:00:00.0000000Z
 ms.custom: conceptual, hyperconverged

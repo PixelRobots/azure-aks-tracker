@@ -18,8 +18,8 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Deploy a Java application with Open Liberty or WebSphere Liberty on an AKS cluster in AKS on Windows Server.
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.topic: install-set-up-deploy
 ms.date: 2026-09-01T00:00:00.0000000Z
 ms.lastreviewed: 2022-01-14T00:00:00.0000000Z

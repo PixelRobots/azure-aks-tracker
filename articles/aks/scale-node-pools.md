@@ -22,8 +22,8 @@ ms.service: azure-kubernetes-service
 description: Learn how to manually and automatically scale node pools in Azure Kubernetes Service (AKS).
 ms.topic: how-to
 ms.date: 2023-08-19T00:00:00.0000000Z
-author: davidsmatlak
-ms.author: davidsmatlak
+author: allyford
+ms.author: allyford
 ms.subservice: aks-nodes
 ai-usage: ai-assisted
 locale: en-us

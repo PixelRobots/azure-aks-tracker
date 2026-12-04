@@ -22,8 +22,8 @@ ms.service: azure-kubernetes-service
 description: This article provides an overview for deploying a MongoDB cluster on AKS.
 ms.topic: overview
 ms.date: 2025-09-15T00:00:00.0000000Z
-author: fossygirl
-ms.author: carols
+author: allyford
+ms.author: allyford
 ms.custom: aks-related-content, stateful-workloads
 locale: en-us
 document_id: 310ed38c-ebda-f04e-e1f4-78438647f9e0

@@ -18,10 +18,10 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Learn about the data exchanged between Kubernetes clusters and Azure.
-author: davidsmatlak
+author: schaffererin
 ms.topic: concept-article
 ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: davidsmatlak
+ms.author: schaffererin
 ms.reviewer: rbaziwane
 ms.custom: overview
 locale: en-us

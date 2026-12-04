@@ -20,8 +20,8 @@ ms.service: azure-kubernetes-service-hybrid
 description: Learn how infrastructure administrators can use Azure RBAC to control who can access kubeconfig.
 ms.topic: how-to
 ms.custom: devx-track-azurecli, hyperconverged
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.reviewer: leslielin
 ms.date: 2026-09-01T00:00:00.0000000Z
 ms.lastreviewed: 2025-07-25T00:00:00.0000000Z

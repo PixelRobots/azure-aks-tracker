@@ -18,8 +18,8 @@ learn_banner_products:
 - azure
 ms.service: azure-kubernetes-service-hybrid
 description: Learn about common issues and workarounds in AKS Edge Essentials.
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.topic: troubleshooting-general
 ms.date: 2026-09-01T00:00:00.0000000Z
 ms.custom: template-concept, edge-essentials

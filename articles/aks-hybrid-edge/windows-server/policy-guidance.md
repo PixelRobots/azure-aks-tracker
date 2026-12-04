@@ -20,8 +20,8 @@ ms.service: azure-kubernetes-service-hybrid
 description: Learn about best practices and guidance in using Azure policy in AKS on Windows Server.
 ms.topic: best-practice
 ms.date: 2026-09-01T00:00:00.0000000Z
-author: davidsmatlak
-ms.author: davidsmatlak
+author: schaffererin
+ms.author: schaffererin
 ms.lastreviewed: 2023-05-03T00:00:00.0000000Z
 ms.reviewer: sulahiri
 ms.custom: windows-server
