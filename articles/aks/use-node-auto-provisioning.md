@@ -327,7 +327,7 @@ You can retrieve logs and status updates from Karpenter to help diagnose and deb
 4. View node auto-provisioning events on CLI:
 
     ```bash
-    kubectl get events --field-selector source=karpenter-events
+    kubectl get events -A --field-selector source=karpenter
     ```
 
 ## Node auto-provisioning metrics

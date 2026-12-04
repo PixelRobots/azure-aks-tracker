@@ -22,9 +22,10 @@ ms.service: azure-kubernetes-service
 description: Learn how to the Azure Kubernetes Service (AKS) extension for Visual Studio Code to manage your Kubernetes clusters.
 author: schaffererin
 ms.topic: concept-article
-ms.date: 2024-04-08T00:00:00.0000000Z
+ms.date: 2026-11-26T00:00:00.0000000Z
 ms.author: schaffererin
 ms.subservice: aks-developer
+ai-usage: ai-assisted
 locale: en-us
 document_id: 70f29107-049e-9a79-bd31-a0406584a1a9
 document_version_independent_id: e7e15fd4-ff3b-f760-fbfe-39ffa37a02f4
@@ -58,7 +59,6 @@ The Azure Kubernetes Service (AKS) extension for Visual Studio Code provides a r
 - **Merge into Kubeconfig**: Merge your AKS cluster into your `kubeconfig` file to manage your cluster from the command line.
 - **Save Kubeconfig**: Save your AKS cluster configuration to a file.
 - **AKS Diagnostics**: View diagnostics information based on your cluster's backend telemetry for identity, security, networking, node health, and create, upgrade, delete, and scale issues.
-- **AKS Periscope**: Extract detailed diagnostic information and export it to an Azure storage account for further analysis.
 - **Install Azure Service Operator (ASO)**: Deploy the latest version of ASO and provision Azure resources within Kubernetes.
 - **Start or stop a cluster**: Start or stop your AKS cluster to save costs when you're not using it.
 

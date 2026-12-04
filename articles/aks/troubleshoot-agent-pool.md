@@ -198,4 +198,4 @@ If the issue continues after you complete these steps, collect the following inf
 - The output from `az aks nodepool show`, `kubectl get nodes --output wide`, and `kubectl describe node <node-name>`.
 - Relevant Kubernetes events and the names of affected workloads.
 
-You can also use [AKS Diagnose and Solve Problems](aks-diagnostics) and [AKS Periscope](https://aka.ms/aksperiscope) to collect diagnostic information. Don't include secrets, credentials, or other sensitive information in support logs.
+You can also use [AKS Diagnose and Solve Problems](aks-diagnostics) to collect diagnostic information. Don't include secrets, credentials, or other sensitive information in support logs.
