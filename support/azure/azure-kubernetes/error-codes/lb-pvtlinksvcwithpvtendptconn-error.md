@@ -1,6 +1,6 @@
 ---
 layout: Conceptual
-title: Can't delete a load balancer with a private link service or a private link service with private endpoint connections - Azure | Microsoft Learn
+title: Can't delete a load balancer with a private link service or a private link service with private endpoint connections in AKS - Azure | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/error-codes/lb-pvtlinksvcwithpvtendptconn-error
 breadcrumb_path: /support/breadcrumb/toc.json
 feedback_system: Standard
@@ -12,12 +12,12 @@ audience: itpro
 author: kaushika-msft
 ms.author: kaushika
 ms.topic: troubleshooting
-description: Resolve AKS cluster delete errors caused by a private link service or private endpoint connection. Follow these steps to delete the cluster successfully.
-ms.date: 2024-12-04T00:00:00.0000000Z
-editor: v-jsitser
-ms.reviewer: rissing, chiragpa, edneto, v-leedennis, v-weizhu
+description: Resolve AKS cluster delete errors caused by a private link service or private endpoint connection. Follow these steps to delete your cluster.
+ms.date: 2026-12-02T00:00:00.0000000Z
+ms.reviewer: rissing, chiragpa, edneto, v-leedennis, v-weizhu, kaushika
 ms.service: azure-kubernetes-service
 ms.custom: sap:Create, Upgrade, Scale and Delete operations (cluster or nodepool)
+ai-usage: ai-assisted
 locale: en-us
 document_id: caeb38d2-aa79-98aa-5c33-2547076d58be
 document_version_independent_id: caeb38d2-aa79-98aa-5c33-2547076d58be
@@ -36,26 +36,26 @@ item_type: Content
 source_path: support/azure/azure-kubernetes/error-codes/lb-pvtlinksvcwithpvtendptconn-error.md
 cmProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/16cd61cd-9ecf-429b-b494-91576c41f8e4
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
 - https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
 spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/c4bdb33a-5524-4b66-b162-03f5621d7902
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
 - https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
 platformId: 92d73467-5496-bf44-e227-e22e2fc15a7d
 ---
 
-# Can't delete a load balancer with a private link service or a private link service with private endpoint connections - Azure | Microsoft Learn
+# Can't delete a load balancer with a private link service or a private link service with private endpoint connections in AKS - Azure | Microsoft Learn
 
 ## Summary
 
-This article discusses how to identify and resolve the `CannotDeleteLoadBalancerWithPrivateLinkService` or `PrivateLinkServiceWithPrivateEndpointConnectionsCannotBeDeleted` error that occurs when you try to delete a Microsoft Azure Kubernetes Service (AKS) cluster.
+This article discusses how to identify and resolve the `CannotDeleteLoadBalancerWithPrivateLinkService` or `PrivateLinkServiceWithPrivateEndpointConnectionsCannotBeDeleted` error that occurs when you try to delete an Azure Kubernetes Service (AKS) cluster.
 
 ## Symptoms
 
 When you try to delete an AKS cluster, you receive one of the following error messages:
 
-- For the `CannotDeleteLoadBalancerWithPrivateLinkService` error code:
+- For the `CannotDeleteLoadBalancerWithPrivateLinkService` error code.
 
 > 
 > internalErrorCode: "CannotDeleteLoadBalancerWithPrivateLinkService"
@@ -67,7 +67,7 @@ When you try to delete an AKS cluster, you receive one of the following error me
 > "Cannot delete load balancer ...../providers/Microsoft.Network/loadBalancers/kubernetes-internal since it is referenced by private link service ...../providers/Microsoft.Network/privateLinkServices/test. Please delete private link service prior to deleting load balancer."
 > 
 > }
-- For the `PrivateLinkServiceWithPrivateEndpointConnectionsCannotBeDeleted` error code:
+- For the `PrivateLinkServiceWithPrivateEndpointConnectionsCannotBeDeleted` error code.
 
 > 
 > internalErrorCode: "PrivateLinkServiceWithPrivateEndpointConnectionsCannotBeDeleted"

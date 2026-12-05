@@ -366,7 +366,7 @@ For more information, see [Dapr extension for AKS and Azure Arc-enabled Kubernet
 
 The DocumentDB extension installs the Kubernetes operator for open-source DocumentDB on your Azure Arc-enabled Kubernetes cluster. DocumentDB provides a MongoDB API-compatible database that runs on your infrastructure. You manage database workloads through Kubernetes custom resources and operate the infrastructure and database, rather than consume the fully managed Azure DocumentDB service.
 
-Use the `preview` release train to evaluate the extension. For more information, see [DocumentDB with Azure Arc](/en-us/azure/documentdb/arc/overview) and [Quickstart: Evaluate DocumentDB with Azure Arc on Kind](/en-us/azure/documentdb/arc/quickstart-kind).
+Use version `1.1.1-preview` on the `stable` release train to evaluate the extension. The version suffix identifies this release as a preview; the `stable` release train doesn't mean that the capability is generally available. For more information, see [DocumentDB with Azure Arc](/en-us/azure/documentdb/arc/overview) and [Quickstart: Evaluate DocumentDB with Azure Arc on Kind](/en-us/azure/documentdb/arc/quickstart-kind).
 
 Important
 

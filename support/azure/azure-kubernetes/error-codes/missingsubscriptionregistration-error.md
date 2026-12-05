@@ -1,6 +1,6 @@
 ---
 layout: Conceptual
-title: Troubleshoot the MissingSubscriptionRegistration error code - Azure | Microsoft Learn
+title: Troubleshoot MissingSubscriptionRegistration error code in AKS - Azure | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/error-codes/missingsubscriptionregistration-error
 breadcrumb_path: /support/breadcrumb/toc.json
 feedback_system: Standard
@@ -12,12 +12,12 @@ audience: itpro
 author: kaushika-msft
 ms.author: kaushika
 ms.topic: troubleshooting
-description: Learn how to fix the MissingSubscriptionRegistration error and deploy your Azure Kubernetes Service (AKS) cluster successfully. Start troubleshooting now.
-ms.date: 2024-09-16T00:00:00.0000000Z
-editor: v-jsitser
-ms.reviewer: rissing, chiragpa, erbookbi, v-leedennis
+description: Learn how to fix the MissingSubscriptionRegistration error by registering the resource provider so you can deploy your AKS cluster. Start troubleshooting now.
+ms.date: 2026-12-04T00:00:00.0000000Z
+ms.reviewer: rissing, chiragpa, erbookbi, v-leedennis, kaushika
 ms.service: azure-kubernetes-service
 ms.custom: sap:Create, Upgrade, Scale and Delete operations (cluster or nodepool)
+ai-usage: ai-assisted
 locale: en-us
 document_id: 4c155b76-bc91-79bf-d296-ce2efe633160
 document_version_independent_id: 4c155b76-bc91-79bf-d296-ce2efe633160
@@ -43,15 +43,15 @@ spProducts:
 platformId: 95524e1d-010e-4ebb-3174-0a960eee39c9
 ---
 
-# Troubleshoot the MissingSubscriptionRegistration error code - Azure | Microsoft Learn
+# Troubleshoot MissingSubscriptionRegistration error code in AKS - Azure | Microsoft Learn
 
 ## Summary
 
-This article explains how to troubleshoot the `MissingSubscriptionRegistration` error so you can create and deploy an Azure Kubernetes Service (AKS) cluster successfully.
+This article helps you troubleshoot the `MissingSubscriptionRegistration` error by registering the required resource provider, so you can create and deploy an Azure Kubernetes Service (AKS) cluster successfully.
 
 ## Symptoms
 
-When you try to deploy an AKS cluster, you receive the following error message:
+When you try to deploy an AKS cluster, you receive the following error message.
 
 > 
 > Code="MissingSubscriptionRegistration"
@@ -78,8 +78,8 @@ You receive this error message for one of the following reasons:
 
 ## Solution
 
-To resolve this issue, follow the instructions in the "Solution" section of [Resolve errors for resource provider registration](/en-us/azure/azure-resource-manager/troubleshooting/error-register-resource-provider?tabs=azure-portal#solution). Replace the existing namespace with the namespace that's shown in the error message. In the example in the "Symptoms" section, the namespace is `Microsoft.OperationsManagement`.
+To resolve this issue, follow the instructions in [Resolve errors for resource provider registration](/en-us/azure/azure-resource-manager/troubleshooting/error-register-resource-provider?tabs=azure-portal#solution). Replace the existing namespace with the namespace that's shown in the error message. In the example in the Symptoms section, the namespace is `Microsoft.OperationsManagement`.
 
-## More information
+## References
 
 - [General troubleshooting of AKS cluster creation issues](../create-upgrade-delete/troubleshoot-aks-cluster-creation-issues)

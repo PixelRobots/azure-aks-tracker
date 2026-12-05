@@ -1,6 +1,6 @@
 ---
 layout: Conceptual
-title: Troubleshoot the InvalidParameter error - Azure | Microsoft Learn
+title: Resolve InvalidParameter error in AKS - Azure | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/error-codes/invalidparameter-error
 breadcrumb_path: /support/breadcrumb/toc.json
 feedback_system: Standard
@@ -12,12 +12,12 @@ audience: itpro
 author: kaushika-msft
 ms.author: kaushika
 ms.topic: troubleshooting
-description: Learn how to troubleshoot InvalidParameter error when you try to create and deploy an Azure Kubernetes Service (AKS) cluster.
-ms.date: 2024-11-19T00:00:00.0000000Z
-editor: v-gsitser
-ms.reviewer: rissing, chiragpa, erbookbi, jaewonpark, v-leedennis
+description: Learn how to troubleshoot the InvalidParameter error when you create and deploy an Azure Kubernetes Service (AKS) cluster. Identify the cause and apply a fix.
+ms.date: 2026-12-02T00:00:00.0000000Z
+ms.reviewer: rissing, chiragpa, erbookbi, jaewonpark, v-leedennis, kaushika
 ms.service: azure-kubernetes-service
 ms.custom: sap:Create, Upgrade, Scale and Delete operations (cluster or nodepool)
+ai-usage: ai-assisted
 locale: en-us
 document_id: 2f0f45e6-d799-e590-7b77-14319acfb16e
 document_version_independent_id: 2f0f45e6-d799-e590-7b77-14319acfb16e
@@ -45,21 +45,21 @@ spProducts:
 platformId: de7b86d3-1716-11f0-2ed5-da54b5b288e1
 ---
 
-# Troubleshoot the InvalidParameter error - Azure | Microsoft Learn
+# Resolve InvalidParameter error in AKS - Azure | Microsoft Learn
 
 ## Summary
 
-This article discusses how to identify and resolve the `InvalidParameter` error that occurs when you try to create and deploy a Microsoft Azure Kubernetes Service (AKS) cluster.
+This article helps you identify and resolve the `InvalidParameter` error that occurs when you create and deploy an Azure Kubernetes Service (AKS) cluster, so that your cluster deploys successfully.
 
 ## Prerequisites
 
-- [Azure CLI](/en-us/cli/azure/install-azure-cli), version 2.0.81 or a later version. If Azure CLI is already installed, you can find the version number by running `az --version`.
+Ensure you have [Azure CLI](/en-us/cli/azure/install-azure-cli) installed and configured (version 2.53.0 or a later version). If Azure CLI is already installed, you can find the version number by running `az --version`.
 
 ## Symptoms
 
 When you create an AKS cluster, the provided configurations are usually validated before the cluster is created. However, on rare occasions, a parameter passes validation before the AKS cluster is created but causes errors when the resources for the cluster are created. Errors that are related to invalid parameters might resemble the following examples:
 
-- Scenario: The selected VM size is not available
+- **Scenario - The selected VM size isn't available**
 
     ```
     Code="InvalidParameter"
@@ -68,7 +68,7 @@ When you create an AKS cluster, the provided configurations are usually validate
     
     Target="vmSize"
     ```
-- Scenario: Cluster names are unavailable or conflict with Azure reserved values
+- **Scenario - Cluster names are unavailable or conflict with Azure reserved values**
 
     - Example 1
 
@@ -93,7 +93,7 @@ When you create an AKS cluster, the provided configurations are usually validate
 
 This issue occurs because one of the following conditions is true:
 
-- The Azure Virtual Machine SKU isn't available in the selected region.
+- The Azure Virtual Machine (VM) SKU isn't available in the selected region.
 - The service principal is invalid.
 - A virtual network, subnet, or route table is invalid.
 - An Azure CLI parameter is invalid.
@@ -113,6 +113,6 @@ In the following table, follow the link for the appropriate troubleshooting step
 | Verify that any custom network resources that were used to create the cluster are valid | [Configure Azure CNI networking in AKS](/en-us/azure/aks/configure-azure-cni) and [Customize cluster egress with a user-defined route](/en-us/azure/aks/egress-outboundtype) |
 | Avoid using unavailable or Azure-reserved values for names | Refer to the error messages provided |
 
-## More information
+## References
 
 - [General troubleshooting of AKS cluster creation issues](../create-upgrade-delete/troubleshoot-aks-cluster-creation-issues)

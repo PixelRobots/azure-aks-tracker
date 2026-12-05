@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-04T20:31:22.313Z",
+  "checked_at": "2026-12-05T00:15:41.447Z",
   "complete": true,
   "errors": 0,
   "unreached": 0,
@@ -18,7 +18,7 @@
     "Azure Linux",
     "Fleet"
   ],
-  "run_url": "https://github.com/PixelRobots/azure-aks-tracker/actions/runs/47418267924",
+  "run_url": "https://github.com/PixelRobots/azure-aks-tracker/actions/runs/47452201137",
   "attempted": 1551,
   "failed_pages": [],
   "publishable": true

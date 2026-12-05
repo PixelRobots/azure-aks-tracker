@@ -1,6 +1,6 @@
 ---
 layout: Conceptual
-title: NodePoolMcVersionIncompatible error - Node pool version 1.x and control plane version 1.y are incompatible - Azure | Microsoft Learn
+title: Troubleshoot NodePoolMcVersionIncompatible - Node pool version 1.x and control plane version 1.y are incompatible error in AKS - Azure | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/error-codes/nodepoolmcversionincompatible-error
 breadcrumb_path: /support/breadcrumb/toc.json
 feedback_system: Standard
@@ -13,11 +13,11 @@ author: kaushika-msft
 ms.author: kaushika
 ms.topic: troubleshooting
 description: Resolve the NodePoolMcVersionIncompatible error during AKS node pool upgrades when versions are out of range. Follow the steps to upgrade successfully.
-ms.date: 2024-10-23T00:00:00.0000000Z
-editor: v-jsitser
-ms.reviewer: axelg, chiragpa, cssakscic, v-leedennis
+ms.date: 2026-12-04T00:00:00.0000000Z
+ms.reviewer: axelg, chiragpa, cssakscic, v-leedennis, kaushika
 ms.service: azure-kubernetes-service
 ms.custom: sap:Create, Upgrade, Scale and Delete operations (cluster or nodepool)
+ai-usage: ai-assisted
 locale: en-us
 document_id: 5ee4ebbf-d18c-d37f-ab56-e858b303e124
 document_version_independent_id: 5ee4ebbf-d18c-d37f-ab56-e858b303e124
@@ -37,27 +37,25 @@ source_path: support/azure/azure-kubernetes/error-codes/nodepoolmcversionincompa
 cmProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
 - https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
 spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
 - https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
 platformId: da1281ab-2071-2043-138f-27d4b9240ced
 ---
 
-# NodePoolMcVersionIncompatible error - Node pool version 1.x and control plane version 1.y are incompatible - Azure | Microsoft Learn
+# Troubleshoot NodePoolMcVersionIncompatible - Node pool version 1.x and control plane version 1.y are incompatible error in AKS - Azure | Microsoft Learn
 
 ## Summary
 
-This article discusses how to resolve the "NodePoolMcVersionIncompatible - Node pool version 1.x.y and control plane version 1.a.b are incompatible" error that occurs when you upgrade a node pool in a Microsoft Azure Kubernetes Service (AKS) cluster.
+This article discusses how to troubleshoot the "NodePoolMcVersionIncompatible - Node pool version 1.x.y and control plane version 1.a.b are incompatible" error that occurs when you upgrade a node pool in an Azure Kubernetes Service (AKS) cluster.
 
 ## Prerequisites
 
-- [Azure CLI](/en-us/cli/azure/install-azure-cli)
+Ensure that you have [Azure CLI](/en-us/cli/azure/install-azure-cli) installed and configured (version 2.53.0 or a later version). To find your installed version, run `az --version`.
 
 ## Symptoms
 
-When you upgrade a node pool in an AKS cluster, you receive one of the following error messages:
+When you upgrade a node pool in an AKS cluster, you receive one of the following error messages.
 
 > 
 > **BadRequest - NodePoolMcVersionIncompatible**
@@ -84,7 +82,7 @@ You must meet the following conditions when you upgrade a node pool:
 
 For more information, see the [AKS validation rules for upgrade](/en-us/azure/aks/use-multiple-node-pools#validation-rules-for-upgrades).
 
-## Solution 1: Make sure that the node pool version is within two minor versions of the control plane version
+## Solution 1: Keep the node pool version within two minor versions of the control plane
 
 1. [Get the control plane version](/en-us/azure/aks/tutorial-kubernetes-upgrade-cluster#get-available-cluster-versions) by running the [az aks get-upgrades](/en-us/cli/azure/aks#az-aks-get-upgrades) command in Azure CLI.
 
@@ -103,7 +101,7 @@ For more information, see the [AKS validation rules for upgrade](/en-us/azure/ak
 
     For example, if the control plane version is `1.23.12`, you can specify the Kubernetes version of the node pool as `1.23.8` or `1.23.12`.
 
-    Here's an example use of the command:
+    Here's an example use of the command.
 
     ```azurecli
     az aks nodepool upgrade \
@@ -131,7 +129,7 @@ For more information, see the [AKS validation rules for upgrade](/en-us/azure/ak
     ```
 2. [Upgrade the node pool](/en-us/azure/aks/use-multiple-node-pools#upgrade-a-node-pool) by running the [az aks nodepool upgrade](/en-us/cli/azure/aks/nodepool#az-aks-nodepool-upgrade) Azure CLI command, and provide a Kubernetes version that's less than or equal to the control plane version.
 
-    Here's an example use of the command:
+    Here's an example use of the command.
 
     ```azurecli
     az aks nodepool upgrade \

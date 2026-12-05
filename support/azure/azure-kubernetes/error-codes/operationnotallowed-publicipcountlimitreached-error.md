@@ -1,6 +1,6 @@
 ---
 layout: Conceptual
-title: Troubleshoot OperationNotAllowed or PublicIPCountLimitReached error - Azure | Microsoft Learn
+title: Troubleshoot OperationNotAllowed or PublicIPCountLimitReached error in AKS - Azure | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/error-codes/operationnotallowed-publicipcountlimitreached-error
 breadcrumb_path: /support/breadcrumb/toc.json
 feedback_system: Standard
@@ -13,11 +13,11 @@ author: kaushika-msft
 ms.author: kaushika
 ms.topic: troubleshooting
 description: Troubleshoot the OperationNotAllowed or PublicIPCountLimitReached quota error in AKS to create and deploy clusters successfully. Follow the steps now.
-ms.date: 2024-04-03T00:00:00.0000000Z
-editor: v-jsitser
-ms.reviewer: rissing, chiragpa, erbookbi, v-leedennis, dorinalecu
+ms.date: 2026-12-04T00:00:00.0000000Z
+ms.reviewer: rissing, chiragpa, erbookbi, v-leedennis, dorinalecu, kaushika
 ms.service: azure-kubernetes-service
 ms.custom: sap:Create, Upgrade, Scale and Delete operations (cluster or nodepool)
+ai-usage: ai-assisted
 locale: en-us
 document_id: a6e268aa-f76e-34e0-499b-32ca65068d83
 document_version_independent_id: a6e268aa-f76e-34e0-499b-32ca65068d83
@@ -35,15 +35,15 @@ monikers: []
 item_type: Content
 source_path: support/azure/azure-kubernetes/error-codes/operationnotallowed-publicipcountlimitreached-error.md
 cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
 - https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
 spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
 - https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
 platformId: 7e3ba18f-e83c-856b-d16f-b8c5326305cb
 ---
 
-# Troubleshoot OperationNotAllowed or PublicIPCountLimitReached error - Azure | Microsoft Learn
+# Troubleshoot OperationNotAllowed or PublicIPCountLimitReached error in AKS - Azure | Microsoft Learn
 
 ## Summary
 
@@ -51,7 +51,7 @@ This article explains how to troubleshoot the `OperationNotAllowed` or `PublicIP
 
 ## Symptoms
 
-When you try to create an AKS cluster, you receive the following error message:
+When you try to create an AKS cluster, you receive the following error message.
 
 > 
 > **Code="OperationNotAllowed"**
@@ -72,7 +72,7 @@ When you try to create an AKS cluster, you receive the following error message:
 > 
 > Submit a request for Quota increase at `https://aka.ms/ProdportalCRP/#blade/Microsoft_Azure_Capacity/UsageAndQuota.ReactView/Parameters/<parameter-id>` by specifying parameters listed in the 'Details' section for deployment to succeed. Please read more about quota limits at `https://learn.microsoft.com/azure/azure-supportability/per-vm-quota-requests`"
 
-Or, you receive the following error message:
+Or, you receive the following error message.
 
 > 
 > Reconcile standard load balancer failed.
@@ -93,7 +93,7 @@ You've exhausted the quota for a resource in an SKU's region.
 
 Typically, these error messages provide a link to create a support ticket to increase the quota for that SKU. In most cases, these requests are approved automatically, and the increased quota will be available in a short time.
 
-If you don't have the link to request a quota increase, make the request in the Azure portal, as follows:
+If you don't have the link to request a quota increase, make the request in the [Azure portal](https://portal.azure.com) as follows:
 
 1. In the [Azure portal](https://portal.azure.com), search for and select **Quotas**.
 2. Select **Microsoft.Compute** to view the list of quota records.
@@ -107,6 +107,6 @@ After your quota increase request is approved, you can retry the cluster creatio
 
 Alternatively, you can reprovision the cluster in a different region or SKU that has enough capacity for your cluster.
 
-## More information
+## References
 
 - [General troubleshooting of AKS cluster creation issues](../create-upgrade-delete/troubleshoot-aks-cluster-creation-issues)

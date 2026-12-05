@@ -1,6 +1,6 @@
 ---
 layout: Conceptual
-title: Troubleshoot LoadBalancerInUseByVirtualMachineScaleSet or NetworkSecurityGroupInUseByVirtualMachineScaleSet Error Code - Azure | Microsoft Learn
+title: Resolve LoadBalancerInUseByVirtualMachineScaleSet or NetworkSecurityGroupInUseByVirtualMachineScaleSet error code in AKS - Azure | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/error-codes/networksecuritygroupinusebyvirtualmachinescaleset-error
 breadcrumb_path: /support/breadcrumb/toc.json
 feedback_system: Standard
@@ -12,12 +12,12 @@ audience: itpro
 author: kaushika-msft
 ms.author: kaushika
 ms.topic: troubleshooting
-description: Resolve the LoadBalancerInUseByVirtualMachineScaleSet or NetworkSecurityGroupInUseByVirtualMachineScaleSet error to delete your AKS cluster successfully. Start now.
-ms.date: 2024-11-21T00:00:00.0000000Z
-editor: v-jsitser
-ms.reviewer: rissing, chiragpa, edneto, jaewonpark, v-leedennis
+description: Resolve the LoadBalancerInUseByVirtualMachineScaleSet or NetworkSecurityGroupInUseByVirtualMachineScaleSet error so you can delete your AKS cluster. Follow these steps.
+ms.date: 2026-12-04T00:00:00.0000000Z
+ms.reviewer: rissing, chiragpa, edneto, jaewonpark, v-leedennis, kaushika
 ms.service: azure-kubernetes-service
 ms.custom: sap:Create, Upgrade, Scale and Delete operations (cluster or nodepool)
+ai-usage: ai-assisted
 locale: en-us
 document_id: d7a6742b-8296-e8c1-effa-e42c84d61509
 document_version_independent_id: d7a6742b-8296-e8c1-effa-e42c84d61509
@@ -37,23 +37,21 @@ source_path: support/azure/azure-kubernetes/error-codes/networksecuritygroupinus
 cmProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
 - https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96f6b0a2-2fd7-4de1-936d-89ad6e0eb7cc
 spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
 - https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ef8b0a5a-ba0a-4ec0-8636-48246ccd954f
 platformId: 09c19008-716c-2d30-5c74-9491ef2838ae
 ---
 
-# Troubleshoot LoadBalancerInUseByVirtualMachineScaleSet or NetworkSecurityGroupInUseByVirtualMachineScaleSet Error Code - Azure | Microsoft Learn
+# Resolve LoadBalancerInUseByVirtualMachineScaleSet or NetworkSecurityGroupInUseByVirtualMachineScaleSet error code in AKS - Azure | Microsoft Learn
 
 ## Summary
 
-This article discusses how to identify and resolve the `LoadBalancerInUseByVirtualMachineScaleSet` or `NetworkSecurityGroupInUseByVirtualMachineScaleSet` error that occurs when you try to delete a Microsoft Azure Kubernetes Service (AKS) cluster.
+This article discusses how to identify and resolve the `LoadBalancerInUseByVirtualMachineScaleSet` or `NetworkSecurityGroupInUseByVirtualMachineScaleSet` error that occurs when you try to delete an Azure Kubernetes Service (AKS) cluster.
 
 ## Symptoms
 
-When you try to delete an AKS cluster, you receive the following error message for `LoadBalancerInUseByVirtualMachineScaleSet`:
+When you try to delete an AKS cluster, you receive the following error message for `LoadBalancerInUseByVirtualMachineScaleSet`.
 
 > 
 > internalErrorCode: "LoadBalancerInUseByVirtualMachineScaleSet"
@@ -66,7 +64,7 @@ When you try to delete an AKS cluster, you receive the following error message f
 > 
 > }
 
-Or, you receive the following error message for `NetworkSecurityGroupInUseByVirtualMachineScaleSet`:
+Or, you receive the following error message for `NetworkSecurityGroupInUseByVirtualMachineScaleSet`.
 
 > 
 > internalErrorCode: "NetworkSecurityGroupInUseByVirtualMachineScaleSet"
