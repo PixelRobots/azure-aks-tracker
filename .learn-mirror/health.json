@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-07T07:03:39.012Z",
+  "checked_at": "2026-12-07T08:43:09.893Z",
   "complete": false,
-  "errors": 2,
+  "errors": 3,
   "unreached": 0,
   "article_count": 1510,
   "products": [
@@ -18,7 +18,7 @@
     "Azure Linux",
     "Fleet"
   ],
-  "run_url": "https://github.com/PixelRobots/azure-aks-tracker/actions/runs/47766951487",
+  "run_url": "https://github.com/PixelRobots/azure-aks-tracker/actions/runs/47780833295",
   "attempted": 1551,
   "failed_pages": [
     {
@@ -27,6 +27,10 @@
     },
     {
       "url": "https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/siem-integration-with-sentinel",
+      "error": "no source_path in front matter"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-overview",
       "error": "no source_path in front matter"
     }
   ],
