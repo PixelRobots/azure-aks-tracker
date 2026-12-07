@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-07T14:38:55.402Z",
+  "checked_at": "2026-12-07T18:17:46.362Z",
   "complete": false,
-  "errors": 3,
+  "errors": 6,
   "unreached": 0,
   "article_count": 1510,
   "products": [
@@ -18,9 +18,21 @@
     "Azure Linux",
     "Fleet"
   ],
-  "run_url": "https://github.com/PixelRobots/azure-aks-tracker/actions/runs/47841740138",
+  "run_url": "https://github.com/PixelRobots/azure-aks-tracker/actions/runs/47886276880",
   "attempted": 1551,
   "failed_pages": [
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/aks/node-auto-drain-evict-on-freeze",
+      "error": "no source_path in front matter"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/aks/node-auto-provisioning-aksnodeclass",
+      "error": "no source_path in front matter"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/aks/use-pod-sandboxing",
+      "error": "no source_path in front matter"
+    },
     {
       "url": "https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/prometheus-grafana",
       "error": "no source_path in front matter"
@@ -34,5 +46,5 @@
       "error": "no source_path in front matter"
     }
   ],
-  "publishable": true
+  "publishable": false
 }
