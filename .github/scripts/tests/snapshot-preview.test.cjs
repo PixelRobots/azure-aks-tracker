@@ -164,6 +164,38 @@ test('metadata-only/state changes do not emit articles; detection time follows c
   assert.equal(none.changes.length, 0);
 }));
 
+test('Learn format migration is suppressed while later edits remain reportable', () => fixture(({ repo, build, git, commit }) => {
+  const file = path.join(repo, article);
+  const legacy = '---\noriginal_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs/blob/main/example.md\n---\n# Article\n\nOld format.\n';
+  const current = '---\ncanonicalUrl: https://learn.microsoft.com/en-us/azure/aks/what-is-aks\nplatformId: abc\n---\n# Article\n\nReformatted content.\n';
+  fs.writeFileSync(file, legacy);
+  const baseline = commit('Legacy format');
+  fs.writeFileSync(file, current);
+  const migration = commit('Learn format migration');
+  let result = build({ baseline });
+  assert.equal(result.changes.some(item => item.filename === article), false);
+  assert.ok(result.suppressed.some(item => item.filename === article && item.reason.includes('format migration')));
+
+  fs.appendFileSync(file, '\nA later real change.\n');
+  const edit = commit('Later content change');
+  result = build({ baseline });
+  const change = result.changes.find(item => item.filename === article);
+  assert.ok(change);
+  assert.equal(change.sha, edit);
+  assert.match(change.patch, /\+A later real change\./);
+  assert.doesNotMatch(change.patch, /Old format/);
+  assert.equal(build({ baseline: migration }).changes.find(item => item.filename === article).sha, edit);
+}));
+
+test('missing legacy metadata alone does not classify an article as a Learn format migration', () => fixture(({ repo, build, commit }) => {
+  const file = path.join(repo, article);
+  fs.writeFileSync(file, '---\noriginal_content_git_url: https://github.com/example/repo/blob/main/a.md\n---\n# Article\nOld content.\n');
+  const baseline = commit('Legacy format');
+  fs.writeFileSync(file, '---\ntitle: Article\n---\n# Article\nChanged content.\n');
+  commit('Metadata and content change');
+  assert.ok(build({ baseline }).changes.some(item => item.filename === article));
+}));
+
 test('new articles emit once, net reverts disappear, deletions are held for review', () => fixture(({ repo, build, git, commit, baseline }) => {
   const newFile = 'articles/aks/new-security-guide.md';
   fs.writeFileSync(path.join(repo, newFile), '# New security guide\n\nRequire managed identity.\n');

@@ -23,6 +23,18 @@ function body(text) {
     .replace(/\r\n/g, '\n').split('\n').map(line => line.trimEnd()).join('\n').trim() + '\n';
 }
 
+function legacyLearnFormat(text) {
+  const frontMatter = /^\uFEFF?---\r?\n([\s\S]*?)\r?\n---/.exec(text)?.[1] || '';
+  return /^original_content_git_url:/m.test(frontMatter);
+}
+
+function currentLearnFormat(text) {
+  const frontMatter = /^\uFEFF?---\r?\n([\s\S]*?)\r?\n---/.exec(text)?.[1] || '';
+  return /^platformId:\s*\S/m.test(frontMatter) &&
+    /^canonicalUrl:\s*\S/m.test(frontMatter) &&
+    !/^original_content_git_url:/m.test(frontMatter);
+}
+
 function title(text, file) {
   return /^#\s+(.+)$/m.exec(body(text))?.[1]?.trim() || path.posix.basename(file, '.md');
 }
@@ -149,16 +161,35 @@ function buildChanges({ repo, baseline, head = 'HEAD', now = new Date(), demo = 
     .filter(([, text]) => text === null)
     .map(([file]) => [body(git(repo, 'show', `${baseFor(file)}:${file}`)), file]));
   for (const file of files) {
-    const fileBase = baseFor(file);
-    const before = readArticle(repo, fileBase, file);
+    let fileBase = baseFor(file);
+    let before = readArticle(repo, fileBase, file);
     const after = readArticle(repo, headRevision, file);
     if (after === null) {
       suppressed.push({ filename: file, reason: 'Deletion requires confirmation; not announced as a withdrawal.' });
       continue;
     }
+    let migrated = false;
+    if (before !== null && legacyLearnFormat(before) && currentLearnFormat(after)) {
+      // Learn's December 2026 Markdown reformat rewrites whole bodies; compare from the
+      // first snapshot in the new format so only later edits are reported.
+      const history = git(repo, 'log', '--format=%H', '--reverse', `${fileBase}..${headRevision}`, '--', file)
+        .trim().split('\n').filter(Boolean);
+      const switched = history.find(revision => {
+        const text = readArticle(repo, revision, file);
+        return text !== null && currentLearnFormat(text);
+      });
+      if (switched) {
+        fileBase = switched;
+        before = readArticle(repo, switched, file);
+        migrated = true;
+      }
+    }
     const oldBody = before === null ? '' : body(before);
     const newBody = body(after);
-    if (oldBody === newBody) continue;
+    if (oldBody === newBody) {
+      if (migrated) suppressed.push({ filename: file, reason: 'Learn Markdown format migration only; not a documentation change.' });
+      continue;
+    }
     if (before === null && deletedBodies.has(newBody)) {
       suppressed.push({ filename: file, reason: `Content-preserving move from ${deletedBodies.get(newBody)}; not a newly published article.` });
       continue;
