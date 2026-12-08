@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Managed Kueue extension overview - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/managed-kueue-extension-overview
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn the basic concepts for the AKS managed Kueue extension.
-ms.topic: overview
-ms.date: 2026-10-22T00:00:00.0000000Z
-author: colinmixonn
-ms.author: colinmixon
-ai-usage: ai-assisted
-locale: en-us
-document_id: b9b83cb2-fb48-423b-6238-df3deac1d479
-document_version_independent_id: ecc29b48-21da-2236-2b75-108194e17fa0
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/managed-kueue-extension-overview.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/managed-kueue-extension-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/managed-kueue-extension-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/managed-kueue-extension-overview
 platformId: 9c609430-9efe-48c9-05b4-0fa32b084224
+source_path: articles/aks/managed-kueue-extension-overview.md
 ---
 
-# Managed Kueue extension overview - Azure Kubernetes Service | Microsoft Learn
+# Managed Kueue extension overview - Azure Kubernetes Service
 
 [Kueue](https://kueue.sigs.k8s.io/docs/overview/) provides Kubernetes-native job queueing and resource admission for batch and AI workloads. It decides when a workload can start based on available queue quota and configured policies. After admission, the Kubernetes scheduler places the workload's pods on nodes.
 

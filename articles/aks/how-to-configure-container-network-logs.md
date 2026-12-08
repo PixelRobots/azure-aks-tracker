@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Set up container network logs - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/how-to-configure-container-network-logs
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to configure container network logs in Advanced Container Networking Services for Azure Kubernetes Service (AKS), including stored logs and on-demand logs modes.
-author: shaifaligargmsft
-ms.author: shaifaligarg
-ms.subservice: aks-networking
-ms.topic: how-to
-ms.date: 2026-11-05T00:00:00.0000000Z
-ms.custom: template-how-to-pattern, devx-track-azurecli
-locale: en-us
-document_id: dd0077f7-1c25-06e2-a449-dbde7d1e25ce
-document_version_independent_id: b7810c57-10eb-1e22-258f-050df903a3a4
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/how-to-configure-container-network-logs.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/how-to-configure-container-network-logs
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/how-to-configure-container-network-logs.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/how-to-configure-container-network-logs
 platformId: 5aa15265-0850-2034-6e64-f7539c7c96fb
+source_path: articles/aks/how-to-configure-container-network-logs.md
 ---
 
-# Set up container network logs - Azure Kubernetes Service | Microsoft Learn
+# Set up container network logs - Azure Kubernetes Service
 
 Use container network logs in [Advanced Container Networking Services (ACNS)](advanced-container-networking-services-overview) to investigate workload communication, dropped traffic, and DNS failures in Azure Kubernetes Service (AKS). This guide explains how to configure collection and verify that you can see logs for your workload.
 
