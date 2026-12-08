@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Capacity and cost planning for Azure Kubernetes Service (AKS) upgrades - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/upgrade-capacity-cost-planning
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to plan for capacity and costs when upgrading Azure Kubernetes Service (AKS) clusters, including surge node requirements, quota management, and IP address planning.
-ms.topic: how-to
-ms.subservice: aks-upgrade
-ms.date: 2026-07-07T00:00:00.0000000Z
-author: kaarthis
-ms.author: schaffererin
-locale: en-us
-document_id: b6c08b0d-397f-5a19-93d0-c262940956b1
-document_version_independent_id: adff1c0d-8428-3153-4da2-84f15945b5ff
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/upgrade-capacity-cost-planning.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/upgrade-capacity-cost-planning
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/upgrade-capacity-cost-planning.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/upgrade-capacity-cost-planning
 platformId: 1f838e27-1ec1-c109-6bcf-ad114a9130f3
+source_path: articles/aks/upgrade-capacity-cost-planning.md
 ---
 
-# Capacity and cost planning for Azure Kubernetes Service (AKS) upgrades - Azure Kubernetes Service | Microsoft Learn
+# Capacity and cost planning for Azure Kubernetes Service (AKS) upgrades - Azure Kubernetes Service
 
 **Applies to**: ✔️ AKS Automatic ✔️ AKS Standard
 

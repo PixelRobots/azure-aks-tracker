@@ -1,50 +1,12 @@
 ---
-layout: Conceptual
 title: Azure Container Registry endpoint reference - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-endpoint-reference
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: johnsonshi
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: johsh
-ms.service: azure-container-registry
 description: Reference for all Azure Container Registry endpoint types, including global, regional, and dedicated data endpoints, along with CLI flag details.
-ms.topic: reference
-ms.date: 2026-06-15T00:00:00.0000000Z
-locale: en-us
-document_id: 3520ded9-73c2-c029-368c-96ef6a43928f
-document_version_independent_id: c0744789-9b72-e179-4bbd-6e22cde7233d
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-endpoint-reference.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/container-registry-endpoint-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/container-registry-endpoint-reference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-endpoint-reference
 platformId: 5e7b9cb8-d0a1-0729-2f59-1cc482ef0bda
+source_path: articles/container-registry/container-registry-endpoint-reference.md
 ---
 
-# Azure Container Registry endpoint reference - Azure Container Registry | Microsoft Learn
+# Azure Container Registry endpoint reference - Azure Container Registry
 
 Azure Container Registry exposes several endpoint types depending on your registry's configuration. This article provides a reference for each endpoint type, how to view them, and the CLI flags that control them.
 

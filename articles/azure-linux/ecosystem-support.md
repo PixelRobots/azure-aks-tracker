@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Azure Linux Partner Solutions | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/ecosystem-support
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-manager: kumud
 description: Learn about Azure Linux partner solutions for build, test, deployment, configuration, and monitoring of your applications running on Azure Linux.
-ms.author: schaffererin
-author: kavyamsft
-ms.service: microsoft-linux
-ms.topic: concept-article
-ms.custom: linux-related-content
-ms.date: 2026-05-13T00:00:00.0000000Z
-locale: en-us
-document_id: 9355e89f-7f30-b2c4-82b2-95405e7e2a9e
-document_version_independent_id: 4ccabd52-0c4a-a10a-d441-560b908ff917
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-linux/ecosystem-support.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-linux/ecosystem-support
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-linux/ecosystem-support.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5e44decf-e201-4396-9baa-d26b1372789f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/66922d0c-a09e-47eb-8764-2aa2d787014d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/ecosystem-support
 platformId: 496d54ea-02f6-9463-a543-96ab5980dd7a
+source_path: articles/azure-linux/ecosystem-support.md
 ---
 
-# Azure Linux Partner Solutions | Microsoft Learn
+# Azure Linux Partner Solutions
 
 Microsoft collaborates with partners to ensure your build, test, deployment, configuration, and monitoring of your applications perform optimally with Azure Linux.
 

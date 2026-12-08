@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Zone redundancy in Azure Container Registry - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/zone-redundancy
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Learn about zone redundancy in Azure Container Registry and how it protects your registries automatically.
-ms.topic: concept-article
-ms.date: 2026-03-25T00:00:00.0000000Z
-ms.custom: references_regions, devx-track-azurecli
-locale: en-us
-document_id: 477ec376-8719-7678-dae7-a93f28c27843
-document_version_independent_id: 97ba21cf-20f9-00e4-55a5-cd4d71c294e7
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/zone-redundancy.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/zone-redundancy
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/zone-redundancy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/zone-redundancy
 platformId: 249df61b-ae3e-db6f-7b63-e7f18a4d4315
+source_path: articles/container-registry/zone-redundancy.md
 ---
 
-# Zone redundancy in Azure Container Registry - Azure Container Registry | Microsoft Learn
+# Zone redundancy in Azure Container Registry - Azure Container Registry
 
 Zone redundancy is enabled by default for all Azure container registries in regions that [support availability zones](/en-us/azure/reliability/regions-list). This feature is available for every service tier - Basic, Standard, and Premium - at no extra cost, and requires no action from you.
 

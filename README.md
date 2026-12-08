@@ -105,10 +105,11 @@ retains removed content.
 
 This observes published states, not every source revision. Edits made and
 reversed between checks may be missed. Learn endpoint, source-path or repository
-changes may require configuration updates. Learn format changes also alter
-article bodies; after refetching every page with the workflow's `full` option,
-set each `product_baselines` scope in `snapshot-preview.config.json` to that
-collection commit so the reformatting is not published as article updates.
+changes may require configuration updates. For pages changing from legacy Learn
+metadata to the newer Markdown format, the tracker treats the first new-format
+snapshot as that page's baseline to avoid publishing formatting changes as
+documentation updates. Edits made before or during this transition may therefore
+not be reported; subsequent changes remain eligible.
 Respect Microsoft Learn's crawling policies; reduce the configured request rate if needed.
 
 ## Seeds and maintenance
