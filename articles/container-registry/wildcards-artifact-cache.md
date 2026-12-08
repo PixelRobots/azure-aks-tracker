@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Wildcard support for artifact cache in Azure Container Registry - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/wildcards-artifact-cache
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Use wildcards to match multiple paths within the container image registry. Artifact cache currently supports registry and repository level wildcards.
-ms.topic: concept-article
-ms.custom: devx-track-azurecli
-ms.date: 2025-04-18T00:00:00.0000000Z
-ai-usage: ai-assisted
-locale: en-us
-document_id: 9c31100e-622c-34ae-a9a6-11d82d3818e9
-document_version_independent_id: 8951d243-2d6e-0caf-5d7e-0e5e00a64e61
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/wildcards-artifact-cache.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/wildcards-artifact-cache
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/wildcards-artifact-cache.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/wildcards-artifact-cache
 platformId: 01752678-c2c2-050f-c351-f1b4b143c9fe
+source_path: articles/container-registry/wildcards-artifact-cache.md
 ---
 
-# Wildcard support for artifact cache in Azure Container Registry - Azure Container Registry | Microsoft Learn
+# Wildcard support for artifact cache in Azure Container Registry - Azure Container Registry
 
 Wildcard use asterisks (\*) to match multiple paths within the container image registry. This article lists the wildcards supported by the [artifact cache feature](artifact-cache-overview) for Azure Container Registry (ACR).
 

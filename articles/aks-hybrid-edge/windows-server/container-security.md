@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Container security in AKS on Windows Server | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/windows-server/container-security
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Learn ways to implement security on containers used to package and deploy applications in AKS on Windows Server.
-author: schaffererin
-ms.topic: how-to
-ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: schaffererin
-ms.lastreviewed: 2022-01-14T00:00:00.0000000Z
-ms.reviewer: EkeleAsonye
-ms.custom: windows-server
-locale: en-us
-document_id: bc6e5a93-9cff-1670-b3c8-f302476cbcd5
-document_version_independent_id: db4c2b1c-ad1d-9b7e-6c45-5680a837dec8
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/windows-server/container-security.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../aks/toc.json
-asset_id: aks-hybrid-edge/windows-server/container-security
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/windows-server/container-security.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/windows-server/container-security
 platformId: 6b4ab21d-8863-129e-9a6e-432dc2450b7a
+source_path: articles/aks-hybrid-edge/windows-server/container-security.md
 ---
 
-# Container security in AKS on Windows Server | Microsoft Learn
+# Container security in AKS on Windows Server
 
 > 
 > Applies to: AKS on Windows Server

@@ -1,50 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot Azure DNS and TLS integration for the application routing Gateway API implementation - Azure | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/extensions/application-routing-gateway-api-dns-tls
-breadcrumb_path: /support/breadcrumb/toc.json
-feedback_system: Standard
-recommendations: true
-uhfHeaderId: Azure
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-manager: dcscontentpm
-audience: itpro
-author: kaushika-msft
-ms.author: kaushika
-ms.topic: troubleshooting-general
 description: Learn how to troubleshoot Azure DNS and TLS integration issues for AKS Gateway API, and fix missing certificates or DNS records.
-ms.date: 2026-06-15T00:00:00.0000000Z
-ms.reviewer: nshankar, jkatariya
-ms.service: azure-kubernetes-service
-ms.custom: sap:Extensions, Policies and Add-Ons
-locale: en-us
-document_id: 52cff4b6-cc9f-ce24-0147-036f8b14f3db
-document_version_independent_id: 52cff4b6-cc9f-ce24-0147-036f8b14f3db
-original_content_git_url: https://github.com/MicrosoftDocs/SupportArticles-docs-pr/blob/live/support/azure/azure-kubernetes/extensions/application-routing-gateway-api-dns-tls.md
-site_name: Docs
-depot_name: MSDN.support1-docset
-page_type: conceptual
-toc_rel: ../toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.support1-docset/{branchName}{pdfName}
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: azure/azure-kubernetes/extensions/application-routing-gateway-api-dns-tls
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: support/azure/azure-kubernetes/extensions/application-routing-gateway-api-dns-tls.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/56421ca4-1511-4101-aef6-352d15722ed5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
-- https://authoring-docs-microsoft.poolparty.biz/devrel/562139fb-b770-4881-bcb1-f983cafe18c6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/extensions/application-routing-gateway-api-dns-tls
 platformId: f058d04b-ac7c-bb0e-9c02-3f746b9df56e
+source_path: support/azure/azure-kubernetes/extensions/application-routing-gateway-api-dns-tls.md
 ---
 
-# Troubleshoot Azure DNS and TLS integration for the application routing Gateway API implementation - Azure | Microsoft Learn
+# Troubleshoot Azure DNS and TLS integration for the application routing Gateway API implementation - Azure
 
 ## Summary
 

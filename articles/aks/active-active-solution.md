@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Recommended active-active high availability solution overview for Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/active-active-solution
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn about the recommended active-active high availability solution overview for Azure Kubernetes Service (AKS).
-author: schaffererin
-ms.author: schaffererin
-ms.custom: aks-reliability
-ms.topic: concept-article
-ms.date: 2024-01-30T00:00:00.0000000Z
-locale: en-us
-document_id: 363d93e7-465f-d072-241e-6679399342ae
-document_version_independent_id: 8015b1ae-a026-11da-0524-b0d531451225
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/active-active-solution.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/active-active-solution
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/active-active-solution.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/active-active-solution
 platformId: 764ad39e-fb3f-b5cb-144e-4df7dcc549f3
+source_path: articles/aks/active-active-solution.md
 ---
 
-# Recommended active-active high availability solution overview for Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Recommended active-active high availability solution overview for Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 When you create an application in Azure Kubernetes Service (AKS) and choose an Azure region during resource creation, it's a single-region app. In the event of a disaster that causes the region to become unavailable, your application also becomes unavailable. If you create an identical deployment in a secondary Azure region, your application becomes less susceptible to a single-region disaster, which guarantees business continuity, and any data replication across the regions lets you recover your last application state.
 

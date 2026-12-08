@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Performance and Scaling Best Practices for Large Workloads in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/best-practices-performance-scale-large
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn the best practices for performance and scaling for large workloads in Azure Kubernetes Service (AKS), with guidance that starts from AKS Automatic as the recommended default for most production workloads.
-ms.topic: best-practice
-ms.date: 2026-06-05T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.custom: aks-getting-started
-locale: en-us
-document_id: f5d97092-614e-524d-6aed-74cd56d4ef39
-document_version_independent_id: 398e8412-aee3-d6df-7e3a-7326205ec308
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/best-practices-performance-scale-large.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/best-practices-performance-scale-large
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/best-practices-performance-scale-large.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/best-practices-performance-scale-large
 platformId: f4714a0e-099a-9b1c-2138-42b0b3a77082
+source_path: articles/aks/best-practices-performance-scale-large.md
 ---
 
-# Performance and Scaling Best Practices for Large Workloads in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Performance and Scaling Best Practices for Large Workloads in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 Note
 

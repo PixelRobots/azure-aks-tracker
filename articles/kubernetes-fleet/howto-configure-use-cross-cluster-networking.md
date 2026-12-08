@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: How to Configure and use cross-cluster networking for Azure Kubernetes Fleet Manager | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/howto-configure-use-cross-cluster-networking
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-adobe-target: true
-learn_banner_products:
-- azure
 description: Learn how to use Azure Kubernetes Fleet Manager to set up multi-cluster networking for highly available global services and service discovery.
-ms.topic: how-to
-ms.date: 2026-11-03T00:00:00.0000000Z
-author: sjwaight
-ms.author: simonwaight
-ms.service: azure-kubernetes-fleet-manager
-zone_pivot_groups: azure-portal-azure-cli
-locale: en-us
-document_id: bba20053-9e4c-10f1-ae6a-1a5b3e6d1b43
-document_version_independent_id: eb76c049-d06c-02c6-27bb-bd316b311367
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/kubernetes-fleet/howto-configure-use-cross-cluster-networking.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: kubernetes-fleet/howto-configure-use-cross-cluster-networking
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/kubernetes-fleet/howto-configure-use-cross-cluster-networking.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
+canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/howto-configure-use-cross-cluster-networking
 platformId: 832a8026-6391-2d27-c426-99477f69c383
+source_path: articles/kubernetes-fleet/howto-configure-use-cross-cluster-networking.md
 ---
 
-# How to Configure and use cross-cluster networking for Azure Kubernetes Fleet Manager | Microsoft Learn
+# How to Configure and use cross-cluster networking for Azure Kubernetes Fleet Manager
 
 **Applies to:** ✔️ Fleet Manager ✔️ Fleet Manager with hub cluster
 

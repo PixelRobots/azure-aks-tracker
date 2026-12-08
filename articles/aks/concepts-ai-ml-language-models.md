@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Concepts - Small and Large Language Models - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/concepts-ai-ml-language-models
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn about small and large language models, when to use each model type, and how to run AI and machine learning workflows on Azure Kubernetes Service (AKS), with AKS Automatic as the recommended production default for most workloads.
-ms.topic: concept-article
-ms.date: 2026-09-14T00:00:00.0000000Z
-ai-usage: ai-assisted
-author: schaffererin
-ms.author: schaffererin
-ms.custom: aks-ai-ml
-locale: en-us
-document_id: bbd395c4-0338-fbe0-b58d-2d2ddbcbefd4
-document_version_independent_id: 78e0ec25-0315-b7ea-6f1d-d09b64d3479c
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/concepts-ai-ml-language-models.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/concepts-ai-ml-language-models
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/concepts-ai-ml-language-models.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/concepts-ai-ml-language-models
 platformId: 425142b8-2582-38df-efcd-dec4641b5d89
+source_path: articles/aks/concepts-ai-ml-language-models.md
 ---
 
-# Concepts - Small and Large Language Models - Azure Kubernetes Service | Microsoft Learn
+# Concepts - Small and Large Language Models - Azure Kubernetes Service
 
 In this article, you learn about small and large language models, including when to use them and how you can use them with your AI and machine learning workflows on Azure Kubernetes Service (AKS).
 

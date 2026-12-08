@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Nested virtualization environment for AKS Edge Essentials | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/edge-essentials/aks-edge-howto-setup-nested-environment
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Learn how to prepare your nested virtualization environment for AKS Edge Essentials clusters.
-author: schaffererin
-ms.author: schaffererin
-ms.topic: how-to
-ms.date: 2026-09-01T00:00:00.0000000Z
-ms.custom: template-how-to, edge-essentials
-locale: en-us
-document_id: 20db7332-6b2a-3374-c28d-a36b11b190bb
-document_version_independent_id: e7b3f1e2-852e-a5a4-e96c-4d0021e3913f
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/edge-essentials/aks-edge-howto-setup-nested-environment.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../aks/toc.json
-asset_id: aks-hybrid-edge/edge-essentials/aks-edge-howto-setup-nested-environment
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/edge-essentials/aks-edge-howto-setup-nested-environment.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c21d0a62-47cf-4452-bd24-e1ed14abbeda
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f43eaf81-15c1-41e2-95b2-89fb1560c563
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/edge-essentials/aks-edge-howto-setup-nested-environment
 platformId: 5cc0cb9a-4dcf-92a6-2e37-64c73612a794
+source_path: articles/aks-hybrid-edge/edge-essentials/aks-edge-howto-setup-nested-environment.md
 ---
 
-# Nested virtualization environment for AKS Edge Essentials | Microsoft Learn
+# Nested virtualization environment for AKS Edge Essentials
 
 This article describes how to set up a nested virtualization environment to deploy an Azure Kubernetes Service (AKS) Edge Essentials cluster.
 

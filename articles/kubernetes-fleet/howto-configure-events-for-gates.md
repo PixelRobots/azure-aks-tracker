@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Automate Azure Kubernetes Fleet Manager approval gates with Event Grid events | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/howto-configure-events-for-gates
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
 description: Learn how to use Approval Gate events delivered via Event Grid to build automations to process approval gates using health checks and other integration types.
-ms.topic: how-to
-ms.date: 2025-09-22T00:00:00.0000000Z
-author: sjwaight
-ms.author: simonwaight
-ms.service: azure-kubernetes-fleet-manager
-locale: en-us
-document_id: cf221a09-02bb-34a3-db53-9e93f24f7085
-document_version_independent_id: 7f2495c1-bce0-eef9-88fe-ee60f310f3af
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/kubernetes-fleet/howto-configure-events-for-gates.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: kubernetes-fleet/howto-configure-events-for-gates
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/kubernetes-fleet/howto-configure-events-for-gates.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/467aaae1-e916-4fcd-a463-5b27f9d4745c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fbd4eef5-2258-406b-95d3-2c68fa333b20
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
+canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/howto-configure-events-for-gates
 platformId: a6c68f72-71d5-59fa-4b5f-272b84142aa8
+source_path: articles/kubernetes-fleet/howto-configure-events-for-gates.md
 ---
 
-# Automate Azure Kubernetes Fleet Manager approval gates with Event Grid events | Microsoft Learn
+# Automate Azure Kubernetes Fleet Manager approval gates with Event Grid events
 
 **Applies to:** ✔️ Fleet Manager ✔️ Fleet Manager with hub cluster
 

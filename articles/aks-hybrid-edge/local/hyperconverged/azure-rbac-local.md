@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Use Azure role-based access control (RBAC) for Kubernetes authorization | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/azure-rbac-local
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Learn how infrastructure administrators can use Azure RBAC to control who can access kubeconfig.
-ms.topic: how-to
-ms.custom: devx-track-azurecli, hyperconverged
-author: schaffererin
-ms.author: schaffererin
-ms.reviewer: leslielin
-ms.date: 2026-09-01T00:00:00.0000000Z
-ms.lastreviewed: 2025-07-25T00:00:00.0000000Z
-locale: en-us
-document_id: efaf7a23-d021-0ca5-ffe4-a18ef42f8d02
-document_version_independent_id: 3748de45-989a-28b0-df1f-6a18df2d5eae
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/local/hyperconverged/azure-rbac-local.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../../aks/toc.json
-asset_id: aks-hybrid-edge/local/hyperconverged/azure-rbac-local
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/local/hyperconverged/azure-rbac-local.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8046779e-b7d2-4c26-a33a-778fd8bd444c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ce51d519-8846-4bc1-819c-a72fbd6651b2
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/azure-rbac-local
 platformId: 7c7d3920-6b9b-bcf0-889c-b7929c1603a1
+source_path: articles/aks-hybrid-edge/local/hyperconverged/azure-rbac-local.md
 ---
 
-# Use Azure role-based access control (RBAC) for Kubernetes authorization | Microsoft Learn
+# Use Azure role-based access control (RBAC) for Kubernetes authorization
 
 > 
 > Applies to: AKS on Azure Local

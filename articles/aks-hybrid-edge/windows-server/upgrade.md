@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Upgrade Kubernetes version of Azure Kubernetes Service (AKS) workload clusters in AKS on Windows Server using PowerShell | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/windows-server/upgrade
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Learn how to upgrade the Kubernetes version of Azure Kubernetes Service (AKS) workload clusters in AKS on Windows Server using PowerShell.
-ms.topic: upgrade-and-migration-article
-ms.date: 2026-09-01T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.custom: windows-server
-locale: en-us
-document_id: 5c85470a-81bc-64e6-b3cb-8ee5850a4c0a
-document_version_independent_id: 7c6ae6cb-ac14-3b30-ad4c-f07a85063097
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/windows-server/upgrade.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../aks/toc.json
-asset_id: aks-hybrid-edge/windows-server/upgrade
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/windows-server/upgrade.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/windows-server/upgrade
 platformId: 2c9ce9d7-39c1-dc52-24ac-903f4a38fedd
+source_path: articles/aks-hybrid-edge/windows-server/upgrade.md
 ---
 
-# Upgrade Kubernetes version of Azure Kubernetes Service (AKS) workload clusters in AKS on Windows Server using PowerShell | Microsoft Learn
+# Upgrade Kubernetes version of Azure Kubernetes Service (AKS) workload clusters in AKS on Windows Server using PowerShell
 
 > 
 > Applies to: AKS on Windows Server

@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: What is Application Gateway for Containers? | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/overview
-breadcrumb_path: /azure/bread/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/148/azure-application-gateway/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/8ae9bf04-8326-ec11-b6e6-000d3a4f0789?c=8d429912-8326-ec11-b6e6-000d3a4f0789
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: mbender
 description: Overview of Azure Application Load Balancer Application Gateway for Containers features, resources, architecture, and implementation. Learn how Application Gateway for Containers works and how to use Application Gateway for Containers resources in Azure.
-services: application-gateway
-author: mbender-ms
-ms.custom: references_regions
-ms.service: azure-application-gateway-containers
-ms.topic: overview
-ms.date: 2026-11-03T00:00:00.0000000Z
-ms.author: mbender
-locale: en-us
-document_id: 9bd18cb5-838c-7717-faaf-1d12590c1312
-document_version_independent_id: 8f2b0c26-4267-366d-b077-9e700f3c5a86
-original_content_git_url: https://github.com/MicrosoftDocs/azure-docs-pr/blob/live/articles/application-gateway/for-containers/overview.md
-site_name: Docs
-depot_name: Azure.azure-documents
-page_type: conceptual
-toc_rel: toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/Azure.azure-documents/{branchName}{pdfName}
-asset_id: application-gateway/for-containers/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/application-gateway/for-containers/overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d4cf20b3-3e54-4ed9-8b09-370a52eee81b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9ecc2643-be13-4271-a1f4-87114737d63a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/overview
 platformId: 8aa3de2b-310b-674d-b9b4-9080977de4b7
+source_path: articles/application-gateway/for-containers/overview.md
 ---
 
-# What is Application Gateway for Containers? | Microsoft Learn
+# What is Application Gateway for Containers?
 
 Application Gateway for Containers is a managed application layer (layer 7) [load balancing](/en-us/azure/architecture/guide/technology-choices/load-balancing-overview) and ingress service for Kubernetes workloads. It routes HTTP, HTTPS, gRPC, and AI inference traffic to applications in Azure Kubernetes Service (AKS) while Azure operates the underlying data plane outside the cluster.
 

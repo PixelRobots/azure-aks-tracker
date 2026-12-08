@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Logging and Monitoring on Azure Linux | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/logging-monitoring
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-manager: kumud
 description: Learn how to view system logs with the systemd journal, locate traditional application log files, and use standard Linux utilities to monitor system health and performance on Azure Linux.
-author: kavyamsft
-ms.author: schaffererin
-ms.service: microsoft-linux
-ms.custom: linux-related-content
-ms.topic: how-to
-ms.date: 2026-10-30T00:00:00.0000000Z
-locale: en-us
-document_id: 439a5537-eaa1-affc-1a22-eafa5e56d4cc
-document_version_independent_id: 894b7c5f-60bc-b887-f6ba-bf1fb328de00
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-linux/logging-monitoring.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-linux/logging-monitoring
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-linux/logging-monitoring.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/logging-monitoring
 platformId: bd1fa2b9-15f3-e6c3-cf8e-2652c2c43a8c
+source_path: articles/azure-linux/logging-monitoring.md
 ---
 
-# Logging and Monitoring on Azure Linux | Microsoft Learn
+# Logging and Monitoring on Azure Linux
 
 Azure Linux is built on [`systemd`](https://systemd.io/) and uses the systemd journal as its primary logging system. Logs from the kernel, system services, and applications are collected and indexed by `journalctl`, which provides a unified, queryable view of system activity. Azure Linux ships with the standard set of Linux tools for monitoring filesystems, disks, memory, processes, services, and the network.
 

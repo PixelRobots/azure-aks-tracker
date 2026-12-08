@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Explore workload management in a multi-cluster environment with GitOps - Azure Arc | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/workload-management
-breadcrumb_path: ../../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: eedorenko
-learn_banner_products:
-- azure
-ms.reviewer: davidsmatlak
-ms.author: iefedore
-ms.service: azure-arc
-ms.subservice: azure-arc-kubernetes
 description: Explore typical use-cases that Platform and Application teams face on a daily basis working with Kubernetes workloads in a multi-cluster environment.
-keywords: GitOps, Flux, Kubernetes, K8s, Azure, Arc, AKS, ci/cd, devops
-ms.topic: how-to
-ms.date: 2026-03-06T00:00:00.0000000Z
-ms.custom: sfi-image-nochange
-locale: en-us
-document_id: d4d9c059-cb05-0c85-893e-e46d50f13cb5
-document_version_independent_id: 5e12a24f-59bd-3dab-8381-b736451ca7a6
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/workload-management.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-arc/kubernetes/workload-management
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-arc/kubernetes/workload-management.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/workload-management
 platformId: cca23591-7363-46a8-9f48-e65c6098a57d
+source_path: articles/azure-arc/kubernetes/workload-management.md
 ---
 
-# Explore workload management in a multi-cluster environment with GitOps - Azure Arc | Microsoft Learn
+# Explore workload management in a multi-cluster environment with GitOps - Azure Arc
 
 Enterprise organizations, developing cloud native applications, face challenges to deploy, configure and promote a great variety of applications and services across multiple Kubernetes clusters at scale. This environment may include Azure Kubernetes Service (AKS) clusters, clusters running on other public cloud providers, or clusters in on-premises data centers that are connected to Azure through the Azure Arc. Refer to the [conceptual article](conceptual-workload-management) exploring the business process, challenges and solution architecture.
 

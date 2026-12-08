@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Horizontal Pod Autoscaling (HPA) on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/horizontal-pod-autoscaler
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Guidance on when and why to use the Kubernetes Horizontal Pod Autoscaler (HPA) on Azure Kubernetes Service (AKS), how it works, when not to use it, comparison with Vertical Pod Autoscaler (VPA), and step‑by‑step configuration and operational notes for AKS.
-ms.topic: overview
-ms.date: 2026-07-23T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ai-usage: ai-assisted
-locale: en-us
-document_id: ae0a6d5a-9902-6126-7350-dc97931afff5
-document_version_independent_id: 79941cc4-7742-53c0-88ca-58980467ec44
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/horizontal-pod-autoscaler.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/horizontal-pod-autoscaler
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/horizontal-pod-autoscaler.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/545d40c6-c50c-444b-b422-1c707eeab28e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b908d601-32e8-445a-b044-a507b5d1689e
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/horizontal-pod-autoscaler
 platformId: b7e36b6c-6523-01af-1ab2-5a660969e0ab
+source_path: articles/aks/horizontal-pod-autoscaler.md
 ---
 
-# Horizontal Pod Autoscaling (HPA) on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Horizontal Pod Autoscaling (HPA) on Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 **Short answer**: Use HPA when your workload can run multiple identical replicas and demand fluctuates — scale on CPU/memory, application metrics (RPS/latency), or external queue/backlog metrics. Don’t use HPA for single‑replica stateful services or when the real bottleneck is node capacity or downstream limits (DB connections, third‑party rate limits).
 

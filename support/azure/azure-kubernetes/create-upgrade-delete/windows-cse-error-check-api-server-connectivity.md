@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot the WINDOWS_CSE_ERROR_CHECK_API_SERVER_CONNECTIVITY error (5) in AKS - Azure | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/create-upgrade-delete/windows-cse-error-check-api-server-connectivity
-breadcrumb_path: /support/breadcrumb/toc.json
-feedback_system: Standard
-recommendations: true
-uhfHeaderId: Azure
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-manager: dcscontentpm
-audience: itpro
-author: kaushika-msft
-ms.author: kaushika
-ms.topic: troubleshooting
 description: Introduces how to troubleshoot the WINDOWS_CSE_ERROR_CHECK_API_SERVER_CONNECTIVITY error (5) when you try to add Windows node pools in an AKS cluster.
-ms.date: 2025-04-14T00:00:00.0000000Z
-ms.reviewer: shtao, abelch, junjiezhang, v-weizhu, addobres, kaushika
-ms.service: azure-kubernetes-service
-ms.custom: sap:Create, Upgrade, Scale and Delete operations (cluster or nodepool)
-ai-usage: ai-assisted
-locale: en-us
-document_id: 405f3420-3b55-ef56-244b-bc91ec1633d2
-document_version_independent_id: 405f3420-3b55-ef56-244b-bc91ec1633d2
-original_content_git_url: https://github.com/MicrosoftDocs/SupportArticles-docs-pr/blob/live/support/azure/azure-kubernetes/create-upgrade-delete/windows-cse-error-check-api-server-connectivity.md
-site_name: Docs
-depot_name: MSDN.support1-docset
-page_type: conceptual
-toc_rel: ../toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.support1-docset/{branchName}{pdfName}
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: azure/azure-kubernetes/create-upgrade-delete/windows-cse-error-check-api-server-connectivity
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: support/azure/azure-kubernetes/create-upgrade-delete/windows-cse-error-check-api-server-connectivity.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/create-upgrade-delete/windows-cse-error-check-api-server-connectivity
 platformId: 08e05428-b069-e167-8e5e-f8ef6f650abf
+source_path: support/azure/azure-kubernetes/create-upgrade-delete/windows-cse-error-check-api-server-connectivity.md
 ---
 
-# Troubleshoot the WINDOWS_CSE_ERROR_CHECK_API_SERVER_CONNECTIVITY error (5) in AKS - Azure | Microsoft Learn
+# Troubleshoot the WINDOWS_CSE_ERROR_CHECK_API_SERVER_CONNECTIVITY error (5) in AKS - Azure
 
 ## Summary
 

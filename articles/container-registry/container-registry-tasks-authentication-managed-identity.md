@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Managed Identity in ACR Task - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-authentication-managed-identity
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Enable a managed identity for Azure Resources in an Azure Container Registry task to access other Azure resources, without passing credentials.
-services: container-registry
-ms.custom: devx-track-azurecli
-ms.topic: how-to
-ms.date: 2023-10-31T00:00:00.0000000Z
-locale: en-us
-document_id: f797fdfd-5468-de25-6225-8d71a25e27f4
-document_version_independent_id: c942afdd-38c8-4d25-540d-f96e9d5f4718
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-tasks-authentication-managed-identity.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/container-registry-tasks-authentication-managed-identity
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/container-registry-tasks-authentication-managed-identity.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-authentication-managed-identity
 platformId: ee37bf7f-144e-8e0a-7199-61a35456c63f
+source_path: articles/container-registry/container-registry-tasks-authentication-managed-identity.md
 ---
 
-# Managed Identity in ACR Task - Azure Container Registry | Microsoft Learn
+# Managed Identity in ACR Task - Azure Container Registry
 
 Enable a [managed identity for Azure resources](/en-us/azure/active-directory/managed-identities-azure-resources/overview) in an [ACR task](container-registry-tasks-overview), so the task can access other Azure resources, without needing to provide or manage credentials. For example, use a managed identity to enable a task step to pull or push container images to another registry.
 

@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Solution Overview for Deploying a Valkey Cluster on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/valkey-overview
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: In this article, we provide an overview of deploying a Valkey cluster on Azure Kubernetes Service (AKS) using the Kubernetes stateful framework.
-ms.topic: overview
-ms.date: 2025-09-15T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.custom: stateful-workloads, aks-data-messaging
-locale: en-us
-document_id: 66c1324d-1eff-96a5-e7af-343bdbeac911
-document_version_independent_id: 43f7e883-67f7-161a-c128-b352c9ec9280
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/valkey-overview.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/valkey-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/valkey-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/valkey-overview
 platformId: 195b8849-96ab-a73b-2dc0-39f914d515d2
+source_path: articles/aks/valkey-overview.md
 ---
 
-# Solution Overview for Deploying a Valkey Cluster on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Solution Overview for Deploying a Valkey Cluster on Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 This article summarizes the steps to deploy Valkey, an open source (BSD) high-performance key/value datastore, on Azure Kubernetes Service (AKS). The Valkey deployment focuses on leveraging replicas and availability zones for high availability and resilience. We also provide guidance to test the resilience of your Valkey deployment using the [Locust load testing framework](https://github.com/locustio/locust).
 

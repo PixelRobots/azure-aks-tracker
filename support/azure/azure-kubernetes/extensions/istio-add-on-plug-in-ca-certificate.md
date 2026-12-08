@@ -1,48 +1,12 @@
 ---
-layout: Conceptual
 title: Istio service mesh add-on plug-in CA certificate troubleshooting - Azure | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/extensions/istio-add-on-plug-in-ca-certificate
-breadcrumb_path: /support/breadcrumb/toc.json
-feedback_system: Standard
-recommendations: true
-uhfHeaderId: Azure
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-manager: dcscontentpm
-audience: itpro
-author: deveshdama
-ms.author: ddama
-ms.topic: troubleshooting
 description: Learn how to do plug-in CA certificate troubleshooting on the Istio service mesh add-on for Azure Kubernetes Service (AKS).
-ms.date: 2025-04-01T00:00:00.0000000Z
-editor: v-jsitser
-ms.reviewer: fuyuanbie, shasb, kochhars, nshankar, v-leedennis
-ms.service: azure-kubernetes-service
-ms.custom: sap:Extensions, Policies and Add-Ons
-locale: en-us
-document_id: 6a35ddde-dffc-2ed9-c50e-e8d324176bdc
-document_version_independent_id: 6a35ddde-dffc-2ed9-c50e-e8d324176bdc
-original_content_git_url: https://github.com/MicrosoftDocs/SupportArticles-docs-pr/blob/live/support/azure/azure-kubernetes/extensions/istio-add-on-plug-in-ca-certificate.md
-site_name: Docs
-depot_name: MSDN.support1-docset
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: ../toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.support1-docset/{branchName}{pdfName}
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: azure/azure-kubernetes/extensions/istio-add-on-plug-in-ca-certificate
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: support/azure/azure-kubernetes/extensions/istio-add-on-plug-in-ca-certificate.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
+canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/extensions/istio-add-on-plug-in-ca-certificate
 platformId: 11c00b9f-43f6-aff4-5522-ba34485d4723
+source_path: support/azure/azure-kubernetes/extensions/istio-add-on-plug-in-ca-certificate.md
 ---
 
-# Istio service mesh add-on plug-in CA certificate troubleshooting - Azure | Microsoft Learn
+# Istio service mesh add-on plug-in CA certificate troubleshooting - Azure
 
 ## Summary
 

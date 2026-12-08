@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Deploy applications consistently at scale using Flux v2 configurations and Azure Policy - Azure Arc | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/use-azure-policy-flux-2
-breadcrumb_path: ../../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: davidsmatlak
-learn_banner_products:
-- azure
-ms.reviewer: davidsmatlak
-ms.author: ponatara
-ms.service: azure-arc
-ms.subservice: azure-arc-kubernetes
-ms.date: 2025-02-14T00:00:00.0000000Z
-ms.topic: how-to
 description: Use Azure Policy to apply Flux v2 configurations at scale on Azure Arc-enabled Kubernetes or AKS clusters.
-locale: en-us
-document_id: 1f3c5870-f27d-e7ee-e2a5-45a052dd02a9
-document_version_independent_id: dee39479-df14-ab8b-fc5a-61cb3473f2e0
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/use-azure-policy-flux-2.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-arc/kubernetes/use-azure-policy-flux-2
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-arc/kubernetes/use-azure-policy-flux-2.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/eea02214-631d-404a-92d1-5a3357c32a26
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f42c31d7-eed9-43b7-9757-54caffb53cdc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/use-azure-policy-flux-2
 platformId: 3048358e-5ebd-bb23-70f2-aa08a95070d0
+source_path: articles/azure-arc/kubernetes/use-azure-policy-flux-2.md
 ---
 
-# Deploy applications consistently at scale using Flux v2 configurations and Azure Policy - Azure Arc | Microsoft Learn
+# Deploy applications consistently at scale using Flux v2 configurations and Azure Policy - Azure Arc
 
 You can use [Azure Policy](/en-us/azure/governance/policy/) to apply Flux v2 configurations (`Microsoft.KubernetesConfiguration/fluxConfigurations` resource type) at scale on Azure Arc-enabled Kubernetes (`Microsoft.Kubernetes/connectedClusters`) or Azure Kubernetes Service (AKS) (`Microsoft.ContainerService/managedClusters`) clusters. To use Azure Policy, you select a built-in policy definition and [create a policy assignment](/en-us/azure/governance/policy/tutorials/create-and-manage).
 

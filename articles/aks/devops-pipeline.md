@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Deploy to Azure Kubernetes Service with Azure Pipelines - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/devops-pipeline
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Build and push images to Azure Container Registry; Deploy to Azure Kubernetes Service with Azure Pipelines
-ms.topic: how-to
-ms.author: jukullam
-author: juliakm
-ms.date: 2025-01-30T00:00:00.0000000Z
-ms.custom: devops-pipelines-deploy, devx-track-azurepowershell
-locale: en-us
-document_id: f37ab6e7-be48-b5a8-b1da-255f2c2b17f9
-document_version_independent_id: 8926f12c-7880-dc90-1267-d52b5badcf7c
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/devops-pipeline.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/devops-pipeline
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/devops-pipeline.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7960090f-b1c1-4f33-accd-7f42c377c619
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/61f08768-d46a-4092-af3e-b449ce915a2b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/devops-pipeline
 platformId: bdceffec-0bbb-c942-5890-efef2ba412b5
+source_path: articles/aks/devops-pipeline.md
 ---
 
-# Deploy to Azure Kubernetes Service with Azure Pipelines - Azure Kubernetes Service | Microsoft Learn
+# Deploy to Azure Kubernetes Service with Azure Pipelines - Azure Kubernetes Service
 
 **Azure DevOps Services**
 

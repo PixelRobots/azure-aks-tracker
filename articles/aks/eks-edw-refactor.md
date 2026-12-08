@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Update application code for the event-driven workflow (EDW) workload - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/eks-edw-refactor
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to update the application code of the AWS EKS event-driven workflow (EDW) workload to replicate it in AKS.
-ms.topic: how-to
-ms.date: 2024-06-20T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.custom: aks-migration
-locale: en-us
-document_id: 76fc1ae3-3500-00b9-310e-59a22cecbd4e
-document_version_independent_id: f463a45b-dd09-05c6-637b-7fb96e86abe1
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/eks-edw-refactor.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/eks-edw-refactor
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/eks-edw-refactor.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/de8ce683-cbe1-461b-bae7-77db0888ec6d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a06cf482-4ca9-4582-a142-bcf842258d42
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/eks-edw-refactor
 platformId: 0b386216-b827-f276-58ad-254e9188ad1b
+source_path: articles/aks/eks-edw-refactor.md
 ---
 
-# Update application code for the event-driven workflow (EDW) workload - Azure Kubernetes Service | Microsoft Learn
+# Update application code for the event-driven workflow (EDW) workload - Azure Kubernetes Service
 
 This article outlines key application code updates to replicate the EDW workload in Azure using Azure SDKs to work with Azure services.
 

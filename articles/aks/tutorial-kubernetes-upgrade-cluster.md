@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Kubernetes on Azure tutorial - Upgrade an Azure Kubernetes Service (AKS) cluster - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/tutorial-kubernetes-upgrade-cluster
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: In this Azure Kubernetes Service (AKS) tutorial, you learn how to upgrade an existing AKS cluster to the latest available Kubernetes version.
-ms.topic: tutorial
-ms.date: 2026-09-04T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.subservice: aks-upgrade
-ms.custom: mvc, devx-track-azurepowershell
-ai-usage: ai-assisted
-zone_pivot_groups: azure-portal-cli-powershell
-locale: en-us
-document_id: 7f5e2097-66eb-b4d0-48cb-c102c4298585
-document_version_independent_id: 880bbe66-a4ed-7d58-aadc-64b12523d290
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/tutorial-kubernetes-upgrade-cluster.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli,azurepowershell
-toc_rel: toc.json
-asset_id: aks/tutorial-kubernetes-upgrade-cluster
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/tutorial-kubernetes-upgrade-cluster.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/tutorial-kubernetes-upgrade-cluster
 platformId: b9a75438-e113-f042-29e2-54c9f8fa54e7
+source_path: articles/aks/tutorial-kubernetes-upgrade-cluster.md
 ---
 
-# Kubernetes on Azure tutorial - Upgrade an Azure Kubernetes Service (AKS) cluster - Azure Kubernetes Service | Microsoft Learn
+# Kubernetes on Azure tutorial - Upgrade an Azure Kubernetes Service (AKS) cluster - Azure Kubernetes Service
 
 As part of the application and cluster lifecycle, you might want to upgrade to the latest available version of Kubernetes. You can upgrade your Azure Kubernetes Service (AKS) cluster using the Azure CLI, Azure PowerShell, or the Azure portal.
 

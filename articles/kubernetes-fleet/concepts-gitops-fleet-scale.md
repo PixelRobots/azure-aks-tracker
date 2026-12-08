@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Use Azure Kubernetes Fleet Manager to deliver modern GitOps Architectures | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-gitops-fleet-scale
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
 description: Learn how Fleet Manager can be combined with GitOps platforms to support modern GitOps architectures and deliver a service akin to a Kubernetes-native CDN for deployments.
-ms.date: 2026-11-06T00:00:00.0000000Z
-ms.topic: concept-article
-author: sjwaight
-ms.author: simonwaight
-ms.service: azure-kubernetes-fleet-manager
-ms.custom: devx-track-azurecli, references-regions
-ai-usage: ai-assisted
-locale: en-us
-document_id: 0d7e7123-188f-4b36-26e0-1d53bd9e0855
-document_version_independent_id: d6db80cd-66d2-6718-be39-fd282fe57d29
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/kubernetes-fleet/concepts-gitops-fleet-scale.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: kubernetes-fleet/concepts-gitops-fleet-scale
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/kubernetes-fleet/concepts-gitops-fleet-scale.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/befac1c4-b371-401f-bb32-b2c555258404
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3a42e80-4ec5-48ab-90ee-478df3614861
+canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-gitops-fleet-scale
 platformId: d134184f-adaa-dbfe-5700-e869c38ef030
+source_path: articles/kubernetes-fleet/concepts-gitops-fleet-scale.md
 ---
 
-# Use Azure Kubernetes Fleet Manager to deliver modern GitOps Architectures | Microsoft Learn
+# Use Azure Kubernetes Fleet Manager to deliver modern GitOps Architectures
 
 **Applies to**: ✔️ Fleet Manager with hub cluster
 

@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Create an AKS-managed GPU node pool on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/aks-managed-gpu-nodes
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to provision a fully managed GPU node pool on your new or existing cluster on Azure Kubernetes Service (AKS).
-ms.topic: how-to
-ms.custom: devx-track-azurecli
-ms.subservice: aks-developer
-ms.date: 2026-11-10T00:00:00.0000000Z
-author: sdesai345
-ms.author: sachidesai
-ai-usage: ai-assisted
-locale: en-us
-document_id: d5af5dcc-13c0-ecd9-80b0-efe2aaab6a83
-document_version_independent_id: 349c6441-22ef-706f-5b96-7760ea82ef5b
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/aks-managed-gpu-nodes.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/aks-managed-gpu-nodes
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/aks-managed-gpu-nodes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/aks-managed-gpu-nodes
 platformId: d72641ca-0174-3da9-1a07-82b0ce907212
+source_path: articles/aks/aks-managed-gpu-nodes.md
 ---
 
-# Create an AKS-managed GPU node pool on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Create an AKS-managed GPU node pool on Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 Running NVIDIA GPU workloads on Azure Kubernetes Service (AKS) traditionally requires you to install and maintain the NVIDIA GPU driver, Kubernetes device plugin, and a GPU metrics exporter on each GPU node. These components enable GPU scheduling, container-level GPU access, and telemetry, but installing them manually or through the [NVIDIA GPU Operator](nvidia-gpu-operator) adds operational overhead.
 

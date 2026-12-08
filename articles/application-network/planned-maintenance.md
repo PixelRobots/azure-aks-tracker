@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Schedule Upgrades for Azure Kubernetes Application Network Members using Planned Maintenance (Preview) | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/application-network/planned-maintenance
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
 description: Learn how to use planned maintenance to schedule component upgrades for Azure Kubernetes Application Network members, including in-cluster data plane components and control plane components.
-author: Kochhars
-ms.author: kochhars
-ms.service: azure-kubernetes-app-net
-ms.topic: how-to
-ms.date: 2026-03-13T00:00:00.0000000Z
-locale: en-us
-document_id: 19a25753-694e-0376-c0f6-486999f90182
-document_version_independent_id: 1bd17cda-6ddb-b859-d299-eb2b4395e494
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/application-network/planned-maintenance.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: application-network/planned-maintenance
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/application-network/planned-maintenance.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/application-network/planned-maintenance
 platformId: b78d39fb-911d-1ac7-cf7c-d4c289cc8463
+source_path: articles/application-network/planned-maintenance.md
 ---
 
-# Schedule Upgrades for Azure Kubernetes Application Network Members using Planned Maintenance (Preview) | Microsoft Learn
+# Schedule Upgrades for Azure Kubernetes Application Network Members using Planned Maintenance (Preview)
 
 Important
 

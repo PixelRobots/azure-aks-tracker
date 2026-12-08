@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Security overview for Azure Container Registry - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-security-overview
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: msmbaldwin
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: mbaldwin
-ms.service: azure-container-registry
 description: Understand the Azure Container Registry security model, shared responsibility, threat surface, and defense-in-depth layers that protect your registry.
-ms.topic: concept-article
-ms.date: 2026-09-28T00:00:00.0000000Z
-ai-usage: ai-generated
-locale: en-us
-document_id: b89cb044-b30d-f994-dd07-20da8b39c424
-document_version_independent_id: e27e6c24-6409-6895-f2d4-51453a0c36fe
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-security-overview.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/container-registry-security-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/container-registry-security-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-security-overview
 platformId: db5d4574-8c95-22fe-ba76-5fb881a2b01e
+source_path: articles/container-registry/container-registry-security-overview.md
 ---
 
-# Security overview for Azure Container Registry - Azure Container Registry | Microsoft Learn
+# Security overview for Azure Container Registry - Azure Container Registry
 
 Azure Container Registry stores and distributes the container images and related artifacts that run across your compute platforms. Because those platforms treat the registry as a trusted source, the registry is part of your software supply chain: an attacker who tampers with an image, steals a credential, or reaches an unprotected registry can spread a compromise to every workload that pulls from it.
 

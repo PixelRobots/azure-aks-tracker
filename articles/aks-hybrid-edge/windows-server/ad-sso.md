@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Use Active Directory single sign-on for secure connection to Kubernetes API server in AKS on Windows Server | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/windows-server/ad-sso
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Use Active Directory Authentication to securely connect to the API server with SSO credentials
-author: schaffererin
-ms.topic: how-to
-ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: schaffererin
-ms.lastreviewed: 2022-01-14T00:00:00.0000000Z
-ms.reviewer: leslielin
-ms.custom: windows-server
-locale: en-us
-document_id: 3587f099-11ab-fdd6-bfa1-b025c50fe2ba
-document_version_independent_id: f5c9131b-d6c5-f46d-5062-7d821c56ef08
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/windows-server/ad-sso.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../aks/toc.json
-asset_id: aks-hybrid-edge/windows-server/ad-sso
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/windows-server/ad-sso.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/windows-server/ad-sso
 platformId: 3c572c7d-3bb0-467c-7679-be228927a6de
+source_path: articles/aks-hybrid-edge/windows-server/ad-sso.md
 ---
 
-# Use Active Directory single sign-on for secure connection to Kubernetes API server in AKS on Windows Server | Microsoft Learn
+# Use Active Directory single sign-on for secure connection to Kubernetes API server in AKS on Windows Server
 
 > 
 > Applies to: AKS on Windows Server

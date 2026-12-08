@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Azure Kubernetes Fleet Manager with Arc-enabled Kubernetes clusters | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-fleet-arc-integration
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
 description: This article provides a conceptual overview of Azure Kubernetes Fleet Manager integration with Azure Arc-enabled Kubernetes clusters.
-ms.date: 2026-06-25T00:00:00.0000000Z
-author: Ealianis
-ms.author: sehobbs
-ms.service: azure-kubernetes-fleet-manager
-ms.topic: concept-article
-locale: en-us
-document_id: 50e15a8c-726c-0c2c-a8e2-06cdcb935d6c
-document_version_independent_id: 3399d554-3757-4ef0-62ec-ccbd7c7edcf6
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/kubernetes-fleet/concepts-fleet-arc-integration.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: kubernetes-fleet/concepts-fleet-arc-integration
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/kubernetes-fleet/concepts-fleet-arc-integration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-fleet-arc-integration
 platformId: e471252b-688f-92e9-a9f9-43270c5ad4fd
+source_path: articles/kubernetes-fleet/concepts-fleet-arc-integration.md
 ---
 
-# Azure Kubernetes Fleet Manager with Arc-enabled Kubernetes clusters | Microsoft Learn
+# Azure Kubernetes Fleet Manager with Arc-enabled Kubernetes clusters
 
 **Applies to:** ✔️ Fleet Manager ✔️ Fleet Manager with hub cluster
 

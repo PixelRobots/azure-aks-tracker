@@ -1,57 +1,12 @@
 ---
-layout: Conceptual
 title: Load balancing strategies in Application Gateway for Containers | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/load-balancing-strategies
-breadcrumb_path: /azure/bread/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/148/azure-application-gateway/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/8ae9bf04-8326-ec11-b6e6-000d3a4f0789?c=8d429912-8326-ec11-b6e6-000d3a4f0789
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: mbender
 description: Learn about different load balancing strategies to help build resilient and performant workloads.
-services: application-gateway
-author: JackStromberg
-ms.service: azure-application-gateway-containers
-ms.topic: concept-article
-ms.date: 2026-04-22T00:00:00.0000000Z
-ms.author: jstrom
-locale: en-us
-document_id: 47f1e826-0afb-8022-50f9-b9a8f1607394
-document_version_independent_id: 9d6f73ef-abe9-9091-5cd2-5ef94e441a29
-original_content_git_url: https://github.com/MicrosoftDocs/azure-docs-pr/blob/live/articles/application-gateway/for-containers/load-balancing-strategies.md
-site_name: Docs
-depot_name: Azure.azure-documents
-page_type: conceptual
-toc_rel: toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/Azure.azure-documents/{branchName}{pdfName}
-asset_id: application-gateway/for-containers/load-balancing-strategies
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/application-gateway/for-containers/load-balancing-strategies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d4cf20b3-3e54-4ed9-8b09-370a52eee81b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9ecc2643-be13-4271-a1f4-87114737d63a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
+canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/load-balancing-strategies
 platformId: 8c92db6d-8401-c377-a553-50b91015c158
+source_path: articles/application-gateway/for-containers/load-balancing-strategies.md
 ---
 
-# Load balancing strategies in Application Gateway for Containers | Microsoft Learn
+# Load balancing strategies in Application Gateway for Containers
 
 In today's dynamic and high-demand environments, efficient load balancing is crucial for maintaining the performance and reliability of applications. Application Gateway for Containers offers multiple load balancing algorithms to cater to different scenarios and requirements. Understanding and choosing the right load balancing algorithm can significantly impact the overall user experience, resource utilization, and system resilience.
 

@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Availability sets in AKS Hybrid and Edge | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/availability-sets
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Learn how to enable availability sets in AKS to improve the availability and distribution of your Kubernetes workloads.
-ms.topic: how-to
-author: schaffererin
-ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: schaffererin
-ms.reviewer: rbaziwane
-ms.lastreviewed: 2024-08-15T00:00:00.0000000Z
-ms.custom: hyperconverged
-locale: en-us
-document_id: e79170e3-bdb9-0ace-1196-4c8992462dd3
-document_version_independent_id: cea018be-b064-3412-45c5-f23f9b082abf
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/local/hyperconverged/availability-sets.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../../aks/toc.json
-asset_id: aks-hybrid-edge/local/hyperconverged/availability-sets
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/local/hyperconverged/availability-sets.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/availability-sets
 platformId: ae124c42-7d37-527c-07c3-57b7ba56a03b
+source_path: articles/aks-hybrid-edge/local/hyperconverged/availability-sets.md
 ---
 
-# Availability sets in AKS Hybrid and Edge | Microsoft Learn
+# Availability sets in AKS Hybrid and Edge
 
 *Availability sets* are logical groups of VMs that have weak anti-affinity relationships with each other, to ensure that they are spread evenly across the available fault domains in a physical cluster. A fault domain in this context is a physical host or a group of physical hosts. By using availability sets, AKS can improve the availability and distribution of your Kubernetes workloads. Availability sets can avoid scenarios in which a single node failure can cause multiple VMs to go down or become unbalanced.
 

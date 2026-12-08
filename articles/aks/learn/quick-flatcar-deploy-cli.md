@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Deploy an Azure Kubernetes Service (AKS) cluster with Flatcar Container Linux for AKS (preview) using Azure CLI - Azure Kubernetes Service | Microsoft Learn'
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/learn/quick-flatcar-deploy-cli
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to deploy an Azure Kubernetes Service cluster (AKS) with Flatcar Container Linux for AKS (preview) and deploy an application using Azure CLI.
-ms.topic: quickstart
-ms.date: 2025-11-10T00:00:00.0000000Z
-author: allyford
-ms.author: allyford
-locale: en-us
-document_id: a4368284-176f-365d-7bd2-faa3fda5f657
-document_version_independent_id: 55aa6d56-fe9b-f711-d788-743348dfdcc5
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/learn/quick-flatcar-deploy-cli.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: ../toc.json
-asset_id: aks/learn/quick-flatcar-deploy-cli
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/learn/quick-flatcar-deploy-cli.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/learn/quick-flatcar-deploy-cli
 platformId: 97fad215-7a66-bec0-259b-a46ab59d750d
+source_path: articles/aks/learn/quick-flatcar-deploy-cli.md
 ---
 
-# Quickstart: Deploy an Azure Kubernetes Service (AKS) cluster with Flatcar Container Linux for AKS (preview) using Azure CLI - Azure Kubernetes Service | Microsoft Learn
+# Quickstart: Deploy an Azure Kubernetes Service (AKS) cluster with Flatcar Container Linux for AKS (preview) using Azure CLI - Azure Kubernetes Service
 
 Azure Kubernetes Service (AKS) is a managed Kubernetes service that lets you quickly deploy and manage clusters. In this quickstart, you learn how to:
 

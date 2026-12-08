@@ -1,46 +1,12 @@
 ---
-layout: Conceptual
 title: Error in policy assignments Main.tf file of Terraform - Azure | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/extensions/error-in-policy-assign-main-file-terraform
-breadcrumb_path: /support/breadcrumb/toc.json
-feedback_system: Standard
-recommendations: true
-uhfHeaderId: Azure
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-manager: dcscontentpm
-audience: itpro
-author: kaushika-msft
-ms.author: kaushika
-ms.topic: troubleshooting
 description: Resolve the Terraform Policy definition not found error in policy assignments by adding the correct depends_on order in Main.tf. Use this fix now.
-ms.date: 2024-03-27T00:00:00.0000000Z
-ms.reviewer: chiragpa, andbar, haitch, v-leedennis
-ms.service: azure-kubernetes-service
-ms.custom: sap:Extensions, Policies and Add-Ons, devx-track-terraform
-locale: en-us
-document_id: 52147648-ea3a-6b64-be93-0b0eb6bcdbb3
-document_version_independent_id: 52147648-ea3a-6b64-be93-0b0eb6bcdbb3
-original_content_git_url: https://github.com/MicrosoftDocs/SupportArticles-docs-pr/blob/live/support/azure/azure-kubernetes/extensions/error-in-policy-assign-main-file-terraform.md
-site_name: Docs
-depot_name: MSDN.support1-docset
-page_type: conceptual
-toc_rel: ../toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.support1-docset/{branchName}{pdfName}
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: azure/azure-kubernetes/extensions/error-in-policy-assign-main-file-terraform
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: support/azure/azure-kubernetes/extensions/error-in-policy-assign-main-file-terraform.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/extensions/error-in-policy-assign-main-file-terraform
 platformId: 50f3dad1-8406-a41f-e96c-a71999657b76
+source_path: support/azure/azure-kubernetes/extensions/error-in-policy-assign-main-file-terraform.md
 ---
 
-# Error in policy assignments Main.tf file of Terraform - Azure | Microsoft Learn
+# Error in policy assignments Main.tf file of Terraform - Azure
 
 ## Summary
 

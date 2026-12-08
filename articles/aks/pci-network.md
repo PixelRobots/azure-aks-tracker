@@ -1,58 +1,12 @@
 ---
-layout: Conceptual
 title: AKS Regulated Cluster for PCI DSS 4.0.1 - Network Security - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/pci-network
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Networking considerations for an AKS cluster configured in accordance with PCI DSS 4.0.1.
-ms.date: 2025-11-10T00:00:00.0000000Z
-ms.subservice: aks-security
-ms.topic: concept-article
-author: schaffererin
-ms.author: schaffererin
-ms.custom:
-- pci-dss
-- compliance
-locale: en-us
-document_id: 910e68b0-300b-27eb-8fdd-fa43a51f0a07
-document_version_independent_id: 953ac11a-62fb-e69d-cf8f-2f6fff7366cc
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/pci-network.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/pci-network
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/pci-network.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/pci-network
 platformId: b3dcdbc8-1b6d-49e7-b2f8-d0d437b42a31
+source_path: articles/aks/pci-network.md
 ---
 
-# AKS Regulated Cluster for PCI DSS 4.0.1 - Network Security - Azure Kubernetes Service | Microsoft Learn
+# AKS Regulated Cluster for PCI DSS 4.0.1 - Network Security - Azure Kubernetes Service
 
 This article describes the networking considerations for an Azure Kubernetes Service (AKS) cluster that's configured in accordance with the Payment Card Industry Data Security Standard (PCI DSS 4.0.1).
 

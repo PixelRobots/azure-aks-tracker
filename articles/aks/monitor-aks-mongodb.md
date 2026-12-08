@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Monitoring for MongoDB cluster on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/monitor-aks-mongodb
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: In this article, you learn how to monitor a MongoDB cluster on Azure Kubernetes Service (AKS).
-ms.topic: how-to
-ms.date: 2025-01-07T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-zone_pivot_groups: azure-cli-or-terraform
-ms.custom: stateful-workloads, aks-data-messaging
-locale: en-us
-document_id: e32cfb4e-1d0c-9854-d3f9-23330d9efde6
-document_version_independent_id: 42ff9073-d86e-9b7a-2b09-67e2e9a878bc
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/monitor-aks-mongodb.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/monitor-aks-mongodb
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/monitor-aks-mongodb.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/monitor-aks-mongodb
 platformId: 82a23c07-5df2-9e2d-7d36-6a246595395e
+source_path: articles/aks/monitor-aks-mongodb.md
 ---
 
-# Monitoring for MongoDB cluster on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Monitoring for MongoDB cluster on Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 In this article, you learn how to monitor a MongoDB cluster on Azure Kubernetes Service (AKS) using [Percona Monitoring and Management (PMM)](https://docs.percona.com/percona-operator-for-mongodb/monitoring.html). Monitoring is essential for ensuring the health and performance of your MongoDB cluster. By monitoring key metrics, you can identify issues early and take corrective actions to prevent downtime and data loss.
 

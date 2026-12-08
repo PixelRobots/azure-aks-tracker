@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Quickstart- Manage Container Registry Content with Azure Client Libraries - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/quickstart-client-libraries
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-management/zone-pivot-groups.json
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Use this quickstart to manage repositories, images, and artifacts using the Azure Container Registry client libraries
-ms.topic: quickstart
-ms.date: 2023-10-31T00:00:00.0000000Z
-zone_pivot_groups: programming-languages-set-fivedevlangs
-ms.custom: mode-api, devx-track-azurecli, devx-track-extended-java, devx-track-js, devx-track-python, devx-track-go
-ms.devlang: azurecli
-locale: en-us
-document_id: dff5effb-17e7-8bff-84ae-7ff4c32de1d7
-document_version_independent_id: 91449d6c-9d58-f855-e926-5aa4c97c7cad
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/quickstart-client-libraries.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/quickstart-client-libraries
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/quickstart-client-libraries.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/quickstart-client-libraries
 platformId: 98893b68-e461-4f2e-460a-9a33ce42e189
+source_path: articles/container-registry/quickstart-client-libraries.md
 ---
 
-# Quickstart- Manage Container Registry Content with Azure Client Libraries - Azure Container Registry | Microsoft Learn
+# Quickstart- Manage Container Registry Content with Azure Client Libraries - Azure Container Registry
 
 ::: zone pivot="programming-language-csharp,programming-language-java,programming-language-javascript,programming-language-python,programming-language-go"
 
@@ -628,11 +584,22 @@ go get github.com/Azure/azure-sdk-for-go/sdk/containers/azcontainerregistry
 When you're developing and debugging your application locally, you can use [azidentity.NewDefaultAzureCredential](https://pkg.go.dev/github.com/Azure/azure-sdk-for-go/sdk/azidentity#NewDefaultAzureCredential) to authenticate. We recommend using a [managed identity](/en-us/azure/active-directory/managed-identities-azure-resources/overview) in a production environment.
 
 ```go
-import ("github.com/Azure/azure-sdk-for-go/sdk/azidentity""github.com/Azure/azure-sdk-for-go/sdk/containers/azcontainerregistry""log"
+import (
+	"github.com/Azure/azure-sdk-for-go/sdk/azidentity"
+	"github.com/Azure/azure-sdk-for-go/sdk/containers/azcontainerregistry"
+	"log"
 )
 
-func main() {cred, err := azidentity.NewDefaultAzureCredential(nil)if err != nil {	log.Fatalf("failed to obtain a credential: %v", err)}
-client, err := azcontainerregistry.NewClient("https://myregistry.azurecr.io", cred, nil)if err != nil {	log.Fatalf("failed to create client: %v", err)}
+func main() {
+	cred, err := azidentity.NewDefaultAzureCredential(nil)
+	if err != nil {
+		log.Fatalf("failed to obtain a credential: %v", err)
+	}
+
+	client, err := azcontainerregistry.NewClient("https://myregistry.azurecr.io", cred, nil)
+	if err != nil {
+		log.Fatalf("failed to create client: %v", err)
+	}
 }
 ```
 
@@ -647,10 +614,29 @@ Each sample assumes the container registry endpoint URL is "https://myregistry.a
 This sample assumes the registry has a repository `hello-world`.
 
 ```go
-import ("context""fmt""github.com/Azure/azure-sdk-for-go/sdk/containers/azcontainerregistry""log"
+import (
+	"context"
+	"fmt"
+	"github.com/Azure/azure-sdk-for-go/sdk/containers/azcontainerregistry"
+	"log"
 )
 
-func Example_listTagsWithAnonymousAccess() {client, err := azcontainerregistry.NewClient("https://myregistry.azurecr.io", nil, nil)if err != nil {	log.Fatalf("failed to create client: %v", err)}ctx := context.Background()pager := client.NewListTagsPager("library/hello-world", nil)for pager.More() {	page, err := pager.NextPage(ctx)	if err != nil {		log.Fatalf("failed to advance page: %v", err)	}	for _, v := range page.Tags {		fmt.Printf("tag: %s\n", *v.Name)	}}
+func Example_listTagsWithAnonymousAccess() {
+	client, err := azcontainerregistry.NewClient("https://myregistry.azurecr.io", nil, nil)
+	if err != nil {
+		log.Fatalf("failed to create client: %v", err)
+	}
+	ctx := context.Background()
+	pager := client.NewListTagsPager("library/hello-world", nil)
+	for pager.More() {
+		page, err := pager.NextPage(ctx)
+		if err != nil {
+			log.Fatalf("failed to advance page: %v", err)
+		}
+		for _, v := range page.Tags {
+			fmt.Printf("tag: %s\n", *v.Name)
+		}
+	}
 }
 ```
 
@@ -661,10 +647,34 @@ This sample assumes the registry has a repository `hello-world` with image tagge
 ```go
 package azcontainerregistry_test
 
-import ("context""fmt""github.com/Azure/azure-sdk-for-go/sdk/azcore/to""github.com/Azure/azure-sdk-for-go/sdk/azidentity""github.com/Azure/azure-sdk-for-go/sdk/containers/azcontainerregistry""log"
+import (
+	"context"
+	"fmt"
+	"github.com/Azure/azure-sdk-for-go/sdk/azcore/to"
+	"github.com/Azure/azure-sdk-for-go/sdk/azidentity"
+	"github.com/Azure/azure-sdk-for-go/sdk/containers/azcontainerregistry"
+	"log"
 )
 
-func Example_setArtifactProperties() {cred, err := azidentity.NewDefaultAzureCredential(nil)if err != nil {	log.Fatalf("failed to obtain a credential: %v", err)}client, err := azcontainerregistry.NewClient("https://myregistry.azurecr.io", cred, nil)if err != nil {	log.Fatalf("failed to create client: %v", err)}ctx := context.Background()res, err := client.UpdateTagProperties(ctx, "library/hello-world", "latest", &azcontainerregistry.ClientUpdateTagPropertiesOptions{	Value: &azcontainerregistry.TagWriteableProperties{		CanWrite:  to.Ptr(false),		CanDelete: to.Ptr(false),	}})if err != nil {	log.Fatalf("failed to finish the request: %v", err)}fmt.Printf("repository library/hello-world - tag latest: 'CanWrite' property: %t, 'CanDelete' property: %t\n", *res.Tag.ChangeableAttributes.CanWrite, *res.Tag.ChangeableAttributes.CanDelete)
+func Example_setArtifactProperties() {
+	cred, err := azidentity.NewDefaultAzureCredential(nil)
+	if err != nil {
+		log.Fatalf("failed to obtain a credential: %v", err)
+	}
+	client, err := azcontainerregistry.NewClient("https://myregistry.azurecr.io", cred, nil)
+	if err != nil {
+		log.Fatalf("failed to create client: %v", err)
+	}
+	ctx := context.Background()
+	res, err := client.UpdateTagProperties(ctx, "library/hello-world", "latest", &azcontainerregistry.ClientUpdateTagPropertiesOptions{
+		Value: &azcontainerregistry.TagWriteableProperties{
+			CanWrite:  to.Ptr(false),
+			CanDelete: to.Ptr(false),
+		}})
+	if err != nil {
+		log.Fatalf("failed to finish the request: %v", err)
+	}
+	fmt.Printf("repository library/hello-world - tag latest: 'CanWrite' property: %t, 'CanDelete' property: %t\n", *res.Tag.ChangeableAttributes.CanWrite, *res.Tag.ChangeableAttributes.CanDelete)
 }
 ```
 
@@ -673,10 +683,60 @@ func Example_setArtifactProperties() {cred, err := azidentity.NewDefaultAzureCre
 ```go
 package azcontainerregistry_test
 
-import ("context""fmt""github.com/Azure/azure-sdk-for-go/sdk/azcore/to""github.com/Azure/azure-sdk-for-go/sdk/azidentity""github.com/Azure/azure-sdk-for-go/sdk/containers/azcontainerregistry""log"
+import (
+	"context"
+	"fmt"
+	"github.com/Azure/azure-sdk-for-go/sdk/azcore/to"
+	"github.com/Azure/azure-sdk-for-go/sdk/azidentity"
+	"github.com/Azure/azure-sdk-for-go/sdk/containers/azcontainerregistry"
+	"log"
 )
 
-func Example_deleteImages() {cred, err := azidentity.NewDefaultAzureCredential(nil)if err != nil {	log.Fatalf("failed to obtain a credential: %v", err)}client, err := azcontainerregistry.NewClient("https://myregistry.azurecr.io", cred, nil)if err != nil {	log.Fatalf("failed to create client: %v", err)}ctx := context.Background()repositoryPager := client.NewListRepositoriesPager(nil)for repositoryPager.More() {	repositoryPage, err := repositoryPager.NextPage(ctx)	if err != nil {		log.Fatalf("failed to advance repository page: %v", err)	}	for _, r := range repositoryPage.Repositories.Names {		manifestPager := client.NewListManifestsPager(*r, &azcontainerregistry.ClientListManifestsOptions{			OrderBy: to.Ptr(azcontainerregistry.ArtifactManifestOrderByLastUpdatedOnDescending),		})		for manifestPager.More() {			manifestPage, err := manifestPager.NextPage(ctx)			if err != nil {				log.Fatalf("failed to advance manifest page: %v", err)			}			imagesToKeep := 3			for i, m := range manifestPage.Manifests.Attributes {				if i >= imagesToKeep {					for _, t := range m.Tags {						fmt.Printf("delete tag from image: %s", *t)						_, err := client.DeleteTag(ctx, *r, *t, nil)						if err != nil {							log.Fatalf("failed to delete tag: %v", err)						}					}					_, err := client.DeleteManifest(ctx, *r, *m.Digest, nil)					if err != nil {						log.Fatalf("failed to delete manifest: %v", err)					}					fmt.Printf("delete image with digest: %s", *m.Digest)				}			}		}	}}
+func Example_deleteImages() {
+	cred, err := azidentity.NewDefaultAzureCredential(nil)
+	if err != nil {
+		log.Fatalf("failed to obtain a credential: %v", err)
+	}
+	client, err := azcontainerregistry.NewClient("https://myregistry.azurecr.io", cred, nil)
+	if err != nil {
+		log.Fatalf("failed to create client: %v", err)
+	}
+	ctx := context.Background()
+	repositoryPager := client.NewListRepositoriesPager(nil)
+	for repositoryPager.More() {
+		repositoryPage, err := repositoryPager.NextPage(ctx)
+		if err != nil {
+			log.Fatalf("failed to advance repository page: %v", err)
+		}
+		for _, r := range repositoryPage.Repositories.Names {
+			manifestPager := client.NewListManifestsPager(*r, &azcontainerregistry.ClientListManifestsOptions{
+				OrderBy: to.Ptr(azcontainerregistry.ArtifactManifestOrderByLastUpdatedOnDescending),
+			})
+			for manifestPager.More() {
+				manifestPage, err := manifestPager.NextPage(ctx)
+				if err != nil {
+					log.Fatalf("failed to advance manifest page: %v", err)
+				}
+				imagesToKeep := 3
+				for i, m := range manifestPage.Manifests.Attributes {
+					if i >= imagesToKeep {
+						for _, t := range m.Tags {
+							fmt.Printf("delete tag from image: %s", *t)
+							_, err := client.DeleteTag(ctx, *r, *t, nil)
+							if err != nil {
+								log.Fatalf("failed to delete tag: %v", err)
+							}
+						}
+						_, err := client.DeleteManifest(ctx, *r, *m.Digest, nil)
+						if err != nil {
+							log.Fatalf("failed to delete manifest: %v", err)
+						}
+						fmt.Printf("delete image with digest: %s", *m.Digest)
+					}
+				}
+			}
+		}
+	}
 }
 ```
 

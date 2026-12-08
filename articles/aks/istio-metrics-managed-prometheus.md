@@ -1,57 +1,12 @@
 ---
-layout: Conceptual
 title: Collect metrics for Istio service mesh add-on workloads for Azure Kubernetes Service in Azure Managed Prometheus - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/istio-metrics-managed-prometheus
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Collect metrics for Istio service mesh add-on workloads for Azure Kubernetes Service in Azure Managed Prometheus
-ms.topic: how-to
-ms.custom: devx-track-azurecli
-author: deveshdama
-ms.date: 2025-02-12T00:00:00.0000000Z
-ms.author: ddama
-ai-usage: ai-assisted
-locale: en-us
-document_id: 9d93f3cd-a549-747d-11d3-8bc3b0de85be
-document_version_independent_id: eb9ad037-bea3-ee1a-6537-af73bccc3f25
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/istio-metrics-managed-prometheus.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/istio-metrics-managed-prometheus
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/istio-metrics-managed-prometheus.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/istio-metrics-managed-prometheus
 platformId: 2c9abc93-9664-df7e-4c04-2bd102cb2afd
+source_path: articles/aks/istio-metrics-managed-prometheus.md
 ---
 
-# Collect metrics for Istio service mesh add-on workloads for Azure Kubernetes Service in Azure Managed Prometheus - Azure Kubernetes Service | Microsoft Learn
+# Collect metrics for Istio service mesh add-on workloads for Azure Kubernetes Service in Azure Managed Prometheus - Azure Kubernetes Service
 
 This guide explains how to set up and use Azure Managed Prometheus to collect metrics from Istio service mesh add-on workloads on your Azure Kubernetes cluster.
 

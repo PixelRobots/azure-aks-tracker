@@ -1,59 +1,12 @@
 ---
-layout: Conceptual
 title: Set up Permissions and Role-Based Access Control (RBAC) in AKS Desktop - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/aks-desktop-permissions
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to configure RBAC permissions for AKS desktop based on your role as a cluster operator or developer.
-ms.subservice: aks-developer
-ms.reviewer: schaffererin
-author: danielsollondon
-ms.topic: how-to
-ms.date: 2026-04-16T00:00:00.0000000Z
-ms.author: danis
-zone_pivot_groups: aks-desktop
-locale: en-us
-document_id: f005bd66-5178-ae8e-f5b1-c49c46ae4707
-document_version_independent_id: 57cba78e-404f-f9aa-c5d8-da0d950a0b7a
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/aks-desktop-permissions.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/aks-desktop-permissions
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/aks-desktop-permissions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/64b65f6c-101f-411a-9b83-9f577fab52d0
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1a667fd1-8145-4b11-af0f-9f5de205a6e5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/aks-desktop-permissions
 platformId: d73221f5-e38a-8a36-b3e6-22fc2603b985
+source_path: articles/aks/aks-desktop-permissions.md
 ---
 
-# Set up Permissions and Role-Based Access Control (RBAC) in AKS Desktop - Azure Kubernetes Service | Microsoft Learn
+# Set up Permissions and Role-Based Access Control (RBAC) in AKS Desktop - Azure Kubernetes Service
 
 ![Screenshot of a diagram showing AKS desktop RBAC role assignments for cluster operator and developer roles](media/aks-desktop-app/aks-desktop-role-based-security.png)
 

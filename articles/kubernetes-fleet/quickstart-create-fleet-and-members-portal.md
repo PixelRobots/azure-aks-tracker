@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Create an Azure Kubernetes Fleet Manager and Join Member Clusters using the Azure portal | Microsoft Learn'
-canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/quickstart-create-fleet-and-members-portal
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
 description: In this quickstart, you learn how to create an Azure Kubernetes Fleet Manager and join member clusters using the Azure portal.
-ms.date: 2026-05-25T00:00:00.0000000Z
-author: sjwaight
-ms.author: simonwaight
-ms.reviewer: schaffererin
-ms.service: azure-kubernetes-fleet-manager
-ms.custom: template-quickstart, mode-other
-ms.devlang: azurecli
-ms.topic: quickstart
-locale: en-us
-document_id: 3a0dcc8c-fc66-351a-54bb-c80da1393e61
-document_version_independent_id: 752c2d40-61f6-acd2-45e3-79fd42a0c615
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/kubernetes-fleet/quickstart-create-fleet-and-members-portal.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: kubernetes-fleet/quickstart-create-fleet-and-members-portal
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/kubernetes-fleet/quickstart-create-fleet-and-members-portal.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/970f20f1-2f12-4aa9-9c95-c00fe1f5e722
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/432c4950-b799-4ed5-93d5-b9b2934edf7d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/quickstart-create-fleet-and-members-portal
 platformId: 7aadc604-17ea-a2f8-d71c-fdf7fc5fa872
+source_path: articles/kubernetes-fleet/quickstart-create-fleet-and-members-portal.md
 ---
 
-# Quickstart: Create an Azure Kubernetes Fleet Manager and Join Member Clusters using the Azure portal | Microsoft Learn
+# Quickstart: Create an Azure Kubernetes Fleet Manager and Join Member Clusters using the Azure portal
 
 **Applies to**: ✔️ Fleet Manager ✔️ Fleet Manager with hub cluster
 

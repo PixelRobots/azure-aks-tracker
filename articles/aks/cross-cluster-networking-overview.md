@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Choose Cross-Cluster Networking for AKS - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/cross-cluster-networking-overview
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Compare Cilium Cluster Mesh and Azure Kubernetes Application Network for cross-cluster connectivity, service discovery, and traffic policies.
-author: jack4it
-ms.author: mjac
-ms.subservice: aks-networking
-ms.topic: concept-article
-ms.date: 2026-11-08T00:00:00.0000000Z
-ai-usage: ai-generated
-locale: en-us
-document_id: 70df78ce-4cb1-dfa5-10db-808d5bf897a9
-document_version_independent_id: af7c6c3c-2f85-66d6-0163-0756b3937296
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/cross-cluster-networking-overview.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/cross-cluster-networking-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/cross-cluster-networking-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/cross-cluster-networking-overview
 platformId: 0db06ec1-a6e6-f0a8-408e-a3ba595a2397
+source_path: articles/aks/cross-cluster-networking-overview.md
 ---
 
-# Choose Cross-Cluster Networking for AKS - Azure Kubernetes Service | Microsoft Learn
+# Choose Cross-Cluster Networking for AKS - Azure Kubernetes Service
 
 Important
 

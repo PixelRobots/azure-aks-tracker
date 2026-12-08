@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Create AKS on bare metal on Azure Linux in the Portal | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/bare-metal/aks-bare-metal-create-cluster-portal
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Create an Azure Kubernetes Service on bare metal cluster on Azure Linux and validated Azure Local hardware by using the Azure portal.
-ms.topic: how-to
-ms.date: 2026-09-14T00:00:00.0000000Z
-ai-usage: ai-assisted
-author: SummerSmith
-ms.author: sumsmith
-ms.custom: bare-metal
-locale: en-us
-document_id: ccf4238f-164b-4bbd-ef9c-8e7147b14408
-document_version_independent_id: 948c2a48-4bf6-58dd-5268-d590f3611e74
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/bare-metal/aks-bare-metal-create-cluster-portal.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../aks/toc.json
-asset_id: aks-hybrid-edge/bare-metal/aks-bare-metal-create-cluster-portal
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/bare-metal/aks-bare-metal-create-cluster-portal.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/bare-metal/aks-bare-metal-create-cluster-portal
 platformId: b59e04ca-e89a-b553-4861-fa2394a4f408
+source_path: articles/aks-hybrid-edge/bare-metal/aks-bare-metal-create-cluster-portal.md
 ---
 
-# Create AKS on bare metal on Azure Linux in the Portal | Microsoft Learn
+# Create AKS on bare metal on Azure Linux in the Portal
 
 Important
 

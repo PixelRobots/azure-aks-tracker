@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Upgrade health gates in Azure Kubernetes Service (AKS) (preview) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/upgrade-health-gates
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to use upgrade health gates to pause or stop AKS node pool upgrades based on workload and infrastructure health signals.
-ms.topic: how-to
-ms.subservice: aks-upgrade
-ms.date: 2026-10-15T00:00:00.0000000Z
-author: stevegriffith
-ms.author: stgriffi
-locale: en-us
-document_id: 3e69c021-8d72-4664-860f-796121679f37
-document_version_independent_id: 70601c14-e113-7da3-8be4-d46c5c148feb
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/upgrade-health-gates.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/upgrade-health-gates
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/upgrade-health-gates.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/upgrade-health-gates
 platformId: cb3d11d5-c2c1-dbe2-9260-ddc861f45740
+source_path: articles/aks/upgrade-health-gates.md
 ---
 
-# Upgrade health gates in Azure Kubernetes Service (AKS) (preview) - Azure Kubernetes Service | Microsoft Learn
+# Upgrade health gates in Azure Kubernetes Service (AKS) (preview) - Azure Kubernetes Service
 
 Upgrade health gates let Azure Kubernetes Service (AKS) check workload and infrastructure health during an upgrade before continuing to the next node. You define the health policy for a node pool, and a health monitor in the cluster responds to AKS health check requests. If the monitor reports unhealthy, AKS stops the upgrade instead of continuing through the rest of the pool.
 

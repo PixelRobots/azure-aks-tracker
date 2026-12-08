@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Compliance with Azure Policy for Azure Container Registry - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-azure-policy
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Assign built-in policy definitions in Azure Policy to audit compliance of your Azure container registries
-ms.topic: concept-article
-ms.date: 2026-02-24T00:00:00.0000000Z
-locale: en-us
-document_id: f533c682-b943-c9c1-5572-f66fc7e22243
-document_version_independent_id: ecd9f34b-2a7c-9655-6d4d-7326427f9f39
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-azure-policy.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/container-registry-azure-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/container-registry-azure-policy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/eea02214-631d-404a-92d1-5a3357c32a26
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f42c31d7-eed9-43b7-9757-54caffb53cdc
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-azure-policy
 platformId: 30755007-5d5e-9f7c-7d11-845607adf5ac
+source_path: articles/container-registry/container-registry-azure-policy.md
 ---
 
-# Compliance with Azure Policy for Azure Container Registry - Azure Container Registry | Microsoft Learn
+# Compliance with Azure Policy for Azure Container Registry - Azure Container Registry
 
 [Azure Policy](/en-us/azure/governance/policy/overview) is a service in Azure that you use to create, assign, and manage policy definitions. These policy definitions enforce different rules and effects over your resources, so those resources stay compliant with your corporate standards and service level agreements.
 

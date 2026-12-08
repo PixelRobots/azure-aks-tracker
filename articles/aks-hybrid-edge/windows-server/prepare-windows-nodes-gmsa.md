@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Configure group Managed Service Accounts (gMSA) for Windows containers with Azure Kubernetes Service on Windows Server | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/windows-server/prepare-windows-nodes-gmsa
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Learn how to configure  Managed Service Accounts (gMSA) for containers on Windows nodes
-author: schaffererin
-ms.topic: how-to
-ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: schaffererin
-ms.lastreviewed: 2022-01-14T00:00:00.0000000Z
-ms.reviewer: srikantsarwa
-ms.custom: windows-server
-locale: en-us
-document_id: 41319767-6315-c395-47d4-1a6433258c08
-document_version_independent_id: 3ff2e68c-6660-dc8a-1ca0-2f902397491e
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/windows-server/prepare-windows-nodes-gmsa.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../aks/toc.json
-asset_id: aks-hybrid-edge/windows-server/prepare-windows-nodes-gmsa
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/windows-server/prepare-windows-nodes-gmsa.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/windows-server/prepare-windows-nodes-gmsa
 platformId: 2b0619bf-dfa5-9d8d-cbee-67ccffa36cfc
+source_path: articles/aks-hybrid-edge/windows-server/prepare-windows-nodes-gmsa.md
 ---
 
-# Configure group Managed Service Accounts (gMSA) for Windows containers with Azure Kubernetes Service on Windows Server | Microsoft Learn
+# Configure group Managed Service Accounts (gMSA) for Windows containers with Azure Kubernetes Service on Windows Server
 
 > 
 > Applies to: AKS on Windows Server

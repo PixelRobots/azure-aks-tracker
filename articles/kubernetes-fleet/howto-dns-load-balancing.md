@@ -1,50 +1,12 @@
 ---
-layout: Conceptual
 title: How to set up multi-cluster DNS load balancing across Azure Kubernetes Fleet Manager member clusters | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/howto-dns-load-balancing
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
 description: Learn how to use Azure Kubernetes Fleet Manager to set up multi-cluster Layer 4 and 7 load balancing for workloads deployed on multiple member clusters.
-ms.topic: how-to
-ms.date: 2026-05-14T00:00:00.0000000Z
-author: sjwaight
-ms.author: simonwaight
-ms.service: azure-kubernetes-fleet-manager
-locale: en-us
-document_id: 2c8710cd-2d89-3c5d-f59f-e64a62ec5619
-document_version_independent_id: 7109ca70-dff5-14b2-b427-5001ddfc0a32
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/kubernetes-fleet/howto-dns-load-balancing.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: kubernetes-fleet/howto-dns-load-balancing
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/kubernetes-fleet/howto-dns-load-balancing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/howto-dns-load-balancing
 platformId: ec808339-6117-f5f0-92e2-6b7ae212e6a2
+source_path: articles/kubernetes-fleet/howto-dns-load-balancing.md
 ---
 
-# How to set up multi-cluster DNS load balancing across Azure Kubernetes Fleet Manager member clusters | Microsoft Learn
+# How to set up multi-cluster DNS load balancing across Azure Kubernetes Fleet Manager member clusters
 
 **Applies to:** ✔️ Fleet Manager with hub cluster
 

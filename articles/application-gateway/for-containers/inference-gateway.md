@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Application Gateway for Containers - Inference gateway | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/inference-gateway
-breadcrumb_path: /azure/bread/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/148/azure-application-gateway/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/8ae9bf04-8326-ec11-b6e6-000d3a4f0789?c=8d429912-8326-ec11-b6e6-000d3a4f0789
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: mbender
 description: Learn how Application Gateway for Containers inference gateway supports self-hosted AI inference workloads with Gateway API Inference Extension resources and an endpoint picker such as the llm-d router.
-services: application-gateway
-author: JackStromberg
-ms.service: azure-application-gateway-containers
-ms.topic: concept-article
-ms.date: 2026-11-02T00:00:00.0000000Z
-ms.author: jstrom
-locale: en-us
-document_id: d9d3cc62-a810-0297-2aef-e8d77af6c840
-document_version_independent_id: e4dbe2ea-95a9-1911-9322-adb1418ea475
-original_content_git_url: https://github.com/MicrosoftDocs/azure-docs-pr/blob/live/articles/application-gateway/for-containers/inference-gateway.md
-site_name: Docs
-depot_name: Azure.azure-documents
-page_type: conceptual
-toc_rel: toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/Azure.azure-documents/{branchName}{pdfName}
-asset_id: application-gateway/for-containers/inference-gateway
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/application-gateway/for-containers/inference-gateway.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d4cf20b3-3e54-4ed9-8b09-370a52eee81b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9ecc2643-be13-4271-a1f4-87114737d63a
+canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/inference-gateway
 platformId: 23c5b53d-d4f8-2f16-b92e-7b73457d95a8
+source_path: articles/application-gateway/for-containers/inference-gateway.md
 ---
 
-# Application Gateway for Containers - Inference gateway | Microsoft Learn
+# Application Gateway for Containers - Inference gateway
 
 AI inference workloads don't behave like traditional stateless HTTP applications. Requests are often model-specific, long-running, expensive to serve, and sensitive to runtime signals such as accelerator availability, queue depth, request priority, token budget, and model server capacity.
 

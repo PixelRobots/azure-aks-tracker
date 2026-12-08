@@ -1,58 +1,12 @@
 ---
-layout: Conceptual
 title: Configure private ingress with Application Gateway for Containers - Gateway API | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-private-ingress-gateway-api
-breadcrumb_path: /azure/bread/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/148/azure-application-gateway/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/8ae9bf04-8326-ec11-b6e6-000d3a4f0789?c=8d429912-8326-ec11-b6e6-000d3a4f0789
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: mbender
 description: Learn how to configure private ingress on Application Gateway for Containers using the Gateway API, including private frontend creation, private endpoint connectivity, and end-to-end validation from a test virtual machine.
-services: application-gateway
-author: mbender-ms
-ms.service: azure-application-gateway-containers
-ms.topic: how-to
-ms.date: 2026-11-03T00:00:00.0000000Z
-ms.author: mbender
-locale: en-us
-document_id: 61cecbc4-363f-358d-db8f-b814550d9ffb
-document_version_independent_id: 817e71b7-4c1b-f351-68c2-0d7ff80946c0
-original_content_git_url: https://github.com/MicrosoftDocs/azure-docs-pr/blob/live/articles/application-gateway/for-containers/how-to-private-ingress-gateway-api.md
-site_name: Docs
-depot_name: Azure.azure-documents
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/Azure.azure-documents/{branchName}{pdfName}
-asset_id: application-gateway/for-containers/how-to-private-ingress-gateway-api
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/application-gateway/for-containers/how-to-private-ingress-gateway-api.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d4cf20b3-3e54-4ed9-8b09-370a52eee81b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9ecc2643-be13-4271-a1f4-87114737d63a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
+canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-private-ingress-gateway-api
 platformId: 8618ec22-02dc-85e6-267c-bb92bc04844c
+source_path: articles/application-gateway/for-containers/how-to-private-ingress-gateway-api.md
 ---
 
-# Configure private ingress with Application Gateway for Containers - Gateway API | Microsoft Learn
+# Configure private ingress with Application Gateway for Containers - Gateway API
 
 Important
 

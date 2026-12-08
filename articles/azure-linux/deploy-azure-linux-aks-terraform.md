@@ -1,50 +1,12 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Deploy an Azure Linux Container Host for AKS Cluster using Terraform | Microsoft Learn'
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/deploy-azure-linux-aks-terraform
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-manager: kumud
 description: Learn how to quickly deploy an Azure Linux Container Host for Azure Kubernetes Service (AKS) cluster using Terraform.
-author: kavyamsft
-ms.author: schaffererin
-ms.service: microsoft-linux
-ms.topic: quickstart
-ms.date: 2026-04-28T00:00:00.0000000Z
-locale: en-us
-document_id: 8970950c-e23c-193d-e8fe-f195738288fc
-document_version_independent_id: ddea98c0-0141-e750-4095-1a3cb5137f53
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-linux/deploy-azure-linux-aks-terraform.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: azure-linux/deploy-azure-linux-aks-terraform
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-linux/deploy-azure-linux-aks-terraform.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/deploy-azure-linux-aks-terraform
 platformId: 9a54409e-223e-11ff-a068-b2de499d5973
+source_path: articles/azure-linux/deploy-azure-linux-aks-terraform.md
 ---
 
-# Quickstart: Deploy an Azure Linux Container Host for AKS Cluster using Terraform | Microsoft Learn
+# Quickstart: Deploy an Azure Linux Container Host for AKS Cluster using Terraform
 
 Get started with the Azure Linux Container Host by using [Terraform](https://www.terraform.io/) to deploy an Azure Linux Container Host cluster.
 

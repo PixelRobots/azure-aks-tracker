@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Version-managed extensions (preview) for Arc-enabled Kubernetes - Azure Arc | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/managed-extensions
-breadcrumb_path: ../../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: davidsmatlak
-learn_banner_products:
-- azure
-ms.reviewer: davidsmatlak
-ms.author: ponatara
-ms.service: azure-arc
-ms.subservice: azure-arc-kubernetes
-ms.date: 2025-06-23T00:00:00.0000000Z
-ms.topic: overview
 description: Version-managed extensions (preview) for Arc-enabled Kubernetes adds efficiency by helping your extensions work better together.
-ms.custom:
-- references_regions
-- build-2025
-locale: en-us
-document_id: 06d3b8f5-7eff-edc2-2806-d53b8d818b73
-document_version_independent_id: 63eafbd7-15f2-be9e-167f-505174cde3f4
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/managed-extensions.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-arc/kubernetes/managed-extensions
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-arc/kubernetes/managed-extensions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/managed-extensions
 platformId: 493b923a-08ed-191a-0a52-6d8ba0957965
+source_path: articles/azure-arc/kubernetes/managed-extensions.md
 ---
 
-# Version-managed extensions (preview) for Arc-enabled Kubernetes - Azure Arc | Microsoft Learn
+# Version-managed extensions (preview) for Arc-enabled Kubernetes - Azure Arc
 
 Version-managed extensions (preview) simplifies the process of building, deploying, and maintaining applications on Arc-enabled Kubernetes clusters. Applications can use version-managed extensions to assure compatibility, reconcile interdependencies, and remove the complexity of relying on bring-your-own open-source solutions.
 

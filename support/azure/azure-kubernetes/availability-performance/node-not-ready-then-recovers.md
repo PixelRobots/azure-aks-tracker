@@ -1,49 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot Node Not Ready failures followed by recoveries in AKS - Azure | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/availability-performance/node-not-ready-then-recovers
-breadcrumb_path: /support/breadcrumb/toc.json
-feedback_system: Standard
-recommendations: true
-uhfHeaderId: Azure
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-manager: dcscontentpm
-audience: itpro
-author: kaushika-msft
-ms.author: kaushika
-ms.topic: troubleshooting
 description: Learn how to troubleshoot AKS Node Not Ready events that recover, identify root causes, and apply preventive actions to avoid repeat outages. Start now.
-ms.date: 2026-10-27T00:00:00.0000000Z
-ms.reviewer: rissing, chiragpa, momajed, v-leedennis, novictor, kaushika
-ms.service: azure-kubernetes-service
-ms.custom: sap:Node/node pool availability and performance
-ai-usage: ai-assisted
-locale: en-us
-document_id: 80a9294c-a6e6-8d32-bb82-32766e0d7f11
-document_version_independent_id: 80a9294c-a6e6-8d32-bb82-32766e0d7f11
-original_content_git_url: https://github.com/MicrosoftDocs/SupportArticles-docs-pr/blob/live/support/azure/azure-kubernetes/availability-performance/node-not-ready-then-recovers.md
-site_name: Docs
-depot_name: MSDN.support1-docset
-page_type: conceptual
-toc_rel: ../toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.support1-docset/{branchName}{pdfName}
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: azure/azure-kubernetes/availability-performance/node-not-ready-then-recovers
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: support/azure/azure-kubernetes/availability-performance/node-not-ready-then-recovers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/availability-performance/node-not-ready-then-recovers
 platformId: fcbd8f68-d1fd-a839-2e2c-cb497c56609e
+source_path: support/azure/azure-kubernetes/availability-performance/node-not-ready-then-recovers.md
 ---
 
-# Troubleshoot Node Not Ready failures followed by recoveries in AKS - Azure | Microsoft Learn
+# Troubleshoot Node Not Ready failures followed by recoveries in AKS - Azure
 
 ## Summary
 

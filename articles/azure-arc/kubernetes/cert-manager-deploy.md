@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Enable Certificate Management for edge workloads connected with Azure Arc - Azure Arc | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/cert-manager-deploy
-breadcrumb_path: ../../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: davidsmatlak
-learn_banner_products:
-- azure
-ms.reviewer: davidsmatlak
-ms.author: ponatara
-ms.service: azure-arc
-ms.subservice: azure-arc-kubernetes
-ms.date: 2026-08-28T00:00:00.0000000Z
-ms.topic: how-to
 description: Learn how to enable Certificate Management for edge workloads connected with Azure Arc or upgrade from open source cert-manager and trust-manager.
-locale: en-us
-document_id: e53f4720-df62-3ad9-4a8c-1458e41e3be8
-document_version_independent_id: 97e9377e-f3b7-5a0f-d08c-86dc30608d33
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/cert-manager-deploy.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-arc/kubernetes/cert-manager-deploy
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-arc/kubernetes/cert-manager-deploy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/cert-manager-deploy
 platformId: d70884ff-e813-e469-4626-2e6e0d0058a3
+source_path: articles/azure-arc/kubernetes/cert-manager-deploy.md
 ---
 
-# Enable Certificate Management for edge workloads connected with Azure Arc - Azure Arc | Microsoft Learn
+# Enable Certificate Management for edge workloads connected with Azure Arc - Azure Arc
 
 This article shows how to deploy the Certificate Management extension in your Arc-connected clusters. It includes steps for a new deployment and requirements for migrating from a cluster that uses the open source cert-manager and trust-manager extensions.
 

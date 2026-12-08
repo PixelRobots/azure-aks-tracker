@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: GitOps based application deployment for AKS and Azure Arc enabled Kubernetes  - Azure Arc | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/gitops-overview
-breadcrumb_path: ../../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: ponatara
-learn_banner_products:
-- azure
-ms.reviewer: davidsmatlak
-ms.author: ponatara
-ms.service: azure-arc
-ms.subservice: azure-arc-kubernetes
 description: Provides overview on GitOps managed offerings for AKS and Azure Arc enabled Kubernetes
-ms.topic: overview
-ms.date: 2026-09-17T00:00:00.0000000Z
-locale: en-us
-document_id: 6b9a5d0d-fc41-1c76-b96f-5e3f616aa2c1
-document_version_independent_id: 9a5d87ed-b89e-e133-8642-d1a208838fbf
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/gitops-overview.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-arc/kubernetes/gitops-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-arc/kubernetes/gitops-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/gitops-overview
 platformId: 279c5762-e42f-cd36-c459-58016fdf9911
+source_path: articles/azure-arc/kubernetes/gitops-overview.md
 ---
 
-# GitOps based application deployment for AKS and Azure Arc enabled Kubernetes  - Azure Arc | Microsoft Learn
+# GitOps based application deployment for AKS and Azure Arc enabled Kubernetes  - Azure Arc
 
 GitOps provides a declarative approach to Kubernetes application deployment and configuration management. By using source control as the system of record, platform teams can consistently deploy and manage applications across Azure Kubernetes Service (AKS), Azure Arc-enabled Kubernetes, on-premises environments, edge locations, and multicloud deployments.
 

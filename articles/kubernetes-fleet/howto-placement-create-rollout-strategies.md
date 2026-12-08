@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Define reusable Kubernetes resource placement rollout strategies using Azure Kubernetes Fleet Manager | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/howto-placement-create-rollout-strategies
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-adobe-target: true
-learn_banner_products:
-- azure
 description: Learn how to create and manage reusable Azure Kubernetes Fleet Manager resource placement staged update strategies to control rollout sequence, approvals, and pauses across member clusters.
-ms.topic: how-to
-ms.date: 2026-07-28T00:00:00.0000000Z
-author: sjwaight
-ms.author: simonwaight
-ms.service: azure-kubernetes-fleet-manager
-zone_pivot_groups: azure-portal-azure-cli
-locale: en-us
-document_id: fe002d89-ccde-63b0-8495-65bb4f600417
-document_version_independent_id: ea07b9b8-8e97-79c6-0e78-1cb93d04a5ea
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/kubernetes-fleet/howto-placement-create-rollout-strategies.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: kubernetes-fleet/howto-placement-create-rollout-strategies
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/kubernetes-fleet/howto-placement-create-rollout-strategies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/howto-placement-create-rollout-strategies
 platformId: dc93937d-e31b-cb6b-06a2-9e20010ef012
+source_path: articles/kubernetes-fleet/howto-placement-create-rollout-strategies.md
 ---
 
-# Define reusable Kubernetes resource placement rollout strategies using Azure Kubernetes Fleet Manager | Microsoft Learn
+# Define reusable Kubernetes resource placement rollout strategies using Azure Kubernetes Fleet Manager
 
 **Applies to:** ✔️ Fleet Manager with hub cluster
 

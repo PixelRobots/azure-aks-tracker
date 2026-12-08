@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: RDP to AKS Windows Server nodes - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/rdp
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to create an RDP connection with Azure Kubernetes Service (AKS) cluster Windows Server nodes for troubleshooting and maintenance tasks.
-ms.topic: how-to
-ms.custom: devx-track-azurecli, devx-track-azurepowershell
-ms.author: mattmcinnes
-ms.date: 2023-04-26T00:00:00.0000000Z
-author: schaffererin
-locale: en-us
-document_id: 052803c9-43d9-559f-10a6-004d614f5f13
-document_version_independent_id: d8c46e3f-3445-2dfa-e21c-241ef89913d9
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/rdp.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli,azurepowershell
-toc_rel: toc.json
-asset_id: aks/rdp
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/rdp.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e10a756b-c002-4cbb-8cf6-f0fab0633697
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a741da3-90b9-472d-8fd6-830aafecaac8
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/rdp
 platformId: bd58a75b-20b4-1937-426f-7491c149cd3b
+source_path: articles/aks/rdp.md
 ---
 
-# RDP to AKS Windows Server nodes - Azure Kubernetes Service | Microsoft Learn
+# RDP to AKS Windows Server nodes - Azure Kubernetes Service
 
 Throughout the lifecycle of your Azure Kubernetes Service (AKS) cluster, you may need to access an AKS Windows Server node. This access could be for maintenance, log collection, or other troubleshooting operations. You can access the AKS Windows Server nodes using RDP. For security purposes, the AKS nodes aren't exposed to the internet.
 

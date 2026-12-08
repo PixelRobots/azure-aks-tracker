@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Plan flex nodes for AKS (preview) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/plan-flex-nodes-deployment
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to plan identity, API access, network connectivity, address ranges, and shared configuration before you add flex nodes to an AKS cluster.
-ms.topic: how-to
-ms.date: 2026-09-22T00:00:00.0000000Z
-author: leslielin-5
-ms.author: leslielin
-ms.subservice: aks-nodes
-ai-usage: ai-assisted
-locale: en-us
-document_id: 51f2edcc-873a-8b2b-362a-28b3c58b3f7a
-document_version_independent_id: 01b7b1da-72f7-89c6-9a8f-9838b74513f7
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/plan-flex-nodes-deployment.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/plan-flex-nodes-deployment
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/plan-flex-nodes-deployment.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/plan-flex-nodes-deployment
 platformId: f679b9ba-1dd8-afb9-4ce3-9dd7759b4800
+source_path: articles/aks/plan-flex-nodes-deployment.md
 ---
 
-# Plan flex nodes for AKS (preview) - Azure Kubernetes Service | Microsoft Learn
+# Plan flex nodes for AKS (preview) - Azure Kubernetes Service
 
 Important
 

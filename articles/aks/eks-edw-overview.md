@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Replicate an AWS EDW workload with KEDA and Karpenter in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/eks-edw-overview
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to replicate an AWS EKS event-driven workflow (EDW) workload with KEDA and Karpenter in AKS.
-ms.topic: how-to
-ms.date: 2024-06-20T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.custom: aks-migration
-ms.collection:
-- migration
-- aws-to-azure
-locale: en-us
-document_id: 45d41fed-9235-5d85-3e21-45efc77bcd63
-document_version_independent_id: 072134aa-d78c-e0ab-f1ea-d7665f8dc767
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/eks-edw-overview.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/eks-edw-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/eks-edw-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/eks-edw-overview
 platformId: 19c81b07-9b00-b35e-0e9c-9551f4c77d13
+source_path: articles/aks/eks-edw-overview.md
 ---
 
-# Replicate an AWS EDW workload with KEDA and Karpenter in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Replicate an AWS EDW workload with KEDA and Karpenter in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 In this article, you learn how to replicate an Amazon Web Services (AWS) Elastic Kubernetes Service (EKS) event-driven workflow (EDW) workload with [KEDA](https://keda.sh) and [Karpenter](https://karpenter.sh) in AKS.
 

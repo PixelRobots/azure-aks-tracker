@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Validate MongoDB resiliency during an Azure Kubernetes Service (AKS) node pool upgrade - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/upgrade-mongodb-cluster
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: In this article, you learn how to test resiliency of MongoDB cluster on Azure Kubernetes Service (AKS) during node pool upgrade.
-ms.topic: how-to
-ms.date: 2025-01-07T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.custom: stateful-workloads, aks-data-messaging
-locale: en-us
-document_id: 0a5bdd7b-c2f3-caf5-e3cd-829f92094189
-document_version_independent_id: f52ff09f-e852-bf17-447e-2b4c514cf504
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/upgrade-mongodb-cluster.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/upgrade-mongodb-cluster
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/upgrade-mongodb-cluster.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/upgrade-mongodb-cluster
 platformId: 9ed10a1d-7d86-5011-dee5-6f409984ce5f
+source_path: articles/aks/upgrade-mongodb-cluster.md
 ---
 
-# Validate MongoDB resiliency during an Azure Kubernetes Service (AKS) node pool upgrade - Azure Kubernetes Service | Microsoft Learn
+# Validate MongoDB resiliency during an Azure Kubernetes Service (AKS) node pool upgrade - Azure Kubernetes Service
 
 Using the same MongoDB cluster on Azure Kubernetes Service (AKS) that you deployed in the previous article with Locust running, you can validate the resiliency of the MongoDB cluster during an AKS node pool upgrade.
 

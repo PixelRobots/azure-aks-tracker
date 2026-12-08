@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Upgrade or uninstall Azure Managed Lustre with AKS CLI options (preview) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/azure-managed-lustre-upgrade-uninstall-cli-preview
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Review upgrade guidance and uninstall the Azure Managed Lustre extension installed with the preview AKS CLI options.
-ms.topic: how-to
-ms.subservice: aks-storage
-ms.date: 2026-11-10T00:00:00.0000000Z
-author: wolfgang-desalvador
-ms.author: wdesalvador
-ai-usage: ai-assisted
-locale: en-us
-document_id: f9b3073c-9d33-189e-6727-63bfc3a7c84b
-document_version_independent_id: 8e5df96a-6981-4cc6-0034-827bffad2d8c
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/azure-managed-lustre-upgrade-uninstall-cli-preview.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/azure-managed-lustre-upgrade-uninstall-cli-preview
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/azure-managed-lustre-upgrade-uninstall-cli-preview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ae365aa9-5e19-49e1-95cb-6d0af6f19080
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/06cefb7d-f6d5-4371-a867-a6339677d3ad
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/azure-managed-lustre-upgrade-uninstall-cli-preview
 platformId: b7d54c68-e627-619c-cc82-59b0fd5e8731
+source_path: articles/aks/azure-managed-lustre-upgrade-uninstall-cli-preview.md
 ---
 
-# Upgrade or uninstall Azure Managed Lustre with AKS CLI options (preview) - Azure Kubernetes Service | Microsoft Learn
+# Upgrade or uninstall Azure Managed Lustre with AKS CLI options (preview) - Azure Kubernetes Service
 
 Use this article for the managed extension installed with `az aks create` or `az aks update` and `--enable-azure-managed-lustre` or `--enable-amlfs`. For a driver installed with Helm or a script, use [Upgrade or uninstall the Azure Managed Lustre CSI driver](azure-managed-lustre-uninstall) instead.
 

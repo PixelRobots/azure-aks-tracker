@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Onboard custom models for inferencing with the AI toolchain operator (KAITO) on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/kaito-custom-inference-model
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to onboard custom models for inferencing with the AI toolchain operator (KAITO) on AKS.
-ms.topic: how-to
-ms.custom: azure-kubernetes-service, aks-ai-ml
-ms.date: 2026-09-12T00:00:00.0000000Z
-ai-usage: ai-assisted
-author: schaffererin
-ms.author: schaffererin
-locale: en-us
-document_id: 793b6519-40f3-4f94-482d-88b30ecda8ee
-document_version_independent_id: 42fb92e7-1305-f618-6db3-7e3572c80f33
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/kaito-custom-inference-model.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/kaito-custom-inference-model
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/kaito-custom-inference-model.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/kaito-custom-inference-model
 platformId: ed66bdf4-ebd6-573a-4cd5-7e55bf7327de
+source_path: articles/aks/kaito-custom-inference-model.md
 ---
 
-# Onboard custom models for inferencing with the AI toolchain operator (KAITO) on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Onboard custom models for inferencing with the AI toolchain operator (KAITO) on Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 As an AI engineer or developer, you might need to prototype and deploy AI workloads with a range of different model weights. AKS provides the option to deploy inferencing workloads by using open-source presets that the KAITO [model catalog](https://kaito-project.github.io/kaito/docs/presets) supports and manages out of the box, or to dynamically download models from the [HuggingFace registry](https://huggingface.co/models) at runtime onto your AKS cluster.
 

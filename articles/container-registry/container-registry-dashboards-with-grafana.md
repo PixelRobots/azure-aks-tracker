@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Use Grafana dashboards in Azure Container Registry - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-dashboards-with-grafana
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: jeburke
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: jeburke
-ms.service: azure-container-registry
 description: Use prebuilt and customizable Grafana dashboards for Azure Container Registry directly in the Azure portal.
-ms.topic: how-to
-ms.date: 2026-10-08T00:00:00.0000000Z
-ai-usage: ai-assisted
-locale: en-us
-document_id: 71252707-be17-e5c1-6485-d9db8a9a8d48
-document_version_independent_id: 204bfcf5-2a1c-6944-073b-65406349354d
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-dashboards-with-grafana.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/container-registry-dashboards-with-grafana
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/container-registry-dashboards-with-grafana.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-dashboards-with-grafana
 platformId: d339f208-2cd6-1793-2595-5dadd6478827
+source_path: articles/container-registry/container-registry-dashboards-with-grafana.md
 ---
 
-# Use Grafana dashboards in Azure Container Registry - Azure Container Registry | Microsoft Learn
+# Use Grafana dashboards in Azure Container Registry - Azure Container Registry
 
 Azure Container Registry (ACR) provides an integrated metrics visualization experience enabled by [Azure Managed Grafana](/en-us/azure/managed-grafana/overview). Use prebuilt or customizable Grafana dashboards to understand registry usage patterns, monitor performance, identify throttling, track storage and data transfer, and troubleshoot operational issues.
 

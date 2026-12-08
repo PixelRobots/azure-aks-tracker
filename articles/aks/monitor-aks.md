@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Monitor Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/monitor-aks
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to monitor Azure Kubernetes Service (AKS) clusters using built-in monitoring capabilities and integrating with other Azure services for detailed insights into health and performance.
-ms.date: 2026-08-18T00:00:00.0000000Z
-ms.custom: horz-monitor, copilot-scenario-highlight, aeo-round-2
-ms.topic: overview
-author: schaffererin
-ms.author: schaffererin
-ms.subservice: aks-monitoring
-ai-usage: ai-assisted
-locale: en-us
-document_id: 7e6cdaf9-e206-618f-d388-25138863d924
-document_version_independent_id: b4003ac7-6041-8db2-c085-a78a18bf3eb3
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/monitor-aks.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/monitor-aks
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/monitor-aks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/monitor-aks
 platformId: 10aecea0-e9c8-80ff-f038-155c6ef1318a
+source_path: articles/aks/monitor-aks.md
 ---
 
-# Monitor Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Monitor Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 **Applies to**: ✔️ AKS Automatic ✔️ AKS Standard
 

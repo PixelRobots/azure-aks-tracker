@@ -1,58 +1,12 @@
 ---
-layout: Conceptual
 title: Use Microsoft Entra pod-managed identities in AKS (Preview) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-azure-ad-pod-identity
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to use Microsoft Entra pod-managed identities in Azure Kubernetes Service (AKS)
-ms.topic: how-to
-ms.subservice: aks-security
-ms.custom: devx-track-azurecli
-ms.date: 2025-12-16T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ai-usage: ai-assisted
-locale: en-us
-document_id: a57bd878-620e-4796-4084-d673a289f69f
-document_version_independent_id: f9ea5c08-d44f-0253-1c71-cb611e4995e3
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/use-azure-ad-pod-identity.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/use-azure-ad-pod-identity
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/use-azure-ad-pod-identity.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-azure-ad-pod-identity
 platformId: 7a810f3c-d8cd-9410-a7c5-5cae03bc5be2
+source_path: articles/aks/use-azure-ad-pod-identity.md
 ---
 
-# Use Microsoft Entra pod-managed identities in AKS (Preview) - Azure Kubernetes Service | Microsoft Learn
+# Use Microsoft Entra pod-managed identities in AKS (Preview) - Azure Kubernetes Service
 
 Microsoft Entra pod-managed identities use Azure Kubernetes Service (AKS) primitives to associate [managed identities for Azure resources](/en-us/azure/active-directory/managed-identities-azure-resources/overview) and identities in Microsoft Entra ID with pods. Administrators create identities and bindings as Kubernetes primitives that allow pods to access Azure resources that rely on Microsoft Entra ID as an identity provider.
 

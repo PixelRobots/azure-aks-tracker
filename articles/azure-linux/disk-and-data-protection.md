@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Protect disks and data in Azure Linux | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/disk-and-data-protection
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-manager: kumud
 description: Encrypt a data disk in the guest with LUKS2 on Azure Linux, keep it available across restarts, and check which integrity features the kernel supports.
-author: pallakatos
-ms.author: schaffererin
-ms.service: microsoft-linux
-ms.custom: linux-related-content
-ms.topic: how-to
-ai-usage: ai-assisted
-ms.date: 2026-10-30T00:00:00.0000000Z
-locale: en-us
-document_id: daaf65e6-80f7-aba9-4af2-5f160ddce4ee
-document_version_independent_id: e5e51ea3-1c2a-1bf6-8091-1fca90f12228
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-linux/disk-and-data-protection.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-linux/disk-and-data-protection
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-linux/disk-and-data-protection.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/837687b0-8846-4eb2-adb6-2b853e8c70c4
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8c797fa2-4419-46e7-a4e3-4c97d0a1f2a0
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/disk-and-data-protection
 platformId: da68b9d4-a2bf-c5e0-126a-63cb05832689
+source_path: articles/azure-linux/disk-and-data-protection.md
 ---
 
-# Protect disks and data in Azure Linux | Microsoft Learn
+# Protect disks and data in Azure Linux
 
 Azure encrypts managed disks at rest. Linux Unified Key Setup version 2 (LUKS2) adds guest-managed encryption with a separate key-management boundary. It doesn't protect mounted data from a privileged process in the guest.
 

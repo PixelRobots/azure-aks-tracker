@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot the VMExtensionError_K8SAPIServerDNSLookupFail error message - Azure | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/error-codes/vmextensionerror-k8sapiserverdnslookupfail
-breadcrumb_path: /support/breadcrumb/toc.json
-feedback_system: Standard
-recommendations: true
-uhfHeaderId: Azure
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-manager: dcscontentpm
-audience: itpro
-author: kaushika-msft
-ms.author: kaushika
-ms.topic: troubleshooting
 description: Fix the VMExtensionError_K8SAPIServerDNSLookupFail error in AKS. Diagnose API server DNS failures during create, start, upgrade, or scale operations. Learn more.
-ms.date: 2026-07-01T00:00:00.0000000Z
-ms.reviewer: rissing, chiragpa, erbookbi, v-leedennis, jovieir, mariusbutuc
-ms.service: azure-kubernetes-service
-ms.custom: sap:Create, Upgrade, Scale and Delete operations (cluster or nodepool)
-locale: en-us
-document_id: ce4063a1-1fcf-1738-adb7-d23ab16cfa72
-document_version_independent_id: ce4063a1-1fcf-1738-adb7-d23ab16cfa72
-original_content_git_url: https://github.com/MicrosoftDocs/SupportArticles-docs-pr/blob/live/support/azure/azure-kubernetes/error-codes/vmextensionerror-k8sapiserverdnslookupfail.md
-site_name: Docs
-depot_name: MSDN.support1-docset
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: ../toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.support1-docset/{branchName}{pdfName}
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: azure/azure-kubernetes/error-codes/vmextensionerror-k8sapiserverdnslookupfail
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: support/azure/azure-kubernetes/error-codes/vmextensionerror-k8sapiserverdnslookupfail.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
+canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/error-codes/vmextensionerror-k8sapiserverdnslookupfail
 platformId: 6f035ae6-8d3e-5b6b-9f07-740096857d2f
+source_path: support/azure/azure-kubernetes/error-codes/vmextensionerror-k8sapiserverdnslookupfail.md
 ---
 
-# Troubleshoot the VMExtensionError_K8SAPIServerDNSLookupFail error message - Azure | Microsoft Learn
+# Troubleshoot the VMExtensionError_K8SAPIServerDNSLookupFail error message - Azure
 
 ## Summary
 

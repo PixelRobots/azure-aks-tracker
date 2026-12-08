@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Run gadgets to inspect workloads on AKS (preview) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/inspektor-gadget-run-gadgets
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to use the kubectl gadget plugin to run gadgets and inspect DNS, file, process, and network activity on Azure Kubernetes Service (AKS).
-author: mqasimsarfraz
-ms.author: qasimsarfraz
-ms.date: 2026-06-26T00:00:00.0000000Z
-ms.topic: how-to
-ai-usage: ai-assisted
-locale: en-us
-document_id: d979eadf-24df-bf90-dd7d-0b0ec9238ebb
-document_version_independent_id: 8cabc6e6-4941-3188-4838-d11f70227212
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/inspektor-gadget-run-gadgets.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: bash
-toc_rel: toc.json
-asset_id: aks/inspektor-gadget-run-gadgets
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/inspektor-gadget-run-gadgets.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/inspektor-gadget-run-gadgets
 platformId: a16411c9-a320-e522-1ee6-e5723bf900c6
+source_path: articles/aks/inspektor-gadget-run-gadgets.md
 ---
 
-# Run gadgets to inspect workloads on AKS (preview) - Azure Kubernetes Service | Microsoft Learn
+# Run gadgets to inspect workloads on AKS (preview) - Azure Kubernetes Service
 
 After you install the Inspektor Gadget cluster extension, use the `kubectl gadget` plugin to run *gadgets*. A gadget is a purpose-built tool that captures a specific kind of system activity, such as DNS queries, file access, process execution, or network connections, and correlates it with Kubernetes metadata.
 

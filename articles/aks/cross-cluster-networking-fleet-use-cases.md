@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Cross-cluster networking use cases with Azure Kubernetes Fleet Manager - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/cross-cluster-networking-fleet-use-cases
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn about cross-cluster networking use cases for Azure Kubernetes Fleet Manager (Fleet), including high availability, shared services, and multi-cluster observability across AKS clusters.
-author: Khushbu-Parekh
-ms.author: kparekh
-ms.subservice: aks-networking
-ms.topic: concept-article
-ms.date: 2026-10-19T00:00:00.0000000Z
-locale: en-us
-document_id: 0fe74456-3a7b-0bd5-0ca7-4c9d4bbe9b01
-document_version_independent_id: 9015f230-ef8d-67a9-50f8-a32a6e415e76
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/cross-cluster-networking-fleet-use-cases.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/cross-cluster-networking-fleet-use-cases
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/cross-cluster-networking-fleet-use-cases.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/cross-cluster-networking-fleet-use-cases
 platformId: cba828c1-8205-75eb-598d-bf90f0d2224b
+source_path: articles/aks/cross-cluster-networking-fleet-use-cases.md
 ---
 
-# Cross-cluster networking use cases with Azure Kubernetes Fleet Manager - Azure Kubernetes Service | Microsoft Learn
+# Cross-cluster networking use cases with Azure Kubernetes Fleet Manager - Azure Kubernetes Service
 
 Azure Kubernetes Fleet Manager cross-cluster networking is a managed offering built on [Cilium Cluster Mesh](https://cilium.io/use-cases/cluster-mesh/) that you use to establish direct pod-to-pod communication across multiple Azure Kubernetes Service (AKS) clusters. By creating a cross-cluster network, you can enable seamless east-west connectivity without the need for gateways, while also gaining multi-cluster observability and consistent security enforcement.
 

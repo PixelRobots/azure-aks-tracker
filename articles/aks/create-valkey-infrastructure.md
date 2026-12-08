@@ -1,58 +1,12 @@
 ---
-layout: Conceptual
 title: Create the Infrastructure for Running a Valkey Cluster on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/create-valkey-infrastructure
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: In this article, you create the infrastructure for running a Valkey cluster on Azure Kubernetes Service (AKS).
-ms.topic: how-to
-ms.date: 2025-09-15T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-zone_pivot_groups: azure-cli-or-terraform
-ms.custom: stateful-workloads, aks-data-messaging
-locale: en-us
-document_id: 305a0473-2fc0-5ea6-8d46-a86b23e50ab1
-document_version_independent_id: 37f08981-6fcf-91d0-94c4-8e7f06c2f529
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/create-valkey-infrastructure.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/create-valkey-infrastructure
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/create-valkey-infrastructure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/create-valkey-infrastructure
 platformId: 2542ff46-f0d9-3974-cca3-3a61cdc2bf8c
+source_path: articles/aks/create-valkey-infrastructure.md
 ---
 
-# Create the Infrastructure for Running a Valkey Cluster on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Create the Infrastructure for Running a Valkey Cluster on Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 This guide walks through the complete setup process for running a Valkey cluster on AKS. This process includes configuring environment variables, provisioning core Azure resources (such as a resource group, Azure Key Vault, and Azure Container Registry (ACR)), creating an AKS cluster with integrated workload identity and managing secrets. It also covers the creation of a dedicated node pool for Valkey workloads and how to import Valkey images into your private registry. If you prefer infrastructure-as-code, the guide includes an alternative deployment path using Terraform with Azure Verified Modules, ensuring best practices and production readiness.
 

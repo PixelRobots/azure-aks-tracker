@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Access the Kubernetes API for an Azure Kubernetes Fleet Manager Hub Cluster | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/access-fleet-hub-cluster-kubernetes-api
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-adobe-target: true
-learn_banner_products:
-- azure
 description: Learn how to access the Kubernetes API for an Azure Kubernetes Fleet Manager hub cluster.
-ms.topic: how-to
-ms.date: 2024-04-01T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.service: azure-kubernetes-fleet-manager
-zone_pivot_groups: public-hub-private-hub
-locale: en-us
-document_id: 7651c10b-54fc-4255-c585-415cbfdd697c
-document_version_independent_id: b0aac6aa-a1e2-69fa-43b7-a72037f9a40a
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/kubernetes-fleet/access-fleet-hub-cluster-kubernetes-api.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: kubernetes-fleet/access-fleet-hub-cluster-kubernetes-api
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/kubernetes-fleet/access-fleet-hub-cluster-kubernetes-api.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7c01134-b8f3-438c-822d-13471e513908
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/82fff6b2-939d-4e9a-8f9c-d1c41a59749b
+canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/access-fleet-hub-cluster-kubernetes-api
 platformId: dbcee361-d2f3-285c-105b-8179a24e85ac
+source_path: articles/kubernetes-fleet/access-fleet-hub-cluster-kubernetes-api.md
 ---
 
-# Access the Kubernetes API for an Azure Kubernetes Fleet Manager Hub Cluster | Microsoft Learn
+# Access the Kubernetes API for an Azure Kubernetes Fleet Manager Hub Cluster
 
 **Applies to:** ✔️ Fleet Manager with hub cluster
 

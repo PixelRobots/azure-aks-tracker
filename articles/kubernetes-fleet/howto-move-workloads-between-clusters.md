@@ -1,50 +1,12 @@
 ---
-layout: Conceptual
 title: How to move a Kubernetes workload between clusters using Azure Kubernetes Fleet Manager resource placement | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/howto-move-workloads-between-clusters
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
 description: Learn how to take over a Kubernetes workload on one cluster and move it to another cluster by using Azure Kubernetes Fleet Manager resource placement.
-ms.topic: how-to
-ms.date: 2026-07-28T00:00:00.0000000Z
-author: sjwaight
-ms.author: simonwaight
-ms.service: azure-kubernetes-fleet-manager
-locale: en-us
-document_id: 01e94f5a-8540-7e3d-58e7-e66676df3832
-document_version_independent_id: 6b92d20a-ad92-2464-9805-cc403e44387d
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/kubernetes-fleet/howto-move-workloads-between-clusters.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: kubernetes-fleet/howto-move-workloads-between-clusters
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/kubernetes-fleet/howto-move-workloads-between-clusters.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/howto-move-workloads-between-clusters
 platformId: c33e7102-d18b-47cc-b5e5-1ce794f48bcb
+source_path: articles/kubernetes-fleet/howto-move-workloads-between-clusters.md
 ---
 
-# How to move a Kubernetes workload between clusters using Azure Kubernetes Fleet Manager resource placement | Microsoft Learn
+# How to move a Kubernetes workload between clusters using Azure Kubernetes Fleet Manager resource placement
 
 **Applies to:** ✔️ Fleet Manager with hub cluster
 

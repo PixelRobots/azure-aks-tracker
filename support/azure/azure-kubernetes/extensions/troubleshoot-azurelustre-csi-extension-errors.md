@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot Azure Managed Lustre CSI Driver extension errors - Azure | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/extensions/troubleshoot-azurelustre-csi-extension-errors
-breadcrumb_path: /support/breadcrumb/toc.json
-feedback_system: Standard
-recommendations: true
-uhfHeaderId: Azure
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-manager: dcscontentpm
-audience: itpro
-author: kaushika-msft
-ms.author: kaushika
-ms.topic: troubleshooting
 description: Fix installation, configuration, and mount errors for the Azure Managed Lustre CSI Driver extension on AKS. Follow these steps to resolve issues.
-ms.reviewer: jeffbearer, davidbradley
-ms.service: azure-kubernetes-service
-ms.date: 2026-11-11T00:00:00.0000000Z
-ms.custom: sap:Extensions, Policies and Add-Ons
-ai-usage: ai-assisted
-locale: en-us
-document_id: 9a710fe6-71f9-4a8f-2fb1-1bff5f0173e1
-document_version_independent_id: 9a710fe6-71f9-4a8f-2fb1-1bff5f0173e1
-original_content_git_url: https://github.com/MicrosoftDocs/SupportArticles-docs-pr/blob/live/support/azure/azure-kubernetes/extensions/troubleshoot-azurelustre-csi-extension-errors.md
-site_name: Docs
-depot_name: MSDN.support1-docset
-page_type: conceptual
-toc_rel: ../toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.support1-docset/{branchName}{pdfName}
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: azure/azure-kubernetes/extensions/troubleshoot-azurelustre-csi-extension-errors
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: support/azure/azure-kubernetes/extensions/troubleshoot-azurelustre-csi-extension-errors.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ae365aa9-5e19-49e1-95cb-6d0af6f19080
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/06cefb7d-f6d5-4371-a867-a6339677d3ad
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/extensions/troubleshoot-azurelustre-csi-extension-errors
 platformId: 0c1a2783-b572-0ceb-1d82-c193551224af
+source_path: support/azure/azure-kubernetes/extensions/troubleshoot-azurelustre-csi-extension-errors.md
 ---
 
-# Troubleshoot Azure Managed Lustre CSI Driver extension errors - Azure | Microsoft Learn
+# Troubleshoot Azure Managed Lustre CSI Driver extension errors - Azure
 
 ## Summary
 

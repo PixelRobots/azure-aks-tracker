@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Use NVIDIA Grace-Blackwell GPUs on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-grace-blackwell-series-gpus
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Configure GPU scheduling, cross-node NVLink, and InfiniBand networking for NVIDIA Grace-Blackwell GPU nodes on Azure Kubernetes Service.
-author: sdesai345
-ms.author: sachidesai
-ms.date: 2026-11-11T00:00:00.0000000Z
-ms.topic: how-to
-ms.subservice: aks-nodes
-locale: en-us
-document_id: ef059c65-8afd-7d49-47e8-4af3ee0597e1
-document_version_independent_id: ee3e8c28-f659-425d-a56f-83080d5cec6c
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/use-grace-blackwell-series-gpus.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/use-grace-blackwell-series-gpus
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/use-grace-blackwell-series-gpus.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-grace-blackwell-series-gpus
 platformId: 03e6ece1-74a6-6a16-19f6-56ef00b4a70c
+source_path: articles/aks/use-grace-blackwell-series-gpus.md
 ---
 
-# Use NVIDIA Grace-Blackwell GPUs on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Use NVIDIA Grace-Blackwell GPUs on Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 Azure Kubernetes Service (AKS) can manage the GPU software, cross-node NVLink, and high-performance networking components for NVIDIA Grace Blackwell GB200 and GB300 GPU node pools. Applications use Kubernetes Dynamic Resource Allocation (DRA) to request GPUs and Remote Direct Memory Access (RDMA) network devices.
 

@@ -1,57 +1,12 @@
 ---
-layout: Conceptual
 title: Use a Service Principal with Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/kubernetes-service-principal
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to create and manage a Microsoft Entra service principal with a cluster in Azure Kubernetes Service (AKS).
-author: schaffererin
-ms.topic: how-to
-ms.subservice: aks-security
-ms.date: 2024-05-30T00:00:00.0000000Z
-ms.author: shasb
-ms.custom: devx-track-azurepowershell, devx-track-azurecli
-zone_pivot_groups: kubernetes-service-principal
-locale: en-us
-document_id: 8d0ed331-8ec8-5298-cb98-39e8c652f287
-document_version_independent_id: 5668d233-434f-4853-67d7-d71b33ba8c12
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/kubernetes-service-principal.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli,azurepowershell
-toc_rel: toc.json
-asset_id: aks/kubernetes-service-principal
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/kubernetes-service-principal.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/kubernetes-service-principal
 platformId: 7c32f6e4-3314-abba-4537-10643196ba56
+source_path: articles/aks/kubernetes-service-principal.md
 ---
 
-# Use a Service Principal with Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Use a Service Principal with Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 Azure Kubernetes Service (AKS) clusters require either a [Microsoft Entra service principal](/en-us/entra/identity-platform/app-objects-and-service-principals) or a [managed identity](/en-us/azure/active-directory/managed-identities-azure-resources/overview) to dynamically create and manage other Azure resources. This article describes how to create a Microsoft Entra service principal and use it with your AKS cluster.
 

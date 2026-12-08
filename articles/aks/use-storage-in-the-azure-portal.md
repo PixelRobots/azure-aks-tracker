@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Create and manage storage for AKS clusters in the Azure portal - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-storage-in-the-azure-portal
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: In this article, you learn how to create and manage storage resources for Azure Kubernetes Service (AKS) clusters in the Azure portal.
-author: sasper0ni
-ms.author: mirandawu
-ms.topic: how-to
-ms.date: 2026-05-22T00:00:00.0000000Z
-locale: en-us
-document_id: 10962f16-ef25-0111-d4fb-2b4a96839282
-document_version_independent_id: a6b45434-4f01-394c-d16a-9cd14aa814bb
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/use-storage-in-the-azure-portal.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/use-storage-in-the-azure-portal
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/use-storage-in-the-azure-portal.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/970f20f1-2f12-4aa9-9c95-c00fe1f5e722
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/432c4950-b799-4ed5-93d5-b9b2934edf7d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-storage-in-the-azure-portal
 platformId: 91e69949-c4e7-51ec-121f-5ec6b5e2d026
+source_path: articles/aks/use-storage-in-the-azure-portal.md
 ---
 
-# Create and manage storage for AKS clusters in the Azure portal - Azure Kubernetes Service | Microsoft Learn
+# Create and manage storage for AKS clusters in the Azure portal - Azure Kubernetes Service
 
 Kubernetes workloads require storage when they need to store and/or retrieve data that persists beyond the pod or node lifecycle. This article shows you how to create and manage storage for AKS clusters directly in the Azure portal.
 

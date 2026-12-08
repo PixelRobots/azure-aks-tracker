@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Logs for AKS Edge Essentials | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/edge-essentials/aks-edge-resources-logs
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Gather and troubleshoot AKS Edge Essentials using logs.
-author: schaffererin
-ms.author: schaffererin
-ms.topic: end-user-help
-ms.date: 2026-09-01T00:00:00.0000000Z
-ms.custom: end-user-help, edge-essentials
-locale: en-us
-document_id: dacab3fa-605b-5a4d-e1f1-c2a642af0be1
-document_version_independent_id: a57e4cd7-abc2-e2af-ae4b-2abdfd74675c
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/edge-essentials/aks-edge-resources-logs.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../aks/toc.json
-asset_id: aks-hybrid-edge/edge-essentials/aks-edge-resources-logs
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/edge-essentials/aks-edge-resources-logs.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c21d0a62-47cf-4452-bd24-e1ed14abbeda
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f43eaf81-15c1-41e2-95b2-89fb1560c563
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/edge-essentials/aks-edge-resources-logs
 platformId: 8da72911-51b3-f04f-ec5f-9055e7485e19
+source_path: articles/aks-hybrid-edge/edge-essentials/aks-edge-resources-logs.md
 ---
 
-# Logs for AKS Edge Essentials | Microsoft Learn
+# Logs for AKS Edge Essentials
 
 If you experience issues running AKS Edge Essentials IoT Edge in your environment, use this article as a guide for gathering and using logs.
 

@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot InvalidResourceReference error code in AKS - Azure | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/error-codes/invalidresourcereference-error
-breadcrumb_path: /support/breadcrumb/toc.json
-feedback_system: Standard
-recommendations: true
-uhfHeaderId: Azure
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-manager: dcscontentpm
-audience: itpro
-author: kaushika-msft
-ms.author: kaushika
-ms.topic: troubleshooting
 description: Learn how to troubleshoot the InvalidResourceReference error when you create, update, or scale an Azure Kubernetes Service (AKS) cluster. Find causes and fixes.
-ms.date: 2026-12-02T00:00:00.0000000Z
-ms.reviewer: pinghe, shipu.yao, zhixinsun, kaushika
-ms.service: azure-kubernetes-service
-ms.custom: sap:Create, Upgrade, Scale and Delete operations (cluster or nodepool)
-ai-usage: ai-assisted
-locale: en-us
-document_id: b54443fa-f6e6-3385-c7fa-6ec1918d6a3f
-document_version_independent_id: b54443fa-f6e6-3385-c7fa-6ec1918d6a3f
-original_content_git_url: https://github.com/MicrosoftDocs/SupportArticles-docs-pr/blob/live/support/azure/azure-kubernetes/error-codes/invalidresourcereference-error.md
-site_name: Docs
-depot_name: MSDN.support1-docset
-page_type: conceptual
-toc_rel: ../toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.support1-docset/{branchName}{pdfName}
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: azure/azure-kubernetes/error-codes/invalidresourcereference-error
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: support/azure/azure-kubernetes/error-codes/invalidresourcereference-error.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/error-codes/invalidresourcereference-error
 platformId: 905a662c-7671-bf8e-12be-c15bd560f26e
+source_path: support/azure/azure-kubernetes/error-codes/invalidresourcereference-error.md
 ---
 
-# Troubleshoot InvalidResourceReference error code in AKS - Azure | Microsoft Learn
+# Troubleshoot InvalidResourceReference error code in AKS - Azure
 
 ## Summary
 

@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Get Started Deploying and Managing Applications using AKS Automatic with AKS Desktop - Azure Kubernetes Service | Microsoft Learn'
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/aks-desktop-quickstart-auto
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to deploy and manage a containerized application on Azure Kubernetes Service (AKS) using AKS desktop without writing Kubernetes manifests.
-ms.subservice: aks-developer
-ms.reviewer: schaffererin
-author: danielsollondon
-ms.topic: quickstart
-ms.date: 2026-04-16T00:00:00.0000000Z
-ms.author: danis
-locale: en-us
-document_id: 1c417ce5-1e16-9118-62bc-6dc169549c45
-document_version_independent_id: f12c0e27-24e3-3fad-6492-18098d8073bd
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/aks-desktop-quickstart-auto.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/aks-desktop-quickstart-auto
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/aks-desktop-quickstart-auto.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/aks-desktop-quickstart-auto
 platformId: 1c4dfa54-1741-cb31-ec3d-c59ac158ae83
+source_path: articles/aks/aks-desktop-quickstart-auto.md
 ---
 
-# Quickstart: Get Started Deploying and Managing Applications using AKS Automatic with AKS Desktop - Azure Kubernetes Service | Microsoft Learn
+# Quickstart: Get Started Deploying and Managing Applications using AKS Automatic with AKS Desktop - Azure Kubernetes Service
 
 Deploying and managing Kubernetes applications typically requires writing YAML manifests, running kubectl commands, and switching between multiple tools. AKS desktop removes this complexity with guided workflows that let developers and DevOps engineers deploy, monitor, troubleshoot, and clean up applications without deep Kubernetes expertise.
 

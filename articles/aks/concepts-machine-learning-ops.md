@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Concepts - Machine Learning Operations (MLOps) for AI and Machine Learning Workflows in AKS - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/concepts-machine-learning-ops
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn about MLOps and how to apply it to AI and machine learning workflows on Azure Kubernetes Service (AKS), including AKS Automatic and AKS Standard considerations.
-ms.topic: concept-article
-ms.date: 2026-06-04T00:00:00.0000000Z
-ms.custom: aks-ai-ml
-author: schaffererin
-ms.author: schaffererin
-locale: en-us
-document_id: 2d94b2de-f34c-0a3a-9a38-ce110b096e00
-document_version_independent_id: 49d210a2-a084-cd45-1c41-745c7c114e1b
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/concepts-machine-learning-ops.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/concepts-machine-learning-ops
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/concepts-machine-learning-ops.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d6f38669-3d05-40f2-afd8-e49f7dd20884
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/55265cca-de9b-48dc-a77a-9047cc39a575
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/concepts-machine-learning-ops
 platformId: 6e8426da-02ef-9d2c-2f64-ec1f3feb10bf
+source_path: articles/aks/concepts-machine-learning-ops.md
 ---
 
-# Concepts - Machine Learning Operations (MLOps) for AI and Machine Learning Workflows in AKS - Azure Kubernetes Service | Microsoft Learn
+# Concepts - Machine Learning Operations (MLOps) for AI and Machine Learning Workflows in AKS - Azure Kubernetes Service
 
 **Applies to**: ✔️ AKS Automatic ✔️ AKS Standard
 

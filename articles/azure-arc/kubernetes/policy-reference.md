@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Built-in policy definitions for Azure Arc-enabled Kubernetes - Azure Arc | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/policy-reference
-breadcrumb_path: ../../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: davidsmatlak
-learn_banner_products:
-- azure
-ms.reviewer: davidsmatlak
-ms.author: ponatara
-ms.service: azure-arc
-ms.subservice: azure-arc-kubernetes
 description: Lists Azure Policy built-in policy definitions for Azure Arc-enabled Kubernetes. These built-in policy definitions provide common approaches to managing your Azure resources.
-ms.date: 2024-10-08T00:00:00.0000000Z
-ms.topic: reference
-ms.custom: subject-policy-reference
-locale: en-us
-document_id: cce7d685-05e1-96f7-5c9f-3d4204f53263
-document_version_independent_id: 4dfe7412-1211-9f8f-afd4-e867e1922826
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/policy-reference.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-arc/kubernetes/policy-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-arc/kubernetes/policy-reference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/policy-reference
 platformId: 0f21feb0-d10a-ded8-d8ff-ecd305eda621
+source_path: articles/azure-arc/kubernetes/policy-reference.md
 ---
 
-# Built-in policy definitions for Azure Arc-enabled Kubernetes - Azure Arc | Microsoft Learn
+# Built-in policy definitions for Azure Arc-enabled Kubernetes - Azure Arc
 
 This page is an index of [Azure Policy](/en-us/azure/governance/policy/overview) built-in policy definitions for Azure Arc-enabled Kubernetes. For additional Azure Policy built-ins for other services, see [Azure Policy built-in definitions](/en-us/azure/governance/policy/samples/built-in-policies).
 

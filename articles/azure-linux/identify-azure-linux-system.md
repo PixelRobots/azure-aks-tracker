@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Identify an Azure Linux system and version | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/identify-azure-linux-system
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-manager: kumud
 description: Learn how to identify Azure Linux 4, its architecture, kernel, installed packages, and Azure Marketplace VM image versions.
-author: poorvinarang
-ms.author: poorvinarang
-ms.service: microsoft-linux
-ms.custom: linux-related-content
-ms.topic: concept-article
-ms.date: 2026-10-12T00:00:00.0000000Z
-ai-usage: ai-assisted
-locale: en-us
-document_id: 52b10cb5-510c-fbdb-ccd4-dd509aeaa340
-document_version_independent_id: 00a40cbc-a629-0edc-5138-1dcae44c659a
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-linux/identify-azure-linux-system.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: azure-linux/identify-azure-linux-system
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-linux/identify-azure-linux-system.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/identify-azure-linux-system
 platformId: 0da33d01-0e6c-9e84-f2dc-d7173ff8d6b6
+source_path: articles/azure-linux/identify-azure-linux-system.md
 ---
 
-# Identify an Azure Linux system and version | Microsoft Learn
+# Identify an Azure Linux system and version
 
 Use standard Linux and Azure tools to identify the operating system, architecture, kernel, installed RPM packages, and available Azure Marketplace VM images.
 

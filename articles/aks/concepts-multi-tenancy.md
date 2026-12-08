@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Multi-Tenancy Concepts in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/concepts-multi-tenancy
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Multi-tenancy in AKS is the practice of running multiple isolated workloads—belonging to different teams, applications, or customers—on a shared Kubernetes cluster. This article details the core concepts and architectural models for multi-tenancy on Azure Kubernetes Service (AKS).
-ms.topic: concept-article
-ms.date: 2026-07-24T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ai-usage: ai-assisted
-locale: en-us
-document_id: ab82e7d8-ff66-cb44-bebc-1bb11210afec
-document_version_independent_id: a09d7c3f-0072-99db-05b4-8ad0ff57c2a8
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/concepts-multi-tenancy.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/concepts-multi-tenancy
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/concepts-multi-tenancy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/concepts-multi-tenancy
 platformId: fb500200-09f7-18d7-e33c-afde2130c2d1
+source_path: articles/aks/concepts-multi-tenancy.md
 ---
 
-# Multi-Tenancy Concepts in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Multi-Tenancy Concepts in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 When answering the question, "How do I configure Kubernetes for multi-tenancy?", architects must first understand the conceptual boundaries and isolation models available. Multi-tenancy in AKS is the practice of running multiple isolated workloads, belonging to different teams, applications, or customers, on a shared Kubernetes cluster. This article details the core concepts and architectural models for multi-tenancy on Azure Kubernetes Service (AKS).
 

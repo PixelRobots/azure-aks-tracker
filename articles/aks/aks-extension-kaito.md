@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Deploy and test inference models with the AI toolchain operator (KAITO) in Visual Studio Code - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/aks-extension-kaito
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to deploy and test an inference model with the AI toolchain operator (KAITO) in Visual Studio Code.
-author: schaffererin
-ms.topic: how-to
-ms.date: 2026-09-12T00:00:00.0000000Z
-ms.author: schaffererin
-ms.custom: aks-ai-ml
-locale: en-us
-document_id: 79263308-1aae-6aac-6119-8288f37186a7
-document_version_independent_id: 9e35a07f-41c9-f291-902f-517e7c27ba7d
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/aks-extension-kaito.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/aks-extension-kaito
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/aks-extension-kaito.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/911a44a7-2f6c-477c-810f-dc8b7d425cce
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/14f2b9d5-6f06-45a8-ac5f-313eaa351153
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/aks-extension-kaito
 platformId: a36f5969-a739-b19b-58a5-b634ee287cd1
+source_path: articles/aks/aks-extension-kaito.md
 ---
 
-# Deploy and test inference models with the AI toolchain operator (KAITO) in Visual Studio Code - Azure Kubernetes Service | Microsoft Learn
+# Deploy and test inference models with the AI toolchain operator (KAITO) in Visual Studio Code - Azure Kubernetes Service
 
 In this article, you learn how to use the AI toolchain operator (KAITO) add-on in the Azure Kubernetes Service (AKS) extension for Visual Studio Code. KAITO automatically provisions the right-sized GPU nodes and sets up the inference server as an endpoint server to your AI model(s), allowing you to test and experiment with AI on AKS with ease.
 

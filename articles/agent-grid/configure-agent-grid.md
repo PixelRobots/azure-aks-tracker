@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Configure Azure Agent Grid (limited preview) | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/agent-grid/configure-agent-grid
-breadcrumb_path: /azure/bread/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
 description: Learn how to configure Azure Agent Grid in limited preview, request access, enroll ACI or AKS workloads, apply policies, and validate traffic.
-author: asudbring
-ms.author: allensu
-ms.service: azure
-ms.topic: how-to
-ms.custom: template-how-to
-ms.date: 2026-11-17T00:00:00.0000000Z
-locale: en-us
-document_id: 6be4f070-d4e1-3551-b07f-c85e6aeb2ffd
-document_version_independent_id: 946a58d7-8348-bfcb-ef53-2a7cd87fd645
-original_content_git_url: https://github.com/MicrosoftDocs/azure-docs-pr/blob/live/articles/agent-grid/configure-agent-grid.md
-site_name: Docs
-depot_name: Azure.azure-documents
-page_type: conceptual
-toc_rel: toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/Azure.azure-documents/{branchName}{pdfName}
-asset_id: agent-grid/configure-agent-grid
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/agent-grid/configure-agent-grid.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/dcc344b3-3794-4849-9766-7ea55b09218c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/54120bfe-7774-429b-9674-ff285a2c9445
+canonicalUrl: https://learn.microsoft.com/en-us/azure/agent-grid/configure-agent-grid
 platformId: 6d47f6fc-05b1-6919-d753-c11b9044dbdc
+source_path: articles/agent-grid/configure-agent-grid.md
 ---
 
-# Configure Azure Agent Grid (limited preview) | Microsoft Learn
+# Configure Azure Agent Grid (limited preview)
 
 In this article, you learn how to configure Azure Agent Grid in the Azure portal. You create a grid, attach compute resources, enroll workloads as members, add policies in policy groups, and validate traffic with flow logs.
 

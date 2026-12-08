@@ -1,57 +1,12 @@
 ---
-layout: Conceptual
 title: List running Azure Kubernetes Service (AKS) clusters in an Azure subscription - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/list-aks-clusters
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to list the running AKS clusters in an Azure subscription.
-ms.topic: how-to
-ms.date: 2026-08-12T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ai-usage: ai-assisted
-ms.custom: aeo-round-2
-locale: en-us
-document_id: ecf31d89-ed7b-a04e-50a6-88813b3ebbb9
-document_version_independent_id: eb50aa98-2dee-10ba-0fae-d9ca8b781575
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/list-aks-clusters.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/list-aks-clusters
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/list-aks-clusters.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/list-aks-clusters
 platformId: b906b212-0c3f-9835-54ab-09da6c310b83
+source_path: articles/aks/list-aks-clusters.md
 ---
 
-# List running Azure Kubernetes Service (AKS) clusters in an Azure subscription - Azure Kubernetes Service | Microsoft Learn
+# List running Azure Kubernetes Service (AKS) clusters in an Azure subscription - Azure Kubernetes Service
 
 You can list Azure Kubernetes Service (AKS) clusters in a subscription by using the Azure portal, Azure CLI, or the AKS REST API. Use Azure CLI or REST API results to identify which clusters are running.
 

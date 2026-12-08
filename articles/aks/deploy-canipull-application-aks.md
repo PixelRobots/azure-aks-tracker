@@ -1,57 +1,12 @@
 ---
-layout: Conceptual
 title: Deploy CanIPull to an Azure Kubernetes Service (AKS) cluster - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/deploy-canipull-application-aks
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to deploy CanIPull to an AKS cluster and test DNS resolution and the initial Azure Container Registry token exchange from a node.
-ms.topic: how-to
-ms.date: 2026-08-27T00:00:00.0000000Z
-ms.custom: aeo-round-2
-author: schaffererin
-ms.author: schaffererin
-ai-usage: ai-generated
-locale: en-us
-document_id: 68494d63-26ff-8a9e-dfa9-528ec86ce4e9
-document_version_independent_id: ae89307d-7ba2-9a83-7502-a3f6b480cb92
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/deploy-canipull-application-aks.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/deploy-canipull-application-aks
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/deploy-canipull-application-aks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/deploy-canipull-application-aks
 platformId: 43fe1083-b9b9-72f6-0924-46b32e89eafb
+source_path: articles/aks/deploy-canipull-application-aks.md
 ---
 
-# Deploy CanIPull to an Azure Kubernetes Service (AKS) cluster - Azure Kubernetes Service | Microsoft Learn
+# Deploy CanIPull to an Azure Kubernetes Service (AKS) cluster - Azure Kubernetes Service
 
 [CanIPull](https://github.com/Azure/aks-canipull) is a diagnostic tool for Azure Kubernetes Service (AKS). Deploy it by using Azure Copilot or the complete Kubernetes manifest in this article. CanIPull reads the cluster identity configuration from one selected node, checks DNS resolution for an Azure Container Registry (ACR) authentication server, and validates the initial ACR token exchange.
 

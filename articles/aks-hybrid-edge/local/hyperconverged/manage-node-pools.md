@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Manage node pools for an AKS cluster | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/manage-node-pools
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Learn how to manage multiple node pools in AKS on Azure Local.
-ms.topic: how-to
-ms.custom: devx-track-azurecli, hyperconverged
-ms.date: 2026-09-01T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.reviewer: srikantsarwa
-ms.lastreviewed: 2024-06-03T00:00:00.0000000Z
-locale: en-us
-document_id: e23b6947-b1f6-28a4-0b56-1da58825e437
-document_version_independent_id: 1a9f6102-0c81-6a88-feaf-331c6b536bbb
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/local/hyperconverged/manage-node-pools.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../../aks/toc.json
-asset_id: aks-hybrid-edge/local/hyperconverged/manage-node-pools
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/local/hyperconverged/manage-node-pools.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/manage-node-pools
 platformId: b2da931a-0aa7-6eac-19b1-85233da1a17a
+source_path: articles/aks-hybrid-edge/local/hyperconverged/manage-node-pools.md
 ---
 
-# Manage node pools for an AKS cluster | Microsoft Learn
+# Manage node pools for an AKS cluster
 
 > 
 > Applies to: AKS on Azure Local

@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Use Azure Kubernetes Fleet Manager cluster resource placement to deploy workloads across multiple clusters | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/quickstart-resource-propagation
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-adobe-target: true
-learn_banner_products:
-- azure
 description: This article describes how to use Azure Kubernetes Fleet Manager cluster resource placement to deploy workloads across clusters in a fleet.
-ms.date: 2026-07-28T00:00:00.0000000Z
-author: sjwaight
-ms.author: simonwaight
-ms.service: azure-kubernetes-fleet-manager
-ms.topic: how-to
-zone_pivot_groups: azure-portal-azure-cli
-locale: en-us
-document_id: 84009d69-dace-17f2-d003-9ce79bd07c71
-document_version_independent_id: 0b146157-3bca-3e96-f046-abf99331f985
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/kubernetes-fleet/quickstart-resource-propagation.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: kubernetes-fleet/quickstart-resource-propagation
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/kubernetes-fleet/quickstart-resource-propagation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/quickstart-resource-propagation
 platformId: 7baae6f1-f42f-14c1-0f1d-d45ad63e6a0f
+source_path: articles/kubernetes-fleet/quickstart-resource-propagation.md
 ---
 
-# Use Azure Kubernetes Fleet Manager cluster resource placement to deploy workloads across multiple clusters | Microsoft Learn
+# Use Azure Kubernetes Fleet Manager cluster resource placement to deploy workloads across multiple clusters
 
 **Applies to:** ✔️ Fleet Manager with hub cluster
 

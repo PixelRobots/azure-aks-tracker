@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Manage and remove flex nodes in AKS (preview) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/manage-and-remove-flex-nodes
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to inventory, update, upgrade, drain, detach, and remove flex nodes and their supporting access.
-author: leslielin-5
-ms.author: leslielin
-ms.topic: how-to
-ms.date: 2026-11-05T00:00:00.0000000Z
-ms.subservice: aks-nodes
-ai-usage: ai-assisted
-locale: en-us
-document_id: ffc6fdfa-b98d-b254-bea4-c685f2191aa3
-document_version_independent_id: 40182c24-ffa4-917f-ba6d-74f7b0a124e4
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/manage-and-remove-flex-nodes.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/manage-and-remove-flex-nodes
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/manage-and-remove-flex-nodes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/manage-and-remove-flex-nodes
 platformId: 4356101c-50c4-b258-e70f-608a206c21d3
+source_path: articles/aks/manage-and-remove-flex-nodes.md
 ---
 
-# Manage and remove flex nodes in AKS (preview) - Azure Kubernetes Service | Microsoft Learn
+# Manage and remove flex nodes in AKS (preview) - Azure Kubernetes Service
 
 Important
 

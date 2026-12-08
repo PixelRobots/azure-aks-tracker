@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Deploy Kafka with Strimzi on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/kafka-deploy
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: In this article, we provide guidance for deploying the Strimzi Operator and a Kafka cluster on Azure Kubernetes Service (AKS).
-ms.topic: how-to
-ms.date: 2025-09-15T00:00:00.0000000Z
-author: allyford
-ms.author: allyford
-ms.custom: stateful-workloads
-locale: en-us
-document_id: aa5b4388-d154-2852-62c3-045855f327b8
-document_version_independent_id: 96ca48da-8106-2133-7617-caa40c596f97
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/kafka-deploy.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/kafka-deploy
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/kafka-deploy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/kafka-deploy
 platformId: 0bbcc51b-c521-9b36-62ba-c7f68c8eb850
+source_path: articles/aks/kafka-deploy.md
 ---
 
-# Deploy Kafka with Strimzi on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Deploy Kafka with Strimzi on Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 In this article, you deploy the Strimzi Cluster Operator and a highly available Kafka cluster on Azure Kubernetes Service (AKS).
 

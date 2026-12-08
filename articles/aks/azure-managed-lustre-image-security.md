@@ -1,57 +1,12 @@
 ---
-layout: Conceptual
 title: Validate Azure Managed Lustre CSI Driver container image security - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/azure-managed-lustre-image-security
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to verify the integrity and origin of Azure Lustre CSI Driver container images using Notation CLI and AKS Image Integrity.
-ms.topic: how-to
-ms.subservice: aks-storage
-ms.date: 2026-11-10T00:00:00.0000000Z
-author: pauljewellmsft
-ms.author: akashdubey
-ms.reviewer: brianl
-ms.custom: sfi-image-nochange
-locale: en-us
-document_id: 84382098-6571-de3b-2751-b7f5dba2bb3f
-document_version_independent_id: ce736fd0-cb82-c278-2b61-e386276c50d7
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/azure-managed-lustre-image-security.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/azure-managed-lustre-image-security
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/azure-managed-lustre-image-security.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ae365aa9-5e19-49e1-95cb-6d0af6f19080
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/06cefb7d-f6d5-4371-a867-a6339677d3ad
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/azure-managed-lustre-image-security
 platformId: 36ccccbc-e9a5-0a81-49f5-004914af16f1
+source_path: articles/aks/azure-managed-lustre-image-security.md
 ---
 
-# Validate Azure Managed Lustre CSI Driver container image security - Azure Kubernetes Service | Microsoft Learn
+# Validate Azure Managed Lustre CSI Driver container image security - Azure Kubernetes Service
 
 Azure Lustre CSI Driver signs its container images so you can verify the integrity and origin of the images you use. The signing process uses a public/private key pair to prove that Microsoft built a container image by creating a digital signature and adding it to the image. This article provides the steps to verify that an image was signed by Microsoft.
 

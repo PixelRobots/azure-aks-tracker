@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Deploy AWS event-driven workflow (EDW) workload to Azure - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/eks-edw-deploy
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to deploy an AWS EDW workflow to Azure and how to validate your deployment.
-ms.topic: how-to
-ms.date: 2024-06-20T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.custom: aks-migration
-locale: en-us
-document_id: f45d3289-a037-4491-46df-eec75f1aa2cf
-document_version_independent_id: 22d85733-3e59-a013-cb27-5deafc2ff270
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/eks-edw-deploy.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/eks-edw-deploy
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/eks-edw-deploy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/54918a83-0404-4863-9c91-715186c1f582
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b26f5f7a-0913-4a95-8337-ed7543902f2d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/eks-edw-deploy
 platformId: 87a2786b-0910-c536-f0c5-06b62c4df668
+source_path: articles/aks/eks-edw-deploy.md
 ---
 
-# Deploy AWS event-driven workflow (EDW) workload to Azure - Azure Kubernetes Service | Microsoft Learn
+# Deploy AWS event-driven workflow (EDW) workload to Azure - Azure Kubernetes Service
 
 In this article, you will deploy an [AWS EDW workload](eks-edw-overview) to Azure.
 

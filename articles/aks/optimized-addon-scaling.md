@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Enable cost optimized add-on scaling on your Azure Kubernetes Service (AKS) cluster (Preview) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/optimized-addon-scaling
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: This article provides an overview of the add-on scaling feature in Azure Kubernetes Service (AKS).
-ms.author: schaffererin
-author: schaffererin
-ms.topic: how-to
-ms.custom: aks-scaling
-ms.date: 2025-05-20T00:00:00.0000000Z
-ai-usage: ai-assisted
-locale: en-us
-document_id: 23d47d7d-a4df-eac1-eac4-68dc213cc025
-document_version_independent_id: c85aa539-99e4-0646-7222-94d21db5f278
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/optimized-addon-scaling.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/optimized-addon-scaling
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/optimized-addon-scaling.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/optimized-addon-scaling
 platformId: 46484280-2be1-f9c7-d2d0-ba0457e3bac6
+source_path: articles/aks/optimized-addon-scaling.md
 ---
 
-# Enable cost optimized add-on scaling on your Azure Kubernetes Service (AKS) cluster (Preview) - Azure Kubernetes Service | Microsoft Learn
+# Enable cost optimized add-on scaling on your Azure Kubernetes Service (AKS) cluster (Preview) - Azure Kubernetes Service
 
 This article provides an overview of cost optimized add-on scaling in Azure Kubernetes Service (AKS). With cost-optimized add-on scaling, you can manage add-ons that require custom CPU and memory by overriding default configurations or enabling autoscaling. This feature ensures that resources aren't overly allocated to add-on pods, improving cost savings and cluster efficiency.
 

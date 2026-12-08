@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Rearchitect AWS EKS web application for Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/eks-web-rearchitect
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Understand the architectural differences and steps to replicate the AWS EKS web application workload and AWS WAF protection in Azure.
-author: schaffererin
-ms.author: schaffererin
-ms.topic: how-to
-ms.date: 2024-10-31T00:00:00.0000000Z
-ms.custom: aks-migration - migration - aws-to-azure - eks-to-aks
-locale: en-us
-document_id: 03f0af22-e0b4-3005-92d3-e40eb1627edb
-document_version_independent_id: c82973e8-f8e2-b480-afb3-5e4398f49b23
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/eks-web-rearchitect.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/eks-web-rearchitect
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/eks-web-rearchitect.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d4cf20b3-3e54-4ed9-8b09-370a52eee81b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9ecc2643-be13-4271-a1f4-87114737d63a
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/eks-web-rearchitect
 platformId: 9080b251-370d-ab0b-907e-f9df1e0bd4f1
+source_path: articles/aks/eks-web-rearchitect.md
 ---
 
-# Rearchitect AWS EKS web application for Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Rearchitect AWS EKS web application for Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 Now that you have a better understanding of the platform differences between AWS and Azure, let's examine the web application architecture on AWS and the modifications needed to make it compatible with [Azure Kubernetes Service (AKS)](what-is-aks).
 

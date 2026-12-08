@@ -1,58 +1,12 @@
 ---
-layout: Conceptual
 title: Manage model deployments with AI Manager (preview) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/ai-manager/manage-deployments
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Check a model deployment's status, change its scaling settings, or delete the deployment.
-ai-usage: ai-assisted
-author: asabbour
-ms.author: asabbour
-ms.topic: how-to
-ms.date: 2026-10-13T00:00:00.0000000Z
-ms.custom: devx-track-azurecli
-zone_pivot_groups: azure-portal-azure-cli
-locale: en-us
-document_id: 1b26b134-63b2-603b-3106-5878cdd8f1c9
-document_version_independent_id: d3f59ae8-d188-8efd-5b76-2bd979951da8
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/ai-manager/manage-deployments.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: ../toc.json
-asset_id: aks/ai-manager/manage-deployments
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/ai-manager/manage-deployments.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/ai-manager/manage-deployments
 platformId: 1a6024d2-dc7f-5447-516d-5958f04c49ae
+source_path: articles/aks/ai-manager/manage-deployments.md
 ---
 
-# Manage model deployments with AI Manager (preview) - Azure Kubernetes Service | Microsoft Learn
+# Manage model deployments with AI Manager (preview) - Azure Kubernetes Service
 
 Use the Azure CLI or the Azure portal to inspect a model deployment, update its replica settings, or delete that deployment without deleting its namespace or AI Manager.
 

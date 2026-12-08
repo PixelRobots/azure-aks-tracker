@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Manage Public Content in Private Container Registry - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/buffer-gate-public-content
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Practices and workflows in Azure Container Registry to manage dependencies on public images from Docker Hub and other public content
-ms.topic: how-to
-ms.date: 2025-02-28T00:00:00.0000000Z
-locale: en-us
-document_id: 6e74e635-1d2b-7c92-557f-b56aa48bdbb6
-document_version_independent_id: 5cf9a7ca-cf30-bed0-a0a2-4e47e2634153
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/buffer-gate-public-content.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-interactive_type: azurecli,azurepowershell
-toc_rel: toc.json
-asset_id: container-registry/buffer-gate-public-content
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/buffer-gate-public-content.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/buffer-gate-public-content
 platformId: 1c718e01-4b19-963f-c013-34e8ef296521
+source_path: articles/container-registry/buffer-gate-public-content.md
 ---
 
-# Manage Public Content in Private Container Registry - Azure Container Registry | Microsoft Learn
+# Manage Public Content in Private Container Registry - Azure Container Registry
 
 This article provides an overview of practices and workflows to use a local registry, such as an [Azure container registry](container-registry-intro) to maintain copies of public content, including container images in Docker Hub.
 

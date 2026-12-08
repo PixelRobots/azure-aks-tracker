@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Improve network fault tolerance in Azure Kubernetes Service using TCP keepalive - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/improve-network-fault-tolerance-in-aks-using-tcp-keepalive
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to use TCP keepalive to enhance network fault tolerance in cloud applications hosted in Azure Kubernetes Service.
-ms.topic: concept-article
-ms.author: rhulrai
-author: rahulrai-in
-ms.subservice: aks-networking
-ms.date: 2024-11-30T00:00:00.0000000Z
-locale: en-us
-document_id: 418454e9-febb-4522-5e89-b3ec58f19a02
-document_version_independent_id: 44193b80-c106-8c2e-4940-fe4dcf7a5bb5
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/improve-network-fault-tolerance-in-aks-using-tcp-keepalive.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/improve-network-fault-tolerance-in-aks-using-tcp-keepalive
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/improve-network-fault-tolerance-in-aks-using-tcp-keepalive.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f98c9a19-e481-4f15-8047-76b641e6ed57
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f5685781-a4fd-40f1-8126-59abde4643bf
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/improve-network-fault-tolerance-in-aks-using-tcp-keepalive
 platformId: fd492d2a-4ad5-1ff0-38af-276eb6b36331
+source_path: articles/aks/improve-network-fault-tolerance-in-aks-using-tcp-keepalive.md
 ---
 
-# Improve network fault tolerance in Azure Kubernetes Service using TCP keepalive - Azure Kubernetes Service | Microsoft Learn
+# Improve network fault tolerance in Azure Kubernetes Service using TCP keepalive - Azure Kubernetes Service
 
 In a standard Transmission Control Protocol (TCP) connection, no data flows between the peers when the connection is idle. Therefore, applications or API requests that use TCP to communicate with servers handling long-running requests might have to rely on connection timeouts to become aware of the termination or loss of connection. This article illustrates the use of TCP keepalive to enhance fault tolerance in applications hosted in Azure Kubernetes Service (AKS).
 

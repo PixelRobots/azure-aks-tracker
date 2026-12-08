@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Azure Kubernetes Application Network Supported Versions (Preview) | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/application-network/supported-versions
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
 description: Learn about the supported versions of Azure Kubernetes Application Network, their compatible AKS versions, and how to check available versions in your region.
-author: Kochhars
-ms.author: kochhars
-ms.service: azure-kubernetes-app-net
-ms.topic: concept-article
-ms.date: 2026-10-30T00:00:00.0000000Z
-ai-usage: ai-assisted
-locale: en-us
-document_id: 5ee4cde3-8843-f566-a708-d7cde6e00904
-document_version_independent_id: 304fc12c-192f-27f9-5d8c-f1606677fe3b
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/application-network/supported-versions.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: application-network/supported-versions
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/application-network/supported-versions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/application-network/supported-versions
 platformId: de7550bd-90c2-251c-4d4f-7af1eb0fb5ef
+source_path: articles/application-network/supported-versions.md
 ---
 
-# Azure Kubernetes Application Network Supported Versions (Preview) | Microsoft Learn
+# Azure Kubernetes Application Network Supported Versions (Preview)
 
 Important
 

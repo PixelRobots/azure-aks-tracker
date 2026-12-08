@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Multi-cluster DNS-based load balancing with Azure Kubernetes Fleet Manager | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-dns-load-balancing
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
 description: Understand how Fleet Manager supports DNS-based load balancing for placed workloads.
-ms.date: 2026-05-14T00:00:00.0000000Z
-author: sjwaight
-ms.author: simonwaight
-ms.service: azure-kubernetes-fleet-manager
-ms.topic: concept-article
-locale: en-us
-document_id: 2a8da6d5-47c9-7fe2-6629-138f05b65236
-document_version_independent_id: f3daf3ed-5374-e9d7-dc05-9df482a29d69
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/kubernetes-fleet/concepts-dns-load-balancing.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: kubernetes-fleet/concepts-dns-load-balancing
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/kubernetes-fleet/concepts-dns-load-balancing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a21829dd-8109-415c-84d3-07c42e4d33fd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/70f417fa-3512-48b5-a80a-bb8985120ba9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-dns-load-balancing
 platformId: 696c976d-210e-ed75-ebdd-e7cdb4a0088b
+source_path: articles/kubernetes-fleet/concepts-dns-load-balancing.md
 ---
 
-# Multi-cluster DNS-based load balancing with Azure Kubernetes Fleet Manager | Microsoft Learn
+# Multi-cluster DNS-based load balancing with Azure Kubernetes Fleet Manager
 
 **Applies to**: ✔️ Fleet Manager with hub cluster
 

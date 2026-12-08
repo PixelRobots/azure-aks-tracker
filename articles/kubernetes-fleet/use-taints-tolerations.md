@@ -1,49 +1,12 @@
 ---
-layout: Conceptual
 title: Use Taints on Member Clusters and Tolerations on Resource Placements in Azure Kubernetes Fleet Manager | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/use-taints-tolerations
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
 description: Learn how to use taints on MemberCluster resources and tolerations on ClusterResourcePlacement and ResourcePlacement resources in Azure Kubernetes Fleet Manager.
-ms.topic: how-to
-ms.date: 2025-12-08T00:00:00.0000000Z
-author: sjwaight
-ms.author: simonwaight
-ms.service: azure-kubernetes-fleet-manager
-locale: en-us
-document_id: 56f93778-591a-5157-483b-090cf0ad6caa
-document_version_independent_id: 2e05d888-9605-1851-6d13-8f45d4af30e1
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/kubernetes-fleet/use-taints-tolerations.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: kubernetes-fleet/use-taints-tolerations
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/kubernetes-fleet/use-taints-tolerations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/use-taints-tolerations
 platformId: 79fa5bd6-f995-d502-1378-6953183673d4
+source_path: articles/kubernetes-fleet/use-taints-tolerations.md
 ---
 
-# Use Taints on Member Clusters and Tolerations on Resource Placements in Azure Kubernetes Fleet Manager | Microsoft Learn
+# Use Taints on Member Clusters and Tolerations on Resource Placements in Azure Kubernetes Fleet Manager
 
 This article explains how to add or remove taints on `MemberCluster` resources and tolerations on `ClusterResourcePlacement` and `ResourcePlacement` resources in Azure Kubernetes Fleet Manager.
 

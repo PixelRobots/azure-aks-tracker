@@ -1,48 +1,12 @@
 ---
-layout: Conceptual
 title: Capture a Windows container dump file from a Windows node in an AKS cluster - Azure | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/logs/capture-container-dump-windows-node-aks
-breadcrumb_path: /support/breadcrumb/toc.json
-feedback_system: Standard
-recommendations: true
-uhfHeaderId: Azure
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-manager: dcscontentpm
-audience: itpro
-author: kaushika-msft
-ms.author: abelch
-ms.topic: troubleshooting
 description: Learn how to capture a Windows container dump file from an AKS Windows node and download it for analysis. Follow the steps to troubleshoot faster.
-ms.date: 2024-04-17T00:00:00.0000000Z
-ms.reviewer: jarrettr
-ms.service: azure-kubernetes-service
-ms.custom: sap:Monitoring and Logging
-locale: en-us
-document_id: bd6e6d12-82c3-736d-148a-02623eaf4263
-document_version_independent_id: bd6e6d12-82c3-736d-148a-02623eaf4263
-original_content_git_url: https://github.com/MicrosoftDocs/SupportArticles-docs-pr/blob/live/support/azure/azure-kubernetes/logs/capture-container-dump-windows-node-aks.md
-site_name: Docs
-depot_name: MSDN.support1-docset
-page_type: conceptual
-toc_rel: ../toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.support1-docset/{branchName}{pdfName}
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: azure/azure-kubernetes/logs/capture-container-dump-windows-node-aks
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: support/azure/azure-kubernetes/logs/capture-container-dump-windows-node-aks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/logs/capture-container-dump-windows-node-aks
 platformId: 999308a0-a042-28a1-d888-617657984526
+source_path: support/azure/azure-kubernetes/logs/capture-container-dump-windows-node-aks.md
 ---
 
-# Capture a Windows container dump file from a Windows node in an AKS cluster - Azure | Microsoft Learn
+# Capture a Windows container dump file from a Windows node in an AKS cluster - Azure
 
 ## Summary
 

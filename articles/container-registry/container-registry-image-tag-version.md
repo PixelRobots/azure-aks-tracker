@@ -1,50 +1,12 @@
 ---
-layout: Conceptual
 title: Image Tag Best Practices - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-image-tag-version
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Best practices for tagging and versioning Docker container images when pushing images to and pulling images from an Azure container registry
-ms.topic: best-practice
-ms.date: 2023-10-31T00:00:00.0000000Z
-locale: en-us
-document_id: 950ac2f1-bd44-e6f4-7731-c40b423dfde5
-document_version_independent_id: 8449435e-60f6-217a-a3b9-d2b5e067b018
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-image-tag-version.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/container-registry-image-tag-version
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/container-registry-image-tag-version.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-image-tag-version
 platformId: 9c975460-2e23-c067-0cb4-ea391878e7ea
+source_path: articles/container-registry/container-registry-image-tag-version.md
 ---
 
-# Image Tag Best Practices - Azure Container Registry | Microsoft Learn
+# Image Tag Best Practices - Azure Container Registry
 
 When pushing container images to a container registry and then deploying them, you need a strategy for image tagging and versioning. This article discusses two approaches and where each fits during the container lifecycle:
 

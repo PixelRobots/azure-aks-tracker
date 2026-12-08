@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Set up container network metrics for Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/container-network-observability-how-to
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Enable container network metrics on AKS, collect them with Prometheus, and view networking dashboards in the Azure portal without creating a Grafana instance.
-author: Khushbu-Parekh
-ms.author: kparekh
-ms.subservice: aks-networking
-ms.topic: how-to
-ms.date: 2026-11-04T00:00:00.0000000Z
-ms.custom: template-how-to-pattern, devx-track-azurecli
-locale: en-us
-document_id: a49be392-8fe4-c717-c07a-34dfe3ca8834
-document_version_independent_id: d13222b2-4f67-0cf6-25df-42a6c9cc1195
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/container-network-observability-how-to.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/container-network-observability-how-to
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/container-network-observability-how-to.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/970f20f1-2f12-4aa9-9c95-c00fe1f5e722
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/432c4950-b799-4ed5-93d5-b9b2934edf7d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/container-network-observability-how-to
 platformId: e732439b-307c-de0b-bf7f-bd8cf3ddd2f4
+source_path: articles/aks/container-network-observability-how-to.md
 ---
 
-# Set up container network metrics for Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Set up container network metrics for Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 Use container network metrics to identify packet drops, investigate DNS behavior, and find the workloads involved in network issues. This guide enables collection on Azure Kubernetes Service (AKS), connects it to a Prometheus backend, and shows you how to view network health in the ACNS Grafana dashboards.
 

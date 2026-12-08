@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Prepare the Infrastructure for Deploying Kafka on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/kafka-infrastructure
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: In this article, you prepare the infrastructure for deploying a Kafka cluster on Azure Kubernetes Service (AKS) using the Strimzi Operator.
-ms.topic: how-to
-ms.date: 2025-09-15T00:00:00.0000000Z
-author: allyford
-ms.author: allyford
-zone_pivot_groups: azure-cli-or-terraform
-ms.custom: stateful-workloads
-locale: en-us
-document_id: f2190a52-4450-122f-3ae5-8698861da32b
-document_version_independent_id: 14ba308b-cf8a-49c3-9bd2-4c9e96fca369
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/kafka-infrastructure.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/kafka-infrastructure
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/kafka-infrastructure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/kafka-infrastructure
 platformId: 799a8c28-e87c-6f85-9ca8-56cfb233d829
+source_path: articles/aks/kafka-infrastructure.md
 ---
 
-# Prepare the Infrastructure for Deploying Kafka on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Prepare the Infrastructure for Deploying Kafka on Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 In this article, you prepare the infrastructure for deploying a Kafka cluster on Azure Kubernetes Service (AKS).
 

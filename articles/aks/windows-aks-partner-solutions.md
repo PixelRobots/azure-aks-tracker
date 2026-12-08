@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Windows AKS partner solutions - Windows Server Container Partner Solutions | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/windows-aks-partner-solutions
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Find partner-tested solutions that enable you to build, test, deploy, manage, and monitor your Windows-based apps on Windows containers on AKS.
-ms.topic: concept-article
-ms.custom: aks-windows
-ms.date: 2023-09-26T00:00:00.0000000Z
-ms.author: schaffererin
-author: schaffererin
-locale: en-us
-document_id: 0c6719a5-adcd-b4d1-faaa-84670c6d8ab9
-document_version_independent_id: fa37e8e7-7455-53d4-c859-dd7c905c2348
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/windows-aks-partner-solutions.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/windows-aks-partner-solutions
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/windows-aks-partner-solutions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/windows-aks-partner-solutions
 platformId: c9e5d1ec-bdbe-df10-d520-641b0e411343
+source_path: articles/aks/windows-aks-partner-solutions.md
 ---
 
-# Windows AKS partner solutions - Windows Server Container Partner Solutions | Microsoft Learn
+# Windows AKS partner solutions - Windows Server Container Partner Solutions
 
 Microsoft collaborates with partners to ensure your build, test, deployment, configuration, and monitoring of your applications perform optimally with Windows containers on AKS.
 

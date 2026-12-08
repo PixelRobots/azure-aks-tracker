@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Defining a rollout strategy for Azure Kubernetes Fleet Manager resource placement | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-placement-rollout-strategy
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-adobe-target: true
-learn_banner_products:
-- azure
 description: This article describes how to define a rollout strategy for Fleet Manager's resource placement.
-ms.date: 2026-07-28T00:00:00.0000000Z
-author: sjwaight
-ms.author: simonwaight
-ms.service: azure-kubernetes-fleet-manager
-ms.topic: concept-article
-ai-usage: ai-assisted
-zone_pivot_groups: cluster-namespace-scope
-locale: en-us
-document_id: 87fec237-2de7-83f3-dabd-c80c3c2ffb03
-document_version_independent_id: a7b3e0a9-9d28-cc47-9aad-8cb511f630b3
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/kubernetes-fleet/concepts-placement-rollout-strategy.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: kubernetes-fleet/concepts-placement-rollout-strategy
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/kubernetes-fleet/concepts-placement-rollout-strategy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-placement-rollout-strategy
 platformId: d04c7231-802c-cfc4-2256-0a123f6b88ee
+source_path: articles/kubernetes-fleet/concepts-placement-rollout-strategy.md
 ---
 
-# Defining a rollout strategy for Azure Kubernetes Fleet Manager resource placement | Microsoft Learn
+# Defining a rollout strategy for Azure Kubernetes Fleet Manager resource placement
 
 **Applies to:** ✔️ Fleet Manager with hub cluster
 

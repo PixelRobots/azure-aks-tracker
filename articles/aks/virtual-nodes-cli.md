@@ -1,58 +1,12 @@
 ---
-layout: Conceptual
 title: Create virtual nodes in Azure Kubernetes Service (AKS) using Azure CLI - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/virtual-nodes-cli
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to use Azure CLI to create an Azure Kubernetes Services (AKS) cluster that uses virtual nodes to run pods.
-ms.topic: concept-article
-ms.date: 2023-08-28T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.custom: references_regions, devx-track-azurecli
-ms.subservice: aks-nodes
-ai-usage: ai-assisted
-locale: en-us
-document_id: 76ad7e7b-18b3-57c0-24a5-53576cc75643
-document_version_independent_id: 95bcce24-48db-9b52-afa7-1b06f09c1902
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/virtual-nodes-cli.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/virtual-nodes-cli
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/virtual-nodes-cli.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/virtual-nodes-cli
 platformId: 1e725812-0fb0-6d74-0d58-9389f27938fe
+source_path: articles/aks/virtual-nodes-cli.md
 ---
 
-# Create virtual nodes in Azure Kubernetes Service (AKS) using Azure CLI - Azure Kubernetes Service | Microsoft Learn
+# Create virtual nodes in Azure Kubernetes Service (AKS) using Azure CLI - Azure Kubernetes Service
 
 Virtual nodes enable network communication between pods that run in Azure Container Instances (ACI) and AKS clusters. To provide this communication, you create a virtual network subnet and assign delegated permissions. Virtual nodes only work with AKS clusters created using *advanced* networking (Azure CNI). By default, AKS clusters are created with *basic* networking (kubenet). This article shows you how to create a virtual network and subnets, then deploy an AKS cluster that uses advanced networking.
 

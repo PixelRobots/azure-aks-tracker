@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Configure SELinux security in Azure Linux | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/security-enhanced-linux-security
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-manager: kumud
 description: Inspect SELinux enforcement and workload contexts, resolve policy denials, move workloads to enforcing mode, and port custom policy or AppArmor-confined workloads to Azure Linux.
-author: pallakatos
-ms.author: schaffererin
-ms.service: microsoft-linux
-ms.custom: linux-related-content
-ms.topic: how-to
-ai-usage: ai-assisted
-ms.date: 2026-10-13T00:00:00.0000000Z
-locale: en-us
-document_id: 024d0665-9bed-686b-c73a-4726b2c53b3f
-document_version_independent_id: 8ac1de11-1110-7e1e-ba6d-31c2b7a0a1d4
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-linux/security-enhanced-linux-security.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-linux/security-enhanced-linux-security
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-linux/security-enhanced-linux-security.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/security-enhanced-linux-security
 platformId: dd938710-d637-61cb-b0b7-f972d1ea6822
+source_path: articles/azure-linux/security-enhanced-linux-security.md
 ---
 
-# Configure SELinux security in Azure Linux | Microsoft Learn
+# Configure SELinux security in Azure Linux
 
 Security-Enhanced Linux (SELinux) controls access through process and object labels. Its policy determines which operations a process can perform on labeled resources.
 

@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Use Azure RBAC for AKS on Azure Local for multi-rack deployments | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/multi-rack/use-azure-rbac
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Learn how to enable and use Azure role-based access control (RBAC) with Microsoft Entra ID to authorize Kubernetes API requests on AKS on Azure Local for multi-rack deployments.
-ms.topic: how-to
-ms.custom: devx-track-azurecli, multi-rack
-ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: rickbartra
-author: rickbartra
-locale: en-us
-document_id: ba1494c8-e337-1557-5923-dfac424b0223
-document_version_independent_id: 2e074a0a-dba1-b1e6-11e2-000737066d83
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/local/multi-rack/use-azure-rbac.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../../aks/toc.json
-asset_id: aks-hybrid-edge/local/multi-rack/use-azure-rbac
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/local/multi-rack/use-azure-rbac.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8046779e-b7d2-4c26-a33a-778fd8bd444c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ce51d519-8846-4bc1-819c-a72fbd6651b2
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/multi-rack/use-azure-rbac
 platformId: 2dcdaff0-b74a-72f5-97db-354833e76f68
+source_path: articles/aks-hybrid-edge/local/multi-rack/use-azure-rbac.md
 ---
 
-# Use Azure RBAC for AKS on Azure Local for multi-rack deployments | Microsoft Learn
+# Use Azure RBAC for AKS on Azure Local for multi-rack deployments
 
 This article describes how to enable Azure role-based access control (RBAC) on an AKS on Azure Local for multi-rack deployments cluster. Infrastructure administrators can use Azure role-based access control (Azure RBAC) to control who can access the *kubeconfig* file and the permissions they have. Kubernetes operators can interact with Kubernetes clusters using the **kubectl** tool based on the given permissions. By using Azure RBAC, administrators can authorize Kubernetes API requests by using Microsoft Entra ID identities and Azure role assignments instead of managing Kubernetes `RoleBinding` and `ClusterRoleBinding` resources manually.
 

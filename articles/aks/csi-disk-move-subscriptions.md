@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Move Azure Disk persistent volumes to another AKS cluster in the same or a different subscription - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/csi-disk-move-subscriptions
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to move a persistent volume between Azure Kubernetes Service clusters in the same subscription or a different subscription.
-author: schaffererin
-ms.author: schaffererin
-ms.topic: how-to
-ms.subservice: aks-storage
-ms.date: 2024-04-08T00:00:00.0000000Z
-locale: en-us
-document_id: bfcbe5f0-1a9e-dadb-5b89-2680897f60c8
-document_version_independent_id: e416ee6a-717e-64a9-4df3-dcba6e658253
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/csi-disk-move-subscriptions.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/csi-disk-move-subscriptions
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/csi-disk-move-subscriptions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/csi-disk-move-subscriptions
 platformId: 8b2e689b-b5e3-66cd-2d05-5ca9046bb48a
+source_path: articles/aks/csi-disk-move-subscriptions.md
 ---
 
-# Move Azure Disk persistent volumes to another AKS cluster in the same or a different subscription - Azure Kubernetes Service | Microsoft Learn
+# Move Azure Disk persistent volumes to another AKS cluster in the same or a different subscription - Azure Kubernetes Service
 
 This article describes how to safely move Azure Disk persistent volumes from one Azure Kubernetes Service (AKS) cluster to another in the same subscription or in a different subscription. The target subscription must be in the same region.
 

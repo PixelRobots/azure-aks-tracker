@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Use dynamic resource allocation for NVIDIA GPU nodes in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/managed-dra-for-gpus
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Use Kubernetes dynamic resource allocation in AKS to express GPU requirements, schedule workloads with resource claims, and verify GPU access.
-author: sdesai345
-ms.author: sachidesai
-ms.date: 2026-11-07T00:00:00.0000000Z
-ms.topic: how-to
-ms.subservice: aks-nodes
-locale: en-us
-document_id: 84c7fa7c-3bb2-38b2-cb23-835267fe2588
-document_version_independent_id: 53427c57-f140-ca86-cedb-d081d81b88e7
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/managed-dra-for-gpus.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/managed-dra-for-gpus
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/managed-dra-for-gpus.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/managed-dra-for-gpus
 platformId: e3ac3533-d76f-6f29-be15-708154727425
+source_path: articles/aks/managed-dra-for-gpus.md
 ---
 
-# Use dynamic resource allocation for NVIDIA GPU nodes in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Use dynamic resource allocation for NVIDIA GPU nodes in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 [Dynamic resource allocation (DRA)](https://kubernetes.io/docs/concepts/resource-management/dynamic-resource-allocation/) is a Kubernetes standard for requesting devices through resource claims. Instead of requesting only a GPU count through an extended resource limit such as `nvidia.com/gpu`, teams can express device requirements and let Kubernetes consider those requirements alongside workload placement and available devices. Azure Kubernetes Service (AKS) provides managed GPU support for using DRA on NVIDIA GPU node pools.
 

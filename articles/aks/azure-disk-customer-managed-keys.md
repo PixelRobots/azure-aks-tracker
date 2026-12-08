@@ -1,57 +1,12 @@
 ---
-layout: Conceptual
 title: Use a customer-managed key to encrypt Azure managed disks in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/azure-disk-customer-managed-keys
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Bring your own keys (BYOK) to encrypt managed OS and data disks in AKS.
-ms.topic: concept-article
-ms.custom: devx-track-azurecli
-ms.subservice: aks-storage
-ms.date: 2024-02-01T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-locale: en-us
-document_id: 649ea5fd-2765-916a-3663-d51fd65c91a7
-document_version_independent_id: 11e1c48c-cdff-598e-6b46-b0416cd1ab62
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/azure-disk-customer-managed-keys.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/azure-disk-customer-managed-keys
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/azure-disk-customer-managed-keys.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/azure-disk-customer-managed-keys
 platformId: ef88ae21-8d86-4568-148f-ff12b3d06ac1
+source_path: articles/aks/azure-disk-customer-managed-keys.md
 ---
 
-# Use a customer-managed key to encrypt Azure managed disks in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Use a customer-managed key to encrypt Azure managed disks in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 Azure encrypts all data in a managed disk at rest. By default, data is encrypted with Microsoft-managed keys. For more control over encryption keys, you can supply customer-managed keys to use for encryption at rest for both the OS and data disks for your AKS clusters.
 

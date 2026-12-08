@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Enable Premium SSD v2 support on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-premium-v2-disks
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to enable and configure Premium SSD v2 disks in an Azure Kubernetes Service (AKS) cluster.
-ms.topic: how-to
-ms.date: 2023-04-25T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.subservice: aks-storage
-locale: en-us
-document_id: 637044b0-9735-75df-76ef-1e7370eb03c2
-document_version_independent_id: 43c25105-5efc-30b4-a0b0-12ae339ad678
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/use-premium-v2-disks.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/use-premium-v2-disks
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/use-premium-v2-disks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-premium-v2-disks
 platformId: e2de8275-76bf-82b1-2c96-c744b69be848
+source_path: articles/aks/use-premium-v2-disks.md
 ---
 
-# Enable Premium SSD v2 support on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Enable Premium SSD v2 support on Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 [Azure Premium SSD v2 disks](/en-us/azure/virtual-machines/disks-types#premium-ssd-v2) offer IO-intense enterprise workloads, a consistent submillisecond disk latency, and high IOPS and throughput. The performance (capacity, throughput, and IOPS) of Premium SSD v2 disks can be independently configured at any time, making it easier for more scenarios to be cost efficient while meeting performance needs.
 

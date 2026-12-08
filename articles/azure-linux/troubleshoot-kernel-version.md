@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot Outdated Kernel Versions in Azure Linux Container Host Node Images | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/troubleshoot-kernel-version
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-manager: kumud
 description: Guidance on troubleshooting issues where Azure Linux Container Host node images in AKS are running outdated kernel versions, including identifying symptoms, understanding causes, and applying solutions.
-author: kavyamsft
-ms.author: schaffererin
-ms.service: microsoft-linux
-ms.custom: linux-related-content
-ms.topic: troubleshooting-general
-ms.date: 2026-04-28T00:00:00.0000000Z
-locale: en-us
-document_id: 6d842cc4-adc2-770f-b926-92b1d6453e31
-document_version_independent_id: bcd34bf5-ba8c-7855-5505-235bdfeae59f
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-linux/troubleshoot-kernel-version.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: azure-linux/troubleshoot-kernel-version
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-linux/troubleshoot-kernel-version.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/troubleshoot-kernel-version
 platformId: a28d871e-f8af-0beb-5b89-f77e0fdf7420
+source_path: articles/azure-linux/troubleshoot-kernel-version.md
 ---
 
-# Troubleshoot Outdated Kernel Versions in Azure Linux Container Host Node Images | Microsoft Learn
+# Troubleshoot Outdated Kernel Versions in Azure Linux Container Host Node Images
 
 During migration or when adding new node pools to your Azure Linux Container Host, you might encounter issues with outdated kernel versions. [Azure Kubernetes Service (AKS)](/en-us/azure/aks/intro-kubernetes) releases a new Azure Linux node image every week, which is used for new node pools and as the starting image for scaling up. However, older node pools might not be updating their kernel versions as expected.
 

@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Deploy infrastructure for Ray and Kueue on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/deploy-ray-infrastructure
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to deploy the AKS cluster, KubeRay operator, Kueue controller, and Azure Blob storage for running Ray AI workloads.
-ms.topic: how-to
-ms.date: 2026-06-26T00:00:00.0000000Z
-author: feiskyer
-ms.author: peni
-ms.custom: stateful-workloads
-locale: en-us
-document_id: ec347641-6b9b-9b47-c9a7-86202c29b64c
-document_version_independent_id: 8de83382-4831-496e-fb87-0da9337ca23f
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/deploy-ray-infrastructure.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/deploy-ray-infrastructure
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/deploy-ray-infrastructure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/deploy-ray-infrastructure
 platformId: cd3b0893-ac38-dd52-911d-21923245dbb8
+source_path: articles/aks/deploy-ray-infrastructure.md
 ---
 
-# Deploy infrastructure for Ray and Kueue on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Deploy infrastructure for Ray and Kueue on Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 In this article, you deploy the infrastructure required to run Ray AI workloads with Kueue on Azure Kubernetes Service (AKS). The Terraform module provisions an AKS cluster with GPU node pools, installs the KubeRay operator and Kueue controller via Helm, creates Azure Blob Storage with pre-staged datasets, and configures workload identity for secure access.
 

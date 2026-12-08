@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Migrate from application routing Ingress-Nginx to the application routing Gateway API implementation on AKS - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/app-routing-nginx-to-gateway-api-migration
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Step-by-step guide to migrate ingress traffic from the application routing add-on with ingress-nginx to the application routing Gateway API (Istio) implementation on Azure Kubernetes Service with zero downtime.
-ms.subservice: aks-networking
-ms.custom: devx-track-azurecli
-author: KingOliver
-ms.topic: how-to
-ms.date: 2026-10-21T00:00:00.0000000Z
-ms.author: kingoliver
-locale: en-us
-document_id: 9be89d6e-347c-4e69-479a-d85b8afad691
-document_version_independent_id: eace780a-a474-0596-8afd-ebc4ecf575af
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/app-routing-nginx-to-gateway-api-migration.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/app-routing-nginx-to-gateway-api-migration
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/app-routing-nginx-to-gateway-api-migration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f98c9a19-e481-4f15-8047-76b641e6ed57
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f5685781-a4fd-40f1-8126-59abde4643bf
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/app-routing-nginx-to-gateway-api-migration
 platformId: 74b22fcf-d86f-937e-1437-477349327c96
+source_path: articles/aks/app-routing-nginx-to-gateway-api-migration.md
 ---
 
-# Migrate from application routing Ingress-Nginx to the application routing Gateway API implementation on AKS - Azure Kubernetes Service | Microsoft Learn
+# Migrate from application routing Ingress-Nginx to the application routing Gateway API implementation on AKS - Azure Kubernetes Service
 
 This article describes how to migrate workloads from the [application routing add-on with ingress-nginx](app-routing) to the [application routing Gateway API implementation](app-routing-gateway-api), which serves traffic through the Kubernetes [Gateway API](https://gateway-api.sigs.k8s.io/). The two data planes can run side-by-side on the same AKS cluster, which lets you perform a zero-downtime cutover by shifting client traffic with DNS instead of an in-place swap.
 

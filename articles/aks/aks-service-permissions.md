@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: AKS service permissions reference - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/aks-service-permissions
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Reference for the Azure permissions required by the identity creating an AKS cluster, the cluster identity at runtime, and AKS node access.
-ms.topic: reference
-ms.subservice: aks-security
-ms.date: 2026-04-19T00:00:00.0000000Z
-author: shashankbarsin
-ms.author: shasb
-ai-usage: ai-assisted
-locale: en-us
-document_id: 58dae33f-8406-90e9-d9a9-7c12c9ddd4ea
-document_version_independent_id: 3031bf4b-6726-a0f5-25b9-fc57cc550a60
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/aks-service-permissions.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/aks-service-permissions
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/aks-service-permissions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f98c9a19-e481-4f15-8047-76b641e6ed57
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f5685781-a4fd-40f1-8126-59abde4643bf
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/aks-service-permissions
 platformId: 59b93a2c-45d9-4808-3d58-d7f70e249088
+source_path: articles/aks/aks-service-permissions.md
 ---
 
-# AKS service permissions reference - Azure Kubernetes Service | Microsoft Learn
+# AKS service permissions reference - Azure Kubernetes Service
 
 When creating a cluster, AKS generates or modifies resources it needs (like VMs and NICs) to create and run the cluster on behalf of the user. This identity is distinct from the cluster's identity permission, which is created during cluster creation.
 

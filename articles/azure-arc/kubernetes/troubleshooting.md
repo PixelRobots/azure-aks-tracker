@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot platform issues for Azure Arc-enabled Kubernetes clusters - Azure Arc | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/troubleshooting
-breadcrumb_path: ../../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: davidsmatlak
-learn_banner_products:
-- azure
-ms.reviewer: davidsmatlak
-ms.author: ponatara
-ms.service: azure-arc
-ms.subservice: azure-arc-kubernetes
-ms.date: 2026-03-30T00:00:00.0000000Z
-ms.topic: how-to
-ms.custom: devx-track-azurecli
 description: Learn how to resolve common issues with Azure Arc-enabled Kubernetes clusters and GitOps.
-locale: en-us
-document_id: 32c2a64c-4558-4892-e4ab-b980e47af9af
-document_version_independent_id: 6d9582c9-a2aa-3266-d34c-ed8aa0cd44ec
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/troubleshooting.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-arc/kubernetes/troubleshooting
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-arc/kubernetes/troubleshooting.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/troubleshooting
 platformId: 6c651433-35ad-b65d-01d4-5d3f17cead2e
+source_path: articles/azure-arc/kubernetes/troubleshooting.md
 ---
 
-# Troubleshoot platform issues for Azure Arc-enabled Kubernetes clusters - Azure Arc | Microsoft Learn
+# Troubleshoot platform issues for Azure Arc-enabled Kubernetes clusters - Azure Arc
 
 This article provides troubleshooting guides for issues with Azure Arc-enabled Kubernetes connectivity, permissions, and agents. It also provides troubleshooting guides for Azure GitOps, which you can use in either Azure Arc-enabled Kubernetes or Azure Kubernetes Service (AKS) clusters.
 

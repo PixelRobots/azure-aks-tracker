@@ -1,50 +1,12 @@
 ---
-layout: Conceptual
 title: Build RPM packages for Azure Linux | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/build-rpm-packages
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-manager: kumud
 description: Learn how to build RPM packages for Azure Linux and optionally add them to a custom image. Building custom RPMs lets you package proprietary software, apply patches to existing packages, or bundle internal tools for consistent deployment across your Azure Linux environments.
-author: kavyamsft
-ms.author: schaffererin
-ms.service: microsoft-linux
-ms.custom: linux-related-content
-ms.topic: how-to
-ms.date: 2026-04-27T00:00:00.0000000Z
-locale: en-us
-document_id: 533c6d64-44a8-eb93-8284-819b7f962c15
-document_version_independent_id: 9e0ce30d-2230-86f5-a91e-bf263ed98620
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-linux/build-rpm-packages.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-linux/build-rpm-packages
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-linux/build-rpm-packages.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/build-rpm-packages
 platformId: 4c5ef89f-ab79-4b95-1270-a35371ac4feb
+source_path: articles/azure-linux/build-rpm-packages.md
 ---
 
-# Build RPM packages for Azure Linux | Microsoft Learn
+# Build RPM packages for Azure Linux
 
 This article explains how to build RPM packages for Azure Linux and optionally add them to a custom image. Building custom RPMs lets you package proprietary software, apply patches to existing packages, or bundle internal tools for consistent deployment across your Azure Linux environments.
 

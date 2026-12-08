@@ -1,57 +1,12 @@
 ---
-layout: Conceptual
 title: Monitoring data reference for Azure Kubernetes Service - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/monitor-aks-reference
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: This article contains important reference material you need when you monitor Azure Kubernetes Service (AKS) by using Azure Monitor.
-ms.date: 2024-09-06T00:00:00.0000000Z
-ms.custom: horz-monitor
-ms.topic: reference
-author: schaffererin
-ms.author: schaffererin
-ms.subservice: aks-monitoring
-ai-usage: ai-assisted
-locale: en-us
-document_id: 58ce77de-7ec0-eae5-5cf4-617af230630c
-document_version_independent_id: 73b5fefa-452d-44b1-3631-9aa9ed8ed720
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/monitor-aks-reference.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/monitor-aks-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/monitor-aks-reference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/monitor-aks-reference
 platformId: d9d15e90-a585-245a-2aa4-dc96190c4eb6
+source_path: articles/aks/monitor-aks-reference.md
 ---
 
-# Monitoring data reference for Azure Kubernetes Service - Azure Kubernetes Service | Microsoft Learn
+# Monitoring data reference for Azure Kubernetes Service - Azure Kubernetes Service
 
 This article contains all the monitoring reference information for this service.
 

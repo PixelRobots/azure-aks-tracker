@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Add an Azure Linux with OS Guard (preview) Node Pool to your Existing AKS Cluster | Microsoft Learn'
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/tutorial-add-os-guard-node-pool
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-manager: kumud
 description: In this Azure Linux tutorial, you learn how to add an Azure Linux with OS Guard (preview) node pool to your existing Azure Kubernetes Service (AKS) cluster.
-author: kavyamsft
-ms.author: schaffererin
-ms.service: microsoft-linux
-ms.custom: linux-related-content
-ms.topic: tutorial
-ms.date: 2026-04-28T00:00:00.0000000Z
-locale: en-us
-document_id: 455d9e2b-43b3-fdbd-b120-087a8e1ae5ef
-document_version_independent_id: 58ca2c25-02ed-b779-a8cc-88e6f91f5123
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-linux/tutorial-add-os-guard-node-pool.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: azure-linux/tutorial-add-os-guard-node-pool
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-linux/tutorial-add-os-guard-node-pool.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/tutorial-add-os-guard-node-pool
 platformId: 54940396-0b8f-31b5-7f80-926247559e99
+source_path: articles/azure-linux/tutorial-add-os-guard-node-pool.md
 ---
 
-# Tutorial: Add an Azure Linux with OS Guard (preview) Node Pool to your Existing AKS Cluster | Microsoft Learn
+# Tutorial: Add an Azure Linux with OS Guard (preview) Node Pool to your Existing AKS Cluster
 
 Important
 

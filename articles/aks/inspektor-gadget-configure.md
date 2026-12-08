@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Install and configure the Inspektor Gadget extension on AKS (preview) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/inspektor-gadget-configure
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to install, configure, and remove the Inspektor Gadget cluster extension on Azure Kubernetes Service (AKS) by using the Azure CLI.
-author: mqasimsarfraz
-ms.author: qasimsarfraz
-ms.date: 2026-06-26T00:00:00.0000000Z
-ms.topic: how-to
-ai-usage: ai-assisted
-locale: en-us
-document_id: 7d72bebf-e487-d235-9340-69003c340e07
-document_version_independent_id: 01842a73-394f-15f3-6b97-3b954232e86b
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/inspektor-gadget-configure.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli,bash
-toc_rel: toc.json
-asset_id: aks/inspektor-gadget-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/inspektor-gadget-configure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/inspektor-gadget-configure
 platformId: 9e71bbf0-63bf-157f-4c1f-e07fa0e6348c
+source_path: articles/aks/inspektor-gadget-configure.md
 ---
 
-# Install and configure the Inspektor Gadget extension on AKS (preview) - Azure Kubernetes Service | Microsoft Learn
+# Install and configure the Inspektor Gadget extension on AKS (preview) - Azure Kubernetes Service
 
 This article shows how to install the [Inspektor Gadget](https://go.microsoft.com/fwlink/?LinkId=2260072) cluster extension on your Azure Kubernetes Service (AKS) cluster, change its configuration, and remove it.
 

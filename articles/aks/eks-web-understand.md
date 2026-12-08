@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Understand platform differences for the web application workload - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/eks-web-understand
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn about the key differences between the AWS and Azure platforms related to the web application hosting.
-author: schaffererin
-ms.author: schaffererin
-ms.date: 2025-11-10T00:00:00.0000000Z
-ms.topic: how-to
-ms.custom: aks-migration
-locale: en-us
-document_id: 4aebc09c-2a4a-124d-22f5-d57e016d91c7
-document_version_independent_id: 299fe3e4-7184-161f-85a8-ddcfbec4c72b
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/eks-web-understand.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/eks-web-understand
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/eks-web-understand.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f98c9a19-e481-4f15-8047-76b641e6ed57
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f5685781-a4fd-40f1-8126-59abde4643bf
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/eks-web-understand
 platformId: 85fb5d41-ed06-2e17-c056-8def35652b96
+source_path: articles/aks/eks-web-understand.md
 ---
 
-# Understand platform differences for the web application workload - Azure Kubernetes Service | Microsoft Learn
+# Understand platform differences for the web application workload - Azure Kubernetes Service
 
 Before you migrate the sample web application to Azure, make sure you have a solid understanding of the operational differences between the AWS and Azure platforms.
 

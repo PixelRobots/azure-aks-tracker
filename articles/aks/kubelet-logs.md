@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: View Kubelet Logs from AKS Nodes - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/kubelet-logs
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to view troubleshooting information in the kubelet logs from Azure Kubernetes Service (AKS) nodes.
-ms.topic: how-to
-ms.subservice: aks-monitoring
-ms.date: 2024-06-08T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.custom: innovation-engine,aks,logs,troubleshooting
-locale: en-us
-document_id: 477673a7-2c8a-27b9-8292-9fac464f9057
-document_version_independent_id: 7dd75557-5247-4289-2d95-34af495f0b5a
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/kubelet-logs.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/kubelet-logs
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/kubelet-logs.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/kubelet-logs
 platformId: c8f94352-33f0-32f5-cf52-510d978a90a0
+source_path: articles/aks/kubelet-logs.md
 ---
 
-# View Kubelet Logs from AKS Nodes - Azure Kubernetes Service | Microsoft Learn
+# View Kubelet Logs from AKS Nodes - Azure Kubernetes Service
 
 You might need to review logs to troubleshoot a problem in your Azure Kubernetes Service (AKS) cluster. You can use tools in the Azure portal to view logs for AKS [main components](monitor-aks-reference#resource-logs) and [cluster containers](/en-us/azure/azure-monitor/containers/container-insights-overview). Occasionally, you might need to get *kubelet* logs from AKS nodes to help you troubleshoot an issue.
 

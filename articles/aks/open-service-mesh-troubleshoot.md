@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot the Open Service Mesh (OSM) add-on for Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/open-service-mesh-troubleshoot
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: How to troubleshoot the Open Service Mesh (OSM) add-on for Azure Kubernetes Service (AKS).
-ms.topic: troubleshooting
-ms.subservice: aks-networking
-ms.date: 2024-09-25T00:00:00.0000000Z
-ms.author: schaffererin
-author: schaffererin
-locale: en-us
-document_id: a2d1fb00-4a8a-f254-59e8-fadbceaaa052
-document_version_independent_id: 3e33f262-bba9-8cd8-54ca-3b7b09a642a1
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/open-service-mesh-troubleshoot.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/open-service-mesh-troubleshoot
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/open-service-mesh-troubleshoot.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/open-service-mesh-troubleshoot
 platformId: 14936b2e-d361-71c7-94f2-6c9507c452f2
+source_path: articles/aks/open-service-mesh-troubleshoot.md
 ---
 
-# Troubleshoot the Open Service Mesh (OSM) add-on for Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Troubleshoot the Open Service Mesh (OSM) add-on for Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 When you deploy the Open Service Mesh (OSM) add-on for Azure Kubernetes Service (AKS), you may experience problems associated with the service mesh configuration. The article explores common troubleshooting errors and how to resolve them.
 

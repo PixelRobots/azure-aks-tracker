@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Subscribe to Azure Kubernetes Service events with Azure Event Grid - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/quickstart-event-grid
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Use Azure Event Grid to subscribe to Azure Kubernetes Service events
-ms.topic: how-to
-ms.custom: devx-track-azurepowershell, devx-track-azurecli, aks-getting-started
-ms.date: 2023-06-22T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-locale: en-us
-document_id: 15111ae8-d202-aeeb-6afa-d60252e23c3b
-document_version_independent_id: a560ac4a-35c4-9f18-f488-87001c68bc7a
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/quickstart-event-grid.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli,azurepowershell
-toc_rel: toc.json
-asset_id: aks/quickstart-event-grid
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/quickstart-event-grid.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/467aaae1-e916-4fcd-a463-5b27f9d4745c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fbd4eef5-2258-406b-95d3-2c68fa333b20
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/quickstart-event-grid
 platformId: fc3c2525-d977-7a5c-9bf2-3de15fcabf1c
+source_path: articles/aks/quickstart-event-grid.md
 ---
 
-# Subscribe to Azure Kubernetes Service events with Azure Event Grid - Azure Kubernetes Service | Microsoft Learn
+# Subscribe to Azure Kubernetes Service events with Azure Event Grid - Azure Kubernetes Service
 
 Azure Event Grid is a fully managed event routing service that provides uniform event consumption using a publish-subscribe model.
 

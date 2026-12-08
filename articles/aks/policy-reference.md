@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Built-in policy definitions for Azure Kubernetes Service - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/policy-reference
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Lists Azure Policy built-in policy definitions for Azure Kubernetes Service. These built-in policy definitions provide common approaches to managing your Azure resources.
-ms.date: 2024-02-06T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.topic: reference
-ms.custom: subject-policy-reference
-locale: en-us
-document_id: f2bffe01-6db5-e516-8b99-dbab0533540f
-document_version_independent_id: 2c7eed25-a66b-a1cb-a49b-7193669ceebf
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/policy-reference.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/policy-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/policy-reference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/policy-reference
 platformId: b05e0ef1-e186-ec7b-e297-97d167fbf287
+source_path: articles/aks/policy-reference.md
 ---
 
-# Built-in policy definitions for Azure Kubernetes Service - Azure Kubernetes Service | Microsoft Learn
+# Built-in policy definitions for Azure Kubernetes Service - Azure Kubernetes Service
 
 This page is an index of [Azure Policy](/en-us/azure/governance/policy/overview) built-in policy definitions for Azure Kubernetes Service. For additional Azure Policy built-ins for other services, see [Azure Policy built-in definitions](/en-us/azure/governance/policy/samples/built-in-policies).
 

@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Use GPUs for Windows node pools on Azure Kubernetes Service (AKS) (preview) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-windows-gpu
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to use Windows GPUs for high performance compute or graphics-intensive workloads on Azure Kubernetes Service (AKS).
-ms.topic: how-to
-ms.custom: devx-track-azurecli, aks-windows
-ms.date: 2024-03-18T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-locale: en-us
-document_id: e22cb563-b68c-9bb4-6c50-ebbb08f217c9
-document_version_independent_id: d2117333-4a70-b009-72cd-ca091770b680
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/use-windows-gpu.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/use-windows-gpu
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/use-windows-gpu.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-windows-gpu
 platformId: 263ca03d-237a-1787-3dc1-93a9253f2415
+source_path: articles/aks/use-windows-gpu.md
 ---
 
-# Use GPUs for Windows node pools on Azure Kubernetes Service (AKS) (preview) - Azure Kubernetes Service | Microsoft Learn
+# Use GPUs for Windows node pools on Azure Kubernetes Service (AKS) (preview) - Azure Kubernetes Service
 
 Graphical processing units (GPUs) are often used for compute-intensive workloads, such as graphics and visualization workloads. AKS supports GPU-enabled Windows and [Linux](gpu-cluster) node pools to run compute-intensive Kubernetes workloads.
 

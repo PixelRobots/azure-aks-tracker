@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: AKS Regulated Cluster for PCI DSS 4.0.1 - Identity and Access Management - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/pci-identity
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Identity and access management guidance for AKS clusters under PCI DSS 4.0.1.
-ms.date: 2025-06-25T00:00:00.0000000Z
-ms.subservice: aks-security
-ms.topic: concept-article
-author: schaffererin
-ms.author: schaffererin
-ms.custom:
-- pci-dss
-- compliance
-locale: en-us
-document_id: e6791c0a-1771-d433-96bd-66702c31f112
-document_version_independent_id: fa7b17d0-551c-7d1f-3fa5-b1f93835804a
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/pci-identity.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/pci-identity
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/pci-identity.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/pci-identity
 platformId: ca824b59-6316-9b36-482e-af7577505289
+source_path: articles/aks/pci-identity.md
 ---
 
-# AKS Regulated Cluster for PCI DSS 4.0.1 - Identity and Access Management - Azure Kubernetes Service | Microsoft Learn
+# AKS Regulated Cluster for PCI DSS 4.0.1 - Identity and Access Management - Azure Kubernetes Service
 
 This article describes identity and access management considerations for an Azure Kubernetes Service (AKS) cluster that's configured in accordance with the Payment Card Industry Data Security Standard (PCI-DSS 4.0.1).
 

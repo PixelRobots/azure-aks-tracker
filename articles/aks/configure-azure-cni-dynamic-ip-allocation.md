@@ -1,58 +1,12 @@
 ---
-layout: Conceptual
 title: Configure Azure CNI Pod Subnet - Dynamic IP Allocation and enhanced subnet support in AKS - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/configure-azure-cni-dynamic-ip-allocation
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to configure Azure CNI for dynamic IP allocation and enhanced subnet support in AKS, improving IP address management and cluster scalability.
-author: schaffererin
-ms.author: schaffererin
-ms.subservice: aks-networking
-ms.topic: how-to
-ms.date: 2026-09-10T00:00:00.0000000Z
-ms.custom: references_regions, devx-track-azurecli
-ai-usage: ai-assisted
-locale: en-us
-document_id: 431be8db-aaf4-02d8-d8eb-346f1e03a396
-document_version_independent_id: f30f2e39-6ceb-7555-197e-8cd48763117d
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/configure-azure-cni-dynamic-ip-allocation.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/configure-azure-cni-dynamic-ip-allocation
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/configure-azure-cni-dynamic-ip-allocation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/configure-azure-cni-dynamic-ip-allocation
 platformId: 5f7851f7-bbe7-11fa-92e0-2bee0872f5ea
+source_path: articles/aks/configure-azure-cni-dynamic-ip-allocation.md
 ---
 
-# Configure Azure CNI Pod Subnet - Dynamic IP Allocation and enhanced subnet support in AKS - Azure Kubernetes Service | Microsoft Learn
+# Configure Azure CNI Pod Subnet - Dynamic IP Allocation and enhanced subnet support in AKS - Azure Kubernetes Service
 
 A drawback with the traditional CNI is the exhaustion of pod IP addresses as the AKS cluster grows, which results in the need to rebuild your entire cluster in a bigger subnet. The new dynamic IP allocation capability in Azure CNI solves this problem by allocating pod IPs from a subnet separate from the subnet hosting the AKS cluster.
 

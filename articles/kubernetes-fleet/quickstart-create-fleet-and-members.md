@@ -1,62 +1,12 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Create an Azure Kubernetes Fleet Manager and join member clusters using Azure CLI | Microsoft Learn'
-canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/quickstart-create-fleet-and-members
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-adobe-target: true
-learn_banner_products:
-- azure
 description: In this quickstart, you learn how to create an Azure Kubernetes Fleet Manager and join member clusters using Azure CLI.
-author: sjwaight
-ms.author: simonwaight
-ms.date: 2026-07-24T00:00:00.0000000Z
-ms.service: azure-kubernetes-fleet-manager
-ms.topic: quickstart
-ms.custom:
-- template-quickstart
-- mode-other
-- devx-track-azurecli
-- ignite-2023
-- build-2024
-- build-2025
-ms.devlang: azurecli
-zone_pivot_groups: none-public-private-hub
-locale: en-us
-document_id: 3e65883a-ee73-c85f-c995-a41eb69514f3
-document_version_independent_id: 973e4acd-a10d-e53d-6be3-95f189854046
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/kubernetes-fleet/quickstart-create-fleet-and-members.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: kubernetes-fleet/quickstart-create-fleet-and-members
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/kubernetes-fleet/quickstart-create-fleet-and-members.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/quickstart-create-fleet-and-members
 platformId: ead1b2b1-1303-fda3-1e8c-4f01bd609345
+source_path: articles/kubernetes-fleet/quickstart-create-fleet-and-members.md
 ---
 
-# Quickstart: Create an Azure Kubernetes Fleet Manager and join member clusters using Azure CLI | Microsoft Learn
+# Quickstart: Create an Azure Kubernetes Fleet Manager and join member clusters using Azure CLI
 
 **Applies to:** ✔️ Fleet Manager ✔️ Fleet Manager with hub cluster
 

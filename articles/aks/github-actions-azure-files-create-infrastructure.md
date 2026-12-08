@@ -1,57 +1,12 @@
 ---
-layout: Conceptual
 title: Create the infrastructure for deploying highly available GitHub Actions on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/github-actions-azure-files-create-infrastructure
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to create the infrastructure for deploying highly available GitHub Actions on Azure Kubernetes Service (AKS) using Azure Files.
-ms.topic: how-to
-ms.subservice: aks-storage
-ms.date: 2025-06-13T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.custom: stateful-workloads
-locale: en-us
-document_id: 8597688f-ec98-3442-c4bd-81c4789fbb8c
-document_version_independent_id: 7141ce27-48b0-ab3b-ac4a-e0f547f9d887
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/github-actions-azure-files-create-infrastructure.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/github-actions-azure-files-create-infrastructure
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/github-actions-azure-files-create-infrastructure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/01a89bec-e73f-4ce0-a00a-ae34ad62e5fe
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50038ab9-5431-4515-9dfc-c24291ef4fce
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/github-actions-azure-files-create-infrastructure
 platformId: d5c7a55c-a7c1-d5f4-f3cb-d17f8b7a1ea1
+source_path: articles/aks/github-actions-azure-files-create-infrastructure.md
 ---
 
-# Create the infrastructure for deploying highly available GitHub Actions on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Create the infrastructure for deploying highly available GitHub Actions on Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 In this article, you create the infrastructure needed to deploy a highly available Actions Runner Controller (ARC) infrastructure on AKS using Azure Files and Helm.
 

@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Upgrade Options and Recommendations for Azure Kubernetes Service (AKS) Clusters - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/upgrade-options
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn about upgrade options for Azure Kubernetes Service (AKS) clusters, including scenario-based recommendations and why AKS Automatic is the recommended production-ready default for most workloads.
-ms.topic: concept-article
-ms.subservice: aks-upgrade
-ms.date: 2026-06-22T00:00:00.0000000Z
-author: kaarthis
-ms.author: kaarthis
-ms.custom: scenarios
-locale: en-us
-document_id: a4a1d44e-c364-5d98-7114-f0e023403c92
-document_version_independent_id: 2b157b0f-e35a-fcc1-9a80-f125250ac587
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/upgrade-options.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/upgrade-options
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/upgrade-options.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/upgrade-options
 platformId: fb60b4a5-5ea6-bcd6-aea2-e0d1cc1fd347
+source_path: articles/aks/upgrade-options.md
 ---
 
-# Upgrade Options and Recommendations for Azure Kubernetes Service (AKS) Clusters - Azure Kubernetes Service | Microsoft Learn
+# Upgrade Options and Recommendations for Azure Kubernetes Service (AKS) Clusters - Azure Kubernetes Service
 
 **Applies to**: ✔️ AKS Automatic ✔️ AKS Standard
 

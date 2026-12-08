@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Diagnose and resolve AKS network issues with Advanced Container Networking Services - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/container-network-observability-guide
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: A user-first troubleshooting guide for diagnosing DNS failures, packet drops, traffic imbalances, and L7 errors in AKS using ACNS metrics, logs, and filtering.
-author: shaifaligargmsft
-ms.author: shaifaligarg
-ms.subservice: aks-networking
-ms.topic: concept-article
-ms.date: 2026-11-13T00:00:00.0000000Z
-ai-usage: ai-assisted
-locale: en-us
-document_id: 3570c50f-5174-bfe8-bfb9-440bb1d71d32
-document_version_independent_id: 724acc25-5a55-f785-253d-dde9f208472c
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/container-network-observability-guide.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/container-network-observability-guide
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/container-network-observability-guide.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/container-network-observability-guide
 platformId: 0687d53f-4629-8811-ce26-0f7e10e051ce
+source_path: articles/aks/container-network-observability-guide.md
 ---
 
-# Diagnose and resolve AKS network issues with Advanced Container Networking Services - Azure Kubernetes Service | Microsoft Learn
+# Diagnose and resolve AKS network issues with Advanced Container Networking Services - Azure Kubernetes Service
 
 This guide walks you through diagnosing and resolving real-world networking problems in Azure Kubernetes Service (AKS) using [Advanced Container Networking Services (ACNS)](advanced-container-networking-services-overview#container-network-observability). Each playbook starts from a symptom (DNS failures, packet drops, traffic imbalance, L7 errors), shows you which signal to check first, and tells you when to drill into logs.
 

@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Deploy a Windows Server container on an Azure Kubernetes Service (AKS) cluster using the Azure portal - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/learn/quick-windows-container-deploy-portal
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to quickly deploy a Kubernetes cluster and deploy an application in a Windows Server container in Azure Kubernetes Service (AKS) using the Azure portal.
-ms.topic: quickstart
-ms.custom: azure-kubernetes-service, aks-windows
-ms.date: 2026-07-13T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-locale: en-us
-document_id: 918b4dff-806d-96a4-4777-5c4152eb7b71
-document_version_independent_id: 4f23e28d-94e6-160a-ec4f-590d22ca167a
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/learn/quick-windows-container-deploy-portal.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli,azurepowershell
-toc_rel: ../toc.json
-asset_id: aks/learn/quick-windows-container-deploy-portal
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/learn/quick-windows-container-deploy-portal.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/learn/quick-windows-container-deploy-portal
 platformId: d2943ab8-82c2-1d32-d43b-93c72f8f2e5b
+source_path: articles/aks/learn/quick-windows-container-deploy-portal.md
 ---
 
-# Deploy a Windows Server container on an Azure Kubernetes Service (AKS) cluster using the Azure portal - Azure Kubernetes Service | Microsoft Learn
+# Deploy a Windows Server container on an Azure Kubernetes Service (AKS) cluster using the Azure portal - Azure Kubernetes Service
 
 Azure Kubernetes Service (AKS) is a managed Kubernetes service that lets you quickly deploy and manage clusters. In this article, you deploy an AKS cluster that runs Windows Server containers using the Azure portal. You also deploy an ASP.NET sample application in a Windows Server container to the cluster.
 

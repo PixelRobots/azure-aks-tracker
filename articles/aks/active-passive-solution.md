@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Recommended active-passive disaster recovery solution overview for Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/active-passive-solution
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn about an active-passive disaster recovery solution overview for Azure Kubernetes Service (AKS).
-author: schaffererin
-ms.author: schaffererin
-ms.custom: aks-reliability
-ms.topic: concept-article
-ms.date: 2024-01-30T00:00:00.0000000Z
-locale: en-us
-document_id: 7c4c332e-0068-fa09-e639-38f2a7e2ea50
-document_version_independent_id: 02d8a552-9493-4b76-42da-eed54fe0c5e9
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/active-passive-solution.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/active-passive-solution
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/active-passive-solution.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b5e53e15-0a76-4936-b270-8b2badca62ac
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6908a4c7-0b59-4f8b-a00e-59c83ae0a04a
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/active-passive-solution
 platformId: 0aa74c3f-6f58-dd19-0726-4babe8dfaf0d
+source_path: articles/aks/active-passive-solution.md
 ---
 
-# Recommended active-passive disaster recovery solution overview for Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Recommended active-passive disaster recovery solution overview for Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 When you create an application in Azure Kubernetes Service (AKS) and choose an Azure region during resource creation, it's a single-region app. When the region becomes unavailable during a disaster, your application also becomes unavailable. If you create an identical deployment in a secondary Azure region, your application becomes less susceptible to a single-region disaster, which guarantees business continuity, and any data replication across the regions lets you recover your last application state.
 

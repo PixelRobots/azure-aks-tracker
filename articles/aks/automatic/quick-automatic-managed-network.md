@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Create an Azure Kubernetes Service (AKS) Automatic cluster - Azure Kubernetes Service | Microsoft Learn'
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/automatic/quick-automatic-managed-network
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to quickly deploy a Kubernetes cluster and deploy an application in Azure Kubernetes Service (AKS) Automatic.
-ms.topic: quickstart
-ms.custom: build-2024, devx-track-azurecli, devx-track-bicep, devx-track-terraform, ignite-2024, build-2026
-ms.date: 2026-09-15T00:00:00.0000000Z
-author: wangyira
-ms.author: wangamanda
-zone_pivot_groups: bicep-azure-cli-portal-terraform
-locale: en-us
-document_id: d3eb1dd7-e332-db7f-159e-f2792f6a0110
-document_version_independent_id: eb4c0553-a01d-5ae7-2591-9359edc5e413
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/automatic/quick-automatic-managed-network.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: ../toc.json
-asset_id: aks/automatic/quick-automatic-managed-network
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/automatic/quick-automatic-managed-network.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/automatic/quick-automatic-managed-network
 platformId: f688fb37-2b72-1c33-058d-e403ff95301e
+source_path: articles/aks/automatic/quick-automatic-managed-network.md
 ---
 
-# Quickstart: Create an Azure Kubernetes Service (AKS) Automatic cluster - Azure Kubernetes Service | Microsoft Learn
+# Quickstart: Create an Azure Kubernetes Service (AKS) Automatic cluster - Azure Kubernetes Service
 
 **Applies to**: ✔️ AKS Automatic
 
