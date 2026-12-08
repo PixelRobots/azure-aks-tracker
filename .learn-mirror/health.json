@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-07T18:17:46.362Z",
+  "checked_at": "2026-12-08T08:40:39.555Z",
   "complete": false,
-  "errors": 6,
+  "errors": 13,
   "unreached": 0,
   "article_count": 1510,
   "products": [
@@ -18,9 +18,25 @@
     "Azure Linux",
     "Fleet"
   ],
-  "run_url": "https://github.com/PixelRobots/azure-aks-tracker/actions/runs/47886276880",
+  "run_url": "https://github.com/PixelRobots/azure-aks-tracker/actions/runs/48019713538",
   "attempted": 1551,
   "failed_pages": [
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/disconnected-operations/create-manage-cluster",
+      "error": "no source_path in front matter"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/disconnected-operations/overview",
+      "error": "no source_path in front matter"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/windows-server/work-with-autoscaler-profiles",
+      "error": "no source_path in front matter"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/windows-server/work-with-horizontal-autoscaler",
+      "error": "no source_path in front matter"
+    },
     {
       "url": "https://learn.microsoft.com/en-us/azure/aks/node-auto-drain-evict-on-freeze",
       "error": "no source_path in front matter"
@@ -43,6 +59,18 @@
     },
     {
       "url": "https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-overview",
+      "error": "no source_path in front matter"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/error-codes/missingsubscriptionregistration-error",
+      "error": "no source_path in front matter"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/load-bal-ingress-c/troubleshoot-performance-ingress",
+      "error": "no source_path in front matter"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/logs/packet-capture-pod-level",
       "error": "no source_path in front matter"
     }
   ],
