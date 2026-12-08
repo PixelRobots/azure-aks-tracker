@@ -1,12 +1,53 @@
 ---
+layout: Conceptual
 title: Upgrade from Basic Load Balancer on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-description: Upgrade guidance for migrating Basic Load Balancer to Standard Load Balancer on AKS.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/upgrade-basic-load-balancer-on-aks
-platformId: bc0c517a-c572-c8ff-27f3-489337ab6d26
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Upgrade guidance for migrating Basic Load Balancer to Standard Load Balancer on AKS.
+author: wdarko1
+ms.author: wilsondarko
+ms.topic: how-to
+ms.date: 2025-08-29T00:00:00.0000000Z
+locale: en-us
+document_id: a79b0625-a880-3dcc-6e5d-370e45c21316
+document_version_independent_id: abcd47a0-0453-a86e-a35b-3e2ac80f22bf
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/upgrade-basic-load-balancer-on-aks.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+interactive_type: azurecli
+toc_rel: toc.json
+asset_id: aks/upgrade-basic-load-balancer-on-aks
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/upgrade-basic-load-balancer-on-aks.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f98c9a19-e481-4f15-8047-76b641e6ed57
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f5685781-a4fd-40f1-8126-59abde4643bf
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+platformId: bc0c517a-c572-c8ff-27f3-489337ab6d26
 ---
 
-# Upgrade from Basic Load Balancer on Azure Kubernetes Service (AKS) - Azure Kubernetes Service
+# Upgrade from Basic Load Balancer on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
 
 In this article, you learn how to upgrade your Basic Load Balancer instances to Standard Load Balancer on Azure Kubernetes Services (AKS). We recommend using Standard Load Balancer for all production instances. It provides many [key differences](/en-us/azure/load-balancer/load-balancer-basic-upgrade-guidance#basic-load-balancer-sku-vs-standard-load-balancer-sku) to your infrastructure. For guidance on upgrading from Basic Load Balancer to Standard Load Balancer outside of AKS, see the [official guidance for Basic Load Balancer upgrade](/en-us/azure/load-balancer/load-balancer-basic-upgrade-guidance).
 

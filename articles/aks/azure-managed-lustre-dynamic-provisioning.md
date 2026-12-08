@@ -1,12 +1,55 @@
 ---
+layout: Conceptual
 title: Dynamically provision Azure Managed Lustre volumes for AKS - Azure Kubernetes Service | Microsoft Learn
-description: Learn how to create Azure Managed Lustre file systems for persistent volume claims in Azure Kubernetes Service.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/azure-managed-lustre-dynamic-provisioning
-platformId: 2491cb84-4e78-7ec0-9996-912884009d45
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn how to create Azure Managed Lustre file systems for persistent volume claims in Azure Kubernetes Service.
+ms.topic: how-to
+ms.subservice: aks-storage
+ms.date: 2026-10-30T00:00:00.0000000Z
+author: wolfgang-desalvador
+ms.author: wdesalvador
+locale: en-us
+document_id: 228f0ecc-0ba1-b73b-cc7c-791937dbae2d
+document_version_independent_id: 613b3601-fe6f-6bc1-d4ec-b85b8ab12dd3
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/azure-managed-lustre-dynamic-provisioning.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+toc_rel: toc.json
+asset_id: aks/azure-managed-lustre-dynamic-provisioning
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/azure-managed-lustre-dynamic-provisioning.md
+cmProducts:
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ae365aa9-5e19-49e1-95cb-6d0af6f19080
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
+spProducts:
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/06cefb7d-f6d5-4371-a867-a6339677d3ad
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
+platformId: 2491cb84-4e78-7ec0-9996-912884009d45
 ---
 
-# Dynamically provision Azure Managed Lustre volumes for AKS - Azure Kubernetes Service
+# Dynamically provision Azure Managed Lustre volumes for AKS - Azure Kubernetes Service | Microsoft Learn
 
 Dynamic provisioning creates a new Azure Managed Lustre file system when you create a persistent volume claim (PVC). A storage class defines the file system configuration, and the driver provisions the storage and binds a persistent volume (PV) to the claim.
 

@@ -1,12 +1,55 @@
 ---
+layout: Conceptual
 title: Use the Azure Key Vault Secret Store extension to sync secrets to the Kubernetes secret store for offline access in Azure Arc-enabled Kubernetes clusters - Azure Arc | Microsoft Learn
-description: The Azure Key Vault Secret Store extension for Kubernetes ("SSE") automatically synchronizes secrets from an Azure Key Vault to a Kubernetes cluster for offline access.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/secret-store-extension
-platformId: efb9c594-7177-5a3e-35e9-04c2ad0eb1a2
+breadcrumb_path: ../../breadcrumb/azure-management/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+author: davidsmatlak
+learn_banner_products:
+- azure
+ms.reviewer: davidsmatlak
+ms.author: ponatara
+ms.service: azure-arc
+ms.subservice: azure-arc-kubernetes
+description: The Azure Key Vault Secret Store extension for Kubernetes ("SSE") automatically synchronizes secrets from an Azure Key Vault to a Kubernetes cluster for offline access.
+ms.date: 2026-10-14T00:00:00.0000000Z
+ms.topic: how-to
+ms.custom: references_regions, ignite-2024
+locale: en-us
+document_id: 13c80491-5c2b-2234-2437-ab23298dce85
+document_version_independent_id: 32bf271d-3513-723c-8569-06a68c295bb6
+original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/secret-store-extension.md
+site_name: Docs
+depot_name: Learn.azure-management
+page_type: conceptual
+toc_rel: toc.json
+asset_id: azure-arc/kubernetes/secret-store-extension
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/azure-arc/kubernetes/secret-store-extension.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
+- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
+- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
+- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+platformId: efb9c594-7177-5a3e-35e9-04c2ad0eb1a2
 ---
 
-# Use the Azure Key Vault Secret Store extension to sync secrets to the Kubernetes secret store for offline access in Azure Arc-enabled Kubernetes clusters - Azure Arc
+# Use the Azure Key Vault Secret Store extension to sync secrets to the Kubernetes secret store for offline access in Azure Arc-enabled Kubernetes clusters - Azure Arc | Microsoft Learn
 
 The Azure Key Vault Secret Store extension for Kubernetes (SSE) automatically synchronizes secrets from an [Azure Key Vault](/en-us/azure/key-vault/general/overview) to an [Azure Arc-enabled Kubernetes cluster](overview) for offline access. This means you can use Azure Key Vault to store, maintain, and rotate your secrets, even when running your Kubernetes cluster in a semi-disconnected state. Synchronized secrets are stored in the cluster [secret store](https://Kubernetes.io/docs/concepts/configuration/secret/), making them available as Kubernetes secrets to be used in all the usual ways: mounted as data volumes, or exposed as environment variables to a container in a pod.
 

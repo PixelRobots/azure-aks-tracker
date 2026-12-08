@@ -1,12 +1,53 @@
 ---
+layout: Conceptual
 title: Snapshot Azure Kubernetes Service (AKS) node pools - Azure Kubernetes Service | Microsoft Learn
-description: Learn how to snapshot AKS cluster node pools and create clusters and node pools from a snapshot.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/node-pool-snapshot
-platformId: ec6262f7-7cac-f852-8623-4a936e2b1dfd
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn how to snapshot AKS cluster node pools and create clusters and node pools from a snapshot.
+ms.topic: how-to
+ms.custom: devx-track-azurecli
+ms.date: 2024-01-29T00:00:00.0000000Z
+ms.author: schaffererin
+author: schaffererin
+ms.subservice: aks-nodes
+locale: en-us
+document_id: ade06cae-79de-3e2c-ec9b-8c0185ffc57c
+document_version_independent_id: 10ba08f6-0766-d920-3e6a-6b99e4c18207
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/node-pool-snapshot.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+interactive_type: azurecli
+toc_rel: toc.json
+asset_id: aks/node-pool-snapshot
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/node-pool-snapshot.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+platformId: ec6262f7-7cac-f852-8623-4a936e2b1dfd
 ---
 
-# Snapshot Azure Kubernetes Service (AKS) node pools - Azure Kubernetes Service
+# Snapshot Azure Kubernetes Service (AKS) node pools - Azure Kubernetes Service | Microsoft Learn
 
 AKS releases a new node image weekly. Every new cluster, new node pool, or upgrade cluster always receives the latest image, which can make it hard to maintain consistency and have repeatable environments.
 

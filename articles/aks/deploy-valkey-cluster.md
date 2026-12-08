@@ -1,12 +1,54 @@
 ---
+layout: Conceptual
 title: Configure and Deploy a Valkey Cluster on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-description: In this article, you learn how to configure and deploy a Valkey cluster on Azure Kubernetes Service (AKS) using the Kubernetes stateful framework.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/deploy-valkey-cluster
-platformId: 48db0a7a-f70e-5fcb-3256-3e82669ae55b
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: In this article, you learn how to configure and deploy a Valkey cluster on Azure Kubernetes Service (AKS) using the Kubernetes stateful framework.
+ms.topic: how-to
+ms.date: 2025-09-15T00:00:00.0000000Z
+author: schaffererin
+ms.author: schaffererin
+zone_pivot_groups: azure-cli-or-terraform
+ms.custom: stateful-workloads, aks-data-messaging
+locale: en-us
+document_id: f9e3822d-11ce-a605-954b-265f2ee3454e
+document_version_independent_id: 5fc4d709-928b-5a97-c379-2d911f1fb01a
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/deploy-valkey-cluster.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+interactive_type: azurecli
+toc_rel: toc.json
+asset_id: aks/deploy-valkey-cluster
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/deploy-valkey-cluster.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+platformId: 48db0a7a-f70e-5fcb-3256-3e82669ae55b
 ---
 
-# Configure and Deploy a Valkey Cluster on Azure Kubernetes Service (AKS) - Azure Kubernetes Service
+# Configure and Deploy a Valkey Cluster on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
 
 In this article, we configure and deploy a Valkey cluster on Azure Kubernetes Service (AKS), including the creation of a Valkey cluster ConfigMap, primary and replica cluster pods to ensure redundancy and zone replication, and a Pod Disruption Budget (PDB) to ensure high availability.
 

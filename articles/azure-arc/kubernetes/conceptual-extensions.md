@@ -1,12 +1,50 @@
 ---
+layout: Conceptual
 title: Cluster extensions in Azure Arc-enabled Kubernetes - Azure Arc | Microsoft Learn
-description: Get a conceptual overview of the Azure Arc-enabled Kubernetes cluster extensions capability.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/conceptual-extensions
-platformId: bf4a9747-8a12-b501-1b2a-b8f5e937e5b9
+breadcrumb_path: ../../breadcrumb/azure-management/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+author: davidsmatlak
+learn_banner_products:
+- azure
+ms.reviewer: davidsmatlak
+ms.author: ponatara
+ms.service: azure-arc
+ms.subservice: azure-arc-kubernetes
+ms.date: 2026-03-06T00:00:00.0000000Z
+ms.topic: concept-article
+description: Get a conceptual overview of the Azure Arc-enabled Kubernetes cluster extensions capability.
+locale: en-us
+document_id: 40cf0f56-33a6-9bc4-954f-90f4dd24899f
+document_version_independent_id: bf1b8e4b-5a98-ce19-6103-a86d520812a6
+original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/conceptual-extensions.md
+site_name: Docs
+depot_name: Learn.azure-management
+page_type: conceptual
+toc_rel: toc.json
+asset_id: azure-arc/kubernetes/conceptual-extensions
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/azure-arc/kubernetes/conceptual-extensions.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
+platformId: bf4a9747-8a12-b501-1b2a-b8f5e937e5b9
 ---
 
-# Cluster extensions in Azure Arc-enabled Kubernetes - Azure Arc
+# Cluster extensions in Azure Arc-enabled Kubernetes - Azure Arc | Microsoft Learn
 
 This article describes how you can use Azure Arc-enabled Kubernetes cluster extensions via [Helm Charts](https://helm.sh/) to manage your Kubernetes applications. The cluster extensions feature in Azure Arc-enabled Kubernetes has all the building blocks you need to define, install, and upgrade even the most complex Kubernetes applications.
 

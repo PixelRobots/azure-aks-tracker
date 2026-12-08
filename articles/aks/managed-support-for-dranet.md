@@ -1,12 +1,54 @@
 ---
+layout: Conceptual
 title: Configure Managed Support for DRANET on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-description: Learn how to enable managed support for DRANET on an AKS node pool for RDMA workloads and migrate from a self-deployed network operator.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/managed-support-for-dranet
-platformId: abcafe8b-c76a-a5be-e4f0-f96e49294d22
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn how to enable managed support for DRANET on an AKS node pool for RDMA workloads and migrate from a self-deployed network operator.
+ms.topic: how-to
+ms.date: 2026-11-09T00:00:00.0000000Z
+author: sdesai345
+ms.author: sachidesai
+ai-usage: ai-assisted
+locale: en-us
+document_id: 703d2eb4-e414-4508-94a8-05433a1a050f
+document_version_independent_id: cc511514-34ae-c07e-749a-e3a58ef9e27e
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/managed-support-for-dranet.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+interactive_type: azurecli
+toc_rel: toc.json
+asset_id: aks/managed-support-for-dranet
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/managed-support-for-dranet.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+platformId: abcafe8b-c76a-a5be-e4f0-f96e49294d22
 ---
 
-# Configure Managed Support for DRANET on Azure Kubernetes Service (AKS) - Azure Kubernetes Service
+# Configure Managed Support for DRANET on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
 
 [DRANET](https://github.com/kubernetes-sigs/dranet) is a Kubernetes network driver that uses Dynamic Resource Allocation (DRA) to support high-performance networking for applications. Managed support for DRANET provides an opt-in experience to simplify Remote Direct Memory Access (RDMA) networking on Azure Kubernetes Service (AKS) nodes. When you enable this node pool feature, AKS installs, updates, and manages the networking drivers compatible with the RDMA virtual machine (VM) size.
 

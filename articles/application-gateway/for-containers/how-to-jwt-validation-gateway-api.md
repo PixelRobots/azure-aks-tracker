@@ -1,12 +1,57 @@
 ---
+layout: Conceptual
 title: Configure JWT validation for Application Gateway for Containers - Gateway API | Microsoft Learn
-description: Learn how to configure an AuthPolicy to require and validate JWT access tokens for an HTTPRoute in Application Gateway for Containers.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-jwt-validation-gateway-api
-platformId: bd5bcbbd-61b3-0888-ac84-bda434460a72
+breadcrumb_path: /azure/bread/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/148/azure-application-gateway/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/8ae9bf04-8326-ec11-b6e6-000d3a4f0789?c=8d429912-8326-ec11-b6e6-000d3a4f0789
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+learn_banner_products:
+- azure
+manager: kumud
+ms.reviewer: mbender
+description: Learn how to configure an AuthPolicy to require and validate JWT access tokens for an HTTPRoute in Application Gateway for Containers.
+services: application gateway
+author: mbender-ms
+ms.service: azure-application-gateway-containers
+ms.topic: how-to
+ms.date: 2026-10-26T00:00:00.0000000Z
+ms.author: mbender
+locale: en-us
+document_id: ac239a7a-9eae-8608-8a58-5d2504a6a3f3
+document_version_independent_id: d6640128-3fbf-c8bb-59ad-c20218ece36b
+original_content_git_url: https://github.com/MicrosoftDocs/azure-docs-pr/blob/live/articles/application-gateway/for-containers/how-to-jwt-validation-gateway-api.md
+site_name: Docs
+depot_name: Azure.azure-documents
+page_type: conceptual
+toc_rel: toc.json
+pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/Azure.azure-documents/{branchName}{pdfName}
+asset_id: application-gateway/for-containers/how-to-jwt-validation-gateway-api
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/application-gateway/for-containers/how-to-jwt-validation-gateway-api.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d4cf20b3-3e54-4ed9-8b09-370a52eee81b
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f98c9a19-e481-4f15-8047-76b641e6ed57
+- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/9ecc2643-be13-4271-a1f4-87114737d63a
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f5685781-a4fd-40f1-8126-59abde4643bf
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+platformId: bd5bcbbd-61b3-0888-ac84-bda434460a72
 ---
 
-# Configure JWT validation for Application Gateway for Containers - Gateway API
+# Configure JWT validation for Application Gateway for Containers - Gateway API | Microsoft Learn
 
 This article shows you how to use the Application Gateway for Containers `AuthPolicy` custom resource to require a valid bearer JSON Web Token (JWT) for an `HTTPRoute`.
 

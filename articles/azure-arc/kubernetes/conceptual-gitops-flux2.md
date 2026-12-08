@@ -1,12 +1,55 @@
 ---
+layout: Conceptual
 title: Application deployments with GitOps (Flux v2) - Azure Arc | Microsoft Learn
-description: This article provides a conceptual overview of GitOps with Flux v2 for use in Azure Arc-enabled Kubernetes and Azure Kubernetes Service (AKS) clusters.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/conceptual-gitops-flux2
-platformId: add56f90-7a35-45be-92e1-63f2b7b9fd09
+breadcrumb_path: ../../breadcrumb/azure-management/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+author: davidsmatlak
+learn_banner_products:
+- azure
+ms.reviewer: davidsmatlak
+ms.author: ponatara
+ms.service: azure-arc
+ms.subservice: azure-arc-kubernetes
+description: This article provides a conceptual overview of GitOps with Flux v2 for use in Azure Arc-enabled Kubernetes and Azure Kubernetes Service (AKS) clusters.
+ms.date: 2025-10-08T00:00:00.0000000Z
+ms.topic: concept-article
+ms.custom: devx-track-azurecli, references-regions
+locale: en-us
+document_id: 22ca9217-9394-a623-57e1-20a0bea3d3e2
+document_version_independent_id: 9a6dc5c2-c320-b85d-2d00-683149be6c56
+original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/conceptual-gitops-flux2.md
+site_name: Docs
+depot_name: Learn.azure-management
+page_type: conceptual
+toc_rel: toc.json
+asset_id: azure-arc/kubernetes/conceptual-gitops-flux2
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/azure-arc/kubernetes/conceptual-gitops-flux2.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+platformId: add56f90-7a35-45be-92e1-63f2b7b9fd09
 ---
 
-# Application deployments with GitOps (Flux v2) - Azure Arc
+# Application deployments with GitOps (Flux v2) - Azure Arc | Microsoft Learn
 
 Azure provides an automated application deployments capability using GitOps that works with Azure Kubernetes Service (AKS) and Azure Arc-enabled Kubernetes clusters. The key benefits provided by adopting GitOps for deploying applications to Kubernetes clusters include:
 

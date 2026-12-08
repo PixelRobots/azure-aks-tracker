@@ -1,12 +1,55 @@
 ---
+layout: Conceptual
 title: 'Quickstart: Deploy an Azure Kubernetes Service (AKS) cluster using Bicep - Azure Kubernetes Service | Microsoft Learn'
-description: Learn how to quickly deploy a Kubernetes cluster using a Bicep file and deploy an application in Azure Kubernetes Service (AKS).
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/learn/quick-kubernetes-deploy-bicep
-platformId: 5083eb8b-b9da-3d56-929b-6f0cd7ce8b97
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn how to quickly deploy a Kubernetes cluster using a Bicep file and deploy an application in Azure Kubernetes Service (AKS).
+ms.topic: quickstart
+ms.subservice: aks-developer
+ms.date: 2024-04-28T00:00:00.0000000Z
+author: schaffererin
+ms.author: schaffererin
+ms.custom: mvc, subject-armbicep, devx-track-bicep, devx-track-azurecli
+locale: en-us
+document_id: 72c91f02-93be-6f67-678d-4b614cf3c935
+document_version_independent_id: f50e533c-05f3-ed86-d6f9-a5fbdd6993e8
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/learn/quick-kubernetes-deploy-bicep.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+toc_rel: ../toc.json
+asset_id: aks/learn/quick-kubernetes-deploy-bicep
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/learn/quick-kubernetes-deploy-bicep.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+platformId: 5083eb8b-b9da-3d56-929b-6f0cd7ce8b97
 ---
 
-# Quickstart: Deploy an Azure Kubernetes Service (AKS) cluster using Bicep - Azure Kubernetes Service
+# Quickstart: Deploy an Azure Kubernetes Service (AKS) cluster using Bicep - Azure Kubernetes Service | Microsoft Learn
 
 Azure Kubernetes Service (AKS) is a managed Kubernetes service that lets you quickly deploy and manage clusters. In this quickstart, you:
 

@@ -1,12 +1,56 @@
 ---
+layout: Conceptual
 title: Cluster authorization concepts in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-description: Learn how authorization for the Kubernetes API works in Azure Kubernetes Service (AKS), and how to choose between Kubernetes RBAC and Microsoft Entra ID authorization with optional Azure ABAC conditions.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/concepts-cluster-authorization
-platformId: 0c3a757f-1b40-9074-e330-3d82f6b9ef12
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn how authorization for the Kubernetes API works in Azure Kubernetes Service (AKS), and how to choose between Kubernetes RBAC and Microsoft Entra ID authorization with optional Azure ABAC conditions.
+ms.topic: concept-article
+ms.subservice: aks-security
+ms.date: 2026-04-19T00:00:00.0000000Z
+author: shashankbarsin
+ms.author: shasb
+ai-usage: ai-assisted
+locale: en-us
+document_id: f3317e86-be92-aa35-490a-24e36d7546a9
+document_version_independent_id: 3aeb02a0-b7a1-ad4a-385a-d8a182955d53
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/concepts-cluster-authorization.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+toc_rel: toc.json
+asset_id: aks/concepts-cluster-authorization
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/concepts-cluster-authorization.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
+- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
+- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
+platformId: 0c3a757f-1b40-9074-e330-3d82f6b9ef12
 ---
 
-# Cluster authorization concepts in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
+# Cluster authorization concepts in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
 
 This article describes how Azure Kubernetes Service (AKS) decides what an authenticated caller is allowed to do against the Kubernetes API. It covers the two authorization models AKS supports and fine-grained custom resource control with Azure ABAC conditions.
 

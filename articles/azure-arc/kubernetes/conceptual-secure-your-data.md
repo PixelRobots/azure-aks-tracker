@@ -1,12 +1,55 @@
 ---
+layout: Conceptual
 title: Secure your data in Azure Arc-enabled Kubernetes - Azure Arc | Microsoft Learn
-description: Best practices for protecting data at rest and in transit in Azure Arc-enabled Kubernetes clusters.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/conceptual-secure-your-data
-platformId: 6a558a65-50d5-1636-eaae-0fb812a899f9
+breadcrumb_path: ../../breadcrumb/azure-management/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+author: davidsmatlak
+learn_banner_products:
+- azure
+ms.reviewer: davidsmatlak
+ms.author: ponatara
+ms.service: azure-arc
+ms.subservice: azure-arc-kubernetes
+ms.date: 2026-07-17T00:00:00.0000000Z
+ms.topic: concept-article
+ai-usage: ai-assisted
+description: Best practices for protecting data at rest and in transit in Azure Arc-enabled Kubernetes clusters.
+locale: en-us
+document_id: d963edc0-ee2b-1762-ee43-3b6b2a8d9e76
+document_version_independent_id: a26d64e0-4edb-0e3d-bc95-fbbd4911f8fa
+original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/conceptual-secure-your-data.md
+site_name: Docs
+depot_name: Learn.azure-management
+page_type: conceptual
+toc_rel: toc.json
+asset_id: azure-arc/kubernetes/conceptual-secure-your-data
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/azure-arc/kubernetes/conceptual-secure-your-data.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
+- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+platformId: 6a558a65-50d5-1636-eaae-0fb812a899f9
 ---
 
-# Secure your data in Azure Arc-enabled Kubernetes - Azure Arc
+# Secure your data in Azure Arc-enabled Kubernetes - Azure Arc | Microsoft Learn
 
 Protecting your data is essential for maintaining confidentiality, integrity, and availability in your Kubernetes environment. This article outlines strategies for securing secrets, encrypting data at rest and in transit, and planning for cluster recovery. By following these practices, you can help safeguard sensitive information and support business continuity.
 

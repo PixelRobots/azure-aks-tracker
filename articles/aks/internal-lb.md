@@ -1,12 +1,56 @@
 ---
+layout: Conceptual
 title: Create an Internal Load Balancer in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-description: Learn how to create and use an internal load balancer to expose your services with Azure Kubernetes Service (AKS).
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/internal-lb
-platformId: b068a125-856b-8e8c-f99f-be44709ef23c
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn how to create and use an internal load balancer to expose your services with Azure Kubernetes Service (AKS).
+author: schaffererin
+ms.author: schaffererin
+ms.subservice: aks-networking
+ms.topic: how-to
+ms.date: 2026-07-31T00:00:00.0000000Z
+locale: en-us
+document_id: 781fdad5-d4ec-28d8-d23d-81f396dfffe0
+document_version_independent_id: 1e6131ef-13dc-bccd-943e-e1672e5da72b
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/internal-lb.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+interactive_type: azurecli
+toc_rel: toc.json
+asset_id: aks/internal-lb
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/internal-lb.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f98c9a19-e481-4f15-8047-76b641e6ed57
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/16cd61cd-9ecf-429b-b494-91576c41f8e4
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f5685781-a4fd-40f1-8126-59abde4643bf
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/c4bdb33a-5524-4b66-b162-03f5621d7902
+platformId: b068a125-856b-8e8c-f99f-be44709ef23c
 ---
 
-# Create an Internal Load Balancer in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
+# Create an Internal Load Balancer in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
 
 You can create and use an internal load balancer to restrict access to your applications in Azure Kubernetes Service (AKS). An internal load balancer doesn't have a public IP and makes a Kubernetes service accessible only to applications that can reach the private IP. These applications can be within the same virtual network or in another virtual network through virtual network peering. This article shows you how to create and use an internal load balancer with AKS.
 

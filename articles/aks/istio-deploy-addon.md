@@ -1,12 +1,52 @@
 ---
+layout: Conceptual
 title: Deploy Istio-based service mesh add-on for Azure Kubernetes Service - Azure Kubernetes Service | Microsoft Learn
-description: Deploy Istio-based service mesh add-on for Azure Kubernetes Service
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/istio-deploy-addon
-platformId: b3bc412c-93c1-ac41-97e8-aef8c65a6c59
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Deploy Istio-based service mesh add-on for Azure Kubernetes Service
+ms.topic: how-to
+ms.custom: devx-track-azurecli, copilot-scenario-highlight
+ms.date: 2026-09-04T00:00:00.0000000Z
+ms.author: kochhars
+author: SanyaKochhar
+locale: en-us
+document_id: 3ac3c0b7-f6b0-38a2-c7c1-b0fa78e503dd
+document_version_independent_id: 850d09b9-63bb-455f-82f1-6ba43b4a373b
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/istio-deploy-addon.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+interactive_type: azurecli
+toc_rel: toc.json
+asset_id: aks/istio-deploy-addon
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/istio-deploy-addon.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+platformId: b3bc412c-93c1-ac41-97e8-aef8c65a6c59
 ---
 
-# Deploy Istio-based service mesh add-on for Azure Kubernetes Service - Azure Kubernetes Service
+# Deploy Istio-based service mesh add-on for Azure Kubernetes Service - Azure Kubernetes Service | Microsoft Learn
 
 This article shows you how to install the Istio-based service mesh add-on for Azure Kubernetes Service (AKS) cluster.
 

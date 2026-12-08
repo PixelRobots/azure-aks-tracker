@@ -1,12 +1,51 @@
 ---
+layout: Conceptual
 title: Install debug symbol packages on Azure Linux | Microsoft Learn
-description: Learn how to enable the production base debug symbol repository on Azure Linux 4.0 and use DNF5 to install symbol packages that match your installed binaries.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/install-debug-symbol-packages
-platformId: fe909a1d-5b4b-a220-31ae-9c7f50ed8328
+breadcrumb_path: ../breadcrumb/azure-management/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+learn_banner_products:
+- azure
+manager: kumud
+description: Learn how to enable the production base debug symbol repository on Azure Linux 4.0 and use DNF5 to install symbol packages that match your installed binaries.
+author: kavyamsft
+ms.author: schaffererin
+ms.service: microsoft-linux
+ms.custom: linux-related-content
+ms.topic: how-to
+ms.date: 2026-10-12T00:00:00.0000000Z
+ai-usage: ai-assisted
+locale: en-us
+document_id: f546b39d-b229-3bbe-7362-c1218257d3dc
+document_version_independent_id: 1ef2b630-b677-b0af-9db4-b80ed52731a3
+original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-linux/install-debug-symbol-packages.md
+site_name: Docs
+depot_name: Learn.azure-management
+page_type: conceptual
+toc_rel: toc.json
+asset_id: azure-linux/install-debug-symbol-packages
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/azure-linux/install-debug-symbol-packages.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+platformId: fe909a1d-5b4b-a220-31ae-9c7f50ed8328
 ---
 
-# Install debug symbol packages on Azure Linux
+# Install debug symbol packages on Azure Linux | Microsoft Learn
 
 Debug symbol (`debuginfo`) RPMs contain debugging information that tools such as `gdb` use to resolve addresses to function names and source lines. Azure Linux publishes these packages in separate repositories. The production `base` debug symbol repository isn't enabled by default. Enable it when you need symbols for troubleshooting.
 

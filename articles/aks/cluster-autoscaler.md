@@ -1,12 +1,57 @@
 ---
+layout: Conceptual
 title: Use the Cluster Autoscaler in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-description: Learn how to use the cluster autoscaler to automatically scale your Azure Kubernetes Service (AKS) workloads to meet application demands.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/cluster-autoscaler
-platformId: f0d0fac1-e648-90d5-e684-3bc51db0316b
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn how to use the cluster autoscaler to automatically scale your Azure Kubernetes Service (AKS) workloads to meet application demands.
+ms.topic: how-to
+ms.custom: devx-track-azurecli, biannual, aks-scaling
+ms.date: 2026-08-30T00:00:00.0000000Z
+ai-usage: ai-assisted
+author: schaffererin
+ms.author: schaffererin
+locale: en-us
+document_id: 412232ea-2891-5631-7cc8-95418735f7b7
+document_version_independent_id: 3b8c867d-68f6-8cde-314e-d874178e3f6c
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/cluster-autoscaler.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+interactive_type: azurecli
+toc_rel: toc.json
+asset_id: aks/cluster-autoscaler
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/cluster-autoscaler.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
+- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
+- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+platformId: f0d0fac1-e648-90d5-e684-3bc51db0316b
 ---
 
-# Use the Cluster Autoscaler in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
+# Use the Cluster Autoscaler in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
 
 To keep up with application demands in AKS, you might need to adjust the number of nodes that run your workloads. The cluster autoscaler component watches for pods in your cluster that can't be scheduled because of resource constraints. When the cluster autoscaler detects issues, it scales up the number of nodes in the node pool to meet the application demands. It also regularly checks for underutilized nodes and removes them when workloads can be safely rescheduled and scale-down conditions are met.
 

@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Use Windows Server Annual Channel for Containers on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/windows-annual-channel
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn about Windows Server Annual Channel for Containers for Windows containers on Azure Kubernetes Service (AKS).
-ms.custom: windows-related-content
-ms.author: allyford
-author: schaffererin
-ms.topic: how-to
-ms.date: 2024-07-01T00:00:00.0000000Z
-locale: en-us
-document_id: b2fc063c-ebba-0615-1304-c5818a1aaf84
-document_version_independent_id: a899011c-006c-93fe-4726-c667613359fb
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/windows-annual-channel.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/windows-annual-channel
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/windows-annual-channel.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/windows-annual-channel
 platformId: 021796cf-9e97-883e-7431-09d6d1172fcc
+source_path: articles/aks/windows-annual-channel.md
 ---
 
-# Use Windows Server Annual Channel for Containers on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Use Windows Server Annual Channel for Containers on Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 Important
 

@@ -1,12 +1,55 @@
 ---
+layout: Conceptual
 title: Access Kubernetes Resources using the Azure Portal - Azure Kubernetes Service | Microsoft Learn
-description: Learn how to access and manage your Azure Kubernetes Service (AKS) resources using the Azure portal.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/kubernetes-portal
-platformId: 4f305a40-9212-8c60-bfa3-0e3002f41404
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn how to access and manage your Azure Kubernetes Service (AKS) resources using the Azure portal.
+ms.topic: how-to
+ms.author: schaffererin
+author: schaffererin
+ms.date: 2026-01-26T00:00:00.0000000Z
+locale: en-us
+document_id: 43bb2465-05b5-5907-9455-ecd506dc1849
+document_version_independent_id: 455f9fc6-0f9b-b2fc-4ada-6fb5e8106ed8
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/kubernetes-portal.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+interactive_type: azurecli,azurepowershell
+toc_rel: toc.json
+asset_id: aks/kubernetes-portal
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/kubernetes-portal.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
+- https://authoring-docs-microsoft.poolparty.biz/devrel/970f20f1-2f12-4aa9-9c95-c00fe1f5e722
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+- https://authoring-docs-microsoft.poolparty.biz/devrel/432c4950-b799-4ed5-93d5-b9b2934edf7d
+platformId: 4f305a40-9212-8c60-bfa3-0e3002f41404
 ---
 
-# Access Kubernetes Resources using the Azure Portal - Azure Kubernetes Service
+# Access Kubernetes Resources using the Azure Portal - Azure Kubernetes Service | Microsoft Learn
 
 In this article, you learn how to access and manage your Azure Kubernetes Service (AKS) resources using the Azure portal.
 

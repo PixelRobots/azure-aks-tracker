@@ -1,12 +1,56 @@
 ---
+layout: Conceptual
 title: Overview of Managed Namespaces in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-description: Learn how to simplify namespace management and resource isolation in Azure Kubernetes Service (AKS) with managed namespaces.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/concepts-managed-namespaces
-platformId: fcaea457-5dcc-81d5-211f-2efbf85869ed
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn how to simplify namespace management and resource isolation in Azure Kubernetes Service (AKS) with managed namespaces.
+ms.topic: overview
+ms.date: 2025-11-18T00:00:00.0000000Z
+ms.custom: aks-getting-started
+ms.author: schaffererin
+author: schaffererin
+locale: en-us
+document_id: 25b9f5d8-dfe5-3444-4420-d4f3db18cc12
+document_version_independent_id: a6d840e9-ff20-5a21-1bdb-5f6eb57b2faf
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/concepts-managed-namespaces.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+interactive_type: azurecli
+toc_rel: toc.json
+asset_id: aks/concepts-managed-namespaces
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/concepts-managed-namespaces.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
+- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
+platformId: fcaea457-5dcc-81d5-211f-2efbf85869ed
 ---
 
-# Overview of Managed Namespaces in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
+# Overview of Managed Namespaces in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
 
 **Applies to:** ✔️ AKS Automatic ✔️ AKS Standard
 

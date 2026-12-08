@@ -1,12 +1,53 @@
 ---
+layout: Conceptual
 title: Network requirements for AKS on Azure Local for multi-rack deployments | Microsoft Learn
-description: Learn about the network requirements for deploying AKS enabled by Azure Arc clusters on Azure Local (multi-rack), including logical network configuration, IP address requirements, and port requirements.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/multi-rack/network-system-requirements
-platformId: 014b6d81-b32f-a717-83ed-2c1ef75c837e
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service-hybrid
+description: Learn about the network requirements for deploying AKS enabled by Azure Arc clusters on Azure Local (multi-rack), including logical network configuration, IP address requirements, and port requirements.
+ms.topic: concept-article
+ms.date: 2026-09-01T00:00:00.0000000Z
+ms.author: sanjanamohan
+ms.custom: multi-rack
+author: sanjanamsft
+locale: en-us
+document_id: 869f4b4b-4f61-6d2e-39fb-371a41758457
+document_version_independent_id: 6448a4f1-cba5-3586-2275-f033ae3ee748
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/local/multi-rack/network-system-requirements.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+toc_rel: ../../../aks/toc.json
+asset_id: aks-hybrid-edge/local/multi-rack/network-system-requirements
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks-hybrid-edge/local/multi-rack/network-system-requirements.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f98c9a19-e481-4f15-8047-76b641e6ed57
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f5685781-a4fd-40f1-8126-59abde4643bf
+platformId: 014b6d81-b32f-a717-83ed-2c1ef75c837e
 ---
 
-# Network requirements for AKS on Azure Local for multi-rack deployments
+# Network requirements for AKS on Azure Local for multi-rack deployments | Microsoft Learn
 
 This article introduces core networking concepts for your VMs and applications in AKS enabled by Azure Arc. The article also describes the required networking prerequisites for creating Kubernetes clusters. We recommend that you work with a network administrator to provide and set up the networking parameters required to deploy AKS enabled by Arc.
 

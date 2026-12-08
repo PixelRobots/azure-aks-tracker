@@ -1,12 +1,53 @@
 ---
+layout: Conceptual
 title: Uninstall AKS Edge Essentials | Microsoft Learn
-description: Learn how to uninstall AKS Edge Essentials.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/edge-essentials/aks-edge-howto-uninstall
-platformId: 600fefd1-cff3-d106-cdce-bd42ceba1a39
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service-hybrid
+description: Learn how to uninstall AKS Edge Essentials.
+author: schaffererin
+ms.author: schaffererin
+ms.topic: how-to
+ms.date: 2026-09-01T00:00:00.0000000Z
+ms.custom: edge-essentials - template-how-to - devx-track-azurecli
+locale: en-us
+document_id: 8769c362-16c1-0647-33df-cb2103d004a2
+document_version_independent_id: 9ccd773d-2028-5943-2887-f8d92a6f1333
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/edge-essentials/aks-edge-howto-uninstall.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+toc_rel: ../../aks/toc.json
+asset_id: aks-hybrid-edge/edge-essentials/aks-edge-howto-uninstall
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks-hybrid-edge/edge-essentials/aks-edge-howto-uninstall.md
+cmProducts:
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c21d0a62-47cf-4452-bd24-e1ed14abbeda
+- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
+- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
+spProducts:
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f43eaf81-15c1-41e2-95b2-89fb1560c563
+- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
+- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
+platformId: 600fefd1-cff3-d106-cdce-bd42ceba1a39
 ---
 
-# Uninstall AKS Edge Essentials
+# Uninstall AKS Edge Essentials | Microsoft Learn
 
 This article describes how to uninstall AKS Edge Essentials.
 

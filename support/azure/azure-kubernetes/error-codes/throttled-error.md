@@ -1,12 +1,48 @@
 ---
+layout: Conceptual
 title: Troubleshoot the throttled error code (429) in AKS - Azure | Microsoft Learn
-description: Learn how to identify and resolve the throttled error (status 429) in AKS. Follow these steps to fix request throttling and successfully create and deploy your AKS cluster.
 canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/error-codes/throttled-error
-platformId: cbee2bc9-affb-0ab3-3c9a-1ea905a8b5ac
+breadcrumb_path: /support/breadcrumb/toc.json
+feedback_system: Standard
+recommendations: true
+uhfHeaderId: Azure
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+manager: dcscontentpm
+audience: itpro
+author: kaushika-msft
+ms.author: kaushika
+ms.topic: troubleshooting
+description: Learn how to identify and resolve the throttled error (status 429) in AKS. Follow these steps to fix request throttling and successfully create and deploy your AKS cluster.
+ms.date: 2025-03-05T00:00:00.0000000Z
+ms.reviewer: jovieir, chiragpa, v-weizhu
+ms.service: azure-kubernetes-service
+ms.custom: sap:Create, Upgrade, Scale and Delete operations (cluster or nodepool)
+locale: en-us
+document_id: 9d2abc85-dd73-bcb2-f0c6-f5da2368cd5d
+document_version_independent_id: 9d2abc85-dd73-bcb2-f0c6-f5da2368cd5d
+original_content_git_url: https://github.com/MicrosoftDocs/SupportArticles-docs-pr/blob/live/support/azure/azure-kubernetes/error-codes/throttled-error.md
+site_name: Docs
+depot_name: MSDN.support1-docset
+page_type: conceptual
+toc_rel: ../toc.json
+pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.support1-docset/{branchName}{pdfName}
+feedback_help_link_type: ''
+feedback_help_link_url: ''
+asset_id: azure/azure-kubernetes/error-codes/throttled-error
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: support/azure/azure-kubernetes/error-codes/throttled-error.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+platformId: cbee2bc9-affb-0ab3-3c9a-1ea905a8b5ac
 ---
 
-# Troubleshoot the throttled error code (429) in AKS - Azure
+# Troubleshoot the throttled error code (429) in AKS - Azure | Microsoft Learn
 
 ## Summary
 

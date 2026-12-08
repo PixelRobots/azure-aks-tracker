@@ -1,12 +1,59 @@
 ---
+layout: Conceptual
 title: 'Quickstart: Deploy Application Gateway for Containers ALB Controller - AKS Add-on | Microsoft Learn'
-description: In this quickstart, you learn how to provision the Application Gateway for Containers ALB Controller in an AKS cluster using the AKS add-on.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/quickstart-deploy-application-gateway-for-containers-alb-controller-addon
-platformId: 7870c729-adeb-1dea-8504-6e6fab5fa9a5
+breadcrumb_path: /azure/bread/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/148/azure-application-gateway/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/8ae9bf04-8326-ec11-b6e6-000d3a4f0789?c=8d429912-8326-ec11-b6e6-000d3a4f0789
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+learn_banner_products:
+- azure
+manager: kumud
+ms.reviewer: mbender
+description: In this quickstart, you learn how to provision the Application Gateway for Containers ALB Controller in an AKS cluster using the AKS add-on.
+services: application-gateway
+author: mbender-ms
+ms.service: azure-application-gateway-containers
+ms.custom: devx-track-azurecli
+ms.topic: quickstart
+ms.date: 2026-08-24T00:00:00.0000000Z
+ms.author: mbender
+locale: en-us
+document_id: f5ee84b2-173d-ecc3-11a7-e2275b7b5365
+document_version_independent_id: ec932b32-5ade-dfbc-6cf1-c51a776447cd
+original_content_git_url: https://github.com/MicrosoftDocs/azure-docs-pr/blob/live/articles/application-gateway/for-containers/quickstart-deploy-application-gateway-for-containers-alb-controller-addon.md
+site_name: Docs
+depot_name: Azure.azure-documents
+page_type: conceptual
+interactive_type: azurecli,azurepowershell
+toc_rel: toc.json
+pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/Azure.azure-documents/{branchName}{pdfName}
+asset_id: application-gateway/for-containers/quickstart-deploy-application-gateway-for-containers-alb-controller-addon
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/application-gateway/for-containers/quickstart-deploy-application-gateway-for-containers-alb-controller-addon.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d4cf20b3-3e54-4ed9-8b09-370a52eee81b
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f98c9a19-e481-4f15-8047-76b641e6ed57
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/9ecc2643-be13-4271-a1f4-87114737d63a
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f5685781-a4fd-40f1-8126-59abde4643bf
+platformId: 7870c729-adeb-1dea-8504-6e6fab5fa9a5
 ---
 
-# Quickstart: Deploy Application Gateway for Containers ALB Controller - AKS Add-on
+# Quickstart: Deploy Application Gateway for Containers ALB Controller - AKS Add-on | Microsoft Learn
 
 The [ALB Controller](application-gateway-for-containers-components#application-gateway-for-containers-alb-controller) is responsible for translating Gateway API and Ingress API configuration within Kubernetes to load balancing rules within Application Gateway for Containers. The following guide walks through the steps needed to enable both the AKS managed Gateway API and Application Gateway for Containers ALB Controller add-ons on a new or existing Azure Kubernetes Service (AKS) cluster.
 

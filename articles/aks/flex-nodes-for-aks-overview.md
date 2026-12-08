@@ -1,12 +1,52 @@
 ---
+layout: Conceptual
 title: What are flex nodes for AKS? (preview) - Azure Kubernetes Service | Microsoft Learn
-description: Learn how flex nodes extend Azure Kubernetes Service to external virtual machines and bare metal hosts for Kubernetes workloads.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/flex-nodes-for-aks-overview
-platformId: 0caa6405-6804-7a61-6261-3448ce7b384d
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn how flex nodes extend Azure Kubernetes Service to external virtual machines and bare metal hosts for Kubernetes workloads.
+ms.topic: concept-article
+ms.date: 2026-08-28T00:00:00.0000000Z
+author: sdesai345
+ms.author: sachidesai
+ms.subservice: aks-nodes
+ai-usage: ai-assisted
+locale: en-us
+document_id: ea6c10bb-093d-74b4-7b5a-abab2c2fef96
+document_version_independent_id: 16db7f0e-b293-955d-7385-543a8d4e6f01
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/flex-nodes-for-aks-overview.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+toc_rel: toc.json
+asset_id: aks/flex-nodes-for-aks-overview
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/flex-nodes-for-aks-overview.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+platformId: 0caa6405-6804-7a61-6261-3448ce7b384d
 ---
 
-# What are flex nodes for AKS? (preview) - Azure Kubernetes Service
+# What are flex nodes for AKS? (preview) - Azure Kubernetes Service | Microsoft Learn
 
 Flex nodes extend Azure Kubernetes Service (AKS) to user-managed virtual machines and bare metal hosts. Use flex nodes to add existing compute capacity to an AKS cluster without moving that compute into a standard AKS node pool. This capability is useful when you need to access capacity outside the AKS cluster's Azure region. It lets you manage these nodes through AKS lifecycle operations while retaining control of the underlying machines.
 

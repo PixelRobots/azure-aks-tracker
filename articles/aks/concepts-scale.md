@@ -1,12 +1,54 @@
 ---
+layout: Conceptual
 title: AKS Scaling Overview — HPA, VPA, Cluster Autoscaler, and KEDA - Azure Kubernetes Service | Microsoft Learn
-description: Understand the AKS scaling options — Horizontal Pod Autoscaler, Vertical Pod Autoscaler, Cluster Autoscaler, and KEDA — and choose the right method for your workload type.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/concepts-scale
-platformId: 9a2e0496-753e-1946-73a4-5ff246cff839
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Understand the AKS scaling options — Horizontal Pod Autoscaler, Vertical Pod Autoscaler, Cluster Autoscaler, and KEDA — and choose the right method for your workload type.
+ms.topic: overview
+ms.date: 2026-08-13T00:00:00.0000000Z
+author: schaffererin
+ms.author: schaffererin
+ms.custom: biannual, aks-scaling, aeo-round-2
+ai-usage: ai-assisted
+locale: en-us
+document_id: 35b90801-dc91-a913-c77d-bc030c315608
+document_version_independent_id: 2fffe20c-79b4-935b-3de7-b9373ddb36ff
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/concepts-scale.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+toc_rel: toc.json
+asset_id: aks/concepts-scale
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/concepts-scale.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/dcc344b3-3794-4849-9766-7ea55b09218c
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/54120bfe-7774-429b-9674-ff285a2c9445
+platformId: 9a2e0496-753e-1946-73a4-5ff246cff839
 ---
 
-# AKS Scaling Overview — HPA, VPA, Cluster Autoscaler, and KEDA - Azure Kubernetes Service
+# AKS Scaling Overview — HPA, VPA, Cluster Autoscaler, and KEDA - Azure Kubernetes Service | Microsoft Learn
 
 When you run applications in Azure Kubernetes Service (AKS), you can scale pods, pod resources, nodes, or event-driven workloads to match changes in demand. AKS supports manual scaling, Horizontal Pod Autoscaler (HPA), Vertical Pod Autoscaler (VPA), Cluster Autoscaler, Kubernetes Event-driven Autoscaling (KEDA), node autoprovisioning, and burst scaling with Azure Container Instances (ACI).
 

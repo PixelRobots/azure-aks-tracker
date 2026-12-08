@@ -1,12 +1,54 @@
 ---
+layout: Conceptual
 title: Azure Container Registry Entra permissions and role assignments overview - Azure Container Registry | Microsoft Learn
-description: Use Microsoft Entra role-based access control to manage permissions for an Azure Container Registry.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-rbac-built-in-roles-overview
-platformId: e25a19b3-639b-b292-0367-f5d5a9771b0e
+breadcrumb_path: ../breadcrumb/azure-management/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+author: KumudD
+learn_banner_products:
+- azure
+manager: kumud
+ms.reviewer: kumud
+ms.author: kumud
+ms.service: azure-container-registry
+description: Use Microsoft Entra role-based access control to manage permissions for an Azure Container Registry.
+ms.topic: concept-article
+ms.date: 2026-03-25T00:00:00.0000000Z
+locale: en-us
+document_id: bfa3b124-0975-c69f-b16b-91a5d487ed0f
+document_version_independent_id: b9021757-7569-8112-40a4-c63e01007dae
+original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-rbac-built-in-roles-overview.md
+site_name: Docs
+depot_name: Learn.azure-management
+page_type: conceptual
+toc_rel: toc.json
+asset_id: container-registry/container-registry-rbac-built-in-roles-overview
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/container-registry/container-registry-rbac-built-in-roles-overview.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
+- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+platformId: e25a19b3-639b-b292-0367-f5d5a9771b0e
 ---
 
-# Azure Container Registry Entra permissions and role assignments overview - Azure Container Registry
+# Azure Container Registry Entra permissions and role assignments overview - Azure Container Registry | Microsoft Learn
 
 Azure Container Registry (ACR) offers a set of [built-in roles](/en-us/azure/role-based-access-control/built-in-roles) that provide Microsoft Entra-based permissions management to an ACR registry.
 

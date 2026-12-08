@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Azure App Configuration extension for Azure Kubernetes Service - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/azure-app-configuration
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Install and configure Azure App Configuration extension on your Azure Kubernetes Service (AKS).
-author: RichardChen820
-ms.author: junbchen
-ms.topic: concept-article
-ms.date: 2024-10-10T00:00:00.0000000Z
-ms.subservice: aks-developer
-ms.custom: devx-track-azurecli, references_regions
-locale: en-us
-document_id: 82131d5e-55c6-6ead-f042-113409e2d35c
-document_version_independent_id: bf865e00-79f9-0de9-cb33-5516f777c340
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/azure-app-configuration.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/azure-app-configuration
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/azure-app-configuration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/80beb97b-18aa-44f8-9420-8f2a4cd448eb
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8c09e0ef-0fde-4b6d-bf1b-b517e4db7f80
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/azure-app-configuration
 platformId: 42aee26b-f2ce-a819-ff08-23eaf5d1fa9d
+source_path: articles/aks/azure-app-configuration.md
 ---
 
-# Azure App Configuration extension for Azure Kubernetes Service - Azure Kubernetes Service | Microsoft Learn
+# Azure App Configuration extension for Azure Kubernetes Service - Azure Kubernetes Service
 
 [Azure App Configuration](/en-us/azure/azure-app-configuration/overview) provides a service to centrally manage application settings and feature flags. [Azure App Configuration Kubernetes Provider](https://mcr.microsoft.com/product/azure-app-configuration/kubernetes-provider/about) is a Kubernetes operator that gets key-values, Key Vault references and feature flags from Azure App Configuration and builds them into Kubernetes ConfigMaps and Secrets. Azure App Configuration extension for Azure Kubernetes Service (AKS) allows you to install and manage Azure App Configuration Kubernetes Provider on your AKS cluster via Azure Resource Manager (ARM).
 

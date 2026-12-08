@@ -1,12 +1,55 @@
 ---
+layout: Conceptual
 title: Use Azure RBAC for AKS clusters (preview) | Microsoft Learn
-description: Use Azure RBAC with Microsoft Entra ID to control access to AKS clusters.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/windows-server/azure-rbac-aks-hybrid
-platformId: c26e344b-745d-b9b3-e9db-fe12814491d4
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service-hybrid
+description: Use Azure RBAC with Microsoft Entra ID to control access to AKS clusters.
+ms.topic: how-to
+ms.custom: devx-track-azurecli, windows-server
+author: schaffererin
+ms.author: schaffererin
+ms.date: 2026-09-01T00:00:00.0000000Z
+ms.reviewer: leslielin
+ms.lastreviewed: 2024-06-28T00:00:00.0000000Z
+locale: en-us
+document_id: 835a51dc-2c9e-0f02-14cb-04d22ef7a886
+document_version_independent_id: 1f75f373-50a5-d804-bffa-feed0eec8ee5
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/windows-server/azure-rbac-aks-hybrid.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+toc_rel: ../../aks/toc.json
+asset_id: aks-hybrid-edge/windows-server/azure-rbac-aks-hybrid
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks-hybrid-edge/windows-server/azure-rbac-aks-hybrid.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/8046779e-b7d2-4c26-a33a-778fd8bd444c
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/ce51d519-8846-4bc1-819c-a72fbd6651b2
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
+platformId: c26e344b-745d-b9b3-e9db-fe12814491d4
 ---
 
-# Use Azure RBAC for AKS clusters (preview)
+# Use Azure RBAC for AKS clusters (preview) | Microsoft Learn
 
 > 
 > Applies to: AKS on Windows Server

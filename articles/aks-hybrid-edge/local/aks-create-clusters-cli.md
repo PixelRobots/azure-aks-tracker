@@ -1,12 +1,55 @@
 ---
+layout: Conceptual
 title: Create Kubernetes clusters using Azure CLI | Microsoft Learn
-description: Learn how to create Kubernetes clusters in Azure Local using Azure CLI.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/aks-create-clusters-cli
-platformId: c4ac5b5b-adbc-c5ad-3a46-0bcc7c9bec8a
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service-hybrid
+description: Learn how to create Kubernetes clusters in Azure Local using Azure CLI.
+ms.topic: how-to
+ms.custom: devx-track-azurecli, local
+author: schaffererin
+ms.date: 2026-09-01T00:00:00.0000000Z
+ms.author: schaffererin
+ms.lastreviewed: 2024-01-25T00:00:00.0000000Z
+ms.reviewer: srikantsarwa
+locale: en-us
+document_id: 0a6181ab-b933-b8e9-76ee-38521882bc74
+document_version_independent_id: 733aecd3-92e4-ee55-c496-81a949f4e581
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/local/aks-create-clusters-cli.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+toc_rel: ../../aks/toc.json
+asset_id: aks-hybrid-edge/local/aks-create-clusters-cli
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks-hybrid-edge/local/aks-create-clusters-cli.md
+cmProducts:
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
+spProducts:
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+platformId: c4ac5b5b-adbc-c5ad-3a46-0bcc7c9bec8a
 ---
 
-# Create Kubernetes clusters using Azure CLI
+# Create Kubernetes clusters using Azure CLI | Microsoft Learn
 
 > 
 > Applies to: AKS on Azure Local

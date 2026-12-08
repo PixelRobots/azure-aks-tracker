@@ -1,12 +1,59 @@
 ---
+layout: Conceptual
 title: Automate app deployment to Azure Kubernetes Service (AKS) with CI/CD via Automated deployments Automated deployments - Azure Kubernetes Service | Microsoft Learn
-description: Learn how to use automated deployments to simplify the process of adding GitHub Actions or Azure DevOps Pipelines to your Azure Kubernetes Service (AKS) project.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/automated-deployments
-platformId: f52a141d-c49b-5ccf-e1b5-eb58147aabe5
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn how to use automated deployments to simplify the process of adding GitHub Actions or Azure DevOps Pipelines to your Azure Kubernetes Service (AKS) project.
+author: schaffererin
+ms.author: schaffererin
+ms.date: 2023-05-10T00:00:00.0000000Z
+ms.subservice: aks-developer
+ms.topic: how-to
+ms.custom:
+- build-2023
+- build-2024
+- build-2025
+locale: en-us
+document_id: 19cd9ec2-73fe-3a82-c79c-18205275746c
+document_version_independent_id: 91c5fc7d-8baf-d79a-0ae4-a1a3588d274d
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/automated-deployments.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+toc_rel: toc.json
+asset_id: aks/automated-deployments
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/automated-deployments.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
+- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
+- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
+platformId: f52a141d-c49b-5ccf-e1b5-eb58147aabe5
 ---
 
-# Automate app deployment to Azure Kubernetes Service (AKS) with CI/CD via Automated deployments Automated deployments - Azure Kubernetes Service
+# Automate app deployment to Azure Kubernetes Service (AKS) with CI/CD via Automated deployments Automated deployments - Azure Kubernetes Service | Microsoft Learn
 
 Automated Deployments streamline the process of setting up a GitHub Action or Azure DevOps Pipeline, making it easy to create a continuous deployment pipeline for your application to Azure Kubernetes Service (AKS). Once connected, every new commit automatically triggers the pipeline, delivering updates to your application seamlessly. You can either bring your own deployment files for quick pipeline creation or generate Dockerfiles and Kubernetes manifests to containerize and deploy non-containerized applications with minimal effort.
 

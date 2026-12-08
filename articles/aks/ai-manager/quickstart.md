@@ -1,12 +1,58 @@
 ---
+layout: Conceptual
 title: 'Quickstart: Deploy a model with AI Manager (preview) - Azure Kubernetes Service | Microsoft Learn'
-description: Create an AI Manager, deploy a model, and send an inference request with the Azure CLI.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/ai-manager/quickstart
-platformId: 88887e14-f82d-8273-4625-3b0f5a1362f6
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Create an AI Manager, deploy a model, and send an inference request with the Azure CLI.
+ai-usage: ai-assisted
+author: asabbour
+ms.author: asabbour
+ms.topic: quickstart
+ms.date: 2026-10-13T00:00:00.0000000Z
+ms.custom: devx-track-azurecli
+zone_pivot_groups: azure-portal-azure-cli
+locale: en-us
+document_id: ab7d43f4-504e-6403-4daa-d24ec114c25c
+document_version_independent_id: c8e6f22d-5597-6e3f-f230-2fb759789d78
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/ai-manager/quickstart.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+interactive_type: azurecli
+toc_rel: ../toc.json
+asset_id: aks/ai-manager/quickstart
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/ai-manager/quickstart.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+platformId: 88887e14-f82d-8273-4625-3b0f5a1362f6
 ---
 
-# Quickstart: Deploy a model with AI Manager (preview) - Azure Kubernetes Service
+# Quickstart: Deploy a model with AI Manager (preview) - Azure Kubernetes Service | Microsoft Learn
 
 In this quickstart, you create an AI Manager with a managed AKS cluster, add a namespace, deploy a supported model from the regional catalog, and send a chat completion request.
 

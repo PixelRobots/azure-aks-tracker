@@ -1,12 +1,52 @@
 ---
+layout: Conceptual
 title: 'AKS Upgrade Scenarios: Choose Your Path - Azure Kubernetes Service | Microsoft Learn'
-description: Quick decision tree and scenario-based guidance for Azure Kubernetes Service cluster upgrades based on your specific business needs and constraints.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/upgrade-scenarios-hub
-platformId: 36dba85a-ab38-2a82-8870-1173d870980b
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Quick decision tree and scenario-based guidance for Azure Kubernetes Service cluster upgrades based on your specific business needs and constraints.
+ms.topic: concept-article
+ms.subservice: aks-upgrade
+ms.date: 2025-07-09T00:00:00.0000000Z
+author: kaarthis
+ms.author: kaarthis
+ms.custom: scenarios, decision-tree
+locale: en-us
+document_id: 51e9fe16-e55c-7bf4-218b-c2f3568fbea1
+document_version_independent_id: 5d83966a-020d-9143-c715-7b37568a5656
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/upgrade-scenarios-hub.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+toc_rel: toc.json
+asset_id: aks/upgrade-scenarios-hub
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/upgrade-scenarios-hub.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+platformId: 36dba85a-ab38-2a82-8870-1173d870980b
 ---
 
-# AKS Upgrade Scenarios: Choose Your Path - Azure Kubernetes Service
+# AKS Upgrade Scenarios: Choose Your Path - Azure Kubernetes Service | Microsoft Learn
 
 Upgrading Azure Kubernetes Service (AKS) clusters safely requires the right strategy for your specific situation. Use this hub to quickly identify your scenario and get targeted guidance.
 

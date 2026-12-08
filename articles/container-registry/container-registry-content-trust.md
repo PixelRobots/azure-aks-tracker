@@ -1,12 +1,54 @@
 ---
+layout: Conceptual
 title: Manage Signed Images with Docker Content Trust in Azure Container Registry - Azure Container Registry | Microsoft Learn
-description: Learn how to enable Docker Content Trust for your Azure container registry, and how to push and pull signed images.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-content-trust
-platformId: d54d50ea-5569-e496-1507-43029a7af48d
+breadcrumb_path: ../breadcrumb/azure-management/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+author: KumudD
+learn_banner_products:
+- azure
+manager: kumud
+ms.reviewer: kumud
+ms.author: kumud
+ms.service: azure-container-registry
+description: Learn how to enable Docker Content Trust for your Azure container registry, and how to push and pull signed images.
+ms.topic: how-to
+ms.date: 2023-10-31T00:00:00.0000000Z
+ms.custom: subject-rbac-steps, devx-track-azurecli
+ms.devlang: azurecli
+locale: en-us
+document_id: 22cbb1ea-0c28-522d-2a08-3722a69b5469
+document_version_independent_id: 7302bf98-6a60-ccb1-4cdd-808189e187c1
+original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-content-trust.md
+site_name: Docs
+depot_name: Learn.azure-management
+page_type: conceptual
+toc_rel: toc.json
+asset_id: container-registry/container-registry-content-trust
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/container-registry/container-registry-content-trust.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
+- https://authoring-docs-microsoft.poolparty.biz/devrel/54918a83-0404-4863-9c91-715186c1f582
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
+- https://authoring-docs-microsoft.poolparty.biz/devrel/b26f5f7a-0913-4a95-8337-ed7543902f2d
+platformId: d54d50ea-5569-e496-1507-43029a7af48d
 ---
 
-# Manage Signed Images with Docker Content Trust in Azure Container Registry - Azure Container Registry
+# Manage Signed Images with Docker Content Trust in Azure Container Registry - Azure Container Registry | Microsoft Learn
 
 Azure Container Registry implements the [Docker Content Trust (DCT)](https://docs.docker.com/engine/security/trust/content_trust) model to enable pushing and pulling signed images. This article gets you started with enabling DCT in your container registries. DCT is a feature of the [Premium service tier](container-registry-skus) of Container Registry.
 

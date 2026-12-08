@@ -1,12 +1,51 @@
 ---
+layout: Conceptual
 title: Inspektor Gadget extension for AKS overview (preview) - Azure Kubernetes Service | Microsoft Learn
-description: Learn about the Inspektor Gadget cluster extension, an eBPF-based tool that helps you inspect and troubleshoot workloads on Azure Kubernetes Service (AKS) clusters.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/inspektor-gadget-overview
-platformId: e9b98617-8d65-33e3-4249-2a1662478b12
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn about the Inspektor Gadget cluster extension, an eBPF-based tool that helps you inspect and troubleshoot workloads on Azure Kubernetes Service (AKS) clusters.
+author: mqasimsarfraz
+ms.author: qasimsarfraz
+ms.date: 2026-06-26T00:00:00.0000000Z
+ms.topic: overview
+ai-usage: ai-assisted
+locale: en-us
+document_id: 588a9bb2-0b1e-7484-cffd-da9e051b51b0
+document_version_independent_id: d7a33725-51ec-c74a-3dde-7c61e5843316
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/inspektor-gadget-overview.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+toc_rel: toc.json
+asset_id: aks/inspektor-gadget-overview
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/inspektor-gadget-overview.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+platformId: e9b98617-8d65-33e3-4249-2a1662478b12
 ---
 
-# Inspektor Gadget extension for AKS overview (preview) - Azure Kubernetes Service
+# Inspektor Gadget extension for AKS overview (preview) - Azure Kubernetes Service | Microsoft Learn
 
 [Inspektor Gadget](https://go.microsoft.com/fwlink/?LinkId=2260072) is an observability tool that helps you inspect, trace, and troubleshoot workloads running on your Azure Kubernetes Service (AKS) cluster by using eBPF. It collects low-level system data, such as DNS queries, file access, process execution, and network connections, and correlates it with Kubernetes metadata like pods, namespaces, and nodes. This correlation helps you analyze root causes faster and gain an increased understanding of your system. This correlation makes it easier to diagnose issues that are otherwise difficult to observe in a Kubernetes environment.
 

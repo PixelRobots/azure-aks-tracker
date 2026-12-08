@@ -1,12 +1,52 @@
 ---
+layout: Conceptual
 title: 'Quickstart: Create a Cluster with the Azure Linux Container Host for AKS | Microsoft Learn'
-description: Learn how to quickly create a cluster with the Azure Linux Container Host for AKS and connect to it using `kubectl`.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/quick-create-azure-linux-aks
-platformId: 526c45ad-b9dc-9d84-3a6c-b50f358beec6
+breadcrumb_path: ../breadcrumb/azure-management/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+learn_banner_products:
+- azure
+manager: kumud
+description: Learn how to quickly create a cluster with the Azure Linux Container Host for AKS and connect to it using `kubectl`.
+author: kavyamsft
+ms.author: schaffererin
+ms.service: microsoft-linux
+ms.topic: quickstart
+ms.date: 2026-04-26T00:00:00.0000000Z
+locale: en-us
+document_id: 7d980abc-0a41-b276-08f5-775f69409ef0
+document_version_independent_id: 19b3b113-61a8-cf47-311e-b09207607f54
+original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-linux/quick-create-azure-linux-aks.md
+site_name: Docs
+depot_name: Learn.azure-management
+page_type: conceptual
+interactive_type: azurecli
+toc_rel: toc.json
+asset_id: azure-linux/quick-create-azure-linux-aks
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/azure-linux/quick-create-azure-linux-aks.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+platformId: 526c45ad-b9dc-9d84-3a6c-b50f358beec6
 ---
 
-# Quickstart: Create a Cluster with the Azure Linux Container Host for AKS
+# Quickstart: Create a Cluster with the Azure Linux Container Host for AKS | Microsoft Learn
 
 The Azure Linux container host for AKS delivers fast boot times, predictable updates, and strong security defaults with tight AKS lifecycle integration. Microsoft owns the full stack from kernel to CVE response, simplifying operations and reducing customer overhead. For more information, see [Azure Linux for AKS](azure-linux-aks-overview).
 

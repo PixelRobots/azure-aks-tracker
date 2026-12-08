@@ -1,12 +1,53 @@
 ---
+layout: Conceptual
 title: GPU health monitoring in Node Problem Detector (NPD) in Azure Kubernetes Service (AKS) nodes - Azure Kubernetes Service | Microsoft Learn
-description: Learn about how AKS uses Node Problem Detector to expose issues on GPU-enabled nodes.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/gpu-health-monitoring
-platformId: 2daeb987-a0e0-5c00-5819-1db9e0afa3b0
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn about how AKS uses Node Problem Detector to expose issues on GPU-enabled nodes.
+ms.topic: how-to
+ms.date: 2026-11-09T00:00:00.0000000Z
+author: sachidesai
+ms.author: sachidesai
+ai-usage: ai-assisted
+locale: en-us
+document_id: 5ffd1836-a5a9-9086-e057-ca7dacce83db
+document_version_independent_id: dd82e994-5d9b-ec23-40ba-8491fcb902ea
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/gpu-health-monitoring.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+toc_rel: toc.json
+asset_id: aks/gpu-health-monitoring
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/gpu-health-monitoring.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+platformId: 2daeb987-a0e0-5c00-5819-1db9e0afa3b0
 ---
 
-# GPU health monitoring in Node Problem Detector (NPD) in Azure Kubernetes Service (AKS) nodes - Azure Kubernetes Service
+# GPU health monitoring in Node Problem Detector (NPD) in Azure Kubernetes Service (AKS) nodes - Azure Kubernetes Service | Microsoft Learn
 
 This article describes how Azure Kubernetes Service (AKS) uses Node Problem Detector (NPD) to monitor the health of GPU-enabled node pools. NPD is a Kubernetes component that detects and reports node-level issues, including hardware faults, driver errors, and connectivity problems that can affect the performance and availability of GPU workloads.
 

@@ -1,12 +1,57 @@
 ---
+layout: Conceptual
 title: Deploy Cilium mTLS encryption with Advanced Container Networking Services - Azure Kubernetes Service | Microsoft Learn
-description: Get started with Cilium mTLS encryption for Advanced Container Networking Services on your AKS cluster.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/container-network-security-cilium-mutual-tls-how-to
-platformId: fcd62dba-03de-63b7-8568-9cc9bb9d09f0
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Get started with Cilium mTLS encryption for Advanced Container Networking Services on your AKS cluster.
+author: JosephYostos
+ms.author: josephyostos
+ms.subservice: aks-networking
+ms.topic: how-to
+ms.date: 2026-03-16T00:00:00.0000000Z
+ms.custom: template-how-to-pattern, devx-track-azurecli
+locale: en-us
+document_id: 912c0ec7-b0ae-6e20-1fac-7126fcdf38b4
+document_version_independent_id: 495a57bb-e460-93db-1dcc-a508446a268d
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/container-network-security-cilium-mutual-tls-how-to.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+interactive_type: azurecli
+toc_rel: toc.json
+asset_id: aks/container-network-security-cilium-mutual-tls-how-to
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/container-network-security-cilium-mutual-tls-how-to.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+platformId: fcd62dba-03de-63b7-8568-9cc9bb9d09f0
 ---
 
-# Deploy Cilium mTLS encryption with Advanced Container Networking Services - Azure Kubernetes Service
+# Deploy Cilium mTLS encryption with Advanced Container Networking Services - Azure Kubernetes Service | Microsoft Learn
 
 Important
 

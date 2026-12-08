@@ -1,12 +1,52 @@
 ---
+layout: Conceptual
 title: Istio-based service mesh add-on telemetry - Azure Kubernetes Service | Microsoft Learn
-description: Configure telemetry for Istio-based service mesh add-on for Azure Kubernetes Service.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/istio-telemetry
-platformId: c165f1c9-c223-28b5-fdbf-a8aec6a8e23c
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Configure telemetry for Istio-based service mesh add-on for Azure Kubernetes Service.
+ms.topic: how-to
+ms.date: 2024-08-14T00:00:00.0000000Z
+ms.author: nshankar
+author: niranjanshankar
+locale: en-us
+document_id: cb9dd560-fc30-5368-0f1d-03c879929f2e
+document_version_independent_id: f0c889b7-1504-1e6a-316c-52675d2a4e5b
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/istio-telemetry.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+toc_rel: toc.json
+asset_id: aks/istio-telemetry
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/istio-telemetry.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+platformId: c165f1c9-c223-28b5-fdbf-a8aec6a8e23c
 ---
 
-# Istio-based service mesh add-on telemetry - Azure Kubernetes Service
+# Istio-based service mesh add-on telemetry - Azure Kubernetes Service | Microsoft Learn
 
 Istio can [generate metrics, distributed traces, and access logs](https://istio.io/latest/docs/concepts/observability/) for all workloads in the mesh. The Istio-based service mesh add-on for Azure Kubernetes Service (AKS) provides telemetry customization options through the [shared MeshConfig](istio-meshconfig) and the Istio Telemetry API `v1` for Istio add-on minor revisions `asm-1-22` and higher.
 

@@ -1,12 +1,52 @@
 ---
+layout: Conceptual
 title: Troubleshoot the Inspektor Gadget extension on AKS (preview) - Azure Kubernetes Service | Microsoft Learn
-description: Troubleshoot common installation, configuration, and runtime errors with the Inspektor Gadget cluster extension on Azure Kubernetes Service (AKS).
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/inspektor-gadget-troubleshoot
-platformId: 4a73171f-a93b-8850-4492-0b2f83e0a97e
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Troubleshoot common installation, configuration, and runtime errors with the Inspektor Gadget cluster extension on Azure Kubernetes Service (AKS).
+author: mqasimsarfraz
+ms.author: qasimsarfraz
+ms.date: 2026-07-14T00:00:00.0000000Z
+ms.topic: troubleshooting
+ai-usage: ai-assisted
+locale: en-us
+document_id: 04d477da-2819-c4c8-9f74-3d700fd8a35d
+document_version_independent_id: f4f62807-bae5-7936-1104-a3aa167f91d5
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/inspektor-gadget-troubleshoot.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+interactive_type: azurecli,bash
+toc_rel: toc.json
+asset_id: aks/inspektor-gadget-troubleshoot
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/inspektor-gadget-troubleshoot.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+platformId: 4a73171f-a93b-8850-4492-0b2f83e0a97e
 ---
 
-# Troubleshoot the Inspektor Gadget extension on AKS (preview) - Azure Kubernetes Service
+# Troubleshoot the Inspektor Gadget extension on AKS (preview) - Azure Kubernetes Service | Microsoft Learn
 
 This article covers common error messages and failures you might encounter when you install, update, or use the [Inspektor Gadget](https://go.microsoft.com/fwlink/?LinkId=2260072) cluster extension on Azure Kubernetes Service (AKS). Each section follows a **Symptom → Cause → Resolution** format.
 

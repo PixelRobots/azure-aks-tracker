@@ -1,12 +1,55 @@
 ---
+layout: Conceptual
 title: 'Quickstart: Create an Azure Kubernetes Service (AKS) Automatic cluster in a custom virtual network - Azure Kubernetes Service | Microsoft Learn'
-description: Learn how to quickly deploy a Kubernetes cluster and deploy an application in Azure Kubernetes Service (AKS) Automatic in a custom virtual network.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/automatic/quick-automatic-custom-network
-platformId: 1b92136f-1dbd-f9fa-bfec-f80f4a45aa6b
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn how to quickly deploy a Kubernetes cluster and deploy an application in Azure Kubernetes Service (AKS) Automatic in a custom virtual network.
+ms.topic: quickstart
+ms.date: 2026-09-15T00:00:00.0000000Z
+ms.custom: devx-track-azurecli, devx-track-bicep, devx-track-terraform
+author: wangyira
+ms.author: wangamanda
+zone_pivot_groups: bicep-azure-cli-terraform
+locale: en-us
+document_id: 74836546-e2c3-0af6-12be-c4b69a11f455
+document_version_independent_id: fb795998-6ef6-7089-3dd4-be4167577b72
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/automatic/quick-automatic-custom-network.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+interactive_type: azurecli
+toc_rel: ../toc.json
+asset_id: aks/automatic/quick-automatic-custom-network
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/automatic/quick-automatic-custom-network.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
+platformId: 1b92136f-1dbd-f9fa-bfec-f80f4a45aa6b
 ---
 
-# Quickstart: Create an Azure Kubernetes Service (AKS) Automatic cluster in a custom virtual network - Azure Kubernetes Service
+# Quickstart: Create an Azure Kubernetes Service (AKS) Automatic cluster in a custom virtual network - Azure Kubernetes Service | Microsoft Learn
 
 **Applies to:** ✔️ AKS Automatic
 

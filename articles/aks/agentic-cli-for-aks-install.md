@@ -1,12 +1,58 @@
 ---
+layout: Conceptual
 title: Install and Use the Agentic CLI for Azure Kubernetes Service (AKS) (Preview) - Azure Kubernetes Service | Microsoft Learn
-description: Learn how to install, configure, and use the agentic CLI for AKS to troubleshoot clusters and get intelligent insights by using natural language.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/agentic-cli-for-aks-install
-platformId: 7a24eca3-e176-eb2d-f41b-71ce87727c38
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn how to install, configure, and use the agentic CLI for AKS to troubleshoot clusters and get intelligent insights by using natural language.
+ms.topic: how-to
+ms.date: 2025-10-20T00:00:00.0000000Z
+author: schaffererin
+ms.author: schaffererin
+ms.subservice: aks-developer
+zone_pivot_groups: agentic-cli-deployment-mode
+locale: en-us
+document_id: 403eb60a-6292-aa24-55a0-5ee7ce917669
+document_version_independent_id: b2c8c502-9937-df3a-5532-8795b38f4faf
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/agentic-cli-for-aks-install.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+interactive_type: azurecli
+toc_rel: toc.json
+asset_id: aks/agentic-cli-for-aks-install
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/agentic-cli-for-aks-install.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8a6e4dad-7050-4ce7-83f9-eb4123577a54
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/0a5fc323-00ce-4c20-9095-41948f54c83f
+platformId: 7a24eca3-e176-eb2d-f41b-71ce87727c38
 ---
 
-# Install and Use the Agentic CLI for Azure Kubernetes Service (AKS) (Preview) - Azure Kubernetes Service
+# Install and Use the Agentic CLI for Azure Kubernetes Service (AKS) (Preview) - Azure Kubernetes Service | Microsoft Learn
 
 This article shows you how to install, configure, and use the agentic CLI for Azure Kubernetes Service (AKS) in [client mode](agentic-cli-for-aks-overview#deployment-modes) or [cluster mode](agentic-cli-for-aks-overview#deployment-modes) to get AI-powered troubleshooting and insights for your AKS clusters.
 

@@ -1,12 +1,53 @@
 ---
+layout: Conceptual
 title: 'Quickstart: Deploy an Azure Kubernetes Service (AKS) cluster using the Azure Developer CLI - Azure Kubernetes Service | Microsoft Learn'
-description: Learn how to quickly deploy a Kubernetes cluster and deploy an application in Azure Kubernetes Service (AKS) using the Azure Developer CLI.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/learn/quick-kubernetes-deploy-azd
-platformId: 6219e2bf-ac2d-41f1-e980-40b5b2e386e1
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn how to quickly deploy a Kubernetes cluster and deploy an application in Azure Kubernetes Service (AKS) using the Azure Developer CLI.
+ms.author: schaffererin
+author: schaffererin
+ms.topic: quickstart
+ms.date: 2024-03-21T00:00:00.0000000Z
+ms.custom: H1Hack27Feb2017, mvc, devcenter, seo-javascript-september2019, seo-javascript-october2019, seo-python-october2019, contperf-fy21q1, mode-api, devx-track-extended-azdevcli, aks-getting-started
+locale: en-us
+document_id: d88900ed-f717-eb5b-a988-0be3d2212114
+document_version_independent_id: d9a3b9e2-1006-6f94-65c5-0a58469815a7
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/learn/quick-kubernetes-deploy-azd.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+interactive_type: azurecli
+toc_rel: ../toc.json
+asset_id: aks/learn/quick-kubernetes-deploy-azd
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/learn/quick-kubernetes-deploy-azd.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+platformId: 6219e2bf-ac2d-41f1-e980-40b5b2e386e1
 ---
 
-# Quickstart: Deploy an Azure Kubernetes Service (AKS) cluster using the Azure Developer CLI - Azure Kubernetes Service
+# Quickstart: Deploy an Azure Kubernetes Service (AKS) cluster using the Azure Developer CLI - Azure Kubernetes Service | Microsoft Learn
 
 Azure Kubernetes Service (AKS) is a managed Kubernetes service that lets you quickly deploy and manage clusters. In this quickstart, you learn to:
 

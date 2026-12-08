@@ -1,12 +1,53 @@
 ---
+layout: Conceptual
 title: Schedule and deploy batch jobs with managed Kueue extension on AKS - Azure Kubernetes Service | Microsoft Learn
-description: Use managed Kueue resource flavors and default workload priority classes to configure queues, run batch Jobs, and demonstrate preemption on AKS.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/schedule-and-deploy-batch-jobs-with-managed-kueue-extension-on-aks
-platformId: e7cbc4f8-cb44-1736-e280-a0299c769755
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Use managed Kueue resource flavors and default workload priority classes to configure queues, run batch Jobs, and demonstrate preemption on AKS.
+ms.topic: how-to
+ms.date: 2026-10-22T00:00:00.0000000Z
+author: colinmixonn
+ms.author: colinmixon
+ai-usage: ai-assisted
+locale: en-us
+document_id: 79675903-608f-daa3-567e-7ab7222d40bf
+document_version_independent_id: 9739f3d8-83e5-5c58-68dd-39ede97ee567
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/schedule-and-deploy-batch-jobs-with-managed-kueue-extension-on-aks.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+toc_rel: toc.json
+asset_id: aks/schedule-and-deploy-batch-jobs-with-managed-kueue-extension-on-aks
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/schedule-and-deploy-batch-jobs-with-managed-kueue-extension-on-aks.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
+platformId: e7cbc4f8-cb44-1736-e280-a0299c769755
 ---
 
-# Schedule and deploy batch jobs with managed Kueue extension on AKS - Azure Kubernetes Service
+# Schedule and deploy batch jobs with managed Kueue extension on AKS - Azure Kubernetes Service | Microsoft Learn
 
 In this article, you use the managed Kueue extension's generated ResourceFlavor and default workload priority classes to run batch Jobs on Azure Kubernetes Service (AKS). You create your own ClusterQueue and LocalQueue, reference the managed defaults, and observe one Job waiting while another consumes queue quota. You then use the same queues to demonstrate low- and high-priority preemption.
 

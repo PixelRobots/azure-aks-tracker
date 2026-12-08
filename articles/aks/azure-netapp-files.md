@@ -1,12 +1,55 @@
 ---
+layout: Conceptual
 title: Configure Azure NetApp Files for Azure Kubernetes Service - Azure Kubernetes Service | Microsoft Learn
-description: Learn how to configure Azure NetApp Files for an Azure Kubernetes Service cluster.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/azure-netapp-files
-platformId: 67c61a2e-fca9-a085-5dcd-041eab4d1ce6
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn how to configure Azure NetApp Files for an Azure Kubernetes Service cluster.
+ms.topic: concept-article
+ms.custom: devx-track-azurecli
+ms.subservice: aks-storage
+ms.date: 2023-05-08T00:00:00.0000000Z
+author: schaffererin
+ms.author: schaffererin
+locale: en-us
+document_id: 40b89071-b0fa-c9c6-a1ac-403ee2b6f54a
+document_version_independent_id: 7702a423-a6df-20ba-11be-0fd2caa8a622
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/azure-netapp-files.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+interactive_type: azurecli
+toc_rel: toc.json
+asset_id: aks/azure-netapp-files
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/azure-netapp-files.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/817763f1-a87f-4500-8c55-f33726ccb985
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/96abba6e-173c-4fc4-bcc8-79d583b4fe9f
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+platformId: 67c61a2e-fca9-a085-5dcd-041eab4d1ce6
 ---
 
-# Configure Azure NetApp Files for Azure Kubernetes Service - Azure Kubernetes Service
+# Configure Azure NetApp Files for Azure Kubernetes Service - Azure Kubernetes Service | Microsoft Learn
 
 A persistent volume represents a piece of storage that has been provisioned for use with Kubernetes pods. A persistent volume can be used by one or many pods, and it can be statically or dynamically provisioned. This article shows you how to configure [Azure NetApp Files](/en-us/azure/azure-netapp-files/azure-netapp-files-introduction) to be used by pods on an Azure Kubernetes Service (AKS) cluster.
 

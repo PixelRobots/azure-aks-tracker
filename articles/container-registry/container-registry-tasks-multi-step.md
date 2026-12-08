@@ -1,12 +1,50 @@
 ---
+layout: Conceptual
 title: Multi-Step Task to Build, Test & Patch Image - Azure Container Registry | Microsoft Learn
-description: Introduction to multi-step tasks in ACR Tasks, providing workflows for building, testing, and patching container images in the cloud.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-multi-step
-platformId: 2bdbf15f-e0ae-8001-dcf6-e802adbe36ad
+breadcrumb_path: ../breadcrumb/azure-management/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+author: KumudD
+learn_banner_products:
+- azure
+manager: kumud
+ms.reviewer: kumud
+ms.author: kumud
+ms.service: azure-container-registry
+description: Introduction to multi-step tasks in ACR Tasks, providing workflows for building, testing, and patching container images in the cloud.
+ms.topic: how-to
+ms.date: 2023-10-31T00:00:00.0000000Z
+locale: en-us
+document_id: 68343916-56f4-39ad-20f4-8dea8eacb9c2
+document_version_independent_id: d56f0b27-77c8-a586-e67b-69a9c6f7aab0
+original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-tasks-multi-step.md
+site_name: Docs
+depot_name: Learn.azure-management
+page_type: conceptual
+toc_rel: toc.json
+asset_id: container-registry/container-registry-tasks-multi-step
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/container-registry/container-registry-tasks-multi-step.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
+platformId: 2bdbf15f-e0ae-8001-dcf6-e802adbe36ad
 ---
 
-# Multi-Step Task to Build, Test & Patch Image - Azure Container Registry
+# Multi-Step Task to Build, Test & Patch Image - Azure Container Registry | Microsoft Learn
 
 Multi-step tasks extend the single image build-and-push capability of ACR Tasks with multi-step, multi-container-based workflows. Use multi-step tasks to build and push several images, in series or in parallel. Then run those images as commands within a single task run. Each step defines a container image build or push operation, and can also define the execution of a container. Each step in a multi-step task uses a container as its execution environment.
 

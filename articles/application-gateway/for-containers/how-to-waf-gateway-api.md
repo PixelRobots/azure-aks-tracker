@@ -1,12 +1,57 @@
 ---
+layout: Conceptual
 title: Azure Web Application Firewall on Application Gateway for Containers - Gateway API | Microsoft Learn
-description: This article provides an example scenario for testing Azure Web Application Firewall on Application Gateway for Containers.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-waf-gateway-api
-platformId: d7612381-bb64-055b-5976-9566af1b5c8f
+breadcrumb_path: /azure/bread/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/148/azure-application-gateway/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/8ae9bf04-8326-ec11-b6e6-000d3a4f0789?c=8d429912-8326-ec11-b6e6-000d3a4f0789
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+learn_banner_products:
+- azure
+manager: kumud
+ms.reviewer: mbender
+description: This article provides an example scenario for testing Azure Web Application Firewall on Application Gateway for Containers.
+services: application-gateway
+author: JackStromberg
+ms.service: azure-application-gateway-containers
+ms.topic: how-to
+ms.date: 2025-07-21T00:00:00.0000000Z
+ms.author: jstrom
+locale: en-us
+document_id: 5ca54236-068f-91c7-bc38-3b6198f5f6a9
+document_version_independent_id: 0d759de9-204a-7552-92f6-4aa2bb2383d2
+original_content_git_url: https://github.com/MicrosoftDocs/azure-docs-pr/blob/live/articles/application-gateway/for-containers/how-to-waf-gateway-api.md
+site_name: Docs
+depot_name: Azure.azure-documents
+page_type: conceptual
+toc_rel: toc.json
+pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/Azure.azure-documents/{branchName}{pdfName}
+asset_id: application-gateway/for-containers/how-to-waf-gateway-api
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/application-gateway/for-containers/how-to-waf-gateway-api.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d4cf20b3-3e54-4ed9-8b09-370a52eee81b
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f98c9a19-e481-4f15-8047-76b641e6ed57
+- https://authoring-docs-microsoft.poolparty.biz/devrel/e8fdebed-2921-4997-a75a-fa863723a535
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/9ecc2643-be13-4271-a1f4-87114737d63a
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f5685781-a4fd-40f1-8126-59abde4643bf
+- https://authoring-docs-microsoft.poolparty.biz/devrel/cf1e63a8-325f-42be-b60c-d84a95a42b1f
+platformId: d7612381-bb64-055b-5976-9566af1b5c8f
 ---
 
-# Azure Web Application Firewall on Application Gateway for Containers - Gateway API
+# Azure Web Application Firewall on Application Gateway for Containers - Gateway API | Microsoft Learn
 
 This article helps you set up an example application that uses resources from the Gateway API. The article provides steps to:
 

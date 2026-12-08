@@ -1,12 +1,51 @@
 ---
+layout: Conceptual
 title: GPU concepts for NVIDIA Grace-Blackwell nodes on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-description: Understand GPU allocation, compute domains, cross-node NVLink, and InfiniBand networking for Grace-Blackwell GPU nodes on AKS.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/grace-blackwell-series-gpu-concepts
-platformId: 4f5f6a68-ee3c-3459-a3fd-9ae8ee1bb2be
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Understand GPU allocation, compute domains, cross-node NVLink, and InfiniBand networking for Grace-Blackwell GPU nodes on AKS.
+author: sdesai345
+ms.author: sachidesai
+ms.date: 2026-11-11T00:00:00.0000000Z
+ms.topic: concept-article
+ms.subservice: aks-nodes
+locale: en-us
+document_id: c7bd5a4e-ae9e-f2dd-e5a2-db43b24dd6b5
+document_version_independent_id: 4ddd126b-2f55-4f20-6597-0b163493179d
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/grace-blackwell-series-gpu-concepts.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+toc_rel: toc.json
+asset_id: aks/grace-blackwell-series-gpu-concepts
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/grace-blackwell-series-gpu-concepts.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+platformId: 4f5f6a68-ee3c-3459-a3fd-9ae8ee1bb2be
 ---
 
-# GPU concepts for NVIDIA Grace-Blackwell nodes on Azure Kubernetes Service (AKS) - Azure Kubernetes Service
+# GPU concepts for NVIDIA Grace-Blackwell nodes on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
 
 [NVIDIA Grace-Blackwell](https://www.nvidia.com/en-us/data-center/gb200-nvl72/) systems combine ARM64-based Grace CPUs with Blackwell GPUs. In a single compute rack, GPUs on different nodes can communicate through physical NVLink, which are NVIDIA's high-speed connections for exchanging data between GPUs. Using these systems offered in Azure [ND GB200-v6 series](/en-us/azure/virtual-machines/sizes/gpu-accelerated/nd-gb200-v6-series) and [ND GB300-v6 series](/en-us/azure/virtual-machines/sizes/gpu-accelerated/nd-gb300-v6-series) VM sizes on Azure Kubernetes Service (AKS) involves more than assigning a GPU to a container: applications that use cross-node NVLink also need a coordinated group of participating nodes.
 

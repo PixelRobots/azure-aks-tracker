@@ -1,12 +1,51 @@
 ---
+layout: Conceptual
 title: Azure Linux release cadence and maintenance | Microsoft Learn
-description: Learn how Azure Linux 4 uses semiannual minor releases, monthly security updates, and package maintenance policies.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/release-cadence-lifecycle
-platformId: bc0010d3-5d80-e166-69b6-c30574ae6472
+breadcrumb_path: ../breadcrumb/azure-management/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+learn_banner_products:
+- azure
+manager: kumud
+description: Learn how Azure Linux 4 uses semiannual minor releases, monthly security updates, and package maintenance policies.
+author: kavyamsft
+ms.author: schaffererin
+ms.service: microsoft-linux
+ms.custom: linux-related-content
+ms.topic: overview
+ms.date: 2026-10-30T00:00:00.0000000Z
+ai-usage: ai-assisted
+locale: en-us
+document_id: e51674cb-460c-82ca-cc34-1d419ab7f1e8
+document_version_independent_id: a918010b-755c-f1fd-46b8-9e920cf92f78
+original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-linux/release-cadence-lifecycle.md
+site_name: Docs
+depot_name: Learn.azure-management
+page_type: conceptual
+toc_rel: toc.json
+asset_id: azure-linux/release-cadence-lifecycle
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/azure-linux/release-cadence-lifecycle.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+platformId: bc0010d3-5d80-e166-69b6-c30574ae6472
 ---
 
-# Azure Linux release cadence and maintenance
+# Azure Linux release cadence and maintenance | Microsoft Learn
 
 Azure Linux follows a predictable release model for planned package changes while continuing to deliver security and high-impact reliability fixes between releases. This article explains when changes occur and how package maintenance policies affect update behavior.
 

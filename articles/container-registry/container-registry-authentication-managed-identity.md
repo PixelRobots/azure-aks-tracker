@@ -1,12 +1,56 @@
 ---
+layout: Conceptual
 title: Managed Identity Authentication for ACR - Azure Container Registry | Microsoft Learn
-description: Provide access to images in your Azure container registry by using a user-assigned or system-assigned managed Azure identity.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-authentication-managed-identity
-platformId: 48679ae0-e60f-a63a-a03d-7683b8451f32
+breadcrumb_path: ../breadcrumb/azure-management/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+author: KumudD
+learn_banner_products:
+- azure
+manager: kumud
+ms.reviewer: kumud
+ms.author: kumud
+ms.service: azure-container-registry
+description: Provide access to images in your Azure container registry by using a user-assigned or system-assigned managed Azure identity.
+ms.topic: how-to
+ms.custom: devx-track-azurecli, devx-track-azurepowershell, linux-related-content
+ms.date: 2026-02-03T00:00:00.0000000Z
+locale: en-us
+document_id: 9d1bf6a2-95e7-4b50-e03e-9bf212dc5214
+document_version_independent_id: 79ee1b51-6a22-0a57-2a28-7eb5a65c9778
+original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-authentication-managed-identity.md
+site_name: Docs
+depot_name: Learn.azure-management
+page_type: conceptual
+interactive_type: azurecli,azurepowershell
+toc_rel: toc.json
+asset_id: container-registry/container-registry-authentication-managed-identity
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/container-registry/container-registry-authentication-managed-identity.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f7db5823-dfbf-4e94-9016-c24311b90d7e
+- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
+- https://authoring-docs-microsoft.poolparty.biz/devrel/a5ab72d9-1367-4994-84a6-d9964cd9936d
+- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+platformId: 48679ae0-e60f-a63a-a03d-7683b8451f32
 ---
 
-# Managed Identity Authentication for ACR - Azure Container Registry
+# Managed Identity Authentication for ACR - Azure Container Registry | Microsoft Learn
 
 You can use a [managed identity for Azure resources](/en-us/azure/active-directory/managed-identities-azure-resources/overview) to authenticate to an Azure container registry from another Azure resource, without needing to provide or manage registry credentials.
 

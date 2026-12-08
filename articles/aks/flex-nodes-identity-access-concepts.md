@@ -1,12 +1,56 @@
 ---
+layout: Conceptual
 title: Identity and access concepts for flex nodes on AKS (preview) - Azure Kubernetes Service | Microsoft Learn
-description: Learn why flex nodes use different identity options depending on where your host runs, and how AKS authorizes a host to join a cluster.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/flex-nodes-identity-access-concepts
-platformId: 3b6e28da-df95-67c6-ba7b-83ee2d649c7e
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn why flex nodes use different identity options depending on where your host runs, and how AKS authorizes a host to join a cluster.
+ms.topic: concept-article
+ms.date: 2026-11-05T00:00:00.0000000Z
+author: sdesai345
+ms.author: sachidesai
+ms.subservice: aks-nodes
+ai-usage: ai-assisted
+locale: en-us
+document_id: 3d72eef8-0681-1583-eebc-7de245644563
+document_version_independent_id: ea812376-0a0d-3250-6ddf-6f3ecb3c90a6
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/flex-nodes-identity-access-concepts.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+toc_rel: toc.json
+asset_id: aks/flex-nodes-identity-access-concepts
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/flex-nodes-identity-access-concepts.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
+platformId: 3b6e28da-df95-67c6-ba7b-83ee2d649c7e
 ---
 
-# Identity and access concepts for flex nodes on AKS (preview) - Azure Kubernetes Service
+# Identity and access concepts for flex nodes on AKS (preview) - Azure Kubernetes Service | Microsoft Learn
 
 Important
 

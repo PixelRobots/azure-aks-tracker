@@ -1,12 +1,54 @@
 ---
+layout: Conceptual
 title: Use scheduled start gates in Azure Kubernetes Fleet Manager Update Run Strategies | Microsoft Learn
-description: Learn how to schedule the day and time a group or stage starts updating in Azure Kubernetes Fleet Manager update strategies.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/update-strategies-gates-scheduled-start
-platformId: 6e2cdeb8-5b8c-13c0-9726-d3f68a334632
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+learn_banner_products:
+- azure
+description: Learn how to schedule the day and time a group or stage starts updating in Azure Kubernetes Fleet Manager update strategies.
+ms.topic: how-to
+ms.date: 2026-10-19T00:00:00.0000000Z
+author: JunyuQian
+ms.author: junyuqian
+ms.service: azure-kubernetes-fleet-manager
+locale: en-us
+document_id: 09c26d9b-de1e-0564-1677-508c2eb66e72
+document_version_independent_id: e6107983-80cb-eac5-2bda-387a60a9342a
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/kubernetes-fleet/update-strategies-gates-scheduled-start.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+interactive_type: azurecli
+toc_rel: toc.json
+asset_id: kubernetes-fleet/update-strategies-gates-scheduled-start
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/kubernetes-fleet/update-strategies-gates-scheduled-start.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+platformId: 6e2cdeb8-5b8c-13c0-9726-d3f68a334632
 ---
 
-# Use scheduled start gates in Azure Kubernetes Fleet Manager Update Run Strategies
+# Use scheduled start gates in Azure Kubernetes Fleet Manager Update Run Strategies | Microsoft Learn
 
 **Applies to:** ✔️ Fleet Manager ✔️ Fleet Manager with hub cluster
 

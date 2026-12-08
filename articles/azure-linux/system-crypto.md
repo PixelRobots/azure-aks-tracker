@@ -1,12 +1,51 @@
 ---
+layout: Conceptual
 title: Use system cryptographic libraries in Azure Linux | Microsoft Learn
-description: Read and change the Azure Linux system cryptographic policy, confirm which libraries an application uses, and tell algorithm availability apart from what a connection negotiates.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/system-crypto
-platformId: 1251964f-a04e-5882-ee81-1f16dd3231d9
+breadcrumb_path: ../breadcrumb/azure-management/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+learn_banner_products:
+- azure
+manager: kumud
+description: Read and change the Azure Linux system cryptographic policy, confirm which libraries an application uses, and tell algorithm availability apart from what a connection negotiates.
+author: pallakatos
+ms.author: schaffererin
+ms.service: microsoft-linux
+ms.custom: linux-related-content
+ms.topic: how-to
+ai-usage: ai-assisted
+ms.date: 2026-10-13T00:00:00.0000000Z
+locale: en-us
+document_id: b2c53280-2e9c-75f4-afc3-48c3ee2402a8
+document_version_independent_id: 9997fafd-fe48-5890-9f2e-f0024e5e8db2
+original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-linux/system-crypto.md
+site_name: Docs
+depot_name: Learn.azure-management
+page_type: conceptual
+toc_rel: toc.json
+asset_id: azure-linux/system-crypto
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/azure-linux/system-crypto.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+platformId: 1251964f-a04e-5882-ee81-1f16dd3231d9
 ---
 
-# Use system cryptographic libraries in Azure Linux
+# Use system cryptographic libraries in Azure Linux | Microsoft Learn
 
 Cryptographic behavior depends on the selected system policy, the libraries an application loads, and the application's configuration.
 

@@ -1,12 +1,56 @@
 ---
+layout: Conceptual
 title: L7 Policy with Advanced Container Networking Services (ACNS) - Azure Kubernetes Service | Microsoft Learn
-description: An overview of Advanced Container Networking Services' L7 Policy capabilities on Azure Kubernetes Service (AKS).
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/container-network-security-l7-policy-concepts
-platformId: 86a7a874-951a-1339-01d6-6afd09eabf31
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: An overview of Advanced Container Networking Services' L7 Policy capabilities on Azure Kubernetes Service (AKS).
+author: Khushbu-Parekh
+ms.author: kparekh
+ms.subservice: aks-networking
+ms.topic: concept-article
+ms.date: 2024-03-14T00:00:00.0000000Z
+ai-usage: ai-assisted
+locale: en-us
+document_id: 37adab85-2bb5-cd8e-317e-835298dcc8a6
+document_version_independent_id: c3a897a2-f459-8a0a-9f4b-7cc77e12a21e
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/container-network-security-l7-policy-concepts.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+toc_rel: toc.json
+asset_id: aks/container-network-security-l7-policy-concepts
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/container-network-security-l7-policy-concepts.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+platformId: 86a7a874-951a-1339-01d6-6afd09eabf31
 ---
 
-# L7 Policy with Advanced Container Networking Services (ACNS) - Azure Kubernetes Service
+# L7 Policy with Advanced Container Networking Services (ACNS) - Azure Kubernetes Service | Microsoft Learn
 
 Network policies are essential for securing Kubernetes clusters by defining and controlling pod communication. They mitigate unauthorized access and potential security breaches by regulating traffic flow. Advanced Container Networking Services strengthens security with [FQDN-based network policies](container-network-security-fqdn-filtering-concepts). Expanding on this foundation, Advanced Container Networking Services now provides L7 policy support, enabling detailed inspection and management of application-level traffic. This advancement enhances both the security and efficiency of network communications within AKS clusters. The offering includes comprehensive support for widely adopted protocols, including HTTP, gRPC, and Kafka.
 

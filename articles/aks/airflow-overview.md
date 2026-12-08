@@ -1,12 +1,51 @@
 ---
+layout: Conceptual
 title: Deploy Apache Airflow on AKS with Helm - Azure Kubernetes Service | Microsoft Learn
-description: Learn the high-level architecture of deploying production-ready Apache Airflow on Azure Kubernetes Service (AKS) and the available Airflow executors.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/airflow-overview
-platformId: 88926db3-7ae7-393c-9898-0081052209ea
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn the high-level architecture of deploying production-ready Apache Airflow on Azure Kubernetes Service (AKS) and the available Airflow executors.
+ms.topic: overview
+ms.date: 2025-07-14T00:00:00.0000000Z
+author: schaffererin
+ms.author: schaffererin
+ms.custom: stateful-workloads, aks-data-messaging
+locale: en-us
+document_id: a56f359f-2d85-6343-a895-29f023d39228
+document_version_independent_id: 2b7d72e2-64d4-f467-c07f-613cb3d24830
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/airflow-overview.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+toc_rel: toc.json
+asset_id: aks/airflow-overview
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/airflow-overview.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+platformId: 88926db3-7ae7-393c-9898-0081052209ea
 ---
 
-# Deploy Apache Airflow on AKS with Helm - Azure Kubernetes Service
+# Deploy Apache Airflow on AKS with Helm - Azure Kubernetes Service | Microsoft Learn
 
 In this guide, you deploy Apache Airflow on Azure Kubernetes Service (AKS) using Helm. You learn how to set up an AKS cluster, install Helm, deploy Airflow using the Helm chart, and explore the Airflow UI. This article provides a high-level overview of the architecture and components involved in deploying production-ready Airflow on AKS.
 

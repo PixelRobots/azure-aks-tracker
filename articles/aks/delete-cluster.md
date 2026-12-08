@@ -1,12 +1,52 @@
 ---
+layout: Conceptual
 title: Delete an Azure Kubernetes Service (AKS) cluster - Azure Kubernetes Service | Microsoft Learn
-description: Learn about deleting a cluster in Azure Kubernetes Service (AKS).
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/delete-cluster
-platformId: c528f80a-360d-9129-a733-99ad8e8b3eb9
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn about deleting a cluster in Azure Kubernetes Service (AKS).
+ms.topic: overview
+ms.author: schaffererin
+author: schaffererin
+ms.date: 2024-04-16T00:00:00.0000000Z
+ms.custom: 
+locale: en-us
+document_id: 87d5120e-186a-d2ab-0a1e-34863d54734c
+document_version_independent_id: 64d2b763-6bf4-0911-53cc-518d47de17c2
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/delete-cluster.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+interactive_type: azurecli,azurepowershell
+toc_rel: toc.json
+asset_id: aks/delete-cluster
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/delete-cluster.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+platformId: c528f80a-360d-9129-a733-99ad8e8b3eb9
 ---
 
-# Delete an Azure Kubernetes Service (AKS) cluster - Azure Kubernetes Service
+# Delete an Azure Kubernetes Service (AKS) cluster - Azure Kubernetes Service | Microsoft Learn
 
 This article outlines cluster deletion in Azure Kubernetes Service (AKS), including what happens when you delete a cluster, alternatives to deleting a cluster, and how to delete a cluster.
 

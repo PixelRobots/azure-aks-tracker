@@ -1,12 +1,55 @@
 ---
+layout: Conceptual
 title: Update or rotate the credentials for an Azure Kubernetes Service (AKS) cluster - Azure Kubernetes Service | Microsoft Learn
-description: Learn how update or rotate the service principal or Microsoft Entra Application credentials for an Azure Kubernetes Service (AKS) cluster.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/update-credentials
-platformId: 54a89aa6-d590-c93b-db04-0ea72880d795
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn how update or rotate the service principal or Microsoft Entra Application credentials for an Azure Kubernetes Service (AKS) cluster.
+ms.author: schaffererin
+author: schaffererin
+ms.topic: how-to
+ms.subservice: aks-security
+ms.custom: devx-track-azurecli
+ms.date: 2023-03-01T00:00:00.0000000Z
+locale: en-us
+document_id: f7ccbce4-aea5-a6eb-9e94-6362a133ed36
+document_version_independent_id: 0f0bc51d-cf2c-b450-5807-0bb721b939c1
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/update-credentials.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+interactive_type: azurecli
+toc_rel: toc.json
+asset_id: aks/update-credentials
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/update-credentials.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
+platformId: 54a89aa6-d590-c93b-db04-0ea72880d795
 ---
 
-# Update or rotate the credentials for an Azure Kubernetes Service (AKS) cluster - Azure Kubernetes Service
+# Update or rotate the credentials for an Azure Kubernetes Service (AKS) cluster - Azure Kubernetes Service | Microsoft Learn
 
 AKS clusters created with a service principal have a one-year expiration time. As you near the expiration date, you can reset the credentials to extend the service principal for an additional period of time. You might also want to update, or rotate, the credentials as part of a defined security policy. AKS clusters [integrated with Microsoft Entra ID](entra-id-control-plane-authentication) as an authentication provider have two more identities: the Microsoft Entra Server App and the Microsoft Entra Client App. This article details how to update the service principal and Microsoft Entra credentials for an AKS cluster.
 

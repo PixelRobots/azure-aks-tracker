@@ -1,12 +1,53 @@
 ---
+layout: Conceptual
 title: Concepts - Security in Azure Kubernetes Services (AKS) - Azure Kubernetes Service | Microsoft Learn
-description: Learn about security in Azure Kubernetes Service (AKS), including identity and authorization, network security, workload protection, and how security defaults differ between AKS Automatic and AKS Standard.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/concepts-security
-platformId: 95035387-076c-ff9d-2f0e-07c97aacf124
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn about security in Azure Kubernetes Service (AKS), including identity and authorization, network security, workload protection, and how security defaults differ between AKS Automatic and AKS Standard.
+author: shashankbarsin
+ms.topic: concept-article
+ms.subservice: aks-security
+ms.date: 2026-09-11T00:00:00.0000000Z
+ms.author: shasb
+ai-usage: ai-assisted
+ms.custom: aeo-round-2
+locale: en-us
+document_id: 3596dccc-b060-b721-77ef-6dc314fd9867
+document_version_independent_id: 7e7a2b5b-955a-88f2-84cd-8b432a09e5d3
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/concepts-security.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+toc_rel: toc.json
+asset_id: aks/concepts-security
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/concepts-security.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+platformId: 95035387-076c-ff9d-2f0e-07c97aacf124
 ---
 
-# Concepts - Security in Azure Kubernetes Services (AKS) - Azure Kubernetes Service
+# Concepts - Security in Azure Kubernetes Services (AKS) - Azure Kubernetes Service | Microsoft Learn
 
 Container security protects the entire end-to-end pipeline from build to the application workloads running in Azure Kubernetes Service (AKS).
 

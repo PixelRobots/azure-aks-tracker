@@ -1,12 +1,54 @@
 ---
+layout: Conceptual
 title: 'Quickstart: Deploy an Azure Linux with OS Guard (preview) AKS Cluster using the Azure CLI | Microsoft Learn'
-description: Learn how to quickly deploy an Azure Linux with OS Guard (preview) AKS cluster using the Azure CLI and connect to the cluster using kubectl.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/quick-deploy-os-guard-cli
-platformId: e80600e8-ae87-58fc-f32e-61e4d9906a03
+breadcrumb_path: ../breadcrumb/azure-management/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+learn_banner_products:
+- azure
+manager: kumud
+description: Learn how to quickly deploy an Azure Linux with OS Guard (preview) AKS cluster using the Azure CLI and connect to the cluster using kubectl.
+author: kavyamsft
+ms.author: schaffererin
+ms.service: microsoft-linux
+ms.topic: quickstart
+ms.date: 2026-04-28T00:00:00.0000000Z
+locale: en-us
+document_id: 33a34b55-e176-9d3b-8e0f-760223ef0b75
+document_version_independent_id: 22790dc0-4d77-488c-15af-be2adb8acd87
+original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-linux/quick-deploy-os-guard-cli.md
+site_name: Docs
+depot_name: Learn.azure-management
+page_type: conceptual
+interactive_type: azurecli
+toc_rel: toc.json
+asset_id: azure-linux/quick-deploy-os-guard-cli
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/azure-linux/quick-deploy-os-guard-cli.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+platformId: e80600e8-ae87-58fc-f32e-61e4d9906a03
 ---
 
-# Quickstart: Deploy an Azure Linux with OS Guard (preview) AKS Cluster using the Azure CLI
+# Quickstart: Deploy an Azure Linux with OS Guard (preview) AKS Cluster using the Azure CLI | Microsoft Learn
 
 In this quickstart, you learn how to:
 

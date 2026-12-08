@@ -1,12 +1,51 @@
 ---
+layout: Conceptual
 title: Upgrade Azure Arc-enabled Kubernetes agents - Azure Arc | Microsoft Learn
-description: Control agent upgrades for Azure Arc-enabled Kubernetes
 canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/agent-upgrade
-platformId: 036295f4-e399-101e-5402-9e2380baefd5
+breadcrumb_path: ../../breadcrumb/azure-management/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+author: davidsmatlak
+learn_banner_products:
+- azure
+ms.reviewer: davidsmatlak
+ms.author: ponatara
+ms.service: azure-arc
+ms.subservice: azure-arc-kubernetes
+ms.date: 2025-01-07T00:00:00.0000000Z
+ms.topic: how-to
+ms.custom: devx-track-azurecli
+description: Control agent upgrades for Azure Arc-enabled Kubernetes
+locale: en-us
+document_id: 9b49520e-430a-723e-c284-4cb6b38ca418
+document_version_independent_id: 1b8ea006-328b-b22d-b0f5-57f5455f68d8
+original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/agent-upgrade.md
+site_name: Docs
+depot_name: Learn.azure-management
+page_type: conceptual
+toc_rel: toc.json
+asset_id: azure-arc/kubernetes/agent-upgrade
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/azure-arc/kubernetes/agent-upgrade.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
+platformId: 036295f4-e399-101e-5402-9e2380baefd5
 ---
 
-# Upgrade Azure Arc-enabled Kubernetes agents - Azure Arc
+# Upgrade Azure Arc-enabled Kubernetes agents - Azure Arc | Microsoft Learn
 
 Azure Arc-enabled Kubernetes provides both automatic and manual upgrade capabilities for its [agents](conceptual-agent-overview) so that agents are upgraded to the [latest version](release-notes). If you disable automatic upgrade and instead rely on manual upgrade, a version support policy applies for Arc agents and the underlying Kubernetes clusters.
 

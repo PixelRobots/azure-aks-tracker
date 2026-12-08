@@ -1,12 +1,52 @@
 ---
+layout: Conceptual
 title: Stop and start an Azure Kubernetes Service (AKS) cluster - Azure Kubernetes Service | Microsoft Learn
-description: Learn how to stop and start an Azure Kubernetes Service (AKS) cluster.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/start-stop-cluster
-platformId: 3ddb2177-4657-6c6d-d6aa-c2439948027f
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn how to stop and start an Azure Kubernetes Service (AKS) cluster.
+ms.topic: how-to
+ms.custom: aks-reliability
+ms.date: 2026-07-21T00:00:00.0000000Z
+author: colinmixonn
+ms.author: schaffererin
+locale: en-us
+document_id: a6584bf5-6b28-ebb5-d732-43f6bb3c3028
+document_version_independent_id: 92a76e3a-61e4-b046-9a43-664077769f6e
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/start-stop-cluster.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+interactive_type: azurecli,azurepowershell
+toc_rel: toc.json
+asset_id: aks/start-stop-cluster
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/start-stop-cluster.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+platformId: 3ddb2177-4657-6c6d-d6aa-c2439948027f
 ---
 
-# Stop and start an Azure Kubernetes Service (AKS) cluster - Azure Kubernetes Service
+# Stop and start an Azure Kubernetes Service (AKS) cluster - Azure Kubernetes Service | Microsoft Learn
 
 You may not need to continuously run your Azure Kubernetes Service (AKS) workloads. For example, you may have a development cluster that you only use during business hours. This means there are times where your cluster might be idle, running nothing more than the system components. You can reduce the cluster footprint by [scaling all `User` node pools to 0](scale-cluster#scale-user-node-pools-to-0), but your [`System` pool](use-system-pools) is still required to run the system components while the cluster is running.
 

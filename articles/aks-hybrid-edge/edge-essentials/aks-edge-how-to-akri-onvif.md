@@ -1,12 +1,53 @@
 ---
+layout: Conceptual
 title: Discover ONVIF cameras with Akri | Microsoft Learn
-description: Learn how to discover and stream video from your ONVIF cameras with Akri.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/edge-essentials/aks-edge-how-to-akri-onvif
-platformId: 668de9ec-f8cb-ae54-4749-223f1cab160a
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service-hybrid
+description: Learn how to discover and stream video from your ONVIF cameras with Akri.
+author: schaffererin
+ms.author: schaffererin
+ms.topic: how-to
+ms.date: 2026-09-01T00:00:00.0000000Z
+ms.custom: template-how-to, edge-essentials
+locale: en-us
+document_id: 5ca81604-da93-1afd-4a01-9639d0e8b532
+document_version_independent_id: 66ad6b82-3a4d-df1c-6c16-20ea50c61798
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/edge-essentials/aks-edge-how-to-akri-onvif.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+toc_rel: ../../aks/toc.json
+asset_id: aks-hybrid-edge/edge-essentials/aks-edge-how-to-akri-onvif
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks-hybrid-edge/edge-essentials/aks-edge-how-to-akri-onvif.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c21d0a62-47cf-4452-bd24-e1ed14abbeda
+- https://authoring-docs-microsoft.poolparty.biz/devrel/2d774b87-7dcb-40bf-a0b9-5a7a9efff0d1
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f43eaf81-15c1-41e2-95b2-89fb1560c563
+- https://authoring-docs-microsoft.poolparty.biz/devrel/89dc5f37-0e4e-4b05-ad87-5fcd2b941a8a
+platformId: 668de9ec-f8cb-ae54-4749-223f1cab160a
 ---
 
-# Discover ONVIF cameras with Akri
+# Discover ONVIF cameras with Akri | Microsoft Learn
 
 Akri is a Kubernetes resource interface that lets you easily expose heterogeneous leaf devices (such as IP cameras and USB devices) as resources in a Kubernetes cluster, and it continually detects nodes that have access to these devices to schedule workloads based on them. Akri is a CNCF sandbox project made for the edge, handling the dynamic appearance and disappearance of leaf devices. It currently supports OPC UA, ONVIF and udev protocols, but you can also implement custom protocol handlers provided by the template. [Read more about Akri here](https://github.com/project-akri/akri-docs).
 

@@ -1,12 +1,56 @@
 ---
+layout: Conceptual
 title: Service mesh integration with Application Gateway for Containers | Microsoft Learn
-description: Learn how to integrate Application Gateway for Containers with Istio service mesh for secure ingress traffic.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/service-mesh-integration
-platformId: 4cf7e626-bc0b-7dde-b527-ef8f79b05fdd
+breadcrumb_path: /azure/bread/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/148/azure-application-gateway/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/8ae9bf04-8326-ec11-b6e6-000d3a4f0789?c=8d429912-8326-ec11-b6e6-000d3a4f0789
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+learn_banner_products:
+- azure
+manager: kumud
+ms.reviewer: mbender
+description: Learn how to integrate Application Gateway for Containers with Istio service mesh for secure ingress traffic.
+services: application-gateway
+author: JackStromberg
+ms.service: azure-application-gateway-containers
+ms.topic: how-to
+ms.date: 2026-11-25T00:00:00.0000000Z
+ms.author: jstrom
+locale: en-us
+document_id: 7afd4972-9d58-f27d-85c4-42257fe0b228
+document_version_independent_id: 53623e11-560f-457c-222e-aa3ff0a1bba3
+original_content_git_url: https://github.com/MicrosoftDocs/azure-docs-pr/blob/live/articles/application-gateway/for-containers/service-mesh-integration.md
+site_name: Docs
+depot_name: Azure.azure-documents
+page_type: conceptual
+interactive_type: azurecli
+toc_rel: toc.json
+pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/Azure.azure-documents/{branchName}{pdfName}
+asset_id: application-gateway/for-containers/service-mesh-integration
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/application-gateway/for-containers/service-mesh-integration.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f98c9a19-e481-4f15-8047-76b641e6ed57
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d4cf20b3-3e54-4ed9-8b09-370a52eee81b
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f5685781-a4fd-40f1-8126-59abde4643bf
+- https://authoring-docs-microsoft.poolparty.biz/devrel/9ecc2643-be13-4271-a1f4-87114737d63a
+platformId: 4cf7e626-bc0b-7dde-b527-ef8f79b05fdd
 ---
 
-# Service mesh integration with Application Gateway for Containers
+# Service mesh integration with Application Gateway for Containers | Microsoft Learn
 
 Service meshes handle east-west traffic between services and often use mutual TLS (mTLS) for security. When services need external access (north-south traffic), an ingress gateway simplifies connectivity. Application Gateway for Containers provides a service mesh extension that automates certificate lifecycle management and reduces configuration complexity.
 

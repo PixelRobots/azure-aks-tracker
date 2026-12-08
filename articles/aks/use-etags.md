@@ -1,12 +1,52 @@
 ---
+layout: Conceptual
 title: Enhancing Concurrency Control with Entity Tags (eTags) in Azure Kubernetes Service - Azure Kubernetes Service | Microsoft Learn
-description: Learn how to use eTags (Entity Tags) to enable concurrency control and avoid racing conditions or overwriting scenarios.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-etags
-platformId: 38712ab6-c342-bb3b-d09b-03268904e28d
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn how to use eTags (Entity Tags) to enable concurrency control and avoid racing conditions or overwriting scenarios.
+ms.topic: how-to
+ms.date: 2024-06-10T00:00:00.0000000Z
+author: schaffererin
+ms.author: schaffererin
+ms.custom: aks, etag, concurrency-control
+ms.subservice: aks-nodes
+locale: en-us
+document_id: a9eb76fe-4654-6f42-97ff-66bde865f9d7
+document_version_independent_id: 591347d9-40db-2c4c-a113-46cbc1556c38
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/use-etags.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+toc_rel: toc.json
+asset_id: aks/use-etags
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/use-etags.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+platformId: 38712ab6-c342-bb3b-d09b-03268904e28d
 ---
 
-# Enhancing Concurrency Control with Entity Tags (eTags) in Azure Kubernetes Service - Azure Kubernetes Service
+# Enhancing Concurrency Control with Entity Tags (eTags) in Azure Kubernetes Service - Azure Kubernetes Service | Microsoft Learn
 
 To prevent conflicting requests in Azure Kubernetes Service (AKS), eTags (Entity Tags) serve as unique identifiers that enable concurrency control. When a request to the cluster is made, the system checks whether the provided eTag matches the latest version stored in the database. If there is a mismatch, the request fails early, ensuring that no unintended overwrites occur.
 

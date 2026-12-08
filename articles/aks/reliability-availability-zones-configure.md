@@ -1,12 +1,56 @@
 ---
+layout: Conceptual
 title: Configure Availability Zones in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-description: Learn how to configure availability zones in Azure Kubernetes Service (AKS) to increase the availability of your applications.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/reliability-availability-zones-configure
-platformId: f7e140f2-88d5-7348-565e-6f7492e2b85a
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn how to configure availability zones in Azure Kubernetes Service (AKS) to increase the availability of your applications.
+ms.custom: aks-reliability
+ms.topic: how-to
+ms.date: 2026-03-26T00:00:00.0000000Z
+author: schaffererin
+ms.author: schaffererin
+zone_pivot_groups: azure-cli-or-terraform
+locale: en-us
+document_id: ad736e20-805d-c1f5-0142-c0dd97f98ac9
+document_version_independent_id: fcf5280e-37d2-8cf9-1b6e-d77c05ccf6c1
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/reliability-availability-zones-configure.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+interactive_type: azurecli
+toc_rel: toc.json
+asset_id: aks/reliability-availability-zones-configure
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/reliability-availability-zones-configure.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+platformId: f7e140f2-88d5-7348-565e-6f7492e2b85a
 ---
 
-# Configure Availability Zones in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
+# Configure Availability Zones in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
 
 [Availability zones](/en-us/azure/reliability/availability-zones-overview) help protect your applications and data from datacenter failures. Zones are unique physical locations within an Azure region. Each zone includes one or more datacenters equipped with independent power, cooling, and networking.
 

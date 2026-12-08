@@ -1,12 +1,52 @@
 ---
+layout: Conceptual
 title: Deploy SpinKube to Azure Kubernetes Service (AKS) to run serverless WebAssembly (Wasm) workloads - Azure Kubernetes Service | Microsoft Learn
-description: Learn how to deploy the open-source stack SpinKube to Azure Kubernetes Service (AKS) to run serverless WebAssembly (Wasm) workload on Kubernetes.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/deploy-spinkube
-platformId: e9152a4c-c6b6-542e-9f35-8482ebd1f26b
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn how to deploy the open-source stack SpinKube to Azure Kubernetes Service (AKS) to run serverless WebAssembly (Wasm) workload on Kubernetes.
+ms.topic: how-to
+ms.custom: aks-data-messaging
+ms.date: 2024-11-11T00:00:00.0000000Z
+author: thorstenhans
+ms.author: schaffererin
+locale: en-us
+document_id: 7518244a-f8c8-713c-1258-1724c1958947
+document_version_independent_id: 138e6a0f-b53b-27cf-1200-5bf97596ede4
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/deploy-spinkube.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+interactive_type: azurecli
+toc_rel: toc.json
+asset_id: aks/deploy-spinkube
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/deploy-spinkube.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+platformId: e9152a4c-c6b6-542e-9f35-8482ebd1f26b
 ---
 
-# Deploy SpinKube to Azure Kubernetes Service (AKS) to run serverless WebAssembly (Wasm) workloads - Azure Kubernetes Service
+# Deploy SpinKube to Azure Kubernetes Service (AKS) to run serverless WebAssembly (Wasm) workloads - Azure Kubernetes Service | Microsoft Learn
 
 This article shows you how to deploy SpinKube to Azure Kubernetes Service (AKS) to run serverless WebAssembly (Wasm) workloads.
 

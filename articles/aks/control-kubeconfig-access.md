@@ -1,12 +1,57 @@
 ---
+layout: Conceptual
 title: Limit access to kubeconfig in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-description: Learn how to control access to the Kubernetes configuration file (kubeconfig) for cluster administrators and cluster users
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/control-kubeconfig-access
-platformId: ed2d25be-ce1d-a659-74d5-05f4018c6bfd
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn how to control access to the Kubernetes configuration file (kubeconfig) for cluster administrators and cluster users
+ms.topic: how-to
+ms.subservice: aks-security
+author: schaffererin
+ms.author: schaffererin
+ms.custom: devx-track-azurecli
+ms.date: 2023-03-28T00:00:00.0000000Z
+locale: en-us
+document_id: bf72cbe9-db23-de39-0eba-06d60f4f028e
+document_version_independent_id: 1a75b9d6-b49b-4bc4-d950-4758ff96b5a7
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/control-kubeconfig-access.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+interactive_type: azurecli
+toc_rel: toc.json
+asset_id: aks/control-kubeconfig-access
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/control-kubeconfig-access.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
+- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+platformId: ed2d25be-ce1d-a659-74d5-05f4018c6bfd
 ---
 
-# Limit access to kubeconfig in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
+# Limit access to kubeconfig in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
 
 You can interact with Kubernetes clusters using the `kubectl` tool. The Azure CLI provides an easy way to get the access credentials and *kubeconfig* configuration file to connect to your AKS clusters using `kubectl`. You can use Azure role-based access control (Azure RBAC) to limit who can get access to the *kubeconfig* file and the permissions they have.
 

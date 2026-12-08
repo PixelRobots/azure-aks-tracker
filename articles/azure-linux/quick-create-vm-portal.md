@@ -1,12 +1,53 @@
 ---
+layout: Conceptual
 title: 'Quickstart: Create an Azure Linux Virtual Machine in the Azure portal | Microsoft Learn'
-description: Learn how to quickly create an Azure Linux 4.0 virtual machine in the Azure portal and connect to it over SSH.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/quick-create-vm-portal
-platformId: 804a8ffd-a9bd-8420-aa26-659370de0a04
+breadcrumb_path: ../breadcrumb/azure-management/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+learn_banner_products:
+- azure
+manager: kumud
+description: Learn how to quickly create an Azure Linux 4.0 virtual machine in the Azure portal and connect to it over SSH.
+author: kavyamsft
+ms.author: schaffererin
+ms.service: microsoft-linux
+ms.topic: quickstart
+ms.date: 2026-04-26T00:00:00.0000000Z
+locale: en-us
+document_id: 27464b2e-cadc-efb1-fe09-9318fe6e9eaa
+document_version_independent_id: 0e221ffe-a700-bfd4-3194-384be7ca5e49
+original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-linux/quick-create-vm-portal.md
+site_name: Docs
+depot_name: Learn.azure-management
+page_type: conceptual
+toc_rel: toc.json
+asset_id: azure-linux/quick-create-vm-portal
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/azure-linux/quick-create-vm-portal.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
+- https://authoring-docs-microsoft.poolparty.biz/devrel/970f20f1-2f12-4aa9-9c95-c00fe1f5e722
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
+- https://authoring-docs-microsoft.poolparty.biz/devrel/432c4950-b799-4ed5-93d5-b9b2934edf7d
+platformId: 804a8ffd-a9bd-8420-aa26-659370de0a04
 ---
 
-# Quickstart: Create an Azure Linux Virtual Machine in the Azure portal
+# Quickstart: Create an Azure Linux Virtual Machine in the Azure portal | Microsoft Learn
 
 Azure Linux for Virtual Machines provides a Microsoft-supported, Azure-optimized Linux distribution for scalable web apps, infrastructure services, and AI workloads. It integrates natively with Azure services, extensions, and tooling, and includes Microsoft-managed security response and lifecycle support. For more information, see [Azure Linux for Virtual Machines](azure-linux-vm-vmss-overview).
 

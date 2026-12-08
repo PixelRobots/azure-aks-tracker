@@ -1,12 +1,51 @@
 ---
+layout: Conceptual
 title: Azure Linux compliance overview | Microsoft Learn
-description: Understand the Azure Linux compliance boundary, review CIS Benchmark and FIPS status, and prepare evidence for an assessment.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/compliance-overview
-platformId: f1160166-ec30-f1d2-86d7-cd62b84170a1
+breadcrumb_path: ../breadcrumb/azure-management/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+learn_banner_products:
+- azure
+manager: kumud
+description: Understand the Azure Linux compliance boundary, review CIS Benchmark and FIPS status, and prepare evidence for an assessment.
+author: pallakatos
+ms.author: schaffererin
+ms.service: microsoft-linux
+ms.custom: linux-related-content
+ms.topic: overview
+ai-usage: ai-assisted
+ms.date: 2026-10-30T00:00:00.0000000Z
+locale: en-us
+document_id: 8997d7bb-3a79-ffd3-d667-fb2d09822968
+document_version_independent_id: bce9035b-8128-2947-f2ed-1ac8afb5cc1f
+original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-linux/compliance-overview.md
+site_name: Docs
+depot_name: Learn.azure-management
+page_type: conceptual
+toc_rel: toc.json
+asset_id: azure-linux/compliance-overview
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/azure-linux/compliance-overview.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+platformId: f1160166-ec30-f1d2-86d7-cd62b84170a1
 ---
 
-# Azure Linux compliance overview
+# Azure Linux compliance overview | Microsoft Learn
 
 This page describes the compliance status of Azure Linux 4 and how to prepare for an assessment. Assessments must cover the applicable platform, guest, workload, and operational controls.
 

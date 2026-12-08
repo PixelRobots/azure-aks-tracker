@@ -1,12 +1,52 @@
 ---
+layout: Conceptual
 title: Overview of AKS Automatic Clusters with Managed System Node Pools - Azure Kubernetes Service | Microsoft Learn
-description: Learn about the managed system node pools feature for Azure Kubernetes Service (AKS) Automatic clusters, including its key features, benefits, and restrictions.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/automatic/aks-automatic-managed-system-node-pools-about
-platformId: 9210bce3-c3fc-bf26-f334-c40988c30fc7
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn about the managed system node pools feature for Azure Kubernetes Service (AKS) Automatic clusters, including its key features, benefits, and restrictions.
+ms.subservice: aks-nodes
+ms.custom: ignite-2025, build-2026
+ms.topic: overview
+author: schaffererin
+ms.author: schaffererin
+ms.date: 2026-09-08T00:00:00.0000000Z
+locale: en-us
+document_id: 81abce6a-62b6-15af-401d-a5cc0469ee98
+document_version_independent_id: aec71986-e0f8-c159-7ac3-0b3fe96acbe7
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/automatic/aks-automatic-managed-system-node-pools-about.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+interactive_type: azurecli
+toc_rel: ../toc.json
+asset_id: aks/automatic/aks-automatic-managed-system-node-pools-about
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/automatic/aks-automatic-managed-system-node-pools-about.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+platformId: 9210bce3-c3fc-bf26-f334-c40988c30fc7
 ---
 
-# Overview of AKS Automatic Clusters with Managed System Node Pools - Azure Kubernetes Service
+# Overview of AKS Automatic Clusters with Managed System Node Pools - Azure Kubernetes Service | Microsoft Learn
 
 This overview explains the managed system node pools feature, which is by default enabled on new AKS Automatic clusters and only available in AKS Automatic. Managed system node pools allow you to focus on your applications while AKS manages the underlying infrastructure, including system node pools, to optimize performance and reliability.
 

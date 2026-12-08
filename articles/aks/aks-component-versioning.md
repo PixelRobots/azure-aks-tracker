@@ -1,12 +1,51 @@
 ---
+layout: Conceptual
 title: Understanding AKS component versioning - Azure Kubernetes Service | Microsoft Learn
-description: Learn how different AKS components are versioned, patched, and upgraded across AKS cluster control plane and nodes.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/aks-component-versioning
-platformId: 3b5758da-ca60-f37a-712f-0ddeee3bd290
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn how different AKS components are versioned, patched, and upgraded across AKS cluster control plane and nodes.
+ms.topic: concept-article
+ms.date: 2025-07-31T00:00:00.0000000Z
+author: kaarthis
+ms.author: kaarthis
+locale: en-us
+document_id: bb4bc6fc-ace9-3f66-aa77-fc5829afa791
+document_version_independent_id: bef8991f-6ff2-1378-3512-80d5975b6ae5
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/aks-component-versioning.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+interactive_type: azurecli
+toc_rel: toc.json
+asset_id: aks/aks-component-versioning
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/aks-component-versioning.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+platformId: 3b5758da-ca60-f37a-712f-0ddeee3bd290
 ---
 
-# Understanding AKS component versioning - Azure Kubernetes Service
+# Understanding AKS component versioning - Azure Kubernetes Service | Microsoft Learn
 
 Azure Kubernetes Service (AKS) manages multiple components that follow different versioning and patching strategies. Understanding how these components are versioned helps you plan upgrades, track security patches, and manage your cluster lifecycle effectively.
 

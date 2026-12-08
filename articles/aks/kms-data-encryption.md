@@ -1,12 +1,62 @@
 ---
+layout: Conceptual
 title: Enable KMS data encryption in Azure Kubernetes Service (AKS) clusters - Azure Kubernetes Service | Microsoft Learn
-description: Learn how to enable Key Management Service (KMS) data encryption with platform-managed keys or customer-managed keys in AKS.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/kms-data-encryption
-platformId: fa22dc57-ead9-2e09-ad54-87aab2cc1ae1
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn how to enable Key Management Service (KMS) data encryption with platform-managed keys or customer-managed keys in AKS.
+ms.date: 2026-11-09T00:00:00.0000000Z
+ms.subservice: aks-security
+ms.topic: how-to
+ms.custom:
+- devx-track-azurecli
+- devx-track-bicep
+ai-usage: ai-assisted
+author: shashankbarsin
+ms.author: shasb
+zone_pivot_groups: kms-key-type
+locale: en-us
+document_id: 9d91895c-8b1e-04b0-5829-46a547f0da8d
+document_version_independent_id: ec882cc6-bfc7-633d-1cdf-1e0ba8f1d4b2
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/kms-data-encryption.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+interactive_type: azurecli
+toc_rel: toc.json
+asset_id: aks/kms-data-encryption
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/kms-data-encryption.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
+- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
+- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+platformId: fa22dc57-ead9-2e09-ad54-87aab2cc1ae1
 ---
 
-# Enable KMS data encryption in Azure Kubernetes Service (AKS) clusters - Azure Kubernetes Service
+# Enable KMS data encryption in Azure Kubernetes Service (AKS) clusters - Azure Kubernetes Service | Microsoft Learn
 
 This article shows you how to enable Key Management Service (KMS) data encryption for Kubernetes secrets in Azure Kubernetes Service (AKS). KMS encryption encrypts Kubernetes secrets stored in etcd by using Azure Key Vault keys.
 

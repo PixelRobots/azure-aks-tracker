@@ -1,12 +1,55 @@
 ---
+layout: Conceptual
 title: Request mirroring with Application Gateway for Containers - Gateway API | Microsoft Learn
-description: Learn how to configure request mirroring with Application Gateway for Containers.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-request-mirroring-gateway-api
-platformId: ccebacb7-e4b8-7cb6-1556-bddbc9c48dad
+breadcrumb_path: /azure/bread/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/148/azure-application-gateway/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/8ae9bf04-8326-ec11-b6e6-000d3a4f0789?c=8d429912-8326-ec11-b6e6-000d3a4f0789
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+learn_banner_products:
+- azure
+manager: kumud
+ms.reviewer: mbender
+description: Learn how to configure request mirroring with Application Gateway for Containers.
+services: application-gateway
+author: mbender-ms
+ms.service: azure-application-gateway-containers
+ms.topic: how-to
+ms.date: 2026-09-09T00:00:00.0000000Z
+ms.author: mbender
+locale: en-us
+document_id: 3991ac8f-7879-8dfc-5717-0a74e488f913
+document_version_independent_id: 76bbbf9a-393f-2a4b-64fe-e67fbc221245
+original_content_git_url: https://github.com/MicrosoftDocs/azure-docs-pr/blob/live/articles/application-gateway/for-containers/how-to-request-mirroring-gateway-api.md
+site_name: Docs
+depot_name: Azure.azure-documents
+page_type: conceptual
+toc_rel: toc.json
+pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/Azure.azure-documents/{branchName}{pdfName}
+asset_id: application-gateway/for-containers/how-to-request-mirroring-gateway-api
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/application-gateway/for-containers/how-to-request-mirroring-gateway-api.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d4cf20b3-3e54-4ed9-8b09-370a52eee81b
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f98c9a19-e481-4f15-8047-76b641e6ed57
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/9ecc2643-be13-4271-a1f4-87114737d63a
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f5685781-a4fd-40f1-8126-59abde4643bf
+platformId: ccebacb7-e4b8-7cb6-1556-bddbc9c48dad
 ---
 
-# Request mirroring with Application Gateway for Containers - Gateway API
+# Request mirroring with Application Gateway for Containers - Gateway API | Microsoft Learn
 
 This article shows how to set up request mirroring by using Gateway API with Application Gateway for Containers. Request mirroring allows you to forward a copy of production traffic to a secondary service for testing, debugging, or validation without impacting the primary response path. With request mirroring, mirrored traffic is shadow traffic; the client will always receive the primary response.
 

@@ -1,12 +1,53 @@
 ---
+layout: Conceptual
 title: Language runtimes and filesystem layout in Azure Linux 4 | Microsoft Learn
-description: Learn how to discover available language runtimes, inspect installed versions, and validate filesystem paths when moving applications to Azure Linux 4.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/language-runtimes-filesystem-layout
-platformId: 64903dc0-db25-48e8-b52b-7f8d6b504ecb
+breadcrumb_path: ../breadcrumb/azure-management/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+learn_banner_products:
+- azure
+manager: kumud
+description: Learn how to discover available language runtimes, inspect installed versions, and validate filesystem paths when moving applications to Azure Linux 4.
+author: poorvinarang
+ms.author: poorvinarang
+ms.service: microsoft-linux
+ms.custom: linux-related-content
+ms.topic: concept-article
+ms.date: 2026-10-12T00:00:00.0000000Z
+ai-usage: ai-assisted
+locale: en-us
+document_id: 28f09cad-9623-d5cc-fc2d-fc7f0bd2aa0a
+document_version_independent_id: 468f4f7d-6a84-a2ce-e91f-ac46a8858a47
+original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-linux/language-runtimes-filesystem-layout.md
+site_name: Docs
+depot_name: Learn.azure-management
+page_type: conceptual
+toc_rel: toc.json
+asset_id: azure-linux/language-runtimes-filesystem-layout
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/azure-linux/language-runtimes-filesystem-layout.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
+platformId: 64903dc0-db25-48e8-b52b-7f8d6b504ecb
 ---
 
-# Language runtimes and filesystem layout in Azure Linux 4
+# Language runtimes and filesystem layout in Azure Linux 4 | Microsoft Learn
 
 Azure Linux delivers language runtimes and development tools as RPM packages. Query the production repositories for current package names and versions instead of relying on a fixed runtime list.
 

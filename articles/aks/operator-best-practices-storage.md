@@ -1,12 +1,55 @@
 ---
+layout: Conceptual
 title: Best practices for storage and backup - Azure Kubernetes Service | Microsoft Learn
-description: Learn cluster operator best practices for storage, distributed caching, data encryption, and backups in Azure Kubernetes Service (AKS).
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/operator-best-practices-storage
-platformId: 3c55e150-04ac-8ffc-7e80-321d23e4af61
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn cluster operator best practices for storage, distributed caching, data encryption, and backups in Azure Kubernetes Service (AKS).
+ms.topic: best-practice
+ms.subservice: aks-storage
+ms.date: 2026-11-08T00:00:00.0000000Z
+author: schaffererin
+ms.author: schaffererin
+locale: en-us
+document_id: 9d4b5464-f029-81c0-32ed-1693adc990f7
+document_version_independent_id: 9458467b-f0a6-5d60-099b-42ac15808fc2
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/operator-best-practices-storage.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+toc_rel: toc.json
+asset_id: aks/operator-best-practices-storage
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/operator-best-practices-storage.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+platformId: 3c55e150-04ac-8ffc-7e80-321d23e4af61
 ---
 
-# Best practices for storage and backup - Azure Kubernetes Service
+# Best practices for storage and backup - Azure Kubernetes Service | Microsoft Learn
 
 As you create and manage clusters in Azure Kubernetes Service (AKS), your applications often need storage. Make sure you understand pod performance needs and access methods so that you can select the best storage for your application. The AKS node size may impact your storage choices. Plan for ways to back up and test the restore process for attached storage.
 

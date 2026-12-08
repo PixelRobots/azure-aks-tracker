@@ -1,58 +1,12 @@
 ---
-layout: Conceptual
 title: Dynamic provisioning reference for Azure Managed Lustre on AKS - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/azure-managed-lustre-dynamic-provisioning-reference
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Review identity permissions and file system settings for dynamic provisioning, and find the Azure Managed Lustre walkthrough for AKS.
-ms.topic: reference
-ms.subservice: aks-storage
-ms.date: 2026-11-10T00:00:00.0000000Z
-author: pauljewellmsft
-ms.author: akashdubey
-ms.reviewer: brianl
-ms.custom: sfi-image-nochange
-ai-usage: ai-assisted
-locale: en-us
-document_id: 90fb8fbe-afa9-268a-dea7-931577754d99
-document_version_independent_id: 144735f5-bf94-23e3-04e7-323d16014992
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/azure-managed-lustre-dynamic-provisioning-reference.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/azure-managed-lustre-dynamic-provisioning-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/azure-managed-lustre-dynamic-provisioning-reference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ae365aa9-5e19-49e1-95cb-6d0af6f19080
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/06cefb7d-f6d5-4371-a867-a6339677d3ad
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/azure-managed-lustre-dynamic-provisioning-reference
 platformId: da648430-1d22-94fe-ae18-1e4f83f82fc1
+source_path: articles/aks/azure-managed-lustre-dynamic-provisioning-reference.md
 ---
 
-# Dynamic provisioning reference for Azure Managed Lustre on AKS - Azure Kubernetes Service | Microsoft Learn
+# Dynamic provisioning reference for Azure Managed Lustre on AKS - Azure Kubernetes Service
 
 Dynamic provisioning creates an Azure Managed Lustre file system when you create a persistent volume claim. Follow [Dynamically provision Azure Managed Lustre volumes for AKS](azure-managed-lustre-dynamic-provisioning) for the complete walkthrough. This page provides the identity permissions, configuration reference, and troubleshooting information used by that guide.
 

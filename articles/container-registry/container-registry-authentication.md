@@ -1,12 +1,54 @@
 ---
+layout: Conceptual
 title: Azure Container Registry Authentication Options Explained - Azure Container Registry | Microsoft Learn
-description: Authentication options for a private Azure container registry, including signing in with a Microsoft Entra identity, using service principals, and using optional admin credentials.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-authentication
-platformId: d640dfa0-0420-f1f8-6c72-b1e72f012dc1
+breadcrumb_path: ../breadcrumb/azure-management/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+author: KumudD
+learn_banner_products:
+- azure
+manager: kumud
+ms.reviewer: kumud
+ms.author: kumud
+ms.service: azure-container-registry
+description: Authentication options for a private Azure container registry, including signing in with a Microsoft Entra identity, using service principals, and using optional admin credentials.
+ms.topic: concept-article
+ms.date: 2026-02-02T00:00:00.0000000Z
+locale: en-us
+document_id: df40e112-6cf4-f6ce-4d82-d36bbd561405
+document_version_independent_id: a68e6e7b-dfa2-8640-0a43-cd15f24facdb
+original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-authentication.md
+site_name: Docs
+depot_name: Learn.azure-management
+page_type: conceptual
+toc_rel: toc.json
+asset_id: container-registry/container-registry-authentication
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/container-registry/container-registry-authentication.md
+cmProducts:
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
+- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+spProducts:
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
+- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+platformId: d640dfa0-0420-f1f8-6c72-b1e72f012dc1
 ---
 
-# Azure Container Registry Authentication Options Explained - Azure Container Registry
+# Azure Container Registry Authentication Options Explained - Azure Container Registry | Microsoft Learn
 
 You can authenticate with an Azure container registry in several ways. Review these options to determine what works best for your container registry usage scenario.
 
@@ -25,11 +67,11 @@ For authentication from Azure Kubernetes Service (AKS) or another Kubernetes clu
 
 | Method | How to authenticate | Scenarios | Microsoft Entra role-based access control (RBAC) | Limitations |
 | --- | --- | --- | --- | --- |
-| Individual Microsoft Entra identity | `az acr login` in Azure CLI`Connect-AzContainerRegistry` in Azure PowerShell | Interactive push/pull by developers, testers | Yes | Microsoft Entra token must be renewed every 3 hours |
-| Microsoft Entra service principal | `docker login``az acr login` in Azure CLI`Connect-AzContainerRegistry` in Azure PowerShell Registry login settings in APIs or tooling | Unattended push from CI/CD pipeline Unattended pull to Azure or external services | Yes | SP password default expiry is 1 year |
-| [Microsoft Entra managed identity for Azure resources](container-registry-authentication-managed-identity) | `docker login``az acr login` in Azure CLI`Connect-AzContainerRegistry` in Azure PowerShell | Unattended push from Azure CI/CD pipeline Unattended pull to Azure servicesFor a list of managed identity role assignment scenarios, see [ACR Entra permissions and role assignments](container-registry-rbac-built-in-roles-overview). | Yes | Can only be used from select Azure services that [support managed identities for Azure resources](/en-us/azure/active-directory/managed-identities-azure-resources/services-support-managed-identities#azure-services-that-support-managed-identities-for-azure-resources) |
+| Individual Microsoft Entra identity | `az acr login` in Azure CLI`Connect-AzContainerRegistry` in Azure PowerShell | Interactive push/pull by developers, testers | Yes | Microsoft Entra token must be renewed every 3 hours |
+| Microsoft Entra service principal | `docker login``az acr login` in Azure CLI`Connect-AzContainerRegistry` in Azure PowerShell Registry login settings in APIs or tooling | Unattended push from CI/CD pipeline Unattended pull to Azure or external services | Yes | SP password default expiry is 1 year |
+| [Microsoft Entra managed identity for Azure resources](container-registry-authentication-managed-identity) | `docker login``az acr login` in Azure CLI`Connect-AzContainerRegistry` in Azure PowerShell | Unattended push from Azure CI/CD pipeline Unattended pull to Azure servicesFor a list of managed identity role assignment scenarios, see [ACR Entra permissions and role assignments](container-registry-rbac-built-in-roles-overview). | Yes | Can only be used from select Azure services that [support managed identities for Azure resources](/en-us/azure/active-directory/managed-identities-azure-resources/services-support-managed-identities#azure-services-that-support-managed-identities-for-azure-resources) |
 | Admin user | `docker login` | Interactive push/pull by individual developer or testerPortal deployment of image from registry to Azure App Service or Azure Container Instances | No, always pull and push access | High level of access. Single account per registry; not recommended for multiple users |
-| [Non-Microsoft Entra token-based repository permissions](container-registry-token-based-repository-permissions) | `docker login``az acr login` in Azure CLI`Connect-AzContainerRegistry` in Azure PowerShell | Interactive push/pull to repository by individual developer or tester Unattended pull from repository by individual system or external device | Token-based repository permissions **does not** support Microsoft Entra RBAC role assignments.For Microsoft Entra-based repository permissions, see [Azure attribute-based access control (ABAC) repository permissions in Azure Container Registry](container-registry-rbac-abac-repository-permissions) instead. | Not currently integrated with Microsoft Entra ID |
+| [Non-Microsoft Entra token-based repository permissions](container-registry-token-based-repository-permissions) | `docker login``az acr login` in Azure CLI`Connect-AzContainerRegistry` in Azure PowerShell | Interactive push/pull to repository by individual developer or tester Unattended pull from repository by individual system or external device | Token-based repository permissions **does not** support Microsoft Entra RBAC role assignments.For Microsoft Entra-based repository permissions, see [Azure attribute-based access control (ABAC) repository permissions in Azure Container Registry](container-registry-rbac-abac-repository-permissions) instead. | Not currently integrated with Microsoft Entra ID |
 
 ## Authenticate with Microsoft Entra ID
 

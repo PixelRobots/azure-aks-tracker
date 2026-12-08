@@ -1,12 +1,53 @@
 ---
+layout: Conceptual
 title: Supported Azure VM sizes for AKS-managed GPU node pools - Azure Kubernetes Service | Microsoft Learn
-description: Review supported Azure VM families and exclusions before choosing a node VM size for an AKS-managed GPU node pool
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/supported-skus-aks-managed-gpu
-platformId: 13111a3b-7815-a8e3-bde4-91e1d9903aa4
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Review supported Azure VM families and exclusions before choosing a node VM size for an AKS-managed GPU node pool
+author: sdesai345
+ms.author: sachidesai
+ms.date: 2026-11-11T00:00:00.0000000Z
+ms.topic: concept-article
+ms.subservice: aks-nodes
+locale: en-us
+document_id: c7a1d890-1a9e-b555-6ebb-4691cac37a65
+document_version_independent_id: 78274c72-bfc1-5801-08d5-59cfba640c60
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/supported-skus-aks-managed-gpu.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+toc_rel: toc.json
+asset_id: aks/supported-skus-aks-managed-gpu
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/supported-skus-aks-managed-gpu.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+platformId: 13111a3b-7815-a8e3-bde4-91e1d9903aa4
 ---
 
-# Supported Azure VM sizes for AKS-managed GPU node pools - Azure Kubernetes Service
+# Supported Azure VM sizes for AKS-managed GPU node pools - Azure Kubernetes Service | Microsoft Learn
 
 ## Overview
 

@@ -1,12 +1,54 @@
 ---
+layout: Conceptual
 title: Connect Private AKS Clusters to Azure Kubernetes Application Network (Preview) | Microsoft Learn
-description: Learn the eligibility requirements, subnet options, and onboarding steps for private AKS member clusters in Azure Kubernetes Application Network.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/application-network/private-connectivity
-platformId: 5340f06c-1fb1-c010-872c-1e0f28250579
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+learn_banner_products:
+- azure
+description: Learn the eligibility requirements, subnet options, and onboarding steps for private AKS member clusters in Azure Kubernetes Application Network.
+author: jack4it
+ms.author: mjac
+ms.service: azure-kubernetes-app-net
+ms.topic: how-to
+ms.date: 2026-11-03T00:00:00.0000000Z
+ai-usage: ai-generated
+locale: en-us
+document_id: b1f8c38a-e120-5b2d-57e1-9068930ffb40
+document_version_independent_id: 6ee95161-f69e-0194-1bfc-0fa83e2f4258
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/application-network/private-connectivity.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+interactive_type: azurecli
+toc_rel: toc.json
+asset_id: application-network/private-connectivity
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/application-network/private-connectivity.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+platformId: 5340f06c-1fb1-c010-872c-1e0f28250579
 ---
 
-# Connect Private AKS Clusters to Azure Kubernetes Application Network (Preview)
+# Connect Private AKS Clusters to Azure Kubernetes Application Network (Preview) | Microsoft Learn
 
 Important
 

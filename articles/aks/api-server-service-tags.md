@@ -1,12 +1,52 @@
 ---
+layout: Conceptual
 title: Use Service Tags for API Server Authorized IP Ranges in Azure Kubernetes Service (AKS) (preview) - Azure Kubernetes Service | Microsoft Learn
-description: Learn how to use service tags to specify authorized IP ranges for the API server in Azure Kubernetes Service (AKS).
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/api-server-service-tags
-platformId: 2801c8fd-fc43-2b73-2913-f64f996d7c67
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn how to use service tags to specify authorized IP ranges for the API server in Azure Kubernetes Service (AKS).
+ms.topic: how-to
+ms.date: 2024-05-19T00:00:00.0000000Z
+ms.author: schaffererin
+author: schaffererin
+ms.subservice: aks-security
+locale: en-us
+document_id: cd3806ed-b57e-2cd1-0764-80ade35d58af
+document_version_independent_id: 4678f7d5-cf90-e0b2-36d8-db3947bf2538
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/api-server-service-tags.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+interactive_type: azurecli
+toc_rel: toc.json
+asset_id: aks/api-server-service-tags
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/api-server-service-tags.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+platformId: 2801c8fd-fc43-2b73-2913-f64f996d7c67
 ---
 
-# Use Service Tags for API Server Authorized IP Ranges in Azure Kubernetes Service (AKS) (preview) - Azure Kubernetes Service
+# Use Service Tags for API Server Authorized IP Ranges in Azure Kubernetes Service (AKS) (preview) - Azure Kubernetes Service | Microsoft Learn
 
 Service tags for API server authorized IP ranges is a preview feature that allows you to use service tags to specify authorized IP ranges for the API server in Azure Kubernetes Service (AKS). This feature simplifies the management of authorized IP ranges by allowing you to use predefined service tags instead of manually specifying individual IP addresses or CIDR ranges.
 

@@ -1,12 +1,53 @@
 ---
+layout: Conceptual
 title: Azure Monitor metrics for Application Gateway for Containers | Microsoft Learn
-description: Learn how to use metrics to monitor performance of Application Gateway for Containers
 canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/application-gateway-for-containers-metrics
-platformId: 4a71dfe9-e6d1-8478-680c-f54520392b4a
+breadcrumb_path: /azure/bread/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/148/azure-application-gateway/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/8ae9bf04-8326-ec11-b6e6-000d3a4f0789?c=8d429912-8326-ec11-b6e6-000d3a4f0789
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+learn_banner_products:
+- azure
+manager: kumud
+ms.reviewer: mbender
+description: Learn how to use metrics to monitor performance of Application Gateway for Containers
+services: application-gateway
+author: mbender-ms
+ms.service: azure-application-gateway-containers
+ms.topic: concept-article
+ms.date: 2025-07-21T00:00:00.0000000Z
+ms.author: mbender
+locale: en-us
+document_id: c2647722-956d-14a6-9bca-a4d3de7a7c5b
+document_version_independent_id: fd487b68-6562-79c9-b326-1660fa506b2b
+original_content_git_url: https://github.com/MicrosoftDocs/azure-docs-pr/blob/live/articles/application-gateway/for-containers/application-gateway-for-containers-metrics.md
+site_name: Docs
+depot_name: Azure.azure-documents
+page_type: conceptual
+toc_rel: toc.json
+pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/Azure.azure-documents/{branchName}{pdfName}
+asset_id: application-gateway/for-containers/application-gateway-for-containers-metrics
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/application-gateway/for-containers/application-gateway-for-containers-metrics.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d4cf20b3-3e54-4ed9-8b09-370a52eee81b
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/9ecc2643-be13-4271-a1f4-87114737d63a
+platformId: 4a71dfe9-e6d1-8478-680c-f54520392b4a
 ---
 
-# Azure Monitor metrics for Application Gateway for Containers
+# Azure Monitor metrics for Application Gateway for Containers | Microsoft Learn
 
 Application Gateway for Containers publishes data points to [Azure Monitor](/en-us/azure/azure-monitor/overview) for the performance of your Application Gateway for Containers and backend instances. These data points are called metrics, and are numerical values in an ordered set of time-series data. Metrics describe some aspect of your application gateway at a particular time. If there are requests flowing through the Application Gateway, it measures and sends its metrics in 60-second intervals. If there are no requests flowing through the Application Gateway or no data for a metric, the metric isn't reported. For more information, see [Azure Monitor metrics](/en-us/azure/azure-monitor/essentials/data-platform-metrics).
 

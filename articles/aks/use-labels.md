@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Use labels in an Azure Kubernetes Service (AKS) cluster - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-labels
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to use labels in an Azure Kubernetes Service (AKS) cluster.
-author: rayoef
-ms.author: rayoflores
-ms.topic: how-to
-ms.date: 2024-06-10T00:00:00.0000000Z
-ms.custom: innovation-engine, devx-track-azurecli, linux-related-content, kubernetes, aks
-locale: en-us
-document_id: 7f90cda7-730c-16e8-91c6-2e8a5a63a61b
-document_version_independent_id: 00348be9-7f2b-55ab-ae32-c0b48a6f4fdc
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/use-labels.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/use-labels
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/use-labels.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-labels
 platformId: ece6f7a5-582a-47bd-3de4-4894fd68c0a3
+source_path: articles/aks/use-labels.md
 ---
 
-# Use labels in an Azure Kubernetes Service (AKS) cluster - Azure Kubernetes Service | Microsoft Learn
+# Use labels in an Azure Kubernetes Service (AKS) cluster - Azure Kubernetes Service
 
 If you have multiple node pools, you may want to add a label during node pool creation. [Kubernetes labels](https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/) handle the scheduling rules for nodes. You can add labels to a node pool anytime and apply them to all nodes in the node pool.
 

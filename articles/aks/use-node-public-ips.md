@@ -1,12 +1,55 @@
 ---
+layout: Conceptual
 title: Use instance-level public IPs in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-description: Learn how to manage instance-level public IPs Azure Kubernetes Service (AKS)
 canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-node-public-ips
-platformId: b0f6a25f-7628-f393-a3c4-2aafb6f44ef6
+breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
+feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
+feedback_help_link_type: get-help-at-qna
+feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
+feedback_system: Standard
+permissioned-type: public
+recommendations: true
+recommendation_types:
+- Training
+- Certification
+uhfHeaderId: azure
+ms.suite: office
+adobe-target: true
+manager: kumud
+learn_banner_products:
+- azure
+ms.service: azure-kubernetes-service
+description: Learn how to manage instance-level public IPs Azure Kubernetes Service (AKS)
+ms.topic: how-to
+ms.custom: devx-track-azurecli
+ms.date: 2026-09-25T00:00:00.0000000Z
+ms.author: pahealy
+author: phealy
+ai-usage: ai-assisted
+locale: en-us
+document_id: d3d27c83-be4a-670e-ed4f-a1141b8050e9
+document_version_independent_id: efd95397-10d5-bf82-5801-155c7f9c32e8
+original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/use-node-public-ips.md
+site_name: Docs
+depot_name: Learn.azure-aks
+page_type: conceptual
+interactive_type: azurecli
+toc_rel: toc.json
+asset_id: aks/use-node-public-ips
+moniker_range_name: 
+monikers: []
+item_type: Content
 source_path: articles/aks/use-node-public-ips.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+platformId: b0f6a25f-7628-f393-a3c4-2aafb6f44ef6
 ---
 
-# Use instance-level public IPs in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
+# Use instance-level public IPs in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
 
 AKS nodes don't require their own public IP addresses for communication. However, scenarios may require nodes in a node pool to receive their own dedicated public IP addresses. A common scenario is for gaming workloads, where a console needs to make a direct connection to a cloud virtual machine to minimize hops. This scenario can be achieved on AKS by using Node Public IP.
 
