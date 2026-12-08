@@ -1,59 +1,12 @@
 ---
-layout: Conceptual
 title: Deploy and Configure an Azure Kubernetes Service (AKS) Cluster with Microsoft Entra Workload ID - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/workload-identity-deploy-cluster
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: This article shows you how to deploy an AKS cluster and configure it with Microsoft Entra Workload ID, including creating a managed identity, Kubernetes service account, and federated identity credential.
-author: schaffererin
-ms.author: schaffererin
-ms.topic: how-to
-ms.subservice: aks-security
-ms.custom: devx-track-azurecli, innovation-engine
-ms.date: 2026-07-31T00:00:00.0000000Z
-zone_pivot_groups: azure-cli-or-terraform
-locale: en-us
-document_id: ef12c3f7-4ef2-e064-4fa9-ac187a0a9ed7
-document_version_independent_id: 80aeac64-0221-05fc-0736-c4c01c8f00e8
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/workload-identity-deploy-cluster.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/workload-identity-deploy-cluster
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/workload-identity-deploy-cluster.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f233afb4-f511-4877-ab18-c53e36c47c54
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/aa758f63-7086-440d-afba-dcb5819f0b6f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/workload-identity-deploy-cluster
 platformId: 58963fa3-148d-7960-005c-c222c6ea492f
+source_path: articles/aks/workload-identity-deploy-cluster.md
 ---
 
-# Deploy and Configure an Azure Kubernetes Service (AKS) Cluster with Microsoft Entra Workload ID - Azure Kubernetes Service | Microsoft Learn
+# Deploy and Configure an Azure Kubernetes Service (AKS) Cluster with Microsoft Entra Workload ID - Azure Kubernetes Service
 
 In this article, you learn how to deploy and configure an Azure Kubernetes Service (AKS) cluster with [Microsoft Entra Workload ID](workload-identity-overview). The steps in this article include:
 

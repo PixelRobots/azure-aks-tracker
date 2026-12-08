@@ -1,57 +1,12 @@
 ---
-layout: Conceptual
 title: Create an Azure Kubernetes Service (AKS) cluster with node auto-provisioning (NAP) in a custom virtual network - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/node-auto-provisioning-custom-vnet
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to create an AKS cluster with node auto-provisioning in a custom virtual network.
-ms.topic: how-to
-ms.custom: devx-track-azurecli, aks-scaling
-ms.date: 2026-08-06T00:00:00.0000000Z
-ai-usage: ai-assisted
-ms.author: schaffererin
-author: schaffererin
-locale: en-us
-document_id: 4ad50a67-cb2f-3cad-f0bc-a7b154232fb1
-document_version_independent_id: 311095cb-61e5-1b85-5e4c-d323b13d926b
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/node-auto-provisioning-custom-vnet.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/node-auto-provisioning-custom-vnet
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/node-auto-provisioning-custom-vnet.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/node-auto-provisioning-custom-vnet
 platformId: 2d3adf21-e560-5272-c557-44156241ed01
+source_path: articles/aks/node-auto-provisioning-custom-vnet.md
 ---
 
-# Create an Azure Kubernetes Service (AKS) cluster with node auto-provisioning (NAP) in a custom virtual network - Azure Kubernetes Service | Microsoft Learn
+# Create an Azure Kubernetes Service (AKS) cluster with node auto-provisioning (NAP) in a custom virtual network - Azure Kubernetes Service
 
 This article shows you how to create an Azure Kubernetes Service (AKS) cluster with node auto-provisioning (NAP) enabled in a custom virtual network (VNet). You create a VNet and subnet, then grant a managed identity access to the VNet.
 

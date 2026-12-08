@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Serve a model with Ray Serve on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/ray-online-serving
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to deploy a fine-tuned Aurora model as a persistent HTTP endpoint using Ray Serve on AKS.
-ms.topic: how-to
-ms.date: 2026-06-26T00:00:00.0000000Z
-author: feiskyer
-ms.author: peni
-ms.custom: stateful-workloads
-locale: en-us
-document_id: ebbb5b2b-bef9-1016-836b-429f69b74bf0
-document_version_independent_id: 2e5f7a3e-a3ab-5a68-493b-7ed1d904af81
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/ray-online-serving.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/ray-online-serving
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/ray-online-serving.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/ray-online-serving
 platformId: 305affbb-9d6e-e849-f501-91677bc69d31
+source_path: articles/aks/ray-online-serving.md
 ---
 
-# Serve a model with Ray Serve on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Serve a model with Ray Serve on Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 In this article, you deploy the fine-tuned Aurora weather model as a persistent HTTP endpoint by using Ray Serve on Azure Kubernetes Service (AKS). This method uses a **RayService** resource for long-lived serving and isn't admission-controlled by Kueue.
 

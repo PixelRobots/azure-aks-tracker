@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Best Practices for Windows Containers on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/windows-best-practices
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn about best practices for running Windows containers in Azure Kubernetes Service (AKS).
-ms.custom: linux-related-content, aks-windows
-ms.author: allyford
-author: allyford
-ms.topic: best-practice
-ms.date: 2026-11-19T00:00:00.0000000Z
-ai-usage: ai-assisted
-locale: en-us
-document_id: 3de6382e-fc65-1a1f-6d1a-c8565b17fb8f
-document_version_independent_id: 7603e24c-99ca-a09e-fcb4-f2e983b023b6
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/windows-best-practices.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/windows-best-practices
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/windows-best-practices.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/windows-best-practices
 platformId: 287bd0ce-5f40-97d7-d9d9-6e5dcfae9579
+source_path: articles/aks/windows-best-practices.md
 ---
 
-# Best Practices for Windows Containers on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Best Practices for Windows Containers on Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 Important
 

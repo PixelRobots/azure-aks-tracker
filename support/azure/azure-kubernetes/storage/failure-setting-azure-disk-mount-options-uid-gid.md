@@ -1,46 +1,12 @@
 ---
-layout: Conceptual
 title: Can't set the uid and gid mounting options on an Azure disk - Azure | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/storage/failure-setting-azure-disk-mount-options-uid-gid
-breadcrumb_path: /support/breadcrumb/toc.json
-feedback_system: Standard
-recommendations: true
-uhfHeaderId: Azure
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-manager: dcscontentpm
-audience: itpro
-author: kaushika-msft
-ms.author: kaushika
-ms.topic: troubleshooting
 description: Troubleshoot Kubernetes failures that are caused when you try to set the uid and GID mounting options on an Azure disk.
-ms.date: 2024-10-22T00:00:00.0000000Z
-ms.reviewer: chiragpa, nickoman, wonkilee, v-leedennis, v-weizhu
-ms.service: azure-kubernetes-service
-ms.custom: sap:Storage
-locale: en-us
-document_id: 74b275e8-46e0-2b95-b0bb-89c944d24280
-document_version_independent_id: 74b275e8-46e0-2b95-b0bb-89c944d24280
-original_content_git_url: https://github.com/MicrosoftDocs/SupportArticles-docs-pr/blob/live/support/azure/azure-kubernetes/storage/failure-setting-azure-disk-mount-options-uid-gid.md
-site_name: Docs
-depot_name: MSDN.support1-docset
-page_type: conceptual
-toc_rel: ../toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.support1-docset/{branchName}{pdfName}
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: azure/azure-kubernetes/storage/failure-setting-azure-disk-mount-options-uid-gid
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: support/azure/azure-kubernetes/storage/failure-setting-azure-disk-mount-options-uid-gid.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/storage/failure-setting-azure-disk-mount-options-uid-gid
 platformId: c09780a1-9796-2b8b-1404-9f8e4565a11e
+source_path: support/azure/azure-kubernetes/storage/failure-setting-azure-disk-mount-options-uid-gid.md
 ---
 
-# Can't set the uid and gid mounting options on an Azure disk - Azure | Microsoft Learn
+# Can't set the uid and gid mounting options on an Azure disk - Azure
 
 ## Summary
 

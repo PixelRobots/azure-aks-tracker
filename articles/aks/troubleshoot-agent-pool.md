@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot agent pool issues in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/troubleshoot-agent-pool
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to diagnose and resolve provisioning, power state, and node health issues in an Azure Kubernetes Service agent pool.
-ms.topic: troubleshooting
-ms.date: 2026-08-27T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.subservice: aks-nodes
-ai-usage: ai-generated
-ms.custom: aeo-round-2
-locale: en-us
-document_id: 84c35a20-5953-ce97-e755-468e1c70d92f
-document_version_independent_id: 0f7fcc4b-16ae-a3da-0ca4-69a99e32d743
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/troubleshoot-agent-pool.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/troubleshoot-agent-pool
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/troubleshoot-agent-pool.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/troubleshoot-agent-pool
 platformId: 4515ba93-8bf1-462e-2405-03ff1a58aed5
+source_path: articles/aks/troubleshoot-agent-pool.md
 ---
 
-# Troubleshoot agent pool issues in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Troubleshoot agent pool issues in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 An Azure Kubernetes Service (AKS) agent pool becomes unavailable when the pool fails to provision, is stopped, or contains nodes that aren't ready to run workloads. These conditions can prevent pods from being scheduled or disrupt workloads already running on the affected nodes.
 
@@ -179,11 +135,18 @@ Use the error code and message from the failed operation to select the appropria
 After you address the underlying issue or AKS completes an automatic repair, verify both the Azure agent pool state and Kubernetes node health:
 
 ```azurecli
-az aks nodepool show \--resource-group $RESOURCE_GROUP \--cluster-name $CLUSTER_NAME \--name $NODE_POOL_NAME \--query "{provisioningState:provisioningState,powerState:powerState.code}" \--output table
+az aks nodepool show \
+	--resource-group $RESOURCE_GROUP \
+	--cluster-name $CLUSTER_NAME \
+	--name $NODE_POOL_NAME \
+	--query "{provisioningState:provisioningState,powerState:powerState.code}" \
+	--output table
 ```
 
 ```bash
-kubectl get nodes \--selector kubernetes.azure.com/agentpool=$NODE_POOL_NAME \--output wide
+kubectl get nodes \
+	--selector kubernetes.azure.com/agentpool=$NODE_POOL_NAME \
+	--output wide
 ```
 
 Confirm that the agent pool provisioning state is `Succeeded`, its power state is `Running`, and every expected node is `Ready`. Also verify that pending workloads can be scheduled and that workloads on the recovered nodes are healthy.

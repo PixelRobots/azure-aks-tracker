@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Run batch inference with Ray on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/ray-batch-inference
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to run vLLM batch inference using a trained LoRA adapter with Ray and Kueue on AKS.
-ms.topic: how-to
-ms.date: 2026-06-26T00:00:00.0000000Z
-author: feiskyer
-ms.author: peni
-ms.custom: stateful-workloads
-locale: en-us
-document_id: 9de05d1d-84aa-87cb-3a66-beba2bd4d079
-document_version_independent_id: 96770c02-c37c-65de-9d92-65abd68ca601
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/ray-batch-inference.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/ray-batch-inference
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/ray-batch-inference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/ray-batch-inference
 platformId: 3ae3197f-09c6-2a81-517b-4d24381a408a
+source_path: articles/aks/ray-batch-inference.md
 ---
 
-# Run batch inference with Ray on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Run batch inference with Ray on Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 In this article, you submit a RayJob that runs vLLM offline batch inference using the LoRA adapter produced by the [LLM training example](ray-train-llm). The job reads the viggo test split and LoRA adapter from Azure Blob Storage, generates predictions on a single GPU, and uploads the results.
 

@@ -1,58 +1,12 @@
 ---
-layout: Conceptual
 title: Pod snapshot cluster extension (preview) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/pod-snapshot-cluster-extension
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to capture pod state for faster startup on Azure Kubernetes Service (AKS) with the Pod snapshot cluster extension.
-author: wangyira
-ms.author: wangamanda
-ms.date: 2026-11-18T00:00:00.0000000Z
-ms.topic: how-to
-ms.custom: references_regions
-zone_pivot_groups: aks-agent-sandbox-runtime
-ai-usage: ai-assisted
-locale: en-us
-document_id: 30f1a973-a6e1-b6ac-e461-679a5376652e
-document_version_independent_id: 1c854e18-a88b-405a-6ed3-57e4e34684ea
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/pod-snapshot-cluster-extension.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/pod-snapshot-cluster-extension
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/pod-snapshot-cluster-extension.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/pod-snapshot-cluster-extension
 platformId: 4b7601b2-ec5b-bc5f-8c19-dcc5c9f01e65
+source_path: articles/aks/pod-snapshot-cluster-extension.md
 ---
 
-# Pod snapshot cluster extension (preview) - Azure Kubernetes Service | Microsoft Learn
+# Pod snapshot cluster extension (preview) - Azure Kubernetes Service
 
 ::: zone pivot="sandbox-kata"
 

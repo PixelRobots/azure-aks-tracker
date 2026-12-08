@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Developer best practices - Pod security in Azure Kubernetes Services (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/developer-best-practices-pod-security
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn the developer best practices for how to secure pods in Azure Kubernetes Service (AKS)
-ms.topic: best-practice
-ms.subservice: aks-security
-ms.date: 2024-01-12T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-locale: en-us
-document_id: e918c92d-7b1d-2bb9-208f-15ad69833fd5
-document_version_independent_id: 3bdf6cd2-6a27-50e1-4a4c-0a9a9b6a5c46
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/developer-best-practices-pod-security.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/developer-best-practices-pod-security
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/developer-best-practices-pod-security.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/developer-best-practices-pod-security
 platformId: 8d0dfa1c-4c27-e305-46e4-a3bfe36f52f3
+source_path: articles/aks/developer-best-practices-pod-security.md
 ---
 
-# Developer best practices - Pod security in Azure Kubernetes Services (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Developer best practices - Pod security in Azure Kubernetes Services (AKS) - Azure Kubernetes Service
 
 As you develop and run applications in Azure Kubernetes Service (AKS), the security of your pods is a key consideration. Your applications should be designed for the principle of least number of privileges required. Keeping private data secure is top of mind for customers. You don't want credentials like database connection strings, keys, or secrets and certificates exposed to the outside world where an attacker could take advantage of those secrets for malicious purposes. Don't add them to your code or embed them in your container images. This approach would create a risk for exposure and limit the ability to rotate those credentials as the container images will need to be rebuilt.
 

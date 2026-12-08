@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: AKS Regulated Cluster for PCI DSS 4.0.1 - Third-party and Supply Chain Security - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/pci-third-party-supply-chain-security
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Third-party and supply chain security guidance for AKS clusters for PCI DSS 4.0.1.
-ms.date: 2025-06-25T00:00:00.0000000Z
-ms.subservice: aks-security
-ms.topic: concept-article
-author: schaffererin
-ms.author: schaffererin
-ms.custom:
-- pci-dss
-- compliance
-locale: en-us
-document_id: 181f8988-bcaf-ea64-ae00-26d1180a8610
-document_version_independent_id: b9d5c7cd-70a5-1620-e318-ce1303b00e0a
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/pci-third-party-supply-chain-security.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/pci-third-party-supply-chain-security
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/pci-third-party-supply-chain-security.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/pci-third-party-supply-chain-security
 platformId: 7569ab5a-36b3-3399-5088-7fc29839ca54
+source_path: articles/aks/pci-third-party-supply-chain-security.md
 ---
 
-# AKS Regulated Cluster for PCI DSS 4.0.1 - Third-party and Supply Chain Security - Azure Kubernetes Service | Microsoft Learn
+# AKS Regulated Cluster for PCI DSS 4.0.1 - Third-party and Supply Chain Security - Azure Kubernetes Service
 
 PCI DSS 4.0.1 expands requirements for managing third-party service providers and supply chain risk. This document provides guidance for managing dependencies, images, and providers in AKS.
 

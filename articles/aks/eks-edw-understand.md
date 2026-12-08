@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Understand platform differences for the event-driven workflow (EDW) workload - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/eks-edw-understand
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn about the key differences between the AWS and Azure platforms related to the EDW scaling workload.
-ms.topic: how-to
-ms.date: 2024-06-20T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.custom: aks-migration
-locale: en-us
-document_id: 1ae21d75-0218-bfd5-2219-eb676ca140c8
-document_version_independent_id: da5f0954-0bf9-4236-626f-f5e5bd85b1b4
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/eks-edw-understand.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/eks-edw-understand
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/eks-edw-understand.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/eks-edw-understand
 platformId: 33bf1092-39b1-07ee-3a1f-b8314f423a1c
+source_path: articles/aks/eks-edw-understand.md
 ---
 
-# Understand platform differences for the event-driven workflow (EDW) workload - Azure Kubernetes Service | Microsoft Learn
+# Understand platform differences for the event-driven workflow (EDW) workload - Azure Kubernetes Service
 
 Before you replicate the EDW workload in Azure, ensure you have a solid understanding of the operational differences between the AWS and Azure platforms.
 

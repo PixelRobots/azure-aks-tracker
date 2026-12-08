@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Enable Istio CNI for Istio-based service mesh add-on for Azure Kubernetes Service - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/istio-cni
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Enable Istio CNI for enhanced security in Istio-based service mesh add-on for Azure Kubernetes Service
-ms.topic: how-to
-ms.custom: devx-track-azurecli
-ms.date: 2026-05-06T00:00:00.0000000Z
-ms.author: gerobayopaz
-author: german1608
-locale: en-us
-document_id: 082a3178-8a79-9bd7-7fed-2eb4e4e89f49
-document_version_independent_id: a56dfe06-6bad-2be5-341f-88d5784dceec
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/istio-cni.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/istio-cni
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/istio-cni.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/istio-cni
 platformId: 9945c56e-6c81-5a23-ff17-66bf28e4b187
+source_path: articles/aks/istio-cni.md
 ---
 
-# Enable Istio CNI for Istio-based service mesh add-on for Azure Kubernetes Service - Azure Kubernetes Service | Microsoft Learn
+# Enable Istio CNI for Istio-based service mesh add-on for Azure Kubernetes Service - Azure Kubernetes Service
 
 This article shows you how to enable Istio CNI for the Istio-based service mesh add-on on Azure Kubernetes Service (AKS). Istio CNI improves security by eliminating the need for privileged network capabilities in application workloads within the service mesh.
 

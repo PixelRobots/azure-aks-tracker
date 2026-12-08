@@ -1,47 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot High Memory Consumption in Disk-Intensive Applications - Azure | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/availability-performance/high-memory-consumption-disk-intensive-applications
-breadcrumb_path: /support/breadcrumb/toc.json
-feedback_system: Standard
-recommendations: true
-uhfHeaderId: Azure
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-manager: dcscontentpm
-audience: itpro
-author: kaushika-msft
-ms.author: kaushika
-ms.topic: troubleshooting
 description: Learn how to troubleshoot high memory consumption in disk-intensive Kubernetes pods caused by Linux kernel caching. Follow the steps to reduce memory pressure.
-ms.date: 2026-10-23T00:00:00.0000000Z
-ms.reviewer: claudiogodoy, v-weizhu, kaushika
-ms.service: azure-kubernetes-service
-ms.custom: sap:Node/node pool availability and performance
-ai-usage: ai-assisted
-locale: en-us
-document_id: 7e7bf45d-b718-333d-a1d8-19c7bdd7337d
-document_version_independent_id: 7e7bf45d-b718-333d-a1d8-19c7bdd7337d
-original_content_git_url: https://github.com/MicrosoftDocs/SupportArticles-docs-pr/blob/live/support/azure/azure-kubernetes/availability-performance/high-memory-consumption-disk-intensive-applications.md
-site_name: Docs
-depot_name: MSDN.support1-docset
-page_type: conceptual
-toc_rel: ../toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.support1-docset/{branchName}{pdfName}
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: azure/azure-kubernetes/availability-performance/high-memory-consumption-disk-intensive-applications
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: support/azure/azure-kubernetes/availability-performance/high-memory-consumption-disk-intensive-applications.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/availability-performance/high-memory-consumption-disk-intensive-applications
 platformId: d7004d35-6d24-83a6-6163-ac1fc2b2b234
+source_path: support/azure/azure-kubernetes/availability-performance/high-memory-consumption-disk-intensive-applications.md
 ---
 
-# Troubleshoot High Memory Consumption in Disk-Intensive Applications - Azure | Microsoft Learn
+# Troubleshoot High Memory Consumption in Disk-Intensive Applications - Azure
 
 ## Summary
 

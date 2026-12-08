@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Deploy extension for MetalLB for Azure Arc enabled Kubernetes clusters using Azure CLI | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/multi-rack/deploy-load-balancer-cli
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Learn how to deploy the MetalLB extension for Azure Arc-enabled Kubernetes clusters on Azure Local.
-ms.topic: how-to
-ms.custom: devx-track-azurecli, multi-rack
-ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: sanjanamohan
-author: sanjanamsft
-locale: en-us
-document_id: 8cd4078c-c82c-5e9d-9511-51b5d19e9bbd
-document_version_independent_id: 7e5d8992-f942-7ccf-f8b4-6f9c07a86ad6
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/local/multi-rack/deploy-load-balancer-cli.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../../aks/toc.json
-asset_id: aks-hybrid-edge/local/multi-rack/deploy-load-balancer-cli
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/local/multi-rack/deploy-load-balancer-cli.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f98c9a19-e481-4f15-8047-76b641e6ed57
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f5685781-a4fd-40f1-8126-59abde4643bf
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/multi-rack/deploy-load-balancer-cli
 platformId: e950894a-964c-c009-ece6-d443ee3e276f
+source_path: articles/aks-hybrid-edge/local/multi-rack/deploy-load-balancer-cli.md
 ---
 
-# Deploy extension for MetalLB for Azure Arc enabled Kubernetes clusters using Azure CLI | Microsoft Learn
+# Deploy extension for MetalLB for Azure Arc enabled Kubernetes clusters using Azure CLI
 
 **Applies to:** ✔️ AKS on Azure Local for multi-rack deployments
 

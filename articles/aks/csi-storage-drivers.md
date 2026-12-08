@@ -1,58 +1,12 @@
 ---
-layout: Conceptual
 title: Use Container Storage Interface (CSI) Drivers on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/csi-storage-drivers
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn about and deploy the Container Storage Interface (CSI) drivers for Azure Disks, Azure Files, and Azure Blob storage on your Azure Kubernetes Service (AKS) cluster to enable flexible and efficient storage solutions for your containerized applications.
-ms.topic: how-to
-ms.date: 2026-08-03T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.subservice: aks-storage
-zone_pivot_groups: csi-storage-drivers
-locale: en-us
-document_id: 476cdb12-8fd7-c8ee-9569-0babf19c7359
-document_version_independent_id: 9f0d22ad-c673-46bd-2130-034940824ce5
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/csi-storage-drivers.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/csi-storage-drivers
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/csi-storage-drivers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ea957f26-244e-4bd1-9b19-105f0a0a73d6
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/85dd85bb-c2e5-412e-96b2-f2765a3fe51c
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/csi-storage-drivers
 platformId: 778f69ca-9ab5-c979-01dd-af7fcedb0e78
+source_path: articles/aks/csi-storage-drivers.md
 ---
 
-# Use Container Storage Interface (CSI) Drivers on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Use Container Storage Interface (CSI) Drivers on Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 The Container Storage Interface (CSI) is a standard for exposing arbitrary block and file storage systems to containerized workloads on Kubernetes. When using CSI, Azure Kubernetes Service (AKS) can write, deploy, and iterate plug-ins to expose new or improve existing storage systems in Kubernetes without having to touch the core Kubernetes code and wait for its release cycles.
 

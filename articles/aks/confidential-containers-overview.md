@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Confidential containers (preview) with Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/confidential-containers-overview
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn about Confidential containers (preview) on an Azure Kubernetes Service (AKS) cluster to maintain security and protect sensitive information.
-ms.topic: concept-article
-ms.subservice: aks-security
-ms.date: 2026-09-17T00:00:00.0000000Z
-author: shashankbarsin
-ms.author: shasb
-ai-usage: ai-assisted
-locale: en-us
-document_id: 5e66c2ba-777d-a641-7645-c391eca162a0
-document_version_independent_id: 2e8a0f64-0d0f-db86-81f7-772b5cbed0e5
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/confidential-containers-overview.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/confidential-containers-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/confidential-containers-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/confidential-containers-overview
 platformId: c30ad1fa-8475-b262-cf44-a3afd6304875
+source_path: articles/aks/confidential-containers-overview.md
 ---
 
-# Confidential containers (preview) with Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Confidential containers (preview) with Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 Confidential containers provide a set of features and capabilities to further secure your standard container workloads to achieve higher data security, data privacy, and runtime code integrity goals. Azure Kubernetes Service (AKS) includes Confidential containers (CoCo) (preview) on AKS.
 

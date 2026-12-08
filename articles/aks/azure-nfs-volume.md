@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Manually create a Linux NFS Server persistent volume for Azure Kubernetes Service - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/azure-nfs-volume
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to manually create an Ubuntu Linux NFS Server persistent volume for use with pods in Azure Kubernetes Service (AKS).
-author: schaffererin
-ms.topic: concept-article
-ms.date: 2024-01-24T00:00:00.0000000Z
-ms.subservice: aks-storage
-ms.custom: linux-related-content
-ms.author: schaffererin
-locale: en-us
-document_id: 62bb8e2c-5307-f4c1-c997-bf8949c17391
-document_version_independent_id: c9baa443-ce25-6656-48ca-ce3deeec0ead
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/azure-nfs-volume.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/azure-nfs-volume
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/azure-nfs-volume.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/azure-nfs-volume
 platformId: 0f66e238-590a-dca4-2f6e-f35af5b4d62e
+source_path: articles/aks/azure-nfs-volume.md
 ---
 
-# Manually create a Linux NFS Server persistent volume for Azure Kubernetes Service - Azure Kubernetes Service | Microsoft Learn
+# Manually create a Linux NFS Server persistent volume for Azure Kubernetes Service - Azure Kubernetes Service
 
 Sharing data between containers is often a necessary component of container-based services and applications. You usually have various pods that need access to the same information on an external persistent volume. While [Azure Files](/en-us/azure/storage/files/storage-files-introduction) is an option, creating an NFS Server on an Azure VM is another form of persistent shared storage.
 

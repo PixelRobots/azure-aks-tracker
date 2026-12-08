@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Deploy an Azure Kubernetes Service (AKS) cluster using the Azure portal - Azure Kubernetes Service | Microsoft Learn'
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/learn/quick-kubernetes-deploy-portal
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to quickly deploy a Kubernetes cluster and deploy an application in Azure Kubernetes Service (AKS) using the Azure portal.
-ms.topic: quickstart
-ms.date: 2025-12-19T00:00:00.0000000Z
-ms.custom: mvc, mode-ui, aks-getting-started
-ms.author: schaffererin
-author: schaffererin
-locale: en-us
-document_id: 77136f12-0407-9038-0358-691867118427
-document_version_independent_id: 0596ba99-9dd4-efa6-6277-8957efb081ad
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/learn/quick-kubernetes-deploy-portal.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli,azurepowershell
-toc_rel: ../toc.json
-asset_id: aks/learn/quick-kubernetes-deploy-portal
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/learn/quick-kubernetes-deploy-portal.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/learn/quick-kubernetes-deploy-portal
 platformId: 94abbf8f-4db1-c865-619b-8412867826c8
+source_path: articles/aks/learn/quick-kubernetes-deploy-portal.md
 ---
 
-# Quickstart: Deploy an Azure Kubernetes Service (AKS) cluster using the Azure portal - Azure Kubernetes Service | Microsoft Learn
+# Quickstart: Deploy an Azure Kubernetes Service (AKS) cluster using the Azure portal - Azure Kubernetes Service
 
 Azure Kubernetes Service (AKS) is a managed Kubernetes service that lets you quickly deploy and manage clusters. In this quickstart, you:
 

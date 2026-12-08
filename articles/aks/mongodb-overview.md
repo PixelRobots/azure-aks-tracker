@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Overview of deploying a MongoDB cluster on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/mongodb-overview
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: This article provides an overview for deploying a MongoDB cluster on AKS.
-ms.topic: overview
-ms.date: 2025-09-15T00:00:00.0000000Z
-author: allyford
-ms.author: allyford
-ms.custom: aks-related-content, stateful-workloads
-locale: en-us
-document_id: 310ed38c-ebda-f04e-e1f4-78438647f9e0
-document_version_independent_id: 63a12acc-66db-c0f3-f072-3b84b7ce8094
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/mongodb-overview.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/mongodb-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/mongodb-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/mongodb-overview
 platformId: 02a8493a-5a63-b970-8aa3-04ff880059bc
+source_path: articles/aks/mongodb-overview.md
 ---
 
-# Overview of deploying a MongoDB cluster on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Overview of deploying a MongoDB cluster on Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 This article walks through prerequisite information for deploying a MongoDB cluster on [Azure Kubernetes Service (AKS)](what-is-aks). It also provides an overview of the deployment strategy.
 

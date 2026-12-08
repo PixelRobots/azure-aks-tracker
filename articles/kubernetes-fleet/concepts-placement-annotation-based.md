@@ -1,50 +1,12 @@
 ---
-layout: Conceptual
 title: Annotation-based placement in Azure Kubernetes Fleet Manager | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-placement-annotation-based
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
 description: Learn how to use a Kubernetes annotation to place a resource on selected Fleet Manager member clusters.
-ms.date: 2026-10-27T00:00:00.0000000Z
-author: sjwaight
-ms.author: simonwaight
-ms.service: azure-kubernetes-fleet-manager
-ms.topic: concept-article
-ai-usage: ai-assisted
-locale: en-us
-document_id: c8afa91a-756b-b20c-b1bd-ba703a5c5da2
-document_version_independent_id: 9ce4d0b8-ac71-a4ad-44cf-386744bf89f2
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/kubernetes-fleet/concepts-placement-annotation-based.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: kubernetes-fleet/concepts-placement-annotation-based
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/kubernetes-fleet/concepts-placement-annotation-based.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-placement-annotation-based
 platformId: 4387488c-9803-fd13-be64-f334c693c480
+source_path: articles/kubernetes-fleet/concepts-placement-annotation-based.md
 ---
 
-# Annotation-based placement in Azure Kubernetes Fleet Manager | Microsoft Learn
+# Annotation-based placement in Azure Kubernetes Fleet Manager
 
 **Applies to:** ✔️ Fleet Manager with hub cluster
 
@@ -73,19 +35,22 @@ For convenience, use `region` instead of `fleet.azure.com/location`, and `alias`
 This example requests one cluster in each of three regions:
 
 ```bash
-kubectl annotate deployment app \\kubefleet.dev/cluster-selectors='region=eastus;region=westus;region=centralus'
+kubectl annotate deployment app \\
+	kubefleet.dev/cluster-selectors='region=eastus;region=westus;region=centralus'
 ```
 
 This example requests all staging clusters and one canary cluster in the East US region:
 
 ```bash
-kubectl annotate deployment app \\kubefleet.dev/cluster-selectors='env=staging,count=All;env=canary,region=eastus,count=1'
+kubectl annotate deployment app \\
+	kubefleet.dev/cluster-selectors='env=staging,count=All;env=canary,region=eastus,count=1'
 ```
 
 To select named clusters, use their aliases:
 
 ```bash
-kubectl annotate namespace work \\kubefleet.dev/cluster-selectors='alias=bravelion;alias=smartfish'
+kubectl annotate namespace work \\
+	kubefleet.dev/cluster-selectors='alias=bravelion;alias=smartfish'
 ```
 
 ## Choosing an approach

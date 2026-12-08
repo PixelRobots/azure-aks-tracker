@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Use Container Storage Interface (CSI) file drivers in AKS Hybrid and Edge | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/container-storage-interface-files
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Learn how to use Container Storage Interface (CSI) drivers to manage files in AKS.
-author: schaffererin
-ms.topic: how-to
-ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: schaffererin
-ms.lastreviewed: 2022-01-14T00:00:00.0000000Z
-ms.reviewer: srikantsarwa
-ms.custom: sfi-ropc-nochange, hyperconverged
-locale: en-us
-document_id: f0637fa6-057c-0fdb-8771-0963883c9b48
-document_version_independent_id: 98a64f3e-5560-a3d1-4333-e48c393bda49
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/local/hyperconverged/container-storage-interface-files.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../../aks/toc.json
-asset_id: aks-hybrid-edge/local/hyperconverged/container-storage-interface-files
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/local/hyperconverged/container-storage-interface-files.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/container-storage-interface-files
 platformId: b3f36505-4f90-a7a1-e94b-f3a50dd3c921
+source_path: articles/aks-hybrid-edge/local/hyperconverged/container-storage-interface-files.md
 ---
 
-# Use Container Storage Interface (CSI) file drivers in AKS Hybrid and Edge | Microsoft Learn
+# Use Container Storage Interface (CSI) file drivers in AKS Hybrid and Edge
 
 > 
 > Applies to: AKS on Azure Local

@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Manually Scale Nodes in an Azure Kubernetes Service (AKS) Cluster - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/scale-cluster
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Manually scale the node count in your Azure Kubernetes Service (AKS) cluster with Azure CLI or PowerShell to match demand and optimize capacity.
-ms.topic: how-to
-ms.custom: aks-scaling
-ms.date: 2026-09-09T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ai-usage: ai-assisted
-locale: en-us
-document_id: 0cf1aa7d-0fc9-51a3-1b1b-57e4829f0c98
-document_version_independent_id: d33cd9ea-1e17-6319-c5f3-251d93c687da
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/scale-cluster.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli,azurepowershell
-toc_rel: toc.json
-asset_id: aks/scale-cluster
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/scale-cluster.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/scale-cluster
 platformId: 6d4f4578-ddac-1cb3-2ea9-415fe4f693f5
+source_path: articles/aks/scale-cluster.md
 ---
 
-# Manually Scale Nodes in an Azure Kubernetes Service (AKS) Cluster - Azure Kubernetes Service | Microsoft Learn
+# Manually Scale Nodes in an Azure Kubernetes Service (AKS) Cluster - Azure Kubernetes Service
 
 If the resource needs of your applications change, your cluster performance may be impacted due to low capacity on CPU, memory, PID space, or disk sizes. To address these changes, you can manually scale your AKS cluster to run a different number of nodes. When you scale in, nodes are carefully [cordoned and drained](https://kubernetes.io/docs/tasks/administer-cluster/safely-drain-node/) to minimize disruption to running applications. When you scale out, AKS waits until nodes are marked **Ready** by the Kubernetes cluster before pods are scheduled on them.
 

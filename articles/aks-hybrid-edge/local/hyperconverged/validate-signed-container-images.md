@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Validate Signed Container Images for AKS on Azure Local | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/validate-signed-container-images
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Learn how to validate signed container images for AKS on Azure Local deployments to ensure image integrity and prevent supply chain attacks.
-author: schaffererin
-ms.topic: how-to
-ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: schaffererin
-ms.reviewer: leslielin
-ms.lastreviewed: 2025-07-25T00:00:00.0000000Z
-ms.custom: hyperconverged
-locale: en-us
-document_id: ca703119-3c30-7b64-ebc2-c8f3235ec5d4
-document_version_independent_id: d5727f4f-ea64-0b26-8b55-ed60f8031425
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/local/hyperconverged/validate-signed-container-images.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../../aks/toc.json
-asset_id: aks-hybrid-edge/local/hyperconverged/validate-signed-container-images
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/local/hyperconverged/validate-signed-container-images.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/validate-signed-container-images
 platformId: 65b120e1-5302-bfa3-1bb7-71f9c8b15da1
+source_path: articles/aks-hybrid-edge/local/hyperconverged/validate-signed-container-images.md
 ---
 
-# Validate Signed Container Images for AKS on Azure Local | Microsoft Learn
+# Validate Signed Container Images for AKS on Azure Local
 
 > 
 > Applies to: AKS on Azure Local

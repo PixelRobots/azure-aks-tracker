@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Create an Azure Virtual Machine (VM) using Azure Linux 4.0 | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/create-vm-azure-linux-4-0
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-manager: kumud
 description: This article shows you how to create an Azure Linux 4.0 virtual machine (VM) on Azure using the Azure portal, Azure CLI, an ARM template, or Terraform.
-author: kavyamsft
-ms.author: schaffererin
-ms.service: microsoft-linux
-ms.custom: linux-related-content
-ms.topic: how-to
-ms.date: 2026-04-27T00:00:00.0000000Z
-locale: en-us
-document_id: 088c9cc0-58a4-2526-19e5-83db068574e9
-document_version_independent_id: 13e01ae2-a1ce-cee6-d1c6-0e9f9a8623cd
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-linux/create-vm-azure-linux-4-0.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: azure-linux/create-vm-azure-linux-4-0
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-linux/create-vm-azure-linux-4-0.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/create-vm-azure-linux-4-0
 platformId: 78a3f51d-da80-e85c-fa23-354d46c66b1d
+source_path: articles/azure-linux/create-vm-azure-linux-4-0.md
 ---
 
-# Create an Azure Virtual Machine (VM) using Azure Linux 4.0 | Microsoft Learn
+# Create an Azure Virtual Machine (VM) using Azure Linux 4.0
 
 This article shows you how to create an Azure Linux 4.0 virtual machine (VM) on Azure using the Azure portal, the Azure CLI, an ARM template, or Terraform.
 

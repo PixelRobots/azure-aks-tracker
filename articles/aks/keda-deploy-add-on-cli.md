@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Install the Kubernetes Event-driven Autoscaling (KEDA) add-on using the Azure CLI - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/keda-deploy-add-on-cli
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Use the Azure CLI to deploy the Kubernetes Event-driven Autoscaling (KEDA) add-on to Azure Kubernetes Service (AKS).
-author: raorugan
-ms.author: raorugan
-ms.topic: how-to
-ms.date: 2023-09-26T00:00:00.0000000Z
-ms.custom: template-how-to, devx-track-azurecli
-locale: en-us
-document_id: 80cecf53-150c-7d72-ef8a-9b126a1d6494
-document_version_independent_id: 71d9c9ac-e494-4419-0448-4e7b73afc38a
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/keda-deploy-add-on-cli.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/keda-deploy-add-on-cli
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/keda-deploy-add-on-cli.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/keda-deploy-add-on-cli
 platformId: 0ded465c-fef1-ef3f-beba-c23cb12ff5f8
+source_path: articles/aks/keda-deploy-add-on-cli.md
 ---
 
-# Install the Kubernetes Event-driven Autoscaling (KEDA) add-on using the Azure CLI - Azure Kubernetes Service | Microsoft Learn
+# Install the Kubernetes Event-driven Autoscaling (KEDA) add-on using the Azure CLI - Azure Kubernetes Service
 
 Important
 

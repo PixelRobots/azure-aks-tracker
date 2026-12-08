@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Configure Service Health alerts and notification for Azure Container Registry - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/set-container-registry-service-health-alerts
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Start here to learn how you can use the features of Azure Service Health to monitor and alert service issues in Azure Container Registry.
-ms.date: 2026-02-06T00:00:00.0000000Z
-ms.topic: concept-article
-ms.custom:
-- horz-monitor
-- subject-monitoring
-- sfi-image-nochange
-locale: en-us
-document_id: 598ffbf2-ae6e-45a8-fc99-b2ad68be68c6
-document_version_independent_id: 4c60d307-1234-372e-578c-6179d3658447
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/set-container-registry-service-health-alerts.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/set-container-registry-service-health-alerts
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/set-container-registry-service-health-alerts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/c4c18c0c-090d-4c28-a4be-9e6214a0c4fb
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b22d517c-92cf-4ee3-8dca-36c6cd062217
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/set-container-registry-service-health-alerts
 platformId: 9cf49cc0-5f52-057e-eee5-a07bb17d66de
+source_path: articles/container-registry/set-container-registry-service-health-alerts.md
 ---
 
-# Configure Service Health alerts and notification for Azure Container Registry - Azure Container Registry | Microsoft Learn
+# Configure Service Health alerts and notification for Azure Container Registry - Azure Container Registry
 
 Stay informed about Azure Container Registry (ACR) service issues, planned maintenance, and health advisories by configuring Service Health alerts. This guide shows you how to set up proactive notifications so your team can respond quickly to any ACR availability issues or outages affecting your workloads.
 

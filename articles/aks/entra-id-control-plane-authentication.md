@@ -1,58 +1,12 @@
 ---
-layout: Conceptual
 title: Enable Microsoft Entra ID Authentication for the Azure Kubernetes Service (AKS) Control Plane - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/entra-id-control-plane-authentication
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to enable Microsoft Entra ID authentication for the Kubernetes API server (control plane) on an Azure Kubernetes Service (AKS) cluster.
-ms.topic: how-to
-ms.subservice: aks-security
-ms.date: 2026-04-19T00:00:00.0000000Z
-ms.custom: devx-track-azurecli
-author: shashankbarsin
-ms.author: shasb
-ai-usage: ai-assisted
-locale: en-us
-document_id: 8cf839f2-0fdd-80c3-6109-1362d4e4a02c
-document_version_independent_id: 46fba067-8ec5-574f-d7d8-b026ea9204a6
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/entra-id-control-plane-authentication.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/entra-id-control-plane-authentication
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/entra-id-control-plane-authentication.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/entra-id-control-plane-authentication
 platformId: a2d68177-0dda-0c3e-2377-cc6c076780c4
+source_path: articles/aks/entra-id-control-plane-authentication.md
 ---
 
-# Enable Microsoft Entra ID Authentication for the Azure Kubernetes Service (AKS) Control Plane - Azure Kubernetes Service | Microsoft Learn
+# Enable Microsoft Entra ID Authentication for the Azure Kubernetes Service (AKS) Control Plane - Azure Kubernetes Service
 
 The Microsoft Entra integration simplifies the process of enabling Entra-based authentication for AKS. Previously, you were required to create a client and server app, and the Microsoft Entra tenant had to assign [Directory Readers](/en-us/entra/identity/role-based-access-control/permissions-reference#directory-readers) role permissions. Now, the Azure Kubernetes Service (AKS) resource provider manages the client and server apps for you.
 

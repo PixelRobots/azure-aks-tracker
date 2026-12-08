@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Monitor AKS Control Plane Metrics - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/control-plane-metrics-monitor
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to monitor Azure Kubernetes Service (AKS) control plane metrics in Azure Monitor to ensure operational excellence and maintain the performance and availability of critical control plane components.
-ms.date: 2026-09-06T00:00:00.0000000Z
-ms.topic: how-to
-author: schaffererin
-ms.author: sunasing
-ms.subservice: aks-monitoring
-ai-usage: ai-assisted
-locale: en-us
-document_id: c6160af0-ea74-af27-6184-b83f20782b87
-document_version_independent_id: 103a51a8-2a79-326e-82e7-964fc3c66370
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/control-plane-metrics-monitor.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/control-plane-metrics-monitor
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/control-plane-metrics-monitor.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/control-plane-metrics-monitor
 platformId: 4730febb-3e84-05d1-4fd6-d9afea1a9df6
+source_path: articles/aks/control-plane-metrics-monitor.md
 ---
 
-# Monitor AKS Control Plane Metrics - Azure Kubernetes Service | Microsoft Learn
+# Monitor AKS Control Plane Metrics - Azure Kubernetes Service
 
 In this article, you learn how to monitor the Azure Kubernetes Service (AKS) control plane by using control plane metrics in Azure Monitor.
 

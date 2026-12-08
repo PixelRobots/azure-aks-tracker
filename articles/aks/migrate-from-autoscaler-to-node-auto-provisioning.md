@@ -1,57 +1,12 @@
 ---
-layout: Conceptual
 title: Migrate from cluster autoscaler to node auto-provisioning - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/migrate-from-autoscaler-to-node-auto-provisioning
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to migrate your Azure Kubernetes Service (AKS) cluster from cluster autoscaler to node auto-provisioning.
-ms.topic: how-to
-ms.custom: devx-track-azurecli
-ms.date: 2026-06-25T00:00:00.0000000Z
-ms.author: wilsondarko
-author: wdarko1
-ai-usage: ai-assisted
-locale: en-us
-document_id: 21bdbd2d-1ba9-29d2-bce6-352fd449fa25
-document_version_independent_id: a067fbe8-ee26-6a5b-40ae-575b07c9d9be
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/migrate-from-autoscaler-to-node-auto-provisioning.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/migrate-from-autoscaler-to-node-auto-provisioning
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/migrate-from-autoscaler-to-node-auto-provisioning.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/migrate-from-autoscaler-to-node-auto-provisioning
 platformId: d4f3209c-804e-7176-e20b-cb02a7a5812a
+source_path: articles/aks/migrate-from-autoscaler-to-node-auto-provisioning.md
 ---
 
-# Migrate from cluster autoscaler to node auto-provisioning - Azure Kubernetes Service | Microsoft Learn
+# Migrate from cluster autoscaler to node auto-provisioning - Azure Kubernetes Service
 
 Migrate your existing Azure Kubernetes Service (AKS) cluster from [cluster autoscaler](/en-us/azure/aks/cluster-autoscaler) to [node auto-provisioning](/en-us/azure/aks/node-auto-provisioning) using the steps in this guide.
 

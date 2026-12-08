@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: AI and ML Workloads in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/ai-ml-overview
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn about running AI and ML workloads in Azure Kubernetes Service (AKS), including guidance for AKS Automatic and AKS Standard.
-ms.topic: overview
-ms.custom: aks-ai-ml
-ms.date: 2026-06-05T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-locale: en-us
-document_id: 88c3d9c0-2473-c926-41a1-95259959db0b
-document_version_independent_id: b62ba235-f5a7-c984-3924-e01bec7dcb20
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/ai-ml-overview.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/ai-ml-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/ai-ml-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/ai-ml-overview
 platformId: 7407f45a-3fb6-8b25-4188-86ee56b94afc
+source_path: articles/aks/ai-ml-overview.md
 ---
 
-# AI and ML Workloads in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# AI and ML Workloads in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 **Applies to**: ✔️ AKS Automatic ✔️ AKS Standard
 

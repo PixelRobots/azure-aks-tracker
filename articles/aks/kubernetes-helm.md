@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Install existing applications with Helm in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/kubernetes-helm
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to use the Helm packaging tool to deploy containers in an Azure Kubernetes Service (AKS) cluster
-author: schaffererin
-ms.subservice: aks-developer
-ms.topic: how-to
-ms.date: 2023-05-09T00:00:00.0000000Z
-ms.author: schaffererin
-locale: en-us
-document_id: 07496f80-b64c-da83-0701-1ab0f5631523
-document_version_independent_id: 948f9833-346a-abe4-866a-3e0d7e49376d
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/kubernetes-helm.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/kubernetes-helm
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/kubernetes-helm.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/kubernetes-helm
 platformId: dbd4f42c-9d84-fcb3-9352-c9400df0303b
+source_path: articles/aks/kubernetes-helm.md
 ---
 
-# Install existing applications with Helm in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Install existing applications with Helm in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 [Helm](https://github.com/kubernetes/helm/) is an open-source packaging tool that helps you install and manage the lifecycle of Kubernetes applications. Similar to Linux package managers, such as *APT* and *Yum*, you can use Helm to manage Kubernetes charts, which are packages of preconfigured Kubernetes resources.
 

@@ -1,57 +1,12 @@
 ---
-layout: Conceptual
 title: Access a Private Azure Kubernetes Service (AKS) Cluster using the Command Invoke or Run Command Feature - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/access-private-cluster
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to access a private Azure Kubernetes Service (AKS) cluster using the Azure CLI command invoke feature or the Azure portal Run command feature.
-ms.topic: how-to
-ms.subservice: aks-security
-ms.custom: devx-track-azurecli, innovation-engine, copilot-scenario-highlight, annual
-ms.date: 2025-06-10T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-locale: en-us
-document_id: c6cbfebb-51af-0e04-5a8a-198b099411c1
-document_version_independent_id: c5505806-7e4e-4a17-36f2-8dc45390b577
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/access-private-cluster.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/access-private-cluster
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/access-private-cluster.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/970f20f1-2f12-4aa9-9c95-c00fe1f5e722
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/432c4950-b799-4ed5-93d5-b9b2934edf7d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/access-private-cluster
 platformId: 1fce1c89-4d6f-7be0-eb67-127594fc6afb
+source_path: articles/aks/access-private-cluster.md
 ---
 
-# Access a Private Azure Kubernetes Service (AKS) Cluster using the Command Invoke or Run Command Feature - Azure Kubernetes Service | Microsoft Learn
+# Access a Private Azure Kubernetes Service (AKS) Cluster using the Command Invoke or Run Command Feature - Azure Kubernetes Service
 
 When you access a private Azure Kubernetes Service (AKS) cluster, you need to connect to the cluster from the cluster virtual network (VNet), a peered network, or a configured private endpoint. These approaches require extra configuration, such as setting up a VPN or Express Route.
 

@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Migration Overview - Move Application Gateway Ingress Controller (AGIC) services to Application Gateway for Containers | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/migrate-from-agic-to-agc
-breadcrumb_path: /azure/bread/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/148/azure-application-gateway/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/8ae9bf04-8326-ec11-b6e6-000d3a4f0789?c=8d429912-8326-ec11-b6e6-000d3a4f0789
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: mbender
 description: Learn how to migrate services from AGIC to Application Gateway for Containers.
-services: application gateway
-author: mbender-ms
-ms.service: azure-application-gateway-containers
-ms.topic: concept-article
-ms.date: 2026-10-27T00:00:00.0000000Z
-ms.author: mbender
-locale: en-us
-document_id: 7bdb26ac-4577-fcd4-f51e-196953223cd6
-document_version_independent_id: cdd21926-0388-a070-270e-1cbe2fa3ee89
-original_content_git_url: https://github.com/MicrosoftDocs/azure-docs-pr/blob/live/articles/application-gateway/for-containers/migrate-from-agic-to-agc.md
-site_name: Docs
-depot_name: Azure.azure-documents
-page_type: conceptual
-toc_rel: toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/Azure.azure-documents/{branchName}{pdfName}
-asset_id: application-gateway/for-containers/migrate-from-agic-to-agc
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/application-gateway/for-containers/migrate-from-agic-to-agc.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d4cf20b3-3e54-4ed9-8b09-370a52eee81b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9ecc2643-be13-4271-a1f4-87114737d63a
+canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/migrate-from-agic-to-agc
 platformId: 4dd47800-59a9-8226-778e-d5fced9fdc71
+source_path: articles/application-gateway/for-containers/migrate-from-agic-to-agc.md
 ---
 
-# Migration Overview - Move Application Gateway Ingress Controller (AGIC) services to Application Gateway for Containers | Microsoft Learn
+# Migration Overview - Move Application Gateway Ingress Controller (AGIC) services to Application Gateway for Containers
 
 Application Gateway Ingress Controller (AGIC) and Application Gateway for Containers are two solutions that enable application load balancing for Azure Kubernetes Service (AKS) services. In 2018, Application Gateway started Application Gateway Ingress Controller, which translated Kubernetes Ingress configuration to Application Gateway configuration. Over time, Kubernetes has pushed the requirements of scale, performance, and introduced a successor API to Ingress called Gateway API; which has lead to the introduction of Application Gateway for Containers.
 

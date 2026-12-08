@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Application Gateway for Containers - Configure the inference gateway | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-inference-gateway
-breadcrumb_path: /azure/bread/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/148/azure-application-gateway/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/8ae9bf04-8326-ec11-b6e6-000d3a4f0789?c=8d429912-8326-ec11-b6e6-000d3a4f0789
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: mbender
 description: Learn how to expose a self-hosted vLLM model server through Application Gateway for Containers inference gateway by using an InferencePool and the llm-d router as the endpoint picker.
-services: application-gateway
-author: JackStromberg
-ms.service: azure-application-gateway-containers
-ms.topic: how-to
-ms.date: 2026-11-03T00:00:00.0000000Z
-ms.author: jstrom
-locale: en-us
-document_id: 88a45712-441c-852b-9cef-ff168ca11b32
-document_version_independent_id: 3b5cb0eb-b330-6011-5ba7-3a00d8686499
-original_content_git_url: https://github.com/MicrosoftDocs/azure-docs-pr/blob/live/articles/application-gateway/for-containers/how-to-inference-gateway.md
-site_name: Docs
-depot_name: Azure.azure-documents
-page_type: conceptual
-toc_rel: toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/Azure.azure-documents/{branchName}{pdfName}
-asset_id: application-gateway/for-containers/how-to-inference-gateway
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/application-gateway/for-containers/how-to-inference-gateway.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d4cf20b3-3e54-4ed9-8b09-370a52eee81b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f98c9a19-e481-4f15-8047-76b641e6ed57
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9ecc2643-be13-4271-a1f4-87114737d63a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f5685781-a4fd-40f1-8126-59abde4643bf
+canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-inference-gateway
 platformId: 5af13604-94ac-b63f-e7a3-c8d6fca354a3
+source_path: articles/application-gateway/for-containers/how-to-inference-gateway.md
 ---
 
-# Application Gateway for Containers - Configure the inference gateway | Microsoft Learn
+# Application Gateway for Containers - Configure the inference gateway
 
 This article shows how to expose a self-hosted vLLM model server through Application Gateway for Containers inference gateway by using the Kubernetes [Gateway API Inference Extension](https://gateway-api-inference-extension.sigs.k8s.io/). The configuration uses Gateway API resources, an `InferencePool`, and the [llm-d router](https://github.com/llm-d/llm-d-router) as the endpoint picker (EPP) that routes each inference request to a model server pod.
 

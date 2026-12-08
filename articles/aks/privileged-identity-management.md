@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Control cluster and node access using Privileged Identity Management (PIM) with Microsoft Entra integration - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/privileged-identity-management
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to access clusters and nodes using Privileged Identity Management (PIM) when integrating Microsoft Entra ID in your Azure Kubernetes Service (AKS) clusters.
-ms.topic: how-to
-ms.date: 2025-11-10T00:00:00.0000000Z
-author: shashankbarsin
-ms.author: shasb
-locale: en-us
-document_id: 141093d2-768c-3314-9f0e-9dbf320e2a7c
-document_version_independent_id: 57fe343a-52c6-d6ed-825a-14c2638e9389
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/privileged-identity-management.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/privileged-identity-management
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/privileged-identity-management.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/privileged-identity-management
 platformId: 0be18a20-c248-9bc9-7642-d02e0c707e68
+source_path: articles/aks/privileged-identity-management.md
 ---
 
-# Control cluster and node access using Privileged Identity Management (PIM) with Microsoft Entra integration - Azure Kubernetes Service | Microsoft Learn
+# Control cluster and node access using Privileged Identity Management (PIM) with Microsoft Entra integration - Azure Kubernetes Service
 
 When setting up permissions for different teams, you might want to set default permissions for specified teams, then grant privileged access to specific users when needed. Using Azure Kubernetes Service (AKS) with Microsoft Entra ID allows you to set up Privileged Identity Management (PIM) for just-in-time (JIT) requests for both cluster control plane access and SSH access to nodes.
 

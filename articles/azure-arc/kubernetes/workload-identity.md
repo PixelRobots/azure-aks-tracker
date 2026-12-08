@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Deploy and configure workload identity federation in Azure Arc-enabled Kubernetes - Azure Arc | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/workload-identity
-breadcrumb_path: ../../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: davidsmatlak
-learn_banner_products:
-- azure
-ms.reviewer: davidsmatlak
-ms.author: ponatara
-ms.service: azure-arc
-ms.subservice: azure-arc-kubernetes
-ms.date: 2026-05-06T00:00:00.0000000Z
-ms.topic: how-to
-ms.custom:
-- ignite-2024
 description: Workload identity federation can be used with Azure Arc-enabled Kubernetes clusters.
-locale: en-us
-document_id: bf73e2ae-7490-7dfd-1c5e-83457f44184b
-document_version_independent_id: 84e09a76-66b7-01fa-dd17-b96871be527e
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/workload-identity.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-arc/kubernetes/workload-identity
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-arc/kubernetes/workload-identity.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/workload-identity
 platformId: e36a6447-a412-bcb0-da23-91dfe3d3a8c5
+source_path: articles/azure-arc/kubernetes/workload-identity.md
 ---
 
-# Deploy and configure workload identity federation in Azure Arc-enabled Kubernetes - Azure Arc | Microsoft Learn
+# Deploy and configure workload identity federation in Azure Arc-enabled Kubernetes - Azure Arc
 
 You can enable the [workload identity feature](conceptual-workload-identity) on an Azure Arc-enabled Kubernetes cluster by using Azure CLI. The process follows these high-level steps:
 

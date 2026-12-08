@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot Microsoft Entra SSH access to AKS nodes - Azure | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/connectivity/troubleshoot-microsoft-entra-ssh-node-access
-breadcrumb_path: /support/breadcrumb/toc.json
-feedback_system: Standard
-recommendations: true
-uhfHeaderId: Azure
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-manager: dcscontentpm
-audience: itpro
-author: kaushika-msft
-ms.author: kaushika
-ms.topic: troubleshooting
 description: Troubleshoot Microsoft Entra SSH access to AKS nodes. Resolve node pool settings, VM login roles, and network routing issues. Follow these steps to restore access.
-ms.date: 2026-11-05T00:00:00.0000000Z
-ms.reviewer: kaarthis, kaushika
-ms.service: azure-kubernetes-service
-ms.custom: sap:Connectivity
-ai-usage: ai-assisted
-locale: en-us
-document_id: 1b270a4c-06e3-ad03-682b-284d91b82d79
-document_version_independent_id: 1b270a4c-06e3-ad03-682b-284d91b82d79
-original_content_git_url: https://github.com/MicrosoftDocs/SupportArticles-docs-pr/blob/live/support/azure/azure-kubernetes/connectivity/troubleshoot-microsoft-entra-ssh-node-access.md
-site_name: Docs
-depot_name: MSDN.support1-docset
-page_type: conceptual
-toc_rel: ../toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.support1-docset/{branchName}{pdfName}
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: azure/azure-kubernetes/connectivity/troubleshoot-microsoft-entra-ssh-node-access
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: support/azure/azure-kubernetes/connectivity/troubleshoot-microsoft-entra-ssh-node-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/connectivity/troubleshoot-microsoft-entra-ssh-node-access
 platformId: 456be9b0-e9f6-7955-b751-72fce879647b
+source_path: support/azure/azure-kubernetes/connectivity/troubleshoot-microsoft-entra-ssh-node-access.md
 ---
 
-# Troubleshoot Microsoft Entra SSH access to AKS nodes - Azure | Microsoft Learn
+# Troubleshoot Microsoft Entra SSH access to AKS nodes - Azure
 
 ## Summary
 

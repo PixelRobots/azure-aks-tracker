@@ -1,50 +1,12 @@
 ---
-layout: Conceptual
 title: OrasPullUnauthorizedVMExtensionError When Creating AKS Clusters - Azure | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/error-codes/vmextensionerror-oraspullunauthorized
-breadcrumb_path: /support/breadcrumb/toc.json
-feedback_system: Standard
-recommendations: true
-uhfHeaderId: Azure
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-manager: dcscontentpm
-audience: itpro
-author: kaushika-msft
-ms.author: kaushika
-ms.topic: troubleshooting
 description: Fix OrasPullUnauthorizedVMExtensionError (212) in AKS. Resolve kubelet identity and ACR permission issues to successfully deploy your AKS cluster.
-ms.date: 2025-05-09T00:00:00.0000000Z
-ms.reviewer: xinhl, v-weizhu
-ms.service: azure-kubernetes-service
-ms.custom: sap:Create, Upgrade, Scale and Delete operations (cluster or nodepool)
-locale: en-us
-document_id: 498193a6-f313-0c3a-4e8f-c3804243bb1c
-document_version_independent_id: 498193a6-f313-0c3a-4e8f-c3804243bb1c
-original_content_git_url: https://github.com/MicrosoftDocs/SupportArticles-docs-pr/blob/live/support/azure/azure-kubernetes/error-codes/vmextensionerror-oraspullunauthorized.md
-site_name: Docs
-depot_name: MSDN.support1-docset
-page_type: conceptual
-toc_rel: ../toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.support1-docset/{branchName}{pdfName}
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: azure/azure-kubernetes/error-codes/vmextensionerror-oraspullunauthorized
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: support/azure/azure-kubernetes/error-codes/vmextensionerror-oraspullunauthorized.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/error-codes/vmextensionerror-oraspullunauthorized
 platformId: b9047a23-37af-d475-5977-26ee6d6f1b57
+source_path: support/azure/azure-kubernetes/error-codes/vmextensionerror-oraspullunauthorized.md
 ---
 
-# OrasPullUnauthorizedVMExtensionError When Creating AKS Clusters - Azure | Microsoft Learn
+# OrasPullUnauthorizedVMExtensionError When Creating AKS Clusters - Azure
 
 ## Summary
 

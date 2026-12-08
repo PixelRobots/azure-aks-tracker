@@ -1,57 +1,12 @@
 ---
-layout: Conceptual
 title: Configure Azure Kubernetes Service (AKS) nodes with an HTTP proxy - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/http-proxy
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to configure Azure Kubernetes Service (AKS) clusters to use an HTTP proxy for outbound internet access.
-ms.subservice: aks-networking
-ms.custom: devx-track-arm-template, devx-track-azurecli
-author: allyford
-ms.topic: how-to
-ms.date: 2026-08-26T00:00:00.0000000Z
-ms.author: allyford
-zone_pivot_groups: arm-azure-cli
-locale: en-us
-document_id: 68d8ae2e-0c79-8c63-56e6-7a781fc39086
-document_version_independent_id: 3deaf490-262a-84e4-427c-fe128a090b91
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/http-proxy.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/http-proxy
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/http-proxy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/http-proxy
 platformId: 08063673-495e-3512-c571-6e6009830311
+source_path: articles/aks/http-proxy.md
 ---
 
-# Configure Azure Kubernetes Service (AKS) nodes with an HTTP proxy - Azure Kubernetes Service | Microsoft Learn
+# Configure Azure Kubernetes Service (AKS) nodes with an HTTP proxy - Azure Kubernetes Service
 
 In this article, you learn how to configure Azure Kubernetes Service (AKS) clusters to use an HTTP proxy for outbound internet access.
 

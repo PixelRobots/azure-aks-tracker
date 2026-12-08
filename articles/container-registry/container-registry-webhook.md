@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Using Webhooks to Respond to Registry Actions in Azure - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-webhook
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Learn how to use webhooks to trigger events when push or pull actions occur in your registry repositories.
-ms.topic: how-to
-ms.date: 2026-10-15T00:00:00.0000000Z
-ai-usage: ai-assisted
-ms.custom:
-- devx-track-azurecli
-- sfi-image-nochange
-locale: en-us
-document_id: 5f76a789-abd7-e24b-216c-ecc8bb7754b1
-document_version_independent_id: c704537a-206f-c06b-7dd5-a0503738cd14
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-webhook.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: container-registry/container-registry-webhook
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/container-registry-webhook.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-webhook
 platformId: dd2304a1-a3e4-a889-e550-04141fa66ff1
+source_path: articles/container-registry/container-registry-webhook.md
 ---
 
-# Using Webhooks to Respond to Registry Actions in Azure - Azure Container Registry | Microsoft Learn
+# Using Webhooks to Respond to Registry Actions in Azure - Azure Container Registry
 
 An Azure container registry stores and manages private Docker container images, similar to the way Docker Hub stores public Docker images. It can also host repositories for [Helm charts](container-registry-helm-repos) (preview), a packaging format to deploy applications to Kubernetes. You can use webhooks to trigger events when certain actions take place in one of your registry repositories. Webhooks can respond to events at the registry level, or they can be scoped down to a specific repository tag. With a [geo-replicated](container-registry-geo-replication) registry, you configure each webhook to respond to events in a specific regional replica.
 

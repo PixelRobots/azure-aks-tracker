@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Connect an application to an AI Manager model endpoint by using Microsoft Entra ID (preview) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/ai-manager/connect-to-endpoint-entra-id
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Use a Microsoft Entra ID token and an OpenAI-compatible client to send chat completion requests to an AI Manager model deployment.
-ai-usage: ai-assisted
-author: asabbour
-ms.author: asabbour
-ms.topic: how-to
-ms.date: 2026-10-20T00:00:00.0000000Z
-ms.custom: devx-track-azurecli
-locale: en-us
-document_id: fc6433eb-2709-113d-e04e-6eab6e0825d2
-document_version_independent_id: dc9fec4d-b0f8-a8e3-81d3-e274218c2438
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/ai-manager/connect-to-endpoint-entra-id.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: ../toc.json
-asset_id: aks/ai-manager/connect-to-endpoint-entra-id
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/ai-manager/connect-to-endpoint-entra-id.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/ai-manager/connect-to-endpoint-entra-id
 platformId: b3a4d0fa-ee2d-44d8-7797-a58aece5a9dc
+source_path: articles/aks/ai-manager/connect-to-endpoint-entra-id.md
 ---
 
-# Connect an application to an AI Manager model endpoint by using Microsoft Entra ID (preview) - Azure Kubernetes Service | Microsoft Learn
+# Connect an application to an AI Manager model endpoint by using Microsoft Entra ID (preview) - Azure Kubernetes Service
 
 Use a Microsoft Entra ID token instead of a namespace API key to send requests to a model deployment through the namespace endpoint. Azure role assignments control access, so you don't need to store or rotate API keys. This article shows how to send a request with `curl` and with the OpenAI Python client.
 

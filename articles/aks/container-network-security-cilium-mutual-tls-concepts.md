@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Cilium mutual TLS authentication and encryption with Advanced Container Networking Services (ACNS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/container-network-security-cilium-mutual-tls-concepts
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: An overview of Advanced Container Networking Services' Cilium mTLS encryption capabilities on Azure Kubernetes Service (AKS).
-author: JosephYostos
-ms.author: Josephyostos
-ms.subservice: aks-networking
-ms.topic: concept-article
-ms.date: 2026-03-16T00:00:00.0000000Z
-locale: en-us
-document_id: 476a9a36-b3c6-c69b-b8b9-cbc84d1ff01a
-document_version_independent_id: 2f81e222-587d-a251-de4a-4940433568a1
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/container-network-security-cilium-mutual-tls-concepts.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/container-network-security-cilium-mutual-tls-concepts
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/container-network-security-cilium-mutual-tls-concepts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/container-network-security-cilium-mutual-tls-concepts
 platformId: c178a23e-3088-d857-70e9-07d0c2a73ee0
+source_path: articles/aks/container-network-security-cilium-mutual-tls-concepts.md
 ---
 
-# Cilium mutual TLS authentication and encryption with Advanced Container Networking Services (ACNS) - Azure Kubernetes Service | Microsoft Learn
+# Cilium mutual TLS authentication and encryption with Advanced Container Networking Services (ACNS) - Azure Kubernetes Service
 
 Cilium mTLS encryption provides transparent, mutual TLS (mTLS) encryption and authentication for pod-to-pod traffic in Kubernetes without requiring application changes or introducing any extra networking stack.
 

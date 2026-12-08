@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Tutorial- Trigger Image Build on Base Image Update in Azure - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tutorial-base-image-update
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Learn to configure an Azure Container Registry Task to trigger container image builds when a base image is updated.
-ms.topic: tutorial
-ms.date: 2023-10-31T00:00:00.0000000Z
-ms.custom: mvc, devx-track-azurecli
-locale: en-us
-document_id: b4afe907-4a5f-1f3e-b044-6f96068b3c1f
-document_version_independent_id: 718454ef-3a3e-c256-44cc-3778cefca397
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-tutorial-base-image-update.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/container-registry-tutorial-base-image-update
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/container-registry-tutorial-base-image-update.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tutorial-base-image-update
 platformId: dd5b6d43-9536-4aa1-89cd-66baeac11972
+source_path: articles/container-registry/container-registry-tutorial-base-image-update.md
 ---
 
-# Tutorial- Trigger Image Build on Base Image Update in Azure - Azure Container Registry | Microsoft Learn
+# Tutorial- Trigger Image Build on Base Image Update in Azure - Azure Container Registry
 
 [ACR Tasks](container-registry-tasks-overview) supports automated container image builds when a container's [base image is updated](container-registry-tasks-base-images), such as when you patch the OS or application framework in one of your base images.
 

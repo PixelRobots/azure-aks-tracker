@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Supported Kubernetes versions for AKS Hybrid and Edge | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/supported-kubernetes-versions
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Understand the Kubernetes version support policy and lifecycle of clusters for Azure Kubernetes Service Hybrid and Edge.
-services: container-service
-ms.topic: feature-availability
-ms.date: 2026-10-24T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.reviewer: srikantsarwa
-ms.lastreviewed: 2026-07-23T00:00:00.0000000Z
-ms.custom: overview
-locale: en-us
-document_id: 460c0423-1f66-ecf2-01bd-3f5cda7c1bc5
-document_version_independent_id: 07cec11d-90e3-03d7-188e-835adb5421eb
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/supported-kubernetes-versions.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../aks/toc.json
-asset_id: aks-hybrid-edge/supported-kubernetes-versions
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/supported-kubernetes-versions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/supported-kubernetes-versions
 platformId: fc40ca7a-fc9d-4595-98bb-ae00ef1006fb
+source_path: articles/aks-hybrid-edge/supported-kubernetes-versions.md
 ---
 
-# Supported Kubernetes versions for AKS Hybrid and Edge | Microsoft Learn
+# Supported Kubernetes versions for AKS Hybrid and Edge
 
 This article describes the supported Kubernetes versions for Azure Kubernetes Service Hybrid and Edge. AKS releases new Kubernetes minor versions approximately every three months.
 

@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Use Windows HostProcess containers - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-windows-hpc
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to use HostProcess & Privileged containers for Windows workloads on AKS
-author: schaffererin
-ms.author: schaffererin
-ms.date: 2023-05-09T00:00:00.0000000Z
-ms.topic: how-to
-ms.custom: aks-windows - build-2025
-locale: en-us
-document_id: 5d3d319c-e9cb-b78a-f14c-930e2cb47125
-document_version_independent_id: 5d1f03cb-8611-c25e-52dc-b4bc64890bdf
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/use-windows-hpc.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/use-windows-hpc
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/use-windows-hpc.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-windows-hpc
 platformId: c7d82397-9ccc-ab95-1b48-af6e944923a6
+source_path: articles/aks/use-windows-hpc.md
 ---
 
-# Use Windows HostProcess containers - Azure Kubernetes Service | Microsoft Learn
+# Use Windows HostProcess containers - Azure Kubernetes Service
 
 HostProcess / Privileged containers extend the Windows container model to enable a wider range of Kubernetes cluster management scenarios. HostProcess containers run directly on the host and maintain behavior and access similar to that of a regular process. HostProcess containers allow users to package and distribute management operations and functionalities that require host access while retaining versioning and deployment methods provided by containers.
 

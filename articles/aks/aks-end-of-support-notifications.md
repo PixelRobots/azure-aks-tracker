@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: AKS end of support notifications - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/aks-end-of-support-notifications
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to receive and set up alerts for Kubernetes version end of support notifications in Azure Kubernetes Service.
-ms.date: 2026-06-11T00:00:00.0000000Z
-ms.custom: aks end-of-support notifications
-ms.topic: concept-article
-author: jdbencardinop
-ms.author: juanbe
-ms.subservice: aks-upgrade
-locale: en-us
-document_id: 5eee25d8-134e-274b-4cea-604c7a95712f
-document_version_independent_id: d66b60e9-a9a1-2260-6301-dc20d11903c2
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/aks-end-of-support-notifications.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/aks-end-of-support-notifications
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/aks-end-of-support-notifications.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d3928677-9b71-43a6-875f-004dc4f98b65
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6bbc70ca-58b2-4c69-8249-28ec92c08029
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/aks-end-of-support-notifications
 platformId: 2b978db3-30bf-b52d-bd6a-91ad231efb40
+source_path: articles/aks/aks-end-of-support-notifications.md
 ---
 
-# AKS end of support notifications - Azure Kubernetes Service | Microsoft Learn
+# AKS end of support notifications - Azure Kubernetes Service
 
 Azure Kubernetes Service (AKS) proactively notifies you when your cluster's Kubernetes version is approaching or has passed its end of support date. These notifications are published as scheduled events to Azure Resource Graph (ARG) through the AKS Communication Manager, using the same Azure Resource Notifications pipeline as [maintenance notifications](aks-communication-manager).
 

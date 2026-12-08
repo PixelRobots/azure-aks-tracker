@@ -1,57 +1,12 @@
 ---
-layout: Conceptual
 title: Control cluster and node access using Conditional Access with Microsoft Entra integration - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/access-control-managed-azure-ad
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to access clusters and nodes using Conditional Access when integrating Microsoft Entra ID in your Azure Kubernetes Service (AKS) clusters.
-ms.topic: concept-article
-ms.subservice: aks-integration
-ms.date: 2025-11-10T00:00:00.0000000Z
-author: shashankbarsin
-ms.author: shasb
-ms.custom: devx-track-azurecli
-locale: en-us
-document_id: 83e6ee66-67d3-0502-310a-edc8b03610ed
-document_version_independent_id: 43ddb87e-6b0a-6eec-fb12-25ed7bc27907
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/access-control-managed-azure-ad.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/access-control-managed-azure-ad
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/access-control-managed-azure-ad.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/access-control-managed-azure-ad
 platformId: 16d5d0be-2113-cc0c-adf7-f53b544f8866
+source_path: articles/aks/access-control-managed-azure-ad.md
 ---
 
-# Control cluster and node access using Conditional Access with Microsoft Entra integration - Azure Kubernetes Service | Microsoft Learn
+# Control cluster and node access using Conditional Access with Microsoft Entra integration - Azure Kubernetes Service
 
 When you integrate Microsoft Entra ID with your AKS cluster, you can use [Conditional Access](/en-us/azure/active-directory/conditional-access/overview) to control access to your cluster control plane and cluster nodes. This article shows you how to enable Conditional Access on your AKS clusters for both control plane access and SSH access to nodes.
 

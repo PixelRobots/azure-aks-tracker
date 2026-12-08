@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Validate and test a PostgreSQL database deployment on AKS - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/validate-postgresql-ha
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Validate the deployment of a PostgreSQL database on AKS and learn how to conduct various day-2 operations
-ms.topic: how-to
-ms.date: 2025-06-18T00:00:00.0000000Z
-author: KenKilty
-ms.author: kkilty
-ms.custom: innovation-engine, aks-related-content, stateful-workloads
-locale: en-us
-document_id: eb1d49ed-aaeb-8668-2862-017bde25328c
-document_version_independent_id: c5859fcb-dbfa-4a80-7e39-3d2b8d103a21
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/validate-postgresql-ha.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/validate-postgresql-ha
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/validate-postgresql-ha.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/982661b3-cc41-45b1-b21d-18b4b6937344
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bbee35d0-ba85-4062-b9c2-388c328eb4fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/validate-postgresql-ha
 platformId: 0707d41c-7f74-3afa-f8e2-3f864add9339
+source_path: articles/aks/validate-postgresql-ha.md
 ---
 
-# Validate and test a PostgreSQL database deployment on AKS - Azure Kubernetes Service | Microsoft Learn
+# Validate and test a PostgreSQL database deployment on AKS - Azure Kubernetes Service
 
 In this article, you perform various testing and validation steps on a PostgreSQL database deployed on AKS. This includes verifying the deployment, connecting to the database, and testing failover scenarios.
 

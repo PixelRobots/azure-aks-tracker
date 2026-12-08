@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Monitor control plane metrics | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/control-plane-metrics
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Learn how to enable and query control plane metrics from AKS on Azure Local.
-ms.date: 2026-09-01T00:00:00.0000000Z
-ms.topic: how-to
-author: schaffererin
-ms.author: schaffererin
-ms.reviewer: haojiehang
-ms.custom: hyperconverged
-locale: en-us
-document_id: bb672aad-4281-233b-f96d-7245b6458727
-document_version_independent_id: 6ec02825-9de4-35b8-caf6-472e7462fe9d
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/local/hyperconverged/control-plane-metrics.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../../aks/toc.json
-asset_id: aks-hybrid-edge/local/hyperconverged/control-plane-metrics
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/local/hyperconverged/control-plane-metrics.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/control-plane-metrics
 platformId: 10321ce1-ba00-dbab-281f-d58495ea6eb0
+source_path: articles/aks-hybrid-edge/local/hyperconverged/control-plane-metrics.md
 ---
 
-# Monitor control plane metrics | Microsoft Learn
+# Monitor control plane metrics
 
 > 
 > Applies to: AKS on Azure Local

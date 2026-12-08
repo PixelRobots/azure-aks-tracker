@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Enable or Disable Node Auto-Provisioning (NAP) in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-node-auto-provisioning
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to enable or disable node auto-provisioning (NAP) in AKS using the Azure CLI or ARM templates.
-ms.topic: how-to
-ms.custom: devx-track-azurecli
-ms.date: 2025-09-29T00:00:00.0000000Z
-ms.author: wilsondarko
-author: wdarko1
-zone_pivot_groups: arm-azure-cli
-locale: en-us
-document_id: 19c07a75-b25f-81a9-17d0-907dcf610b58
-document_version_independent_id: 79f29e1f-631d-b042-63b3-5816f9bc90b1
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/use-node-auto-provisioning.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/use-node-auto-provisioning
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/use-node-auto-provisioning.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/4e834929-0ce1-4c1d-9c81-fcb14721edfb
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/75670257-a3f0-4627-9981-8046f99219e6
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-node-auto-provisioning
 platformId: 10830042-1676-5682-fe77-76cfcc2076e3
+source_path: articles/aks/use-node-auto-provisioning.md
 ---
 
-# Enable or Disable Node Auto-Provisioning (NAP) in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Enable or Disable Node Auto-Provisioning (NAP) in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 This article explains how to enable or disable node auto-provisioning (NAP) in Azure Kubernetes Service (AKS) using the Azure CLI or Azure Resource Manager (ARM) templates.
 

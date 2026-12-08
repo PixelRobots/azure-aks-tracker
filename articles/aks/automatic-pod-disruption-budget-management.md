@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Automatic Pod Disruption Budget management in AKS (preview) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/automatic-pod-disruption-budget-management
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to use automatic Pod Disruption Budget management (preview) to manage Pod Disruption Budgets and unblock node drain operations in AKS clusters.
-ms.topic: how-to
-ms.subservice: aks-upgrade
-ms.date: 2026-03-16T00:00:00.0000000Z
-author: kaarthis
-ms.author: kaarthis
-ai-usage: ai-assisted
-locale: en-us
-document_id: db2fd20c-56e8-6ca7-93ff-cb82bef662df
-document_version_independent_id: 50e8f832-7a46-2df4-1799-124f61c6aa86
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/automatic-pod-disruption-budget-management.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/automatic-pod-disruption-budget-management
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/automatic-pod-disruption-budget-management.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/automatic-pod-disruption-budget-management
 platformId: 91046ae9-5e3b-6a58-1174-4fe2bdaf37e9
+source_path: articles/aks/automatic-pod-disruption-budget-management.md
 ---
 
-# Automatic Pod Disruption Budget management in AKS (preview) - Azure Kubernetes Service | Microsoft Learn
+# Automatic Pod Disruption Budget management in AKS (preview) - Azure Kubernetes Service
 
 Important
 

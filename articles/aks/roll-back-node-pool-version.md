@@ -1,57 +1,12 @@
 ---
-layout: Conceptual
 title: Roll Back Node Pool Versions in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/roll-back-node-pool-version
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to roll back node pool versions in Azure Kubernetes Service (AKS) to recover from upgrade issues and maintain cluster stability.
-ms.topic: how-to
-ms.subservice: aks-upgrade
-ms.custom: azure-kubernetes-service
-ms.date: 2026-08-05T00:00:00.0000000Z
-ai-usage: ai-assisted
-author: schaffererin
-ms.author: schaffererin
-ms.reviewer: schaffererin
-locale: en-us
-document_id: 18537e38-1155-0f91-22fc-f04f8b5ab761
-document_version_independent_id: 15fc6a28-08aa-1b53-51db-9a3debfdd7b1
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/roll-back-node-pool-version.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/roll-back-node-pool-version
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/roll-back-node-pool-version.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/roll-back-node-pool-version
 platformId: 6ff96eae-cf8d-7b6b-8368-92105ff81acf
+source_path: articles/aks/roll-back-node-pool-version.md
 ---
 
-# Roll Back Node Pool Versions in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Roll Back Node Pool Versions in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 The node pool version rollback feature in Azure Kubernetes Service (AKS) enables you to recover from unexpected behaviors after Kubernetes upgrades. If issues occur, you can roll back node pools to the previous Kubernetes version and node image combination, ensuring business continuity and minimizing downtime. This article explains when and how to use the rollback feature, its capabilities and limitations, and best practices for post-rollback actions.
 

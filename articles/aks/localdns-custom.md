@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Configure LocalDNS in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/localdns-custom
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to improve your Domain Name System (DNS) resolution performance and resiliency in AKS using localDNS.
-ms.subservice: aks-networking
-author: schaffererin
-ms.author: schaffererin
-ms.topic: how-to
-ms.date: 2026-09-18T00:00:00.0000000Z
-ai-usage: ai-assisted
-locale: en-us
-document_id: bcd712cf-bb57-2197-31a3-4a0e24b2ba8c
-document_version_independent_id: bfd95d90-5fb5-de0d-03fa-6cab61414cc7
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/localdns-custom.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azure-cli,azurecli
-toc_rel: toc.json
-asset_id: aks/localdns-custom
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/localdns-custom.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/localdns-custom
 platformId: f163832d-f7be-ead8-e48c-2219aa00c55a
+source_path: articles/aks/localdns-custom.md
 ---
 
-# Configure LocalDNS in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Configure LocalDNS in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 **Applies to**: ✔️ AKS Automatic ✔️ AKS Standard
 
@@ -55,7 +14,7 @@ For most production workloads, AKS Automatic is the recommended production-ready
 
 Note
 
-Starting with Kubernetes 1.37, AKS Standard applies the `Preferred` LocalDNS mode by default to eligible node pools that don't have an explicitly configured LocalDNS profile. In `Preferred` mode, AKS enables LocalDNS only if the node pool and cluster pass the required compatibility checks. If the checks fail, LocalDNS remains disabled. Explicitly configured profiles take precedence over this default, so a node pool explicitly set to `Disabled` remains disabled. To prevent LocalDNS from being enabled, explicitly set the LocalDNS mode to `Disabled`. For instructions, see [Disable LocalDNS on a node pool](localdns-custom#disable-localdns-on-a-node-pool).
+Starting with Kubernetes 1.37.2, AKS Standard applies the `Preferred` LocalDNS mode by default to eligible node pools that don't have an explicitly configured LocalDNS profile. In `Preferred` mode, AKS enables LocalDNS only if the node pool and cluster pass the required compatibility checks. If the checks fail, LocalDNS remains disabled. Explicitly configured profiles take precedence over this default, so a node pool explicitly set to `Disabled` remains disabled. To prevent LocalDNS from being enabled, explicitly set the LocalDNS mode to `Disabled`. For instructions, see [Disable LocalDNS on a node pool](localdns-custom#disable-localdns-on-a-node-pool).
 
 LocalDNS is a feature in AKS that improves DNS resolution performance and resiliency for workloads running in your cluster. By running a DNS proxy on each node, LocalDNS reduces DNS query latency, improves reliability during transient network disruptions, and provides advanced caching and forwarding controls when you need customization.
 
@@ -65,21 +24,21 @@ To learn what LocalDNS is, including architecture details and key capabilities, 
 
 | Behavior | AKS Automatic | AKS Standard |
 | --- | --- | --- |
-| LocalDNS availability | Preconfigured by default | Kubernetes 1.31 through 1.36: off unless you enable it. Kubernetes 1.37 and later: defaulted to `Preferred` mode and enabled when compatibility checks pass, unless the node pool explicitly sets `Disabled` |
-| Typical action | Validate and monitor defaults, customize only when required | Kubernetes 1.31 through 1.36: enable, configure, and tune per node pool. Kubernetes 1.37 and later: review the profile before upgrading and opt out if your DNS path isn't ready |
+| LocalDNS availability | Preconfigured by default | Kubernetes 1.31 through 1.37.1: off unless you enable it. Kubernetes 1.37.2 and later: defaulted to `Preferred` mode and enabled when compatibility checks pass, unless the node pool explicitly sets `Disabled` |
+| Typical action | Validate and monitor defaults, customize only when required | Kubernetes 1.31 through 1.37.1: enable, configure, and tune per node pool. Kubernetes 1.37.2 and later: review the profile before upgrading and opt out if your DNS path isn't ready |
 | Production guidance | Recommended production-ready default for most AKS workloads | Use when you need full manual control of cluster configuration |
 | Configuration surface | Cluster defaults, or a *localdnsconfig.json* file per node pool | A *localdnsconfig.json* file per node pool. For node pools that node auto-provisioning (NAP) manages, use `spec.localDNS` in the `AKSNodeClass` instead |
 | Effect on existing nodes when the profile changes | Node reimage for managed node pools. Node replacement through drift for NAP-managed nodes | Node reimage for managed node pools. Node replacement through drift for NAP-managed nodes |
 
 ### Compatibility checks for `Preferred` mode
 
-Starting with Kubernetes 1.37, AKS Standard assigns `Preferred` mode to eligible node pools without an explicit LocalDNS profile when those pools are created or updated. AKS preserves explicitly configured profiles.
+Starting with Kubernetes 1.37.2, AKS Standard assigns `Preferred` mode to eligible node pools without an explicit LocalDNS profile when those pools are created or updated. AKS preserves explicitly configured profiles.
 
 Before initially enabling LocalDNS in `Preferred` mode, AKS checks the following compatibility requirements. If a requirement isn't met, LocalDNS remains disabled.
 
 | Requirement | Compatible behavior | If not compatible |
 | --- | --- | --- |
-| Kubernetes version | Kubernetes 1.37 and later can enable LocalDNS in `Preferred` mode | Earlier versions validate the configuration but don't enable LocalDNS |
+| Kubernetes version | Kubernetes 1.37.2 and later can enable LocalDNS in `Preferred` mode | Earlier versions validate the configuration but don't enable LocalDNS |
 | Cluster type | AKS Standard node pools use the `Preferred` defaulting behavior | AKS Automatic uses its own preconfigured LocalDNS behavior and doesn't use this defaulting path |
 | Existing LocalDNS profile | Node pools without an explicit LocalDNS profile are defaulted to `Preferred` | AKS preserves explicit profiles, including `Disabled` |
 | Node OS and image | Azure Linux, or Ubuntu 22.04 and newer | LocalDNS isn't enabled automatically on node pools using unsupported operating systems or images, such as Windows, Ubuntu 20.04, or custom images |
@@ -92,7 +51,7 @@ Once AKS enables LocalDNS in `Preferred` mode, it remains enabled during subsequ
 
 Important
 
-Upgrading an AKS Standard node pool to Kubernetes 1.37 or later can activate LocalDNS if the node pool doesn't have an explicit LocalDNS profile. Activating LocalDNS changes the DNS forwarding path used by workloads.
+Upgrading an AKS Standard node pool to Kubernetes 1.37.2 or later can activate LocalDNS if the node pool doesn't have an explicit LocalDNS profile. Activating LocalDNS changes the DNS forwarding path used by workloads.
 
 Before upgrading:
 
@@ -311,12 +270,12 @@ The following table summarizes LocalDNS behavior for each mode and Kubernetes ve
 | Kubernetes version | Preferred | Required | Disabled |
 | --- | --- | --- | --- |
 | Earlier than 1.31 | Not supported | Not supported | Not supported |
-| 1.31 through 1.36 | LocalDNS isn't enabled | LocalDNS installed and enforced | LocalDNS isn't installed |
-| 1.37 and later | LocalDNS installed and enabled when compatibility checks pass | LocalDNS installed and enforced | LocalDNS isn't installed |
+| 1.31 through 1.37.1 | LocalDNS isn't enabled | LocalDNS installed and enforced | LocalDNS isn't installed |
+| 1.37.2 and later | LocalDNS installed and enabled when compatibility checks pass | LocalDNS installed and enforced | LocalDNS isn't installed |
 
 Note
 
-Starting with Kubernetes 1.37, when an eligible AKS Standard node pool is created or updated—including during a Kubernetes version upgrade—AKS sets its LocalDNS mode to `Preferred` if no explicit profile exists. In `Preferred` mode, AKS initially enables LocalDNS only when the node pool passes the compatibility checks. AKS preserves explicitly configured profiles, including `Disabled`.
+Starting with Kubernetes 1.37.2, when an eligible AKS Standard node pool is created or updated—including during a Kubernetes version upgrade—AKS sets its LocalDNS mode to `Preferred` if no explicit profile exists. In `Preferred` mode, AKS initially enables LocalDNS only when the node pool passes the compatibility checks. AKS preserves explicitly configured profiles, including `Disabled`.
 
 ### Server blocks for LocalDNS
 

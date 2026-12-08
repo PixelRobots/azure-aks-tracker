@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Cross-Origin Resource Sharing (CORS) and Application Gateway for Containers | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/cross-origin-resource-sharing
-breadcrumb_path: /azure/bread/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/148/azure-application-gateway/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/8ae9bf04-8326-ec11-b6e6-000d3a4f0789?c=8d429912-8326-ec11-b6e6-000d3a4f0789
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: mbender
 description: Learn how Cross-Origin Resource Sharing (CORS) works with Application Gateway for Containers.
-services: application gateway
-author: mbender-ms
-ms.service: azure-application-gateway-containers
-ms.topic: concept-article
-ms.date: 2026-06-24T00:00:00.0000000Z
-ms.author: mbender
-locale: en-us
-document_id: 2ac21145-fd1c-63c4-7a90-fa148f99bb4e
-document_version_independent_id: 9b9f95bd-b3a0-5a65-b87c-051a1849de19
-original_content_git_url: https://github.com/MicrosoftDocs/azure-docs-pr/blob/live/articles/application-gateway/for-containers/cross-origin-resource-sharing.md
-site_name: Docs
-depot_name: Azure.azure-documents
-page_type: conceptual
-toc_rel: toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/Azure.azure-documents/{branchName}{pdfName}
-asset_id: application-gateway/for-containers/cross-origin-resource-sharing
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/application-gateway/for-containers/cross-origin-resource-sharing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d4cf20b3-3e54-4ed9-8b09-370a52eee81b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9ecc2643-be13-4271-a1f4-87114737d63a
+canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/cross-origin-resource-sharing
 platformId: da3798a1-a624-bee8-15b5-e5a5a506513a
+source_path: articles/application-gateway/for-containers/cross-origin-resource-sharing.md
 ---
 
-# Cross-Origin Resource Sharing (CORS) and Application Gateway for Containers | Microsoft Learn
+# Cross-Origin Resource Sharing (CORS) and Application Gateway for Containers
 
 Cross-Origin Resource Sharing (CORS) is a browser protocol, specified in the [WHATWG Fetch standard](https://fetch.spec.whatwg.org/#http-cors-protocol), that uses HTTP headers to control whether a web page loaded from one origin can access resources served from a different origin. Application Gateway for Containers can apply CORS policy at the gateway, responding to preflight requests and adding the required response headers so you don't have to implement CORS logic in each backend application.
 

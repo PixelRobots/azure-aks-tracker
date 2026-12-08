@@ -1,48 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot Seccomp Profiles in Azure Kubernetes Service - Azure | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/security/troubleshoot-seccomp-profiles
-breadcrumb_path: /support/breadcrumb/toc.json
-feedback_system: Standard
-recommendations: true
-uhfHeaderId: Azure
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-manager: dcscontentpm
-audience: itpro
-author: kaushika-msft
-ms.author: kaushika
-ms.topic: troubleshooting
 description: Troubleshoot seccomp profiles in Azure Kubernetes Service to identify blocked syscalls, fix workload failures, and harden security. Start now.
-ms.reviewer: mayasingh, josebl, qasimsarfraz, v-weizhu
-ms.service: azure-kubernetes-service
-ms.date: 2025-06-06T00:00:00.0000000Z
-ms.custom: sap:Identity and Security Management
-locale: en-us
-document_id: cb19934b-87e7-9286-07a6-8e090aec3b81
-document_version_independent_id: cb19934b-87e7-9286-07a6-8e090aec3b81
-original_content_git_url: https://github.com/MicrosoftDocs/SupportArticles-docs-pr/blob/live/support/azure/azure-kubernetes/security/troubleshoot-seccomp-profiles.md
-site_name: Docs
-depot_name: MSDN.support1-docset
-page_type: conceptual
-toc_rel: ../toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.support1-docset/{branchName}{pdfName}
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: azure/azure-kubernetes/security/troubleshoot-seccomp-profiles
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: support/azure/azure-kubernetes/security/troubleshoot-seccomp-profiles.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/security/troubleshoot-seccomp-profiles
 platformId: 2247b8b7-3a8f-bd85-d895-5a56a1cf752c
+source_path: support/azure/azure-kubernetes/security/troubleshoot-seccomp-profiles.md
 ---
 
-# Troubleshoot Seccomp Profiles in Azure Kubernetes Service - Azure | Microsoft Learn
+# Troubleshoot Seccomp Profiles in Azure Kubernetes Service - Azure
 
 ## Summary
 

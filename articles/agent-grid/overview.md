@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: What is Azure Agent Grid? (limited preview) | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/agent-grid/overview
-breadcrumb_path: /azure/bread/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
 description: Learn how Azure Agent Grid protects ACI and AKS agent workloads in limited preview. Explore workload identities, policies, and access requirements.
-author: asudbring
-ms.author: allensu
-ms.service: azure
-ms.topic: overview
-ms.date: 2026-11-17T00:00:00.0000000Z
-locale: en-us
-document_id: 73792c91-b519-d5ea-7404-c4917dd063fc
-document_version_independent_id: c507f99a-c238-3862-a29e-14422994258f
-original_content_git_url: https://github.com/MicrosoftDocs/azure-docs-pr/blob/live/articles/agent-grid/overview.md
-site_name: Docs
-depot_name: Azure.azure-documents
-page_type: conceptual
-toc_rel: toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/Azure.azure-documents/{branchName}{pdfName}
-asset_id: agent-grid/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/agent-grid/overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/dcc344b3-3794-4849-9766-7ea55b09218c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/54120bfe-7774-429b-9674-ff285a2c9445
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/agent-grid/overview
 platformId: 5c2ae3ef-3aa5-629d-4da5-450bf38f00b0
+source_path: articles/agent-grid/overview.md
 ---
 
-# What is Azure Agent Grid? (limited preview) | Microsoft Learn
+# What is Azure Agent Grid? (limited preview)
 
 Azure Agent Grid is a network security capability that protects AI agents, and the models, tools, and services they connect to, from within the Azure network platform. Agent Grid gives each enrolled workload a verifiable workload identity, carries its traffic over mutually authenticated and encrypted (mTLS) tunnels, and enforces policies that you write in terms of that identity. Enforcement happens outside the agent's sandbox, so an agent can't bypass or override it, and you don't need to change agent code, add an SDK, or deploy sidecars.
 

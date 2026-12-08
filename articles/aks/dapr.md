@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Install Dapr Extension for Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/dapr
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Install and configure Dapr on your Azure Kubernetes Service (AKS) and Arc-enabled Kubernetes clusters using the Dapr cluster extension.
-author: shivamkm07
-ms.author: shivamkumar
-ms.reviewer: ramithar
-ms.topic: how-to
-ms.date: 2026-02-05T00:00:00.0000000Z
-ms.subservice: dapr-aks
-ms.custom: devx-track-azurecli, references_regions
-locale: en-us
-document_id: 8b347b23-f008-5837-d6df-96365f87af91
-document_version_independent_id: 6422c6d9-a078-bcb5-d6e0-6c50be21413f
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/dapr.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/dapr
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/dapr.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/dapr
 platformId: 0da00d6d-215b-c2ba-1eca-db25a81317f0
+source_path: articles/aks/dapr.md
 ---
 
-# Install Dapr Extension for Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Install Dapr Extension for Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 [Dapr](dapr-overview) simplifies building resilient, stateless, and stateful applications that run on the cloud and edge and embrace the diversity of languages and developer frameworks. With Dapr's sidecar architecture, you can keep your code platform agnostic while tackling challenges around building microservices, like:
 

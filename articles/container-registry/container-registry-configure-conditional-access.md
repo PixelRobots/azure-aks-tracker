@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Set Up Conditional Access for Azure Container Registry - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-configure-conditional-access
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Learn how to configure conditional access to your Azure Container Registry by using Azure CLI and Azure portal to enhance security.
-ms.custom: devx-track-azurecli
-ms.topic: how-to
-ms.date: 2026-02-27T00:00:00.0000000Z
-locale: en-us
-document_id: 6d7c638c-749a-6e47-51fd-111a87a43634
-document_version_independent_id: d3c6d97f-3310-c9c4-ed5e-2373dd680929
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-configure-conditional-access.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/container-registry-configure-conditional-access
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/container-registry-configure-conditional-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-configure-conditional-access
 platformId: 2dacb9be-547c-d64e-5c04-7c161c134bfb
+source_path: articles/container-registry/container-registry-configure-conditional-access.md
 ---
 
-# Set Up Conditional Access for Azure Container Registry - Azure Container Registry | Microsoft Learn
+# Set Up Conditional Access for Azure Container Registry - Azure Container Registry
 
 Azure Container Registry (ACR) gives you the option to create and configure [Microsoft Entra Conditional Access policies](/en-us/entra/identity/conditional-access/overview) to enforce strong authentication and access controls.
 

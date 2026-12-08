@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Use persistent volumes with AKS on Windows Server | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/windows-server/persistent-volume
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Use a persistent volume in a Windows container and prepare Windows nodes for group Managed Service Accounts
-author: schaffererin
-ms.topic: how-to
-ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: schaffererin
-ms.lastreviewed: 2024-07-03T00:00:00.0000000Z
-ms.reviewer: srikantsarwa
-ms.custom: windows-server
-locale: en-us
-document_id: 9d9c7a56-f178-78cb-9c4f-29199631c848
-document_version_independent_id: 4f35030f-6773-acf7-b255-a274bdaf6762
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/windows-server/persistent-volume.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../aks/toc.json
-asset_id: aks-hybrid-edge/windows-server/persistent-volume
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/windows-server/persistent-volume.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/windows-server/persistent-volume
 platformId: 12b122c8-dd0c-2acb-307e-5cf66fbae98b
+source_path: articles/aks-hybrid-edge/windows-server/persistent-volume.md
 ---
 
-# Use persistent volumes with AKS on Windows Server | Microsoft Learn
+# Use persistent volumes with AKS on Windows Server
 
 > 
 > Applies to: AKS on Windows Server

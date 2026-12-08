@@ -1,57 +1,12 @@
 ---
-layout: Conceptual
 title: Migrate Azure Kubernetes Service (AKS) Pods to Microsoft Entra Workload ID - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/workload-identity-migrate-from-pod-identity
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Migrate AKS pods from pod-managed identities to Microsoft Entra Workload ID using Azure Identity SDK versions or migration sidecar approaches.
-ms.topic: how-to
-ms.subservice: aks-security
-ms.custom: devx-track-azurecli, innovation-engine
-ms.date: 2023-07-31T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-locale: en-us
-document_id: 69d33cc0-7b60-2fc5-5991-27134658bf1b
-document_version_independent_id: c8815c57-0780-666d-71ba-527afbe6c006
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/workload-identity-migrate-from-pod-identity.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/workload-identity-migrate-from-pod-identity
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/workload-identity-migrate-from-pod-identity.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f233afb4-f511-4877-ab18-c53e36c47c54
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/aa758f63-7086-440d-afba-dcb5819f0b6f
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/workload-identity-migrate-from-pod-identity
 platformId: 9a20b77f-15e2-86b1-633b-98a250cf3059
+source_path: articles/aks/workload-identity-migrate-from-pod-identity.md
 ---
 
-# Migrate Azure Kubernetes Service (AKS) Pods to Microsoft Entra Workload ID - Azure Kubernetes Service | Microsoft Learn
+# Migrate Azure Kubernetes Service (AKS) Pods to Microsoft Entra Workload ID - Azure Kubernetes Service
 
 Migrate AKS pods from pod-managed identities to [Microsoft Entra Workload ID](workload-identity-overview) (workload identity) using one of three approaches based on your current [Azure Identity SDK](/en-us/entra/identity-platform/reference-v2-libraries) version: latest SDK parallel deployment, migration sidecar proxy (Linux only), or SDK rewrite.
 

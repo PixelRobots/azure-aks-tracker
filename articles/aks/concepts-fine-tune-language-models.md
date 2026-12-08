@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Concepts - Fine-tuning language models for AI and machine learning workflows - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/concepts-fine-tune-language-models
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn about how you can customize language models to use in your AI and machine learning workflows on Azure Kubernetes Service (AKS).
-ms.topic: concept-article
-ms.custom: aks-ai-ml
-ms.date: 2026-09-12T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-locale: en-us
-document_id: b8d390a0-ccdd-5c60-6a15-7c7de9fca3e2
-document_version_independent_id: e985ca9d-2ec5-6529-e05c-cc1062c5831d
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/concepts-fine-tune-language-models.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/concepts-fine-tune-language-models
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/concepts-fine-tune-language-models.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d6f38669-3d05-40f2-afd8-e49f7dd20884
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/55265cca-de9b-48dc-a77a-9047cc39a575
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/concepts-fine-tune-language-models
 platformId: 7231154f-2ece-ed94-98f5-266ca5a68648
+source_path: articles/aks/concepts-fine-tune-language-models.md
 ---
 
-# Concepts - Fine-tuning language models for AI and machine learning workflows - Azure Kubernetes Service | Microsoft Learn
+# Concepts - Fine-tuning language models for AI and machine learning workflows - Azure Kubernetes Service
 
 In this article, you learn about fine-tuning [language models](concepts-ai-ml-language-models), including some common methods and how applying the tuning results can improve the performance of your AI and machine learning workflows on Azure Kubernetes Service (AKS).
 

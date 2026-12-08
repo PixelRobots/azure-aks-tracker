@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Use Arm64 Virtual Machines in Azure Kubernetes Service (AKS) for cost effectiveness - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-arm64-vms
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to create node pools using Arm64 Virtual Machines with Azure Kubernetes Service (AKS) for cost effectiveness.
-ms.topic: how-to
-ms.date: 2025-02-25T00:00:00.0000000Z
-author: allyford
-ms.author: allyford
-locale: en-us
-document_id: 5f883d45-b5c6-2051-0af2-052aa13850a3
-document_version_independent_id: 989b9ae6-590f-db61-c14b-e387808786b3
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/use-arm64-vms.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/use-arm64-vms
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/use-arm64-vms.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-arm64-vms
 platformId: 1db1a961-b473-ad62-3ad1-9ea3491a78dd
+source_path: articles/aks/use-arm64-vms.md
 ---
 
-# Use Arm64 Virtual Machines in Azure Kubernetes Service (AKS) for cost effectiveness - Azure Kubernetes Service | Microsoft Learn
+# Use Arm64 Virtual Machines in Azure Kubernetes Service (AKS) for cost effectiveness - Azure Kubernetes Service
 
 [Arm-based processors (Arm64)](/en-us/azure/virtual-machines/sizes/cobalt-overview) are power-efficient and cost-effective, but don't compromise on performance. These Arm64 VMs are engineered to efficiently run dynamic, scalable workloads and can deliver up to 50% better price-performance than comparable x86-based VMs for scale-out workloads.
 

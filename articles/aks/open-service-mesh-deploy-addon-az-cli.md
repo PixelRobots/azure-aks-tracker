@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Install the Open Service Mesh (OSM) add-on using Azure CLI - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/open-service-mesh-deploy-addon-az-cli
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Use Azure CLI to install the Open Service Mesh (OSM) add-on on an Azure Kubernetes Service (AKS) cluster.
-ms.topic: how-to
-ms.subservice: aks-networking
-ms.custom: devx-track-azurecli
-ms.date: 2024-09-25T00:00:00.0000000Z
-ms.author: schaffererin
-author: schaffererin
-locale: en-us
-document_id: 72de4932-954d-7101-3d16-1b3d030b90ce
-document_version_independent_id: 3073a793-8ff1-9834-1641-f3aa7bc356b0
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/open-service-mesh-deploy-addon-az-cli.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/open-service-mesh-deploy-addon-az-cli
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/open-service-mesh-deploy-addon-az-cli.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/open-service-mesh-deploy-addon-az-cli
 platformId: 9f589d87-88de-3910-7452-bc7b14d82050
+source_path: articles/aks/open-service-mesh-deploy-addon-az-cli.md
 ---
 
-# Install the Open Service Mesh (OSM) add-on using Azure CLI - Azure Kubernetes Service | Microsoft Learn
+# Install the Open Service Mesh (OSM) add-on using Azure CLI - Azure Kubernetes Service
 
 This article shows you how to install the Open Service Mesh (OSM) add-on on an Azure Kubernetes Service (AKS) cluster. The OSM add-on installs the OSM mesh on your cluster. The OSM mesh is a service mesh that provides traffic management, policy enforcement, and telemetry collection for your applications. For more information about the OSM mesh, see [Open Service Mesh](https://openservicemesh.io/).
 

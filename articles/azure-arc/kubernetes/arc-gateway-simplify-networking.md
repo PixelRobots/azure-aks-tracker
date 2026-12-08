@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Simplify network configuration requirements with Azure Arc gateway - Azure Arc | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/arc-gateway-simplify-networking
-breadcrumb_path: ../../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: davidsmatlak
-learn_banner_products:
-- azure
-ms.reviewer: davidsmatlak
-ms.author: ponatara
-ms.service: azure-arc
-ms.subservice: azure-arc-kubernetes
-ms.custom: devx-track-azurecli
-ms.date: 2025-02-26T00:00:00.0000000Z
-ms.topic: how-to
 description: The Azure Arc gateway lets you onboard Kubernetes clusters to Azure Arc with access to a reduced number of endpoints.
-locale: en-us
-document_id: 87aff983-18b2-2480-33e0-ad665bca03f7
-document_version_independent_id: 721f6e03-743a-c93b-0e5a-32fee67ddd25
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/arc-gateway-simplify-networking.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-arc/kubernetes/arc-gateway-simplify-networking
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-arc/kubernetes/arc-gateway-simplify-networking.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/arc-gateway-simplify-networking
 platformId: 809edcb6-3e2f-3b85-3f7c-c7812582ae9b
+source_path: articles/azure-arc/kubernetes/arc-gateway-simplify-networking.md
 ---
 
-# Simplify network configuration requirements with Azure Arc gateway - Azure Arc | Microsoft Learn
+# Simplify network configuration requirements with Azure Arc gateway - Azure Arc
 
 If your environment requires restricting outbound traffic by using an enterprise proxy or firewall, the Azure Arc gateway can help simplify the process of enabling connectivity.
 

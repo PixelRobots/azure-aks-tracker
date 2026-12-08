@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Configure an Azure Kubernetes Service (AKS) Cluster for AKS Desktop - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/aks-desktop-install-cluster-setup
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to set up a compatible Azure Kubernetes Service (AKS) cluster for AKS desktop.
-ms.subservice: aks-developer
-ms.reviewer: schaffererin
-author: danielsollondon
-ms.topic: how-to
-ms.date: 2026-04-16T00:00:00.0000000Z
-ms.author: danis
-locale: en-us
-document_id: 9e922c06-a603-f6a0-2f7b-18f9cfcb2bba
-document_version_independent_id: 5ee7cae7-0b32-14bc-bd51-0dfaaf56d71b
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/aks-desktop-install-cluster-setup.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/aks-desktop-install-cluster-setup
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/aks-desktop-install-cluster-setup.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/aks-desktop-install-cluster-setup
 platformId: 8fcb895d-9c85-7672-2a01-900f21e98048
+source_path: articles/aks/aks-desktop-install-cluster-setup.md
 ---
 
-# Configure an Azure Kubernetes Service (AKS) Cluster for AKS Desktop - Azure Kubernetes Service | Microsoft Learn
+# Configure an Azure Kubernetes Service (AKS) Cluster for AKS Desktop - Azure Kubernetes Service
 
 AKS desktop supports Standard and Automatic (recommended) AKS clusters. However, there are some differences in setup and features available between the two tiers. This article covers recommended Azure Kubernetes Service (AKS) cluster configurations and add-ons for AKS desktop.
 

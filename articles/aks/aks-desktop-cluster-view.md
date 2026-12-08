@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Connect to AKS clusters, view resources, and manage applications using AKS desktop - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/aks-desktop-cluster-view
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to connect to Azure Kubernetes Service (AKS) clusters, view cluster resources, deploy new applications, and manage existing applications using AKS desktop.
-ms.subservice: aks-developer
-author: danielsollondon
-ms.reviewer: schaffererin
-ms.topic: how-to
-ms.date: 2026-06-23T00:00:00.0000000Z
-ms.author: danis
-ai-usage: ai-assisted
-locale: en-us
-document_id: e8261126-dd2a-bfbe-0a09-38a88256ea8c
-document_version_independent_id: 75103cbf-fce9-d70d-3d5e-eb3a5b511913
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/aks-desktop-cluster-view.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/aks-desktop-cluster-view
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/aks-desktop-cluster-view.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/aks-desktop-cluster-view
 platformId: a80928ae-803e-d8d3-63ca-461acee9f018
+source_path: articles/aks/aks-desktop-cluster-view.md
 ---
 
-# Connect to AKS clusters, view resources, and manage applications using AKS desktop - Azure Kubernetes Service | Microsoft Learn
+# Connect to AKS clusters, view resources, and manage applications using AKS desktop - Azure Kubernetes Service
 
 AKS desktop is an application-focused developer local desktop UI tool for Azure Kubernetes Service (AKS) built on [Headlamp](https://headlamp.dev/). It lets Kubernetes operators and developers connect to clusters, explore all running resources, deploy new applications, and manage or troubleshoot existing workloads from dashboards without writing Kubernetes manifests or running kubectl commands.
 

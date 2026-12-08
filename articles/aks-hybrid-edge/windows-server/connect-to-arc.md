@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Connect an Azure Kubernetes Service cluster to Azure Arc in AKS on Windows Server | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/windows-server/connect-to-arc
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Connect an Azure Kubernetes Service (AKS) cluster to Kubernetes.
-author: schaffererin
-ms.topic: how-to
-ms.custom: windows-server - devx-track-azurepowershell
-ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: schaffererin
-ms.lastreviewed: 2022-01-14T00:00:00.0000000Z
-ms.reviewer: srikantsarwa
-locale: en-us
-document_id: 4d3c6b7f-b88f-855c-861d-d9b321fef8ef
-document_version_independent_id: a138757f-6c4e-0c9a-25d8-43428bb1d6d2
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/windows-server/connect-to-arc.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../aks/toc.json
-asset_id: aks-hybrid-edge/windows-server/connect-to-arc
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/windows-server/connect-to-arc.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/windows-server/connect-to-arc
 platformId: 5025aad9-d011-259b-3f89-1fb031a6a925
+source_path: articles/aks-hybrid-edge/windows-server/connect-to-arc.md
 ---
 
-# Connect an Azure Kubernetes Service cluster to Azure Arc in AKS on Windows Server | Microsoft Learn
+# Connect an Azure Kubernetes Service cluster to Azure Arc in AKS on Windows Server
 
 > 
 > Applies to: AKS on Windows Server

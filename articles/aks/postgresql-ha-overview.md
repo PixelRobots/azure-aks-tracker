@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Deploying a PostgreSQL Database on AKS with CloudNativePG - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/postgresql-ha-overview
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn the prerequisites, deployment process, and architecture for deploying a highly available PostgreSQL cluster on Azure Kubernetes Service (AKS) using Azure CLI.
-ms.topic: overview
-ms.date: 2025-06-18T00:00:00.0000000Z
-author: KenKilty
-ms.author: kkilty
-ms.custom: aks-related-content, stateful-workloads
-locale: en-us
-document_id: 6d88d26e-9b7f-f4bc-577b-e5b2403fc9b7
-document_version_independent_id: 18af3c8c-6064-ef7b-92cd-ca2e266aead9
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/postgresql-ha-overview.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/postgresql-ha-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/postgresql-ha-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/982661b3-cc41-45b1-b21d-18b4b6937344
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bbee35d0-ba85-4062-b9c2-388c328eb4fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/postgresql-ha-overview
 platformId: 220e20f4-1408-c677-3d0b-e5db51c7bafe
+source_path: articles/aks/postgresql-ha-overview.md
 ---
 
-# Deploying a PostgreSQL Database on AKS with CloudNativePG - Azure Kubernetes Service | Microsoft Learn
+# Deploying a PostgreSQL Database on AKS with CloudNativePG - Azure Kubernetes Service
 
 In this guide, you deploy a highly available PostgreSQL cluster that spans multiple Azure availability zones on AKS with Azure CLI.
 

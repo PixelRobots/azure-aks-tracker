@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Create Kubernetes clusters using Bicep | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/create-clusters-bicep
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Learn how to create Kubernetes clusters in Azure Local using Bicep.
-ms.topic: how-to
-ms.custom: devx-track-azurecli, local
-ms.date: 2026-09-01T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.reviewer: haojiehang
-ms.lastreviewed: 2026-01-09T00:00:00.0000000Z
-locale: en-us
-document_id: c7982b29-aa67-36ad-587f-809909c30e24
-document_version_independent_id: b502893e-2d14-2fdd-6206-11cdd8736511
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/local/create-clusters-bicep.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../aks/toc.json
-asset_id: aks-hybrid-edge/local/create-clusters-bicep
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/local/create-clusters-bicep.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/4e834929-0ce1-4c1d-9c81-fcb14721edfb
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/75670257-a3f0-4627-9981-8046f99219e6
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/create-clusters-bicep
 platformId: 34d0b5ea-e68e-4d3a-883a-1dfafa5bc14a
+source_path: articles/aks-hybrid-edge/local/create-clusters-bicep.md
 ---
 
-# Create Kubernetes clusters using Bicep | Microsoft Learn
+# Create Kubernetes clusters using Bicep
 
 This article describes how to create Kubernetes clusters in Azure Local using Bicep. The workflow creates an SSH key pair and creates a Kubernetes cluster in Azure Local using Bicep. By default, the cluster is Azure Arc-connected. You then validate the deployment and connect to the cluster.
 

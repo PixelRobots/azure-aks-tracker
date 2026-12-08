@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Update Azure CNI IP Address Management (IPAM) Mode and Data Plane Technology for AKS Clusters - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/update-azure-cni
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to update existing Azure Kubernetes Service (AKS) clusters to use the latest Azure CNI IPAM modes and data plane technologies.
-author: msftjonw
-ms.author: jonw
-ms.subservice: aks-networking
-ms.topic: how-to
-ms.custom: references_regions, devx-track-azurecli
-ms.date: 2024-11-26T00:00:00.0000000Z
-locale: en-us
-document_id: cc843a02-4d56-9c85-71ff-1b51a5576e4a
-document_version_independent_id: 26b06268-9233-a9fa-02c0-9ad2fa0d5791
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/update-azure-cni.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/update-azure-cni
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/update-azure-cni.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/update-azure-cni
 platformId: eaafcf8f-a76f-d6c8-857a-9b14a5a3debe
+source_path: articles/aks/update-azure-cni.md
 ---
 
-# Update Azure CNI IP Address Management (IPAM) Mode and Data Plane Technology for AKS Clusters - Azure Kubernetes Service | Microsoft Learn
+# Update Azure CNI IP Address Management (IPAM) Mode and Data Plane Technology for AKS Clusters - Azure Kubernetes Service
 
 Existing Azure Kubernetes Service (AKS) clusters can be updated to newer IP address management (IPAM) modes and data plane technologies to access the latest features and supportability improvements. This article covers two independent updates:
 

@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Configure and View Azure Kubernetes Application Network Metrics (Preview) | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/application-network/metrics
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
 description: Learn how to configure and view Azure Kubernetes Application Network metrics in Azure Monitor, including data plane metrics from your workloads and Azure Kubernetes Application Network components.
-author: Kochhars
-ms.author: kochhars
-ms.service: azure-kubernetes-app-net
-ms.topic: how-to
-ms.date: 2026-10-30T00:00:00.0000000Z
-locale: en-us
-document_id: b4624c53-2736-2193-be94-ecb1b07e0566
-document_version_independent_id: 39cd68d4-e57c-2816-94dc-396335f569eb
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/application-network/metrics.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: application-network/metrics
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/application-network/metrics.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
+canonicalUrl: https://learn.microsoft.com/en-us/azure/application-network/metrics
 platformId: 0e3b6fdd-2830-0f15-6a16-015d395d3293
+source_path: articles/application-network/metrics.md
 ---
 
-# Configure and View Azure Kubernetes Application Network Metrics (Preview) | Microsoft Learn
+# Configure and View Azure Kubernetes Application Network Metrics (Preview)
 
 Important
 

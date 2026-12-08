@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Create an AKS unmanaged ingress controller - Azure | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/load-bal-ingress-c/create-unmanaged-ingress-controller
-breadcrumb_path: /support/breadcrumb/toc.json
-feedback_system: Standard
-recommendations: true
-uhfHeaderId: Azure
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-manager: dcscontentpm
-audience: itpro
-author: kaushika-msft
-ms.author: kaushika
-ms.topic: how-to
 description: Create and configure an unmanaged ingress controller in an AKS cluster to route multiple apps through one IP address. Follow the steps to get started.
-ms.reviewer: allensu, v-rekhanain, jamielo, v-weizhu, andraciobanu
-ms.service: azure-kubernetes-service
-ms.custom: sap:Load balancer and Ingress controller
-ms.date: 2026-06-10T00:00:00.0000000Z
-locale: en-us
-document_id: c258a1fb-641e-550e-ab18-6c15b0cc1c6f
-document_version_independent_id: c258a1fb-641e-550e-ab18-6c15b0cc1c6f
-original_content_git_url: https://github.com/MicrosoftDocs/SupportArticles-docs-pr/blob/live/support/azure/azure-kubernetes/load-bal-ingress-c/create-unmanaged-ingress-controller.md
-site_name: Docs
-depot_name: MSDN.support1-docset
-page_type: conceptual
-interactive_type: powershell,azurepowershell
-toc_rel: ../toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.support1-docset/{branchName}{pdfName}
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: azure/azure-kubernetes/load-bal-ingress-c/create-unmanaged-ingress-controller
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: support/azure/azure-kubernetes/load-bal-ingress-c/create-unmanaged-ingress-controller.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/load-bal-ingress-c/create-unmanaged-ingress-controller
 platformId: 0b30bda6-7b2e-40c4-fb39-e781a57cab79
+source_path: support/azure/azure-kubernetes/load-bal-ingress-c/create-unmanaged-ingress-controller.md
 ---
 
-# Create an AKS unmanaged ingress controller - Azure | Microsoft Learn
+# Create an AKS unmanaged ingress controller - Azure
 
 ## Summary
 

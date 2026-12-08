@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Full Caching Mode for Ephemeral OS Disks in Azure Kubernetes Service (AKS) (Preview) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/full-cache-ephemeral-os-disk
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to enable full caching for ephemeral OS disks in Azure Kubernetes Service (AKS) to improve resiliency and performance.
-ms.author: schaffererin
-author: schaffererin
-ms.topic: how-to
-ms.date: 2026-07-17T00:00:00.0000000Z
-locale: en-us
-document_id: 4e3cb33b-7a2a-d785-233f-3930146eecfb
-document_version_independent_id: 9bbd9c69-49dc-9582-ff98-e14e863bbf0c
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/full-cache-ephemeral-os-disk.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/full-cache-ephemeral-os-disk
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/full-cache-ephemeral-os-disk.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/full-cache-ephemeral-os-disk
 platformId: 602466b8-3301-486f-d307-f47333edcb6d
+source_path: articles/aks/full-cache-ephemeral-os-disk.md
 ---
 
-# Full Caching Mode for Ephemeral OS Disks in Azure Kubernetes Service (AKS) (Preview) - Azure Kubernetes Service | Microsoft Learn
+# Full Caching Mode for Ephemeral OS Disks in Azure Kubernetes Service (AKS) (Preview) - Azure Kubernetes Service
 
 Ephemeral OS disks with full caching enhance the standard ephemeral OS disk by fully caching the OS disk onto the local disk. This feature improves the resiliency of general-purpose virtual machines (VMs) and virtual machine scale sets by ensuring the OS disk remains available even during storage disruptions.
 

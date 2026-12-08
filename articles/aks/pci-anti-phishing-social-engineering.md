@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: AKS Regulated Cluster for PCI DSS 4.0.1 - Anti-phishing and Social Engineering - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/pci-anti-phishing-social-engineering
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Anti-phishing and social engineering guidance for AKS clusters under PCI DSS 4.0.1.
-ms.date: 2025-06-25T00:00:00.0000000Z
-ms.subservice: aks-security
-ms.topic: concept-article
-author: schaffererin
-ms.author: schaffererin
-ms.custom:
-- pci-dss
-- compliance
-locale: en-us
-document_id: 4b6d16ee-f227-7ebb-48ad-b53167085f37
-document_version_independent_id: a7101830-2c09-4c9f-adbd-915e8a4bad5c
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/pci-anti-phishing-social-engineering.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/pci-anti-phishing-social-engineering
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/pci-anti-phishing-social-engineering.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/pci-anti-phishing-social-engineering
 platformId: bb68a2bd-126c-4d8b-33f2-83c616dd1675
+source_path: articles/aks/pci-anti-phishing-social-engineering.md
 ---
 
-# AKS Regulated Cluster for PCI DSS 4.0.1 - Anti-phishing and Social Engineering - Azure Kubernetes Service | Microsoft Learn
+# AKS Regulated Cluster for PCI DSS 4.0.1 - Anti-phishing and Social Engineering - Azure Kubernetes Service
 
 PCI DSS 4.0.1 expands requirements for anti-phishing and social engineering protections. This document provides guidance for implementing these controls for AKS admin and developer access.
 

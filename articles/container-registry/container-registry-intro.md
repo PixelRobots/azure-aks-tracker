@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Introduction to Azure Container Registry - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-intro
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Get basic information about the Azure service that provides cloud-based, managed container registries.
-ms.topic: overview
-ms.date: 2026-02-11T00:00:00.0000000Z
-ms.custom: mvc
-locale: en-us
-document_id: b876f15f-5cad-5764-891d-ff8184f3d8ca
-document_version_independent_id: 7831214a-7ed5-30ae-d3c0-d0474a90f56c
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-intro.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/container-registry-intro
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/container-registry-intro.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-intro
 platformId: 401aed88-0b60-2e75-6dd2-e7cb08aea5b7
+source_path: articles/container-registry/container-registry-intro.md
 ---
 
-# Introduction to Azure Container Registry - Azure Container Registry | Microsoft Learn
+# Introduction to Azure Container Registry - Azure Container Registry
 
 Azure Container Registry is a managed registry service based on the open-source [Docker platform](https://docs.docker.com/get-started/docker-overview/). Create and maintain Azure container registries to store and manage your [container images and related artifacts](container-registry-concepts).
 

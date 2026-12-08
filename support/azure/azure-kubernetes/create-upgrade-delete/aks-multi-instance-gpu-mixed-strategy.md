@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot mixed multi-instance GPU (MIG) strategy node pool errors in AKS - Azure | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/create-upgrade-delete/aks-multi-instance-gpu-mixed-strategy
-breadcrumb_path: /support/breadcrumb/toc.json
-feedback_system: Standard
-recommendations: true
-uhfHeaderId: Azure
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-manager: dcscontentpm
-audience: itpro
-author: kaushika-msft
-ms.author: kaushika
-ms.topic: troubleshooting
 description: Troubleshoot mixed MIG strategy node pool errors in AKS. Fix create and scale failures and pending pods with the steps in this guide.
-ms.date: 2026-11-20T00:00:00.0000000Z
-ms.reviewer: sachidesai
-ms.service: azure-kubernetes-service
-ms.custom: sap:Create, Upgrade, Scale and Delete operations (cluster or nodepool)
-ai-usage: ai-assisted
-locale: en-us
-document_id: 0790e308-9e62-2451-a0a0-1828d9d23c59
-document_version_independent_id: 0790e308-9e62-2451-a0a0-1828d9d23c59
-original_content_git_url: https://github.com/MicrosoftDocs/SupportArticles-docs-pr/blob/live/support/azure/azure-kubernetes/create-upgrade-delete/aks-multi-instance-gpu-mixed-strategy.md
-site_name: Docs
-depot_name: MSDN.support1-docset
-page_type: conceptual
-toc_rel: ../toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.support1-docset/{branchName}{pdfName}
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: azure/azure-kubernetes/create-upgrade-delete/aks-multi-instance-gpu-mixed-strategy
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: support/azure/azure-kubernetes/create-upgrade-delete/aks-multi-instance-gpu-mixed-strategy.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f3e14dd4-3b72-445a-a3c6-dc32ea965a1a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/2263a632-bbca-49e8-acf1-589e723ad155
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/create-upgrade-delete/aks-multi-instance-gpu-mixed-strategy
 platformId: 68a5fad3-5013-2bc4-0f0c-ef5f2448c840
+source_path: support/azure/azure-kubernetes/create-upgrade-delete/aks-multi-instance-gpu-mixed-strategy.md
 ---
 
-# Troubleshoot mixed multi-instance GPU (MIG) strategy node pool errors in AKS - Azure | Microsoft Learn
+# Troubleshoot mixed multi-instance GPU (MIG) strategy node pool errors in AKS - Azure
 
 ## Summary
 

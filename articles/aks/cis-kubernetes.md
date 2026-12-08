@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Center for Internet Security (CIS) Kubernetes benchmark - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/cis-kubernetes
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how AKS applies the CIS Kubernetes benchmark.
-ms.date: 2025-07-30T00:00:00.0000000Z
-ms.subservice: aks-security
-ms.topic: concept-article
-author: allyford
-ms.author: allyford
-locale: en-us
-document_id: 36519708-1ed4-88cb-d033-825d546c5b86
-document_version_independent_id: 8e7bcc79-46cd-2c33-b17a-74a3ae6fd065
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/cis-kubernetes.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/cis-kubernetes
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/cis-kubernetes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/cis-kubernetes
 platformId: d1b7579f-c4f2-d6da-de3b-e2cd3afb031d
+source_path: articles/aks/cis-kubernetes.md
 ---
 
-# Center for Internet Security (CIS) Kubernetes benchmark - Azure Kubernetes Service | Microsoft Learn
+# Center for Internet Security (CIS) Kubernetes benchmark - Azure Kubernetes Service
 
 As a secure service, Azure Kubernetes Service (AKS) complies with SOC, ISO, PCI DSS, and HIPAA standards. This article covers the security hardening applied to AKS based on the CIS Kubernetes benchmark. For more information about AKS security, see [Security concepts for applications and clusters in Azure Kubernetes Service (AKS)](concepts-security). For more information on the CIS benchmark, see [Center for Internet Security (CIS) Benchmarks](/en-us/compliance/regulatory/offering-CIS-Benchmark).
 

@@ -1,50 +1,12 @@
 ---
-layout: Conceptual
 title: Deploy a sample application on AKS on bare metal (preview) | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/bare-metal/aks-bare-metal-deploy-application
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Learn how to deploy a containerized application to your Azure Kubernetes Service on bare metal cluster.
-ms.topic: how-to
-ms.date: 2026-09-14T00:00:00.0000000Z
-ai-usage: ai-assisted
-author: SummerSmith
-ms.author: sumsmith
-ms.custom: bare-metal
-locale: en-us
-document_id: e357617f-c73b-4560-7444-450e52e4857d
-document_version_independent_id: 21d0f1b4-312d-d9e3-b389-4e2a4029b751
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/bare-metal/aks-bare-metal-deploy-application.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../aks/toc.json
-asset_id: aks-hybrid-edge/bare-metal/aks-bare-metal-deploy-application
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/bare-metal/aks-bare-metal-deploy-application.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/bare-metal/aks-bare-metal-deploy-application
 platformId: 9722f0ae-ae7a-024d-faa9-2a5913b9d31d
+source_path: articles/aks-hybrid-edge/bare-metal/aks-bare-metal-deploy-application.md
 ---
 
-# Deploy a sample application on AKS on bare metal (preview) | Microsoft Learn
+# Deploy a sample application on AKS on bare metal (preview)
 
 Important
 

@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Azure Container Registry roles directory reference - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-rbac-built-in-roles-directory-reference
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Directory reference of Azure Container Registry built-in roles and their permissions.
-ms.topic: concept-article
-ms.date: 2025-04-24T00:00:00.0000000Z
-locale: en-us
-document_id: 59dc5d62-5238-af24-5ba7-156606b9435b
-document_version_independent_id: d5f8bcf8-69da-d459-cb08-2e06d4dfafb5
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-rbac-built-in-roles-directory-reference.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/container-registry-rbac-built-in-roles-directory-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/container-registry-rbac-built-in-roles-directory-reference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-rbac-built-in-roles-directory-reference
 platformId: da878b7d-2bff-b5a3-259b-c9afe97a660c
+source_path: articles/container-registry/container-registry-rbac-built-in-roles-directory-reference.md
 ---
 
-# Azure Container Registry roles directory reference - Azure Container Registry | Microsoft Learn
+# Azure Container Registry roles directory reference - Azure Container Registry
 
 This directory provides a comprehensive reference of all built-in roles available for Azure Container Registry (ACR). This document is designed for expert users who need detailed knowledge of ACR permissions in built-in roles for identity management, auditing, security, or custom role design. Each ACR built-in role is documented here with its included control plane and data plane permissions.
 

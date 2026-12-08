@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Container network logs overview - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/container-network-observability-logs
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Choose stored or on-demand network logs and customize traffic collection and flow log aggregation with Advanced Container Networking Services for AKS.
-author: shaifaligargmsft
-ms.author: shaifaligarg
-ms.subservice: aks-networking
-ms.topic: overview
-ms.date: 2026-11-05T00:00:00.0000000Z
-locale: en-us
-document_id: b72d7025-afa6-0566-8c4b-03451d8e3cbc
-document_version_independent_id: d33061cd-f245-64d2-cfee-3a9018ae710a
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/container-network-observability-logs.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/container-network-observability-logs
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/container-network-observability-logs.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/container-network-observability-logs
 platformId: 03e2e95a-a66c-b239-472f-d92ae939746c
+source_path: articles/aks/container-network-observability-logs.md
 ---
 
-# Container network logs overview - Azure Kubernetes Service | Microsoft Learn
+# Container network logs overview - Azure Kubernetes Service
 
 Container network logs in [Advanced Container Networking Services](advanced-container-networking-services-overview) for Azure Kubernetes Service (AKS) help you investigate which workloads communicated, which destinations they reached, and whether traffic was forwarded or dropped. Use metrics to spot a network problem, then use logs to examine the traffic involved. A flow verdict alone doesn't establish whether an application request succeeded.
 

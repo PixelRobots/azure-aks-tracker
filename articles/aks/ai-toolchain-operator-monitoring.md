@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Monitor Inference Metrics via the AI Toolchain Operator - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/ai-toolchain-operator-monitoring
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to collect and visualize AI inference service metrics in Azure Kubernetes Service (AKS) by using the managed service for Prometheus and Azure Managed Grafana.
-ms.author: schaffererin
-author: schaffererin
-ms.topic: how-to
-ms.custom: aks-ai-ml
-ms.date: 2026-09-12T00:00:00.0000000Z
-ai-usage: ai-assisted
-locale: en-us
-document_id: 3c7d29d7-77c4-d1a4-6a83-5242ba40a6fa
-document_version_independent_id: 13eb30a8-9304-0ad7-6e62-845f27a84d48
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/ai-toolchain-operator-monitoring.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/ai-toolchain-operator-monitoring
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/ai-toolchain-operator-monitoring.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/71313085-034b-42dc-8446-58627936c72c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/32072957-9d5a-4e26-8db5-633ab8b422ea
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/ai-toolchain-operator-monitoring
 platformId: f91ebb35-3143-5a29-4b3a-ec8cc160d2f7
+source_path: articles/aks/ai-toolchain-operator-monitoring.md
 ---
 
-# Monitor Inference Metrics via the AI Toolchain Operator - Azure Kubernetes Service | Microsoft Learn
+# Monitor Inference Metrics via the AI Toolchain Operator - Azure Kubernetes Service
 
 Monitoring and observability play a key role in maintaining high performance and low cost of your AI workload deployments in Azure Kubernetes Service (AKS). Visibility into system and performance metrics can indicate the limits of your underlying infrastructure and motivate real-time adjustments and optimizations to reduce workload interruptions. Monitoring also provides valuable insights into resource utilization for cost-effective management of computational resources and accurate provisioning.
 

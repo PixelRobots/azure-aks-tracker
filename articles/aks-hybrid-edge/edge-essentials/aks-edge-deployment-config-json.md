@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: AKS Edge Essentials deployment configuration JSON parameters | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/edge-essentials/aks-edge-deployment-config-json
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Description of deployment configuration JSON parameters in AKS Edge Essentials.
-author: schaffererin
-ms.author: schaffererin
-ms.topic: concept-article
-ms.date: 2026-09-01T00:00:00.0000000Z
-ms.custom: template-concept, edge-essentials
-locale: en-us
-document_id: c45e6a24-6bd5-943c-1d07-4d2beff82d66
-document_version_independent_id: 95d9ac7f-87eb-c989-b48a-c3bbd59c3c59
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/edge-essentials/aks-edge-deployment-config-json.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../aks/toc.json
-asset_id: aks-hybrid-edge/edge-essentials/aks-edge-deployment-config-json
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/edge-essentials/aks-edge-deployment-config-json.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c21d0a62-47cf-4452-bd24-e1ed14abbeda
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f43eaf81-15c1-41e2-95b2-89fb1560c563
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/edge-essentials/aks-edge-deployment-config-json
 platformId: a470e436-d3ec-57d5-7a7f-ff026441f27d
+source_path: articles/aks-hybrid-edge/edge-essentials/aks-edge-deployment-config-json.md
 ---
 
-# AKS Edge Essentials deployment configuration JSON parameters | Microsoft Learn
+# AKS Edge Essentials deployment configuration JSON parameters
 
 This page describes the AKS Edge Essentials deployment schema used in the `aksedge-config.json`.
 

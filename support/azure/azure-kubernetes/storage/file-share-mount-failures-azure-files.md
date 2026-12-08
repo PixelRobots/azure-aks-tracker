@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: File share mounting failures for Azure Files - Azure | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/storage/file-share-mount-failures-azure-files
-breadcrumb_path: /support/breadcrumb/toc.json
-feedback_system: Standard
-recommendations: true
-uhfHeaderId: Azure
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-manager: dcscontentpm
-audience: itpro
-author: kaushika-msft
-ms.author: kaushika
-ms.topic: troubleshooting
 description: Troubleshoot Azure Files file share mounting failures on Azure Kubernetes Service (AKS) clusters and restore storage access by following these steps.
-ms.date: 2024-10-23T00:00:00.0000000Z
-ms.reviewer: chiragpa, nickoman, jaewonpark, v-leedennis
-ms.service: azure-kubernetes-service
-keywords: 
-ms.custom: sap:Storage
-locale: en-us
-document_id: 03e3fcaf-32b4-ea22-3490-fb3ed4bc4bff
-document_version_independent_id: 03e3fcaf-32b4-ea22-3490-fb3ed4bc4bff
-original_content_git_url: https://github.com/MicrosoftDocs/SupportArticles-docs-pr/blob/live/support/azure/azure-kubernetes/storage/file-share-mount-failures-azure-files.md
-site_name: Docs
-depot_name: MSDN.support1-docset
-page_type: conceptual
-toc_rel: ../toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.support1-docset/{branchName}{pdfName}
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: azure/azure-kubernetes/storage/file-share-mount-failures-azure-files
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: support/azure/azure-kubernetes/storage/file-share-mount-failures-azure-files.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/01a89bec-e73f-4ce0-a00a-ae34ad62e5fe
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50038ab9-5431-4515-9dfc-c24291ef4fce
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/storage/file-share-mount-failures-azure-files
 platformId: 63f0ccc9-230b-fe50-8890-12fa1aa735f9
+source_path: support/azure/azure-kubernetes/storage/file-share-mount-failures-azure-files.md
 ---
 
-# File share mounting failures for Azure Files - Azure | Microsoft Learn
+# File share mounting failures for Azure Files - Azure
 
 ## Summary
 

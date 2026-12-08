@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Advanced Azure Kubernetes Service (AKS) concepts - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/advanced-aks-concepts
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn the advanced features of Azure Kubernetes Service (AKS) so you can optimize your containerized applications.
-author: schaffererin
-ms.author: schaffererin
-ms.custom: aks-getting-started
-ms.topic: get-started
-ms.date: 2026-01-21T00:00:00.0000000Z
-locale: en-us
-document_id: 0a4ca9b5-e6e6-a0d5-e70f-b17059fb8e44
-document_version_independent_id: dd4fb4e2-cca8-39ca-631c-4934305d7a06
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/advanced-aks-concepts.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/advanced-aks-concepts
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/advanced-aks-concepts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/advanced-aks-concepts
 platformId: a3368119-78db-2aa3-c1b8-06134278a3a8
+source_path: articles/aks/advanced-aks-concepts.md
 ---
 
-# Advanced Azure Kubernetes Service (AKS) concepts - Azure Kubernetes Service | Microsoft Learn
+# Advanced Azure Kubernetes Service (AKS) concepts - Azure Kubernetes Service
 
 This guide provides resources to help you learn the advanced features of [Azure Kubernetes Service (AKS)](what-is-aks).
 

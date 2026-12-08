@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Validate Valkey Cluster Resiliency on Azure Kubernetes Service (AKS) with Locust - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/validate-valkey-cluster
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: In this article, you learn how to test a Valkey cluster on Azure Kubernetes Service (AKS) using Locust.
-ms.topic: how-to
-ms.date: 2025-09-15T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.custom: stateful-workloads, aks-data-messaging
-locale: en-us
-document_id: 7922749d-02bc-ed1e-bee4-2525a75709fb
-document_version_independent_id: 686a5680-ef8e-02f4-d45f-4de132a12cca
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/validate-valkey-cluster.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/validate-valkey-cluster
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/validate-valkey-cluster.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/validate-valkey-cluster
 platformId: 5c008589-af18-3b67-9d3b-54a245412c8a
+source_path: articles/aks/validate-valkey-cluster.md
 ---
 
-# Validate Valkey Cluster Resiliency on Azure Kubernetes Service (AKS) with Locust - Azure Kubernetes Service | Microsoft Learn
+# Validate Valkey Cluster Resiliency on Azure Kubernetes Service (AKS) with Locust - Azure Kubernetes Service
 
 This guide demonstrates how to validate the resiliency of a Valkey cluster deployed on Azure Kubernetes Service (AKS) using the Locust load testing framework. It walks through building a test client, deploying it to AKS, simulating failures, and analyzing cluster behavior.
 

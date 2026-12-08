@@ -1,57 +1,12 @@
 ---
-layout: Conceptual
 title: Release notes for ALB Controller | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/alb-controller-release-notes
-breadcrumb_path: /azure/bread/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/148/azure-application-gateway/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/8ae9bf04-8326-ec11-b6e6-000d3a4f0789?c=8d429912-8326-ec11-b6e6-000d3a4f0789
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: mbender
 description: This article lists updates made to the Application Gateway for Containers ALB Controller.
-services: application-gateway
-author: mbender-ms
-ms.service: azure-application-gateway-containers
-ms.topic: release-notes
-ms.date: 2026-11-25T00:00:00.0000000Z
-ms.author: mbender
-locale: en-us
-document_id: e5385f2c-ab07-4af4-84d5-8f03b90be2be
-document_version_independent_id: 34c8c138-f847-7492-6c5b-251c8f5db7c2
-original_content_git_url: https://github.com/MicrosoftDocs/azure-docs-pr/blob/live/articles/application-gateway/for-containers/alb-controller-release-notes.md
-site_name: Docs
-depot_name: Azure.azure-documents
-page_type: conceptual
-toc_rel: toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/Azure.azure-documents/{branchName}{pdfName}
-asset_id: application-gateway/for-containers/alb-controller-release-notes
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/application-gateway/for-containers/alb-controller-release-notes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f98c9a19-e481-4f15-8047-76b641e6ed57
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d4cf20b3-3e54-4ed9-8b09-370a52eee81b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f5685781-a4fd-40f1-8126-59abde4643bf
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9ecc2643-be13-4271-a1f4-87114737d63a
+canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/alb-controller-release-notes
 platformId: 88729bb8-3b09-f7f2-756a-bb548ed91317
+source_path: articles/application-gateway/for-containers/alb-controller-release-notes.md
 ---
 
-# Release notes for ALB Controller | Microsoft Learn
+# Release notes for ALB Controller
 
 This article provides details about changes to the ALB Controller for Application Gateway for Containers.
 

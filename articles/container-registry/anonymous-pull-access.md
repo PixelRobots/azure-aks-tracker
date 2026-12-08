@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Enable Unauthenticated Anonymous Pull Access in Azure Container Registry - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/anonymous-pull-access
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Optionally enable unauthenticated anonymous pull access to make content in your Azure container registry publicly available
-ms.topic: how-to
-ms.date: 2025-02-28T00:00:00.0000000Z
-locale: en-us
-document_id: 9a1893dc-d7c5-a631-4f54-340789d53531
-document_version_independent_id: d7fcabe2-4608-8c01-8257-f4583e5454c0
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/anonymous-pull-access.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: container-registry/anonymous-pull-access
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/anonymous-pull-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/anonymous-pull-access
 platformId: 94bf684d-9ff0-0d43-0ad6-6f9707d1f41a
+source_path: articles/container-registry/anonymous-pull-access.md
 ---
 
-# Enable Unauthenticated Anonymous Pull Access in Azure Container Registry - Azure Container Registry | Microsoft Learn
+# Enable Unauthenticated Anonymous Pull Access in Azure Container Registry - Azure Container Registry
 
 By default, access to pull or push content from an Azure container registry is only available to [authenticated](container-registry-authentication) users. Enabling anonymous (unauthenticated) pull access makes all registry content publicly available for read (pull) actions. Use anonymous pull access in scenarios that don't require user authentication, such as distributing public container images.
 

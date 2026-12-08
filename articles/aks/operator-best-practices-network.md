@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Best practices for network resources in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/operator-best-practices-network
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn the cluster operator best practices for virtual network resources and connectivity in Azure Kubernetes Service (AKS).
-ms.topic: best-practice
-ms.subservice: aks-networking
-ms.date: 2026-09-10T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ai-usage: ai-assisted
-locale: en-us
-document_id: 4fdf443e-2603-a967-eb38-c61b50a7e946
-document_version_independent_id: 17fafcb9-1493-eb60-7ec6-bc2b2563cdb5
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/operator-best-practices-network.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/operator-best-practices-network
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/operator-best-practices-network.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/operator-best-practices-network
 platformId: 56b26ebb-9c40-46c6-9682-461231ad610a
+source_path: articles/aks/operator-best-practices-network.md
 ---
 
-# Best practices for network resources in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Best practices for network resources in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 Important
 

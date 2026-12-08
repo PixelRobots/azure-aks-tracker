@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: How Azure Kubernetes Service (AKS) Custer Upgrades Work - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/upgrade-conceptual
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how Azure Kubernetes Service (AKS) performs rolling upgrades, how AKS Automatic clusters and AKS Standard clusters differ, and how to choose the right production upgrade approach.
-ms.topic: concept-article
-ms.subservice: aks-upgrade
-ms.custom: azure-kubernetes-service
-ms.date: 2026-07-08T00:00:00.0000000Z
-author: kaarthis
-ms.author: kaarthis
-locale: en-us
-document_id: a0272c0e-f461-3f7c-d5ba-70a329645f8d
-document_version_independent_id: c0595686-e7f9-6744-257e-0fc966d02c95
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/upgrade-conceptual.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/upgrade-conceptual
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/upgrade-conceptual.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/upgrade-conceptual
 platformId: 02e71a1b-c551-ca5c-b661-ad2bd328a84c
+source_path: articles/aks/upgrade-conceptual.md
 ---
 
-# How Azure Kubernetes Service (AKS) Custer Upgrades Work - Azure Kubernetes Service | Microsoft Learn
+# How Azure Kubernetes Service (AKS) Custer Upgrades Work - Azure Kubernetes Service
 
 Important
 

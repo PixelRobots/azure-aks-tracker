@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Create a GPU Linux-based Azure Kubernetes Service (AKS) cluster using Azure CLI - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/learn/quick-create-gpu-linux-cluster-cli
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to create a Linux-based Azure Kubernetes Service cluster with a managed GPU node pool using Azure CLI.
-ms.topic: quickstart
-ms.date: 2026-10-14T00:00:00.0000000Z
-author: bbenz
-ms.author: bbenz
-ms.custom: devx-track-azurecli, mode-api, linux-related-content
-ai-usage: ai-assisted
-locale: en-us
-document_id: 3612c7bc-9f8f-cc7c-9f1c-f8ad96a7cc65
-document_version_independent_id: 92ddc842-4bb8-78de-7164-63e40475709d
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/learn/quick-create-gpu-linux-cluster-cli.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: ../toc.json
-asset_id: aks/learn/quick-create-gpu-linux-cluster-cli
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/learn/quick-create-gpu-linux-cluster-cli.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/learn/quick-create-gpu-linux-cluster-cli
 platformId: 858b3164-c7e0-bf59-da76-c4d98aa70962
+source_path: articles/aks/learn/quick-create-gpu-linux-cluster-cli.md
 ---
 
-# Create a GPU Linux-based Azure Kubernetes Service (AKS) cluster using Azure CLI - Azure Kubernetes Service | Microsoft Learn
+# Create a GPU Linux-based Azure Kubernetes Service (AKS) cluster using Azure CLI - Azure Kubernetes Service
 
 Azure Kubernetes Service (AKS) is a managed Kubernetes service that you can use to quickly deploy and manage clusters. In this quickstart, you learn how to:
 

@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Attach a flex node to an AKS cluster (preview) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/attach-flex-node-to-aks
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to download the flex node release, bootstrap and attach a prepared Linux host, and validate the Kubernetes node and Azure Machine resource.
-author: leslielin-5
-ms.author: leslielin
-ms.topic: how-to
-ms.date: 2026-11-05T00:00:00.0000000Z
-ms.subservice: aks-nodes
-ai-usage: ai-assisted
-locale: en-us
-document_id: 52e0accb-360d-d6f6-3eca-ce886ba45fe2
-document_version_independent_id: f21b688a-f162-5478-4089-180b63d30a52
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/attach-flex-node-to-aks.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/attach-flex-node-to-aks
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/attach-flex-node-to-aks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/attach-flex-node-to-aks
 platformId: ffe3f9ad-ffd7-9696-2e02-d18e90c431bd
+source_path: articles/aks/attach-flex-node-to-aks.md
 ---
 
-# Attach a flex node to an AKS cluster (preview) - Azure Kubernetes Service | Microsoft Learn
+# Attach a flex node to an AKS cluster (preview) - Azure Kubernetes Service
 
 Important
 

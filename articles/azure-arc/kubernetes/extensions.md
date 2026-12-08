@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Deploy and manage an Azure Arc-enabled Kubernetes cluster extension - Azure Arc | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/extensions
-breadcrumb_path: ../../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: davidsmatlak
-learn_banner_products:
-- azure
-ms.reviewer: davidsmatlak
-ms.author: ponatara
-ms.service: azure-arc
-ms.subservice: azure-arc-kubernetes
-ms.custom: devx-track-azurecli
-ms.date: 2026-03-05T00:00:00.0000000Z
-ms.topic: how-to
 description: Learn how to create and manage an extension instance on an Azure Arc-enabled Kubernetes cluster.
-locale: en-us
-document_id: ef2dea1a-2d5d-97e5-23e6-0566fb23a66f
-document_version_independent_id: d5e5caeb-8931-a69d-ad90-fa14e2351414
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/extensions.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-arc/kubernetes/extensions
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-arc/kubernetes/extensions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/extensions
 platformId: 57751242-1d94-11b0-175b-14bd64228edc
+source_path: articles/azure-arc/kubernetes/extensions.md
 ---
 
-# Deploy and manage an Azure Arc-enabled Kubernetes cluster extension - Azure Arc | Microsoft Learn
+# Deploy and manage an Azure Arc-enabled Kubernetes cluster extension - Azure Arc
 
 You can use extensions in Azure Arc-enabled Kubernetes clusters to enable Azure services and scenarios. This article describes how to create extension instances and set required and optional parameters, including options for updates and configurations. You also learn how to view, list, update, and delete extension instances.
 

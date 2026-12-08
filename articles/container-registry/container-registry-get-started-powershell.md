@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Quickstart - Create Registry - PowerShell - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-get-started-powershell
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Quickly learn to create a private Docker registry in Azure Container Registry with PowerShell
-ms.date: 2025-02-07T00:00:00.0000000Z
-ms.topic: quickstart
-ms.custom: devx-track-azurepowershell, mvc, mode-api
-locale: en-us
-document_id: a14aeed3-ac3d-10b7-6810-9480d13b3169
-document_version_independent_id: c7868ac5-369f-8e8b-1339-af040cd9e5c7
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-get-started-powershell.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/container-registry-get-started-powershell
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/container-registry-get-started-powershell.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-get-started-powershell
 platformId: dfaffa34-a194-f8ac-afd8-6b38151831b0
+source_path: articles/container-registry/container-registry-get-started-powershell.md
 ---
 
-# Quickstart - Create Registry - PowerShell - Azure Container Registry | Microsoft Learn
+# Quickstart - Create Registry - PowerShell - Azure Container Registry
 
 Azure Container Registry is a private registry service for building, storing, and managing container images and related artifacts. In this quickstart, you will create an Azure Container Registry instance by using the Azure PowerShell locally. Then, using the Docker CLI you will pull a hello-world container image, tag the hello-world container image to create a new container image, push the new container image into the container registry, delete the local container image, and finally pull and run the image from your registry.
 

@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: CPU architectures and toolchain compatibility in Azure Linux 4 | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/cpu-architectures-toolchains
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-manager: kumud
 description: Learn how to identify Azure Linux CPU architectures, inspect compiler toolchains, and validate native applications when moving to Azure Linux 4.
-author: poorvinarang
-ms.author: poorvinarang
-ms.service: microsoft-linux
-ms.custom: linux-related-content
-ms.topic: concept-article
-ms.date: 2026-10-12T00:00:00.0000000Z
-ai-usage: ai-assisted
-locale: en-us
-document_id: 09b02d27-c97e-fe1e-0de8-5a17b693bf55
-document_version_independent_id: 0a899ff1-213f-ee3c-8329-d5c860d55d43
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-linux/cpu-architectures-toolchains.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: azure-linux/cpu-architectures-toolchains
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-linux/cpu-architectures-toolchains.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/cpu-architectures-toolchains
 platformId: 39062af8-ab85-9bcc-b6b0-05801cbd6f82
+source_path: articles/azure-linux/cpu-architectures-toolchains.md
 ---
 
-# CPU architectures and toolchain compatibility in Azure Linux 4 | Microsoft Learn
+# CPU architectures and toolchain compatibility in Azure Linux 4
 
 Azure Linux 4 provides 64-bit VM images for x64 and ARM64. Use the architecture-specific image and package repositories that match your Azure VM size and workload.
 

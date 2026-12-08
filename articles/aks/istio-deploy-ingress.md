@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Azure Kubernetes Service (AKS) external or internal ingresses for Istio service mesh add-on - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/istio-deploy-ingress
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Deploy external or internal ingresses for Istio service mesh add-on for Azure Kubernetes Service
-ms.topic: how-to
-author: nshankar13
-ms.date: 2023-08-07T00:00:00.0000000Z
-ms.author: nshankar
-locale: en-us
-document_id: 9d68ede6-cee3-51ae-b2b6-0ce109617a54
-document_version_independent_id: 5ec11fc8-1c0e-f4e5-ce24-f57603c99c4a
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/istio-deploy-ingress.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/istio-deploy-ingress
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/istio-deploy-ingress.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/istio-deploy-ingress
 platformId: d9b87302-feda-8637-bb19-d9c7f20a346b
+source_path: articles/aks/istio-deploy-ingress.md
 ---
 
-# Azure Kubernetes Service (AKS) external or internal ingresses for Istio service mesh add-on - Azure Kubernetes Service | Microsoft Learn
+# Azure Kubernetes Service (AKS) external or internal ingresses for Istio service mesh add-on - Azure Kubernetes Service
 
 This article shows you how to deploy external or internal ingresses for the Istio service mesh add-on for Azure Kubernetes Service (AKS) cluster.
 

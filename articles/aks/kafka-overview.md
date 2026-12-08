@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Solution Overview for Deploying a Kafka Cluster on Azure Kubernetes Service (AKS) using Strimzi - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/kafka-overview
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: In this article, we provide an overview of deploying a Kafka cluster on Azure Kubernetes Service (AKS) using the Strimzi Operator.
-ms.topic: overview
-ms.date: 2025-09-15T00:00:00.0000000Z
-author: allyford
-ms.author: allyford
-ms.custom: stateful-workloads
-locale: en-us
-document_id: 3233750b-f638-653b-24c1-1f8c0ab20d41
-document_version_independent_id: 77ef14db-0c4c-e196-f230-a950059690d2
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/kafka-overview.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/kafka-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/kafka-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/kafka-overview
 platformId: 1cd8fc52-0e79-3125-4967-90da309aeb06
+source_path: articles/aks/kafka-overview.md
 ---
 
-# Solution Overview for Deploying a Kafka Cluster on Azure Kubernetes Service (AKS) using Strimzi - Azure Kubernetes Service | Microsoft Learn
+# Solution Overview for Deploying a Kafka Cluster on Azure Kubernetes Service (AKS) using Strimzi - Azure Kubernetes Service
 
 In this guide, we review the prerequisites, architecture considerations, and key components for deploying and operating a highly available Apache Kafka cluster on [Azure Kubernetes Service (AKS)](what-is-aks) using the Strimzi Operator.
 

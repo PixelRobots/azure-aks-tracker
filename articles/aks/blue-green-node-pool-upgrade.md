@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Blue-Green Node Pool Upgrades in Azure Kubernetes Service (AKS) (preview) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/blue-green-node-pool-upgrade
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Perform upgrades of AKS node pools using a blue-green deployment strategy to ensure workload availability during updates.
-ms.topic: how-to
-ms.subservice: aks-upgrade
-ms.custom: azure-kubernetes-service
-ms.date: 2024-11-06T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.reviewer: schaffererin
-locale: en-us
-document_id: a9fd98a5-a1bd-8e17-8b31-1a84c93b0f71
-document_version_independent_id: ac861b53-1711-ebbc-f6d6-48118a11e412
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/blue-green-node-pool-upgrade.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/blue-green-node-pool-upgrade
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/blue-green-node-pool-upgrade.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/blue-green-node-pool-upgrade
 platformId: b10a59c9-4bbb-8fb2-68ab-4fa9cf6bc728
+source_path: articles/aks/blue-green-node-pool-upgrade.md
 ---
 
-# Blue-Green Node Pool Upgrades in Azure Kubernetes Service (AKS) (preview) - Azure Kubernetes Service | Microsoft Learn
+# Blue-Green Node Pool Upgrades in Azure Kubernetes Service (AKS) (preview) - Azure Kubernetes Service
 
 Blue-green upgrades enable you to upgrade your AKS node pools by adding new *green* nodes with the updated configuration (Kubernetes and node image version) to the existing node pool, while the original *blue* nodes continue running. This strategy allows you to test and validate the new configuration before committing to the new version, with the ability to quickly roll back if issues arise.
 

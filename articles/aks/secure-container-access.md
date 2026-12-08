@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Secure Container Access to Resources in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/secure-container-access
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to limit access to actions that containers can perform, provide the least number of permissions, and avoid the use of root access or privileged escalation.
-author: allyford
-ms.topic: how-to
-ms.subservice: aks-security
-ms.date: 2024-11-08T00:00:00.0000000Z
-ms.author: allyford
-zone_pivot_groups: secure-container-access
-locale: en-us
-document_id: 0083b015-8329-42cf-9ac1-53bbc8125060
-document_version_independent_id: 02a59227-3bf6-1f25-0b46-16f9d5057b50
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/secure-container-access.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/secure-container-access
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/secure-container-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/secure-container-access
 platformId: eec64347-b87f-2257-64d4-b319a7e1f3ef
+source_path: articles/aks/secure-container-access.md
 ---
 
-# Secure Container Access to Resources in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Secure Container Access to Resources in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 In this article, you learn how to secure container access to resources for your Azure Kubernetes Service (AKS) workloads using the *user namespaces*, *AppArmor*, and *seccomp* built-in Linux security features.
 

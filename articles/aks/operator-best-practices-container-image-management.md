@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Operator best practices - Container image management in Azure Kubernetes Services (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/operator-best-practices-container-image-management
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn the cluster operator best practices for how to manage and secure container images in Azure Kubernetes Service (AKS).
-ms.topic: best-practice
-ms.custom: aks-getting-started
-ms.date: 2023-06-27T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-locale: en-us
-document_id: 6b4fb562-2aec-e8fd-6431-7fc7ba2c97aa
-document_version_independent_id: 8175749c-dfb9-127c-e3d8-8740fc9e5d06
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/operator-best-practices-container-image-management.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/operator-best-practices-container-image-management
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/operator-best-practices-container-image-management.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/operator-best-practices-container-image-management
 platformId: 97f98655-4e1d-95c0-ee9c-e576c1216ae8
+source_path: articles/aks/operator-best-practices-container-image-management.md
 ---
 
-# Operator best practices - Container image management in Azure Kubernetes Services (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Operator best practices - Container image management in Azure Kubernetes Services (AKS) - Azure Kubernetes Service
 
 Container and container image security is a major priority when developing and running applications in Azure Kubernetes Service (AKS). Containers with outdated base images or unpatched application runtimes introduce security risks and possible attack vectors. You can minimize these risks by integrating and running scan and remediation tools in your containers at build and runtime. The earlier you catch the vulnerability or outdated base image, the more secure your application is.
 

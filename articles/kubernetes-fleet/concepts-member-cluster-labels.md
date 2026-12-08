@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Azure Kubernetes Fleet Manager member cluster labels | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-member-cluster-labels
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
 description: This article provides a conceptual overview of member cluster labels and how they are used in Azure Kubernetes Fleet Manager.
-ms.date: 2026-10-19T00:00:00.0000000Z
-author: sjwaight
-ms.author: simonwaight
-ms.service: azure-kubernetes-fleet-manager
-ms.topic: concept-article
-ai-usage: ai-assisted
-locale: en-us
-document_id: a0f664f8-fba0-b9d8-9317-e132d59e60df
-document_version_independent_id: db8a1505-ab2e-f651-603e-4811079da510
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/kubernetes-fleet/concepts-member-cluster-labels.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: kubernetes-fleet/concepts-member-cluster-labels
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/kubernetes-fleet/concepts-member-cluster-labels.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
+canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-member-cluster-labels
 platformId: 608e9d0f-e838-fac8-fdbb-3ac1af30bde3
+source_path: articles/kubernetes-fleet/concepts-member-cluster-labels.md
 ---
 
-# Azure Kubernetes Fleet Manager member cluster labels | Microsoft Learn
+# Azure Kubernetes Fleet Manager member cluster labels
 
 **Applies to:** ✔️ Fleet Manager ✔️ Fleet Manager with hub cluster
 
@@ -113,7 +72,11 @@ In the Azure portal, open your Fleet Manager, select **Settings** &gt; **Member 
 For scripting and automation, use [`az fleet member create`](/en-us/cli/azure/fleet/member#az-fleet-member-create) or [`az fleet member update`](/en-us/cli/azure/fleet/member#az-fleet-member-update) with the `--labels` parameter. The following example sets the custom labels introduced earlier. Replace the resource group, fleet, and member names with your own values.
 
 ```azurecli
-az fleet member update \	--resource-group myFleetResourceGroup \	--fleet-name myFleet \	--name myMember \	--labels "environment=production team=payments update-ring=canary"
+az fleet member update \
+		--resource-group myFleetResourceGroup \
+		--fleet-name myFleet \
+		--name myMember \
+		--labels "environment=production team=payments update-ring=canary"
 ```
 
 For declarative management, define custom labels in `properties.labels` on the `Microsoft.ContainerService/fleets/members` resource in your ARM template or Bicep file. The following Bicep example sets the same labels for a member of an existing fleet. Deploy it to the fleet's resource group, supplying the fleet name, member name, and full Azure resource ID of the AKS or Arc-enabled Kubernetes cluster. Include any other member properties you manage, such as `group`, in your template. For the resource schema, see the [Fleet member ARM and Bicep reference](/en-us/azure/templates/microsoft.containerservice/2026-06-01/fleets/members).
@@ -123,9 +86,20 @@ param fleetName string
 param memberName string
 param clusterResourceId string
 
-resource fleet 'Microsoft.ContainerService/fleets@2024-04-01' existing = {name: fleetName
+resource fleet 'Microsoft.ContainerService/fleets@2024-04-01' existing = {
+	name: fleetName
 }
 
-resource member 'Microsoft.ContainerService/fleets/members@2026-06-01' = {parent: fleetname: memberNameproperties: {	clusterResourceId: clusterResourceId	labels: {		'environment': 'production'		'team': 'payments'		'update-ring': 'canary'	}}
+resource member 'Microsoft.ContainerService/fleets/members@2026-06-01' = {
+	parent: fleet
+	name: memberName
+	properties: {
+		clusterResourceId: clusterResourceId
+		labels: {
+			'environment': 'production'
+			'team': 'payments'
+			'update-ring': 'canary'
+		}
+	}
 }
 ```

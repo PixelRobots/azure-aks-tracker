@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Session affinity overview for Azure Application Gateway for Containers | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/session-affinity
-breadcrumb_path: /azure/bread/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/148/azure-application-gateway/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/8ae9bf04-8326-ec11-b6e6-000d3a4f0789?c=8d429912-8326-ec11-b6e6-000d3a4f0789
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: mbender
 description: Learn how to configure session affinity for Azure Application Gateway for Containers.
-services: application gateway
-author: mbender-ms
-ms.service: azure-application-gateway-containers
-ms.topic: concept-article
-ms.date: 2025-07-02T00:00:00.0000000Z
-ms.author: mbender
-locale: en-us
-document_id: 7a5579f7-51d6-3d61-f85b-a89971db8d75
-document_version_independent_id: 31c67bc6-7dc7-c729-1896-cb449448c85e
-original_content_git_url: https://github.com/MicrosoftDocs/azure-docs-pr/blob/live/articles/application-gateway/for-containers/session-affinity.md
-site_name: Docs
-depot_name: Azure.azure-documents
-page_type: conceptual
-toc_rel: toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/Azure.azure-documents/{branchName}{pdfName}
-asset_id: application-gateway/for-containers/session-affinity
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/application-gateway/for-containers/session-affinity.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d4cf20b3-3e54-4ed9-8b09-370a52eee81b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9ecc2643-be13-4271-a1f4-87114737d63a
+canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/session-affinity
 platformId: 6cfca247-db70-36e5-80ad-b9c604175b38
+source_path: articles/application-gateway/for-containers/session-affinity.md
 ---
 
-# Session affinity overview for Azure Application Gateway for Containers | Microsoft Learn
+# Session affinity overview for Azure Application Gateway for Containers
 
 Session affinity, also known as *session persistence* or *sticky sessions*, is a technique used in load balancing to ensure a client's requests are always sent to the same server. This is important for applications that store user data in session variables or in a local cache on a particular server (commonly referred to as a stateful application).
 

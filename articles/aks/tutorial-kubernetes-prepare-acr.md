@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Kubernetes on Azure tutorial - Create an Azure Container Registry and build images - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/tutorial-kubernetes-prepare-acr
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: In this Azure Kubernetes Service (AKS) tutorial, you create an Azure Container Registry instance and upload sample application container images.
-ms.topic: tutorial
-ms.date: 2026-04-07T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.custom: mvc, devx-track-azurecli, devx-track-azurepowershell, aks-getting-started
-locale: en-us
-document_id: 9410c775-540c-0451-4041-43f5f4f9abbf
-document_version_independent_id: e0ace6aa-4b2e-d840-a6fe-cc521faba04d
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/tutorial-kubernetes-prepare-acr.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli,azurepowershell
-toc_rel: toc.json
-asset_id: aks/tutorial-kubernetes-prepare-acr
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/tutorial-kubernetes-prepare-acr.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/tutorial-kubernetes-prepare-acr
 platformId: 6c50f6b6-8c85-1bec-6cac-ef624bb645f8
+source_path: articles/aks/tutorial-kubernetes-prepare-acr.md
 ---
 
-# Kubernetes on Azure tutorial - Create an Azure Container Registry and build images - Azure Kubernetes Service | Microsoft Learn
+# Kubernetes on Azure tutorial - Create an Azure Container Registry and build images - Azure Kubernetes Service
 
 Azure Container Registry (ACR) is a private registry for container images. A private container registry allows you to securely build and deploy your applications and custom code.
 

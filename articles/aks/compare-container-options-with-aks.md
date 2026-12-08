@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Comparing AKS with Other Azure Container Options - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/compare-container-options-with-aks
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Understand when to use Azure Kubernetes Service (AKS) and how it compares to other container options including Azure Container Instances, Azure App Service, Azure Functions, and Azure Container Apps.
-author: schaffererin
-ms.author: schaffererin
-ms.topic: overview
-ms.date: 2025-07-18T00:00:00.0000000Z
-ms.custom: aks-getting-started
-locale: en-us
-document_id: da966fcd-1c14-5b37-baaa-9b27652980a6
-document_version_independent_id: 64978e4c-23cd-338e-4743-2a311bb6b33b
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/compare-container-options-with-aks.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/compare-container-options-with-aks
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/compare-container-options-with-aks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/32e8f006-5597-4144-9ccc-778e20833eca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bfbda2e5-bc4e-4e83-8c2a-41b7c4914a07
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/compare-container-options-with-aks
 platformId: d71449bf-21c2-6fc1-412f-29f4b2a9032d
+source_path: articles/aks/compare-container-options-with-aks.md
 ---
 
-# Comparing AKS with Other Azure Container Options - Azure Kubernetes Service | Microsoft Learn
+# Comparing AKS with Other Azure Container Options - Azure Kubernetes Service
 
 There are many options for teams to build and deploy cloud native and containerized applications on Azure. This article compares several container options on Azure.
 

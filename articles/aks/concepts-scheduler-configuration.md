@@ -1,50 +1,12 @@
 ---
-layout: Conceptual
 title: Concepts - Scheduler Configuration in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/concepts-scheduler-configuration
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn about scheduler configuration and advanced scheduling concepts for Azure Kubernetes Service (AKS).
-ms.topic: concept-article
-ms.date: 2025-09-30T00:00:00.0000000Z
-ms.author: sachidesai
-author: sachidesai
-locale: en-us
-document_id: 72a2e638-282a-3465-b1d8-d0e96b69beaa
-document_version_independent_id: 2e553e3a-e478-ab20-c072-c14f2a77b846
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/concepts-scheduler-configuration.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/concepts-scheduler-configuration
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/concepts-scheduler-configuration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/concepts-scheduler-configuration
 platformId: 170ff11f-fcce-402d-8b4a-ef9439196088
+source_path: articles/aks/concepts-scheduler-configuration.md
 ---
 
-# Concepts - Scheduler Configuration in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Concepts - Scheduler Configuration in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 This article covers scheduler configuration and advanced scheduling concepts for workload placement in Azure Kubernetes Service (AKS), including configurable scheduler profiles, scheduling plugins, and scheduling constraints.
 

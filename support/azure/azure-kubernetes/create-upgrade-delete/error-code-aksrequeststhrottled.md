@@ -1,49 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot Throttled (Status 429) error code in AKS - Azure | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/create-upgrade-delete/error-code-aksrequeststhrottled
-breadcrumb_path: /support/breadcrumb/toc.json
-feedback_system: Standard
-recommendations: true
-uhfHeaderId: Azure
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-manager: dcscontentpm
-audience: itpro
-author: kaushika-msft
-ms.author: kaushika
-ms.topic: troubleshooting
 description: Learn how to resolve the Throttled error (status 429) when you create or deploy an Azure Kubernetes Service (AKS) cluster. Follow the steps to fix it.
-ms.date: 2026-11-11T00:00:00.0000000Z
-ai-usage: ai-assisted
-ms.reviewer: jovieir, chiragpa, v-weizhu, kaushika
-ms.service: azure-kubernetes-service
-ms.custom: sap:Create, Upgrade, Scale and Delete operations (cluster or nodepool)
-locale: en-us
-document_id: aca92b1d-7e38-8ca2-3d63-671e0b8511d4
-document_version_independent_id: aca92b1d-7e38-8ca2-3d63-671e0b8511d4
-original_content_git_url: https://github.com/MicrosoftDocs/SupportArticles-docs-pr/blob/live/support/azure/azure-kubernetes/create-upgrade-delete/error-code-aksrequeststhrottled.md
-site_name: Docs
-depot_name: MSDN.support1-docset
-page_type: conceptual
-toc_rel: ../toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.support1-docset/{branchName}{pdfName}
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: azure/azure-kubernetes/create-upgrade-delete/error-code-aksrequeststhrottled
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: support/azure/azure-kubernetes/create-upgrade-delete/error-code-aksrequeststhrottled.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/create-upgrade-delete/error-code-aksrequeststhrottled
 platformId: ffef5e94-a9d4-ae28-1cff-b6d83f856916
+source_path: support/azure/azure-kubernetes/create-upgrade-delete/error-code-aksrequeststhrottled.md
 ---
 
-# Troubleshoot Throttled (Status 429) error code in AKS - Azure | Microsoft Learn
+# Troubleshoot Throttled (Status 429) error code in AKS - Azure
 
 ## Summary
 

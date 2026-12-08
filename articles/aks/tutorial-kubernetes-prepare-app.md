@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Kubernetes on Azure tutorial - Prepare an Application for Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/tutorial-kubernetes-prepare-app
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: In this Azure Kubernetes Service (AKS) tutorial, you learn how to prepare and build a multi-container app with Docker Compose that you can then deploy to AKS.
-ms.topic: tutorial
-ms.date: 2026-07-16T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.custom: mvc, devx-track-extended-azdevcli, aks-getting-started
-locale: en-us
-document_id: e7a5b53c-69b0-bf87-e491-d38f2ee1585a
-document_version_independent_id: 0ec153ec-bac0-a58e-913d-f7eb62e5ba7f
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/tutorial-kubernetes-prepare-app.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/tutorial-kubernetes-prepare-app
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/tutorial-kubernetes-prepare-app.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/tutorial-kubernetes-prepare-app
 platformId: db5e08df-9195-fa1c-17c8-ef2f8f93d974
+source_path: articles/aks/tutorial-kubernetes-prepare-app.md
 ---
 
-# Kubernetes on Azure tutorial - Prepare an Application for Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Kubernetes on Azure tutorial - Prepare an Application for Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 Tip
 

@@ -1,50 +1,12 @@
 ---
-layout: Conceptual
 title: Egress support for Certificate Management for Azure Arc-enabled Kubernetes - Azure Arc | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/cert-manager-egress
-breadcrumb_path: ../../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: davidsmatlak
-learn_banner_products:
-- azure
-ms.reviewer: davidsmatlak
-ms.author: ponatara
-ms.service: azure-arc
-ms.subservice: azure-arc-kubernetes
-ms.date: 2026-08-28T00:00:00.0000000Z
-ms.topic: how-to
 description: Learn how to secure external egress traffic when using Certificate Management for Azure Arc-enabled Kubernetes.
-locale: en-us
-document_id: 37a97eec-94d5-9a6a-a980-0cd0b6b90f00
-document_version_independent_id: 05222090-9e29-a4b5-142b-e51ce614aaa0
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/cert-manager-egress.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-arc/kubernetes/cert-manager-egress
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-arc/kubernetes/cert-manager-egress.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/cert-manager-egress
 platformId: 5bd0510c-57b9-846f-ddee-b7e01d1597ba
+source_path: articles/azure-arc/kubernetes/cert-manager-egress.md
 ---
 
-# Egress support for Certificate Management for Azure Arc-enabled Kubernetes - Azure Arc | Microsoft Learn
+# Egress support for Certificate Management for Azure Arc-enabled Kubernetes - Azure Arc
 
 The Certificate Management for Azure Arc extension provides a cluster-level mechanism for managing certificates and distributing trusted CA material to workloads running inside an Azure Arc-enabled Kubernetes cluster.
 

@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Azure Arc-enabled Open Service Mesh - Azure Arc | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/tutorial-arc-enabled-open-service-mesh
-breadcrumb_path: ../../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: davidsmatlak
-learn_banner_products:
-- azure
-ms.reviewer: davidsmatlak
-ms.author: ponatara
-ms.service: azure-arc
-ms.subservice: azure-arc-kubernetes
 description: Deploy the Open Service Mesh (OSM) extension on Azure Arc-enabled Kubernetes cluster
-ms.custom: devx-track-azurecli, devx-track-arm-template
-ms.date: 2025-11-25T00:00:00.0000000Z
-ms.topic: tutorial
-locale: en-us
-document_id: 22015a80-9a2e-afb6-3e63-dd38379b9543
-document_version_independent_id: 094870fe-a9d3-482f-ac28-ecb50f2e0fef
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/tutorial-arc-enabled-open-service-mesh.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: azure-arc/kubernetes/tutorial-arc-enabled-open-service-mesh
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-arc/kubernetes/tutorial-arc-enabled-open-service-mesh.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/970f20f1-2f12-4aa9-9c95-c00fe1f5e722
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/432c4950-b799-4ed5-93d5-b9b2934edf7d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/tutorial-arc-enabled-open-service-mesh
 platformId: 89b16fd4-afe1-1803-2c9c-89064bed31a2
+source_path: articles/azure-arc/kubernetes/tutorial-arc-enabled-open-service-mesh.md
 ---
 
-# Azure Arc-enabled Open Service Mesh - Azure Arc | Microsoft Learn
+# Azure Arc-enabled Open Service Mesh - Azure Arc
 
 Warning
 

@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Dedicated data endpoints for Azure Container Registry - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-dedicated-data-endpoints
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Learn how dedicated data endpoints in Azure Container Registry enable scoped firewall rules and mitigate data exfiltration risks for container image layer downloads.
-ms.topic: how-to
-ms.date: 2026-06-15T00:00:00.0000000Z
-locale: en-us
-document_id: 54ef7e21-d074-ab8b-1e29-2f65a547422d
-document_version_independent_id: fa643b27-380d-679a-24a1-87b3dd823c69
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-dedicated-data-endpoints.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/container-registry-dedicated-data-endpoints
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/container-registry-dedicated-data-endpoints.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a9a12e3a-5d9d-4197-ad96-b826bc774b60
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6dfd60ec-b0d6-48ef-9c74-057162ea03fb
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-dedicated-data-endpoints
 platformId: 19f46537-8742-2d4d-4ba3-ea1b08602921
+source_path: articles/container-registry/container-registry-dedicated-data-endpoints.md
 ---
 
-# Dedicated data endpoints for Azure Container Registry - Azure Container Registry | Microsoft Learn
+# Dedicated data endpoints for Azure Container Registry - Azure Container Registry
 
 Dedicated data endpoints in Azure Container Registry provide scoped, registry-specific URLs for container image layer downloads, replacing the default wildcard Azure storage account endpoints (`*.blob.core.windows.net`). This enables tightly scoped client firewall rules and mitigates data exfiltration risks.
 

@@ -1,59 +1,12 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Deploy Azure ALB Controller on AKS using Terraform - Azure Kubernetes Service | Microsoft Learn'
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/deploy-application-gateway-for-containers-alb-controller-terraform
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Use Terraform to deploy an AKS cluster, enable the Application Gateway for Containers ALB Controller add-on, and verify the Gateway API installation.
-author: schaffererin
-ms.author: schaffererin
-ms.topic: quickstart
-ms.custom: devx-track-terraform
-ms.date: 2026-08-31T00:00:00.0000000Z
-content_well_notification:
-- AI-contribution
-ai-usage: ai-assisted
-locale: en-us
-document_id: 19069b46-df3d-7e5f-ad72-e6355d3076f7
-document_version_independent_id: 629bef80-ca0e-09ea-8797-9d66aa5fc9a4
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/deploy-application-gateway-for-containers-alb-controller-terraform.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/deploy-application-gateway-for-containers-alb-controller-terraform
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/deploy-application-gateway-for-containers-alb-controller-terraform.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d4cf20b3-3e54-4ed9-8b09-370a52eee81b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9ecc2643-be13-4271-a1f4-87114737d63a
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/deploy-application-gateway-for-containers-alb-controller-terraform
 platformId: 5ba20a44-cb71-3eca-7d37-bcde60f706f1
+source_path: articles/aks/deploy-application-gateway-for-containers-alb-controller-terraform.md
 ---
 
-# Quickstart: Deploy Azure ALB Controller on AKS using Terraform - Azure Kubernetes Service | Microsoft Learn
+# Quickstart: Deploy Azure ALB Controller on AKS using Terraform - Azure Kubernetes Service
 
 Application Gateway for Containers is a managed layer 7 load balancing and ingress service for Kubernetes workloads. The ALB Controller is the Kubernetes controller that runs in your Azure Kubernetes Service (AKS) cluster and translates Gateway API and Ingress API configuration into Application Gateway for Containers load balancing rules. In this quickstart, you use Terraform to deploy an AKS cluster, enable the Application Gateway for Containers ALB Controller add-on, and install the managed Gateway API implementation that the add-on requires.
 

@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Diagnose and solve UDP packet drops in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/troubleshoot-udp-packet-drops
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to diagnose and solve UDP packet drops in Azure Kubernetes Service (AKS).
-ms.topic: troubleshooting
-ms.date: 2024-07-25T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.subservice: aks-networking
-locale: en-us
-document_id: b72db63f-204e-ab31-b6eb-32dc07f2b0f4
-document_version_independent_id: 94560669-1736-c04d-0cc1-7b4e74c8bfd0
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/troubleshoot-udp-packet-drops.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/troubleshoot-udp-packet-drops
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/troubleshoot-udp-packet-drops.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/troubleshoot-udp-packet-drops
 platformId: 6ffbdd05-af96-fc67-4a38-b0067999903d
+source_path: articles/aks/troubleshoot-udp-packet-drops.md
 ---
 
-# Diagnose and solve UDP packet drops in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Diagnose and solve UDP packet drops in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 User Datagram Protocol (UDP) is a connectionless protocol used within managed AKS clusters. UDP packets are sent without any guarantee of delivery, reliability, or order, as they don’t establish a connection before data transfer. This means that UDP packets can be lost, duplicated, or arrive out of order at the destination because of multiple reasons.
 

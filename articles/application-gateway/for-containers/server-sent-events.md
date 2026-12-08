@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Server-sent events and Application Gateway for Containers | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/server-sent-events
-breadcrumb_path: /azure/bread/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/148/azure-application-gateway/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/8ae9bf04-8326-ec11-b6e6-000d3a4f0789?c=8d429912-8326-ec11-b6e6-000d3a4f0789
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: mbender
 description: Learn how server-sent events interact with Azure Application Gateway for Containers.
-services: application gateway
-author: mbender-ms
-ms.service: azure-application-gateway-containers
-ms.topic: concept-article
-ms.date: 2025-05-08T00:00:00.0000000Z
-ms.author: mbender
-locale: en-us
-document_id: 4dc1bfe5-760c-ebec-8f79-e5a4f924152a
-document_version_independent_id: 29b578d1-bf03-5f95-578a-3feb14d04817
-original_content_git_url: https://github.com/MicrosoftDocs/azure-docs-pr/blob/live/articles/application-gateway/for-containers/server-sent-events.md
-site_name: Docs
-depot_name: Azure.azure-documents
-page_type: conceptual
-toc_rel: toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/Azure.azure-documents/{branchName}{pdfName}
-asset_id: application-gateway/for-containers/server-sent-events
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/application-gateway/for-containers/server-sent-events.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d4cf20b3-3e54-4ed9-8b09-370a52eee81b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9ecc2643-be13-4271-a1f4-87114737d63a
+canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/server-sent-events
 platformId: 78e06ac8-3139-f344-c27f-0493c66e5142
+source_path: articles/application-gateway/for-containers/server-sent-events.md
 ---
 
-# Server-sent events and Application Gateway for Containers | Microsoft Learn
+# Server-sent events and Application Gateway for Containers
 
 Server-sent events (SSEs) provide a useful mechanism to enable servers to push real-time updates to web clients over a single HTTP connection. Unlike WebSockets, which allow bidirectional communication, SSEs are unidirectional: the server sends data to the client without expecting any responses.
 

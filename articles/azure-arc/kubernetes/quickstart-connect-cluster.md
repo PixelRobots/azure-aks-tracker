@@ -1,57 +1,12 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Connect an existing Kubernetes cluster to Azure Arc - Azure Arc | Microsoft Learn'
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/quickstart-connect-cluster
-breadcrumb_path: ../../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: davidsmatlak
-learn_banner_products:
-- azure
-ms.reviewer: davidsmatlak
-ms.author: ponatara
-ms.service: azure-arc
-ms.subservice: azure-arc-kubernetes
 description: In this quickstart, you learn how to connect an Azure Arc-enabled Kubernetes cluster.
-ms.topic: quickstart
-ms.date: 2026-03-02T00:00:00.0000000Z
-ms.custom: template-quickstart, mode-other, devx-track-azurecli, devx-track-azurepowershell
-ms.devlang: azurecli
-locale: en-us
-document_id: df16df9a-a855-2512-5e26-baec15e3be88
-document_version_independent_id: c77f255b-57c9-7e2d-2b10-98a8fe538376
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/quickstart-connect-cluster.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-interactive_type: azurepowershell
-toc_rel: toc.json
-asset_id: azure-arc/kubernetes/quickstart-connect-cluster
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-arc/kubernetes/quickstart-connect-cluster.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f7db5823-dfbf-4e94-9016-c24311b90d7e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a5ab72d9-1367-4994-84a6-d9964cd9936d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/quickstart-connect-cluster
 platformId: 409b9fa5-a995-595c-9ea1-9fb992ffeec1
+source_path: articles/azure-arc/kubernetes/quickstart-connect-cluster.md
 ---
 
-# Quickstart: Connect an existing Kubernetes cluster to Azure Arc - Azure Arc | Microsoft Learn
+# Quickstart: Connect an existing Kubernetes cluster to Azure Arc - Azure Arc
 
 Get started with Azure Arc-enabled Kubernetes by using Azure CLI or Azure PowerShell to connect an existing Kubernetes cluster to Azure Arc.
 

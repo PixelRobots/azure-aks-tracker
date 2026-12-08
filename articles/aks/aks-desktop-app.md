@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Deploy an Application using AKS Desktop for Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/aks-desktop-app
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to deploy a containerized application to AKS using AKS desktop without writing Kubernetes manifests.
-ms.subservice: aks-developer
-ms.reviewer: schaffererin
-author: danielsollondon
-ms.topic: how-to
-ms.date: 2026-04-16T00:00:00.0000000Z
-ms.author: danis
-locale: en-us
-document_id: 78884c9b-4113-2999-04af-8f37fd3d1f51
-document_version_independent_id: c14b457c-bd39-c6b2-ab71-4707f79a0c02
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/aks-desktop-app.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/aks-desktop-app
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/aks-desktop-app.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/64b65f6c-101f-411a-9b83-9f577fab52d0
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1a667fd1-8145-4b11-af0f-9f5de205a6e5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/aks-desktop-app
 platformId: 1ac3d4ad-2272-6a12-632b-2750b1b2cd62
+source_path: articles/aks/aks-desktop-app.md
 ---
 
-# Deploy an Application using AKS Desktop for Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Deploy an Application using AKS Desktop for Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 This article shows you how to sign in, add a cluster, create a [Project](aks-desktop-overview#projects-in-aks-desktop), deploy an application, and view metrics in AKS desktop for Azure Kubernetes Service (AKS). For an overview of AKS desktop, see [AKS desktop overview](aks-desktop-overview).
 

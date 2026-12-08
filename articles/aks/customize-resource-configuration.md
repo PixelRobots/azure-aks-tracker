@@ -1,50 +1,12 @@
 ---
-layout: Conceptual
 title: Customize the resource configuration for managed add-ons - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/customize-resource-configuration
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to customize the resource configuration for managed add-ons.
-ms.author: schaffererin
-author: schaffererin
-ms.topic: how-to
-ms.date: 2025-05-20T00:00:00.0000000Z
-locale: en-us
-document_id: 2e9dd87d-1ab0-ed5b-f652-6b40919f8898
-document_version_independent_id: 24b8da32-34da-7fe6-9026-5655fc2f2581
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/customize-resource-configuration.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/customize-resource-configuration
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/customize-resource-configuration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/customize-resource-configuration
 platformId: 15ef5932-c52d-0ddd-dd3e-b410506d3943
+source_path: articles/aks/customize-resource-configuration.md
 ---
 
-# Customize the resource configuration for managed add-ons - Azure Kubernetes Service | Microsoft Learn
+# Customize the resource configuration for managed add-ons - Azure Kubernetes Service
 
 This article provides an overview of how to customize the resource configuration for Azure Kubernetes Service (AKS) managed add-ons with [cost optimized add-on scaling (Preview)](optimized-addon-scaling).
 

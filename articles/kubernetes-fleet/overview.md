@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Overview of Azure Kubernetes Fleet Manager | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/overview
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
-services: kubernetes-fleet
-ms.service: azure-kubernetes-fleet-manager
-ms.date: 2026-11-30T00:00:00.0000000Z
-ms.topic: overview
-author: sjwaight
-ms.author: simonwaight
 description: Overview of Azure Kubernetes Fleet Manager which enables at-scale management of hundreds of Kubernetes clusters.
-keywords: Kubernetes, Azure, multi-cluster, multi, containers, multi-cloud
-locale: en-us
-document_id: 1a8ee6aa-3c54-e9e9-b7f7-6e492c9d4396
-document_version_independent_id: 7c20c8d7-12f3-e0a2-11df-1ce2f91f0ecb
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/kubernetes-fleet/overview.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: kubernetes-fleet/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/kubernetes-fleet/overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/overview
 platformId: dc2be365-9c28-fdc1-d5c7-168db2c1e0ed
+source_path: articles/kubernetes-fleet/overview.md
 ---
 
-# Overview of Azure Kubernetes Fleet Manager | Microsoft Learn
+# Overview of Azure Kubernetes Fleet Manager
 
 Azure Kubernetes Fleet Manager enables at-scale management of multiple [supported Kubernetes clusters](concepts-member-cluster-types). Fleet Manager provides platform administrators with access to automated safe multi-cluster updates, intelligent Kubernetes resource placement, and a centralized location to access monitoring data for their clusters.
 

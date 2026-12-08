@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Migrate Kubernetes updates to Azure Kubernetes Fleet Manager from Terragrunt and Terraform | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/howto-migrate-updates-from-terraform
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
 description: Learn how to migrate Kubernetes updates from Terragrunt and Terraform to Azure Kubernetes Fleet Manager Update Runs.
-ms.topic: how-to
-ms.date: 2026-06-15T00:00:00.0000000Z
-author: sjwaight
-ms.author: simonwaight
-ms.service: azure-kubernetes-fleet-manager
-locale: en-us
-document_id: 58f6ec8c-4db1-78af-6048-bcbc6c25a682
-document_version_independent_id: 09dcf8a1-6b2f-9194-3060-6dbbdd353921
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/kubernetes-fleet/howto-migrate-updates-from-terraform.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: kubernetes-fleet/howto-migrate-updates-from-terraform
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/kubernetes-fleet/howto-migrate-updates-from-terraform.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
+canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/howto-migrate-updates-from-terraform
 platformId: 5554690f-f587-bb5d-5139-1f3095c3ea08
+source_path: articles/kubernetes-fleet/howto-migrate-updates-from-terraform.md
 ---
 
-# Migrate Kubernetes updates to Azure Kubernetes Fleet Manager from Terragrunt and Terraform | Microsoft Learn
+# Migrate Kubernetes updates to Azure Kubernetes Fleet Manager from Terragrunt and Terraform
 
 **Applies to**: ✔️ Fleet Manager ✔️ Fleet Manager with hub cluster
 
@@ -242,12 +201,12 @@ Next, we need to add our clusters as members of the Fleet Manager, creating a `a
 
 # Reference existing AKS clusters
 resource "azurerm_kubernetes_cluster" "dev_cluster" {
-    name                = "aks-dev-cluster-01"
+    name                = "aks-dev-cluster-01"
     resource_group_name = "rg-dev-aks"
 }
 
 resource "azurerm_kubernetes_cluster" "prod_cluster" {
-    name                = "aks-prod-cluster-01"
+    name                = "aks-prod-cluster-01"
     resource_group_name = "rg-prod-aks"
 }
 

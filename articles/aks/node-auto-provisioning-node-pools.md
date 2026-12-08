@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Configure Node Pools for Node Auto-Provisioning (NAP) in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/node-auto-provisioning-node-pools
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: This article shows you how to configure node pools for Node Auto-Provisioning (NAP) in Azure Kubernetes Service (AKS), including SKU selectors, limits, and weights.
-ms.topic: how-to
-ms.custom: devx-track-azurecli, aks-scaling
-ms.date: 2026-09-09T00:00:00.0000000Z
-ms.author: schaffererin
-author: schaffererin
-ai-usage: ai-assisted
-locale: en-us
-document_id: b83fb3b4-2873-1acd-4024-54e63f8f2385
-document_version_independent_id: e0ad4c28-d14f-a2a5-92c0-6064b616cd95
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/node-auto-provisioning-node-pools.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/node-auto-provisioning-node-pools
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/node-auto-provisioning-node-pools.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/node-auto-provisioning-node-pools
 platformId: ff35437f-b739-7952-2715-a43fc33d568b
+source_path: articles/aks/node-auto-provisioning-node-pools.md
 ---
 
-# Configure Node Pools for Node Auto-Provisioning (NAP) in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Configure Node Pools for Node Auto-Provisioning (NAP) in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 This article explains how to configure node pools for node auto-provisioning (NAP) in Azure Kubernetes Service (AKS), including SKU selectors, resource limits, and priority weights. It also provides examples to help you get started.
 

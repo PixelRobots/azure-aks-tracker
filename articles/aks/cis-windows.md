@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Azure Kubernetes Service (AKS) Windows image alignment with Center for Internet Security (CIS) benchmark - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/cis-windows
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how AKS applies the CIS benchmark to Windows Server 2022 image used by Azure Kubernetes Service.
-ms.topic: concept-article
-ms.subservice: aks-security
-ms.date: 2023-09-27T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-locale: en-us
-document_id: 0ed60c05-565b-9941-7f33-3254a95a9ac7
-document_version_independent_id: edf5fb6b-86ea-0e97-4804-f737c51ca9e6
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/cis-windows.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/cis-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/cis-windows.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/cis-windows
 platformId: 199a2a19-9c64-ee58-347b-e87e4e41d8d8
+source_path: articles/aks/cis-windows.md
 ---
 
-# Azure Kubernetes Service (AKS) Windows image alignment with Center for Internet Security (CIS) benchmark - Azure Kubernetes Service | Microsoft Learn
+# Azure Kubernetes Service (AKS) Windows image alignment with Center for Internet Security (CIS) benchmark - Azure Kubernetes Service
 
 As a secure service, Azure Kubernetes Service (AKS) complies with SOC, ISO, PCI DSS, and HIPAA standards. This article covers the security OS configuration applied to Windows image used by AKS. This security configuration is based on the Azure X security baseline, which aligns with CIS benchmark. For more information about AKS security, see Security concepts for applications and clusters in Azure Kubernetes Service (AKS). For more information about AKS security, see [Security concepts for applications and clusters in Azure Kubernetes Service (AKS)](concepts-security). For more information on the CIS benchmark, see [Center for Internet Security (CIS) Benchmarks](/en-us/compliance/regulatory/offering-CIS-Benchmark). For more information on the Azure security baselines for Windows, see [Windows security baseline](/en-us/azure/governance/policy/samples/guest-configuration-baseline-windows).
 

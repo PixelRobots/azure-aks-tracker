@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Configure Istio-based service mesh add-on for Azure Kubernetes Service - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/istio-meshconfig
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Configure Istio-based service mesh add-on for Azure Kubernetes Service
-ms.topic: how-to
-ms.custom: innovation-engine
-ms.date: 2024-06-13T00:00:00.0000000Z
-ms.author: shasb
-author: shashankbarsin
-locale: en-us
-document_id: e0dc1a20-1402-95af-e368-d474fd8cc6e6
-document_version_independent_id: 5992a0ca-0579-768d-d0c2-4314ed719b9f
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/istio-meshconfig.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/istio-meshconfig
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/istio-meshconfig.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/istio-meshconfig
 platformId: dba28b99-e019-b495-33fc-f06dcaa54e3c
+source_path: articles/aks/istio-meshconfig.md
 ---
 
-# Configure Istio-based service mesh add-on for Azure Kubernetes Service - Azure Kubernetes Service | Microsoft Learn
+# Configure Istio-based service mesh add-on for Azure Kubernetes Service - Azure Kubernetes Service
 
 Open-source Istio uses [MeshConfig](https://istio.io/latest/docs/reference/config/istio.mesh.v1alpha1/) to define mesh-wide settings for the Istio service mesh. Istio-based service mesh add-on for AKS builds on top of MeshConfig and classifies different properties as supported, allowed, and blocked.
 

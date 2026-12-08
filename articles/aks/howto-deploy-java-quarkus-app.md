@@ -1,57 +1,12 @@
 ---
-layout: Conceptual
 title: Deploy Quarkus on Azure Kubernetes Service - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/howto-deploy-java-quarkus-app
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Shows how to quickly stand up Quarkus on Azure Kubernetes Service.
-author: allyford
-ms.author: allyford
-ms.reviewer: edburns
-ms.topic: how-to
-ms.date: 2026-03-26T00:00:00.0000000Z
-ms.subservice: aks-developer
-ms.custom: devx-track-java, devx-track-javaee, devx-track-javaee-quarkus, devx-track-javaee-quarkus-aks, devx-track-extended-java, devx-track-azurecli
-locale: en-us
-document_id: be396066-da81-2aef-2a61-5db2014136bd
-document_version_independent_id: 2783104c-d8ca-2da8-0cd2-1441ef439653
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/howto-deploy-java-quarkus-app.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/howto-deploy-java-quarkus-app
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/howto-deploy-java-quarkus-app.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9527be-7cdf-4bdd-8574-272df09987d3
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e87f9e59-cf8f-4272-9365-9d20f2c3efe5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/howto-deploy-java-quarkus-app
 platformId: 4b23c1af-47af-a5cc-18a9-c18390630a93
+source_path: articles/aks/howto-deploy-java-quarkus-app.md
 ---
 
-# Deploy Quarkus on Azure Kubernetes Service - Azure Kubernetes Service | Microsoft Learn
+# Deploy Quarkus on Azure Kubernetes Service - Azure Kubernetes Service
 
 This article shows you how to quickly deploy Red Hat Quarkus on Azure Kubernetes Service (AKS) with a simple CRUD application. The application is a "to do list" with a JavaScript front end and a REST endpoint. Azure Database for PostgreSQL Flexible Server provides the persistence layer for the app. The article shows you how to test your app locally and deploy it to AKS.
 

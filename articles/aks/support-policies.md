@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Support Policies for Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/support-policies
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn about Azure Kubernetes Service (AKS) support policies, shared responsibility, and features that are in preview (or alpha or beta).
-ms.topic: concept-article
-ms.date: 2026-08-27T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ai-usage: ai-assisted
-locale: en-us
-document_id: 0616d680-67fc-e57a-bb61-98cbcdccfbc4
-document_version_independent_id: 7b279c71-de2e-3846-acc3-00b00c326c4a
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/support-policies.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/support-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/support-policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/support-policies
 platformId: 6e264ef5-b795-5b37-1ee0-a4c6890bb0a1
+source_path: articles/aks/support-policies.md
 ---
 
-# Support Policies for Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Support Policies for Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 This article describes technical support policies and limitations for Azure Kubernetes Service (AKS). It also details agent node management, managed control plane components, non-Microsoft open-source components, and security or patch management.
 

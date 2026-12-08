@@ -1,50 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot the VMExtensionError_K8SAPIServerConnFail error message - Azure | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/error-codes/vmextensionerror-k8sapiserverconnfail
-breadcrumb_path: /support/breadcrumb/toc.json
-feedback_system: Standard
-recommendations: true
-uhfHeaderId: Azure
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-manager: dcscontentpm
-audience: itpro
-author: kaushika-msft
-ms.author: kaushika
-ms.topic: troubleshooting
 description: Fix VMExtensionError_K8SAPIServerConnFail in AKS. Resolve API server connectivity failures to successfully create, upgrade, or scale your AKS cluster.
-ms.date: 2026-05-01T00:00:00.0000000Z
-ms.reviewer: rissing, chiragpa, erbookbi, v-leedennis, jovieir, mariusbutuc
-ms.service: azure-kubernetes-service
-ms.custom: sap:Create, Upgrade, Scale and Delete operations (cluster or nodepool)
-locale: en-us
-document_id: 6f37fd0a-2490-4174-a8c0-c4a82d404535
-document_version_independent_id: 6f37fd0a-2490-4174-a8c0-c4a82d404535
-original_content_git_url: https://github.com/MicrosoftDocs/SupportArticles-docs-pr/blob/live/support/azure/azure-kubernetes/error-codes/vmextensionerror-k8sapiserverconnfail.md
-site_name: Docs
-depot_name: MSDN.support1-docset
-page_type: conceptual
-toc_rel: ../toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.support1-docset/{branchName}{pdfName}
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: azure/azure-kubernetes/error-codes/vmextensionerror-k8sapiserverconnfail
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: support/azure/azure-kubernetes/error-codes/vmextensionerror-k8sapiserverconnfail.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96f6b0a2-2fd7-4de1-936d-89ad6e0eb7cc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ef8b0a5a-ba0a-4ec0-8636-48246ccd954f
+canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/error-codes/vmextensionerror-k8sapiserverconnfail
 platformId: 0406153d-7b30-d156-a7b8-b93d331a7826
+source_path: support/azure/azure-kubernetes/error-codes/vmextensionerror-k8sapiserverconnfail.md
 ---
 
-# Troubleshoot the VMExtensionError_K8SAPIServerConnFail error message - Azure | Microsoft Learn
+# Troubleshoot the VMExtensionError_K8SAPIServerConnFail error message - Azure
 
 ## Summary
 

@@ -1,50 +1,12 @@
 ---
-layout: Conceptual
 title: Continuous Patching in Azure Container Registry Key Concepts - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/key-concept-continuous-patching
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Learn about Key Concepts for continuous patching in Azure Container Registry.
-ms.topic: concept-article
-ms.date: 2025-03-27T00:00:00.0000000Z
-locale: en-us
-document_id: 50fe9d43-3ba3-c12e-a8d9-496cae2b1ca8
-document_version_independent_id: 23db17de-834d-5750-f0e9-449ea9ffd2dd
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/key-concept-continuous-patching.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/key-concept-continuous-patching
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/key-concept-continuous-patching.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/key-concept-continuous-patching
 platformId: db2f0bfa-c978-1fc9-631b-27af2c36ec15
+source_path: articles/container-registry/key-concept-continuous-patching.md
 ---
 
-# Continuous Patching in Azure Container Registry Key Concepts - Azure Container Registry | Microsoft Learn
+# Continuous Patching in Azure Container Registry Key Concepts - Azure Container Registry
 
 Azure Container Registry's Continuous Patching feature automates the detection and remediation of operating system(OS) level vulnerabilities in container images. By scheduling regular scans with [Trivy](https://trivy.dev/) and applying security fixes using [Copa](https://project-copacetic.github.io/copacetic/website/), you can maintain secure, up-to-date images in your registry—without requiring access to source code or build pipelines. Freely customize the schedule and target images to keep your Azure Container Registry(ACR) environment safe and compliant
 

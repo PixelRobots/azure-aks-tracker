@@ -1,59 +1,12 @@
 ---
-layout: Conceptual
 title: Use a System-Assigned Managed Identity in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/system-assigned-managed-identity
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: This article explains how to enable a system-assigned managed identity on a new or existing AKS cluster, get the principal ID of the system-assigned managed identity, and add a role assignment for the system-assigned managed identity.
-author: schaffererin
-ms.author: schaffererin
-ms.topic: how-to
-ms.subservice: aks-security
-ms.custom:
-- devx-track-azurecli
-- ignite-2023
-ms.date: 2024-06-07T00:00:00.0000000Z
-zone_pivot_groups: azure-cli-or-terraform
-locale: en-us
-document_id: 6587d5ce-5e07-4dc9-b86e-499ad10ebed1
-document_version_independent_id: 29a4f6d1-ae55-8fa2-a7f9-e9b84c4db384
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/system-assigned-managed-identity.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/system-assigned-managed-identity
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/system-assigned-managed-identity.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/system-assigned-managed-identity
 platformId: 1720ac42-4a31-6542-bbcf-c792aa850ed4
+source_path: articles/aks/system-assigned-managed-identity.md
 ---
 
-# Use a System-Assigned Managed Identity in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Use a System-Assigned Managed Identity in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 This article explains how to enable a system-assigned managed identity on a new or existing AKS cluster, get the principal ID of the system-assigned managed identity, and add a role assignment for the system-assigned managed identity.
 

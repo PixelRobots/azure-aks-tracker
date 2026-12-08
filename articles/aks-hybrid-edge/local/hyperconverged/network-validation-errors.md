@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot network validation errors | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/network-validation-errors
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Learn how to troubleshoot general network validation errors in AKS.
-author: schaffererin
-ms.author: schaffererin
-ms.topic: troubleshooting
-ms.date: 2026-09-01T00:00:00.0000000Z
-ms.reviewer: srikantsarwa
-ms.lastreviewed: 2025-07-16T00:00:00.0000000Z
-ms.custom: hyperconverged
-locale: en-us
-document_id: d06ee96c-9501-3258-1046-b6c34e32281e
-document_version_independent_id: fce7088b-9f21-f2d9-32cf-72e070314f56
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/local/hyperconverged/network-validation-errors.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../../aks/toc.json
-asset_id: aks-hybrid-edge/local/hyperconverged/network-validation-errors
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/local/hyperconverged/network-validation-errors.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/network-validation-errors
 platformId: edb8e1fe-7d93-acc6-8f2f-689cdeb48fa8
+source_path: articles/aks-hybrid-edge/local/hyperconverged/network-validation-errors.md
 ---
 
-# Troubleshoot network validation errors | Microsoft Learn
+# Troubleshoot network validation errors
 
 This article describes how to identify and resolve various network validation errors you might encounter during cluster creation. The article emphasizes the importance of pre-checks for early issue detection. These errors are detected by pre-checks designed to highlight issues early, allowing for easier resolution before the cluster is created.
 

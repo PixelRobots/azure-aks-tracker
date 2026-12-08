@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Azure Arc-enabled Kubernetes system requirements - Azure Arc | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/system-requirements
-breadcrumb_path: ../../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: davidsmatlak
-learn_banner_products:
-- azure
-ms.reviewer: davidsmatlak
-ms.author: ponatara
-ms.service: azure-arc
-ms.subservice: azure-arc-kubernetes
-ms.date: 2024-10-08T00:00:00.0000000Z
-ms.topic: concept-article
-ms.custom: devx-track-azurepowershell
 description: Learn about the system requirements to connect Kubernetes clusters to Azure Arc.
-locale: en-us
-document_id: 672f6b09-6e35-235a-3c06-f296eff11ac6
-document_version_independent_id: 7e4b01dc-3d33-8acd-84c7-86c083df5a76
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/system-requirements.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-interactive_type: azurepowershell,azurecli
-toc_rel: toc.json
-asset_id: azure-arc/kubernetes/system-requirements
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-arc/kubernetes/system-requirements.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/system-requirements
 platformId: 8760f7fe-d5f0-0955-f798-66b9572ddbac
+source_path: articles/azure-arc/kubernetes/system-requirements.md
 ---
 
-# Azure Arc-enabled Kubernetes system requirements - Azure Arc | Microsoft Learn
+# Azure Arc-enabled Kubernetes system requirements - Azure Arc
 
 This article describes the basic requirements for [connecting a Kubernetes cluster to Azure Arc](quickstart-connect-cluster), along with system requirement information related to various Arc-enabled Kubernetes scenarios.
 

@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Configure Azure Files for Azure Kubernetes Service - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/azure-files-aks
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to configure Azure Files as persistent, shared storage for applications running on Azure Kubernetes Service (AKS).
-ms.topic: concept-article
-ms.custom: devx-track-azurecli
-ms.subservice: aks-storage
-ms.date: 2026-10-14T00:00:00.0000000Z
-author: codefinite-vri
-ms.author: vritikanaik
-locale: en-us
-document_id: 11069c5a-6baa-a7bd-77a3-3df97ba4e0a4
-document_version_independent_id: 120d9f99-2cbf-a8c7-a41e-17ced5f4529c
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/azure-files-aks.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/azure-files-aks
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/azure-files-aks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/01a89bec-e73f-4ce0-a00a-ae34ad62e5fe
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50038ab9-5431-4515-9dfc-c24291ef4fce
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/azure-files-aks
 platformId: becf7862-2eed-e55e-4d25-c1ba0b6be946
+source_path: articles/aks/azure-files-aks.md
 ---
 
-# Configure Azure Files for Azure Kubernetes Service - Azure Kubernetes Service | Microsoft Learn
+# Configure Azure Files for Azure Kubernetes Service - Azure Kubernetes Service
 
 Azure Files provides fully managed file shares that applications can access through the Server Message Block (SMB) or Network File System (NFS) protocol. By using the Azure Files Container Storage Interface (CSI) driver, you can mount Azure file shares as persistent volumes in Azure Kubernetes Service (AKS).
 

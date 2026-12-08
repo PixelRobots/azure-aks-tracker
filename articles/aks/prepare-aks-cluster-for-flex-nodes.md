@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Prepare an AKS cluster for flex nodes (preview) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/prepare-aks-cluster-for-flex-nodes
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to prepare a public or private AKS cluster, save its resource ID, and verify API server access for flex nodes.
-ms.topic: how-to
-ms.date: 2026-09-22T00:00:00.0000000Z
-author: leslielin-5
-ms.author: leslielin
-ms.subservice: aks-nodes
-ai-usage: ai-assisted
-locale: en-us
-document_id: d577bc81-b684-07b3-3730-cb1b681dc6c1
-document_version_independent_id: 5c8b1c10-4799-5d2c-cf44-ef9bee2588f8
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/prepare-aks-cluster-for-flex-nodes.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/prepare-aks-cluster-for-flex-nodes
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/prepare-aks-cluster-for-flex-nodes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/prepare-aks-cluster-for-flex-nodes
 platformId: 8e1c506b-5c74-5c4b-9259-b071ab481550
+source_path: articles/aks/prepare-aks-cluster-for-flex-nodes.md
 ---
 
-# Prepare an AKS cluster for flex nodes (preview) - Azure Kubernetes Service | Microsoft Learn
+# Prepare an AKS cluster for flex nodes (preview) - Azure Kubernetes Service
 
 Important
 

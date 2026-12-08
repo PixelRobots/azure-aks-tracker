@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Pod sandboxing on Azure Kubernetes Service (AKS) considerations - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/considerations-pod-sandboxing
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn about resource management, memory management, CPU management, and security considerations for pod sandboxing on Azure Kubernetes Service (AKS).
-ms.topic: how-to
-ms.subservice: aks-security
-ms.custom: devx-track-azurecli, ignite-2025
-ms.date: 2026-11-18T00:00:00.0000000Z
-ms.author: allyford
-author: allyford
-ai-usage: ai-assisted
-locale: en-us
-document_id: 8a07350d-583d-d6a6-4de1-30ef76150f46
-document_version_independent_id: f82770ab-952b-2d68-f105-1e70e51f5b30
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/considerations-pod-sandboxing.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/considerations-pod-sandboxing
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/considerations-pod-sandboxing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/considerations-pod-sandboxing
 platformId: 865c0b42-7983-052c-59e1-148a80d22043
+source_path: articles/aks/considerations-pod-sandboxing.md
 ---
 
-# Pod sandboxing on Azure Kubernetes Service (AKS) considerations - Azure Kubernetes Service | Microsoft Learn
+# Pod sandboxing on Azure Kubernetes Service (AKS) considerations - Azure Kubernetes Service
 
 Pod sandboxing on Azure Kubernetes Service (AKS) has resource management, memory management, CPU management, and security considerations.
 

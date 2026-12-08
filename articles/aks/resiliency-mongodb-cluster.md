@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Load test MongoDB cluster on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/resiliency-mongodb-cluster
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: In this article, you learn how to test resiliency of MongoDB cluster on Azure Kubernetes Service (AKS) using sample client app.
-ms.topic: how-to
-ms.date: 2025-01-07T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.custom: stateful-workloads, aks-data-messaging
-locale: en-us
-document_id: 86d6c409-90a6-5e89-a79e-d937c75ed43c
-document_version_independent_id: 30782f99-6ab4-90a6-8318-dcac3da084b9
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/resiliency-mongodb-cluster.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/resiliency-mongodb-cluster
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/resiliency-mongodb-cluster.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/resiliency-mongodb-cluster
 platformId: d19a6ba8-e70f-2359-1c76-8b5e97a7f33b
+source_path: articles/aks/resiliency-mongodb-cluster.md
 ---
 
-# Load test MongoDB cluster on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Load test MongoDB cluster on Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 After deploying the MongoDB cluster on AKS using the Percona Operator for MongoDB and installing `mongo-express` on your cluster to interact with MongoDB, you test the resiliency of the MongoDB cluster in several scenarios. This tutorial builds upon the MongoDB cluster deployment and MongoDB cluster validation covered in previous guides.
 

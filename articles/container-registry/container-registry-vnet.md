@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Restrict Access to Azure Container Registry Using Service Endpoints - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-vnet
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Restrict access to an Azure container registry using a service endpoint in an Azure virtual network.
-ms.topic: how-to
-ms.custom: devx-track-azurecli
-ms.date: 2023-10-31T00:00:00.0000000Z
-locale: en-us
-document_id: 5bb583eb-86b2-5383-350c-985f66de2dd6
-document_version_independent_id: d08f5439-4db8-f9d0-eeb4-c1f4656fe0fa
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-vnet.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/container-registry-vnet
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/container-registry-vnet.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-vnet
 platformId: 55338a1a-4622-fb6a-4b9f-455ebdee7dfe
+source_path: articles/container-registry/container-registry-vnet.md
 ---
 
-# Restrict Access to Azure Container Registry Using Service Endpoints - Azure Container Registry | Microsoft Learn
+# Restrict Access to Azure Container Registry Using Service Endpoints - Azure Container Registry
 
 [Azure Virtual Network](/en-us/azure/virtual-network/virtual-networks-overview) provides secure, private networking for your Azure and on-premises resources. By using a [service endpoint](/en-us/azure/virtual-network/virtual-network-service-endpoints-overview), you can secure your container registry's public IP address to only your virtual network. This endpoint gives traffic an optimal route to the resource over the Azure backbone network. The identities of the virtual network and the subnet are also transmitted with each request.
 

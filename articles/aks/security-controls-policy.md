@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Azure Policy Regulatory Compliance controls for Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/security-controls-policy
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Lists Azure Policy Regulatory Compliance controls available for Azure Kubernetes Service (AKS). These built-in policy definitions provide common approaches to managing the compliance of your Azure resources.
-ms.date: 2024-02-06T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.topic: sample
-ms.subservice: aks-security
-ms.custom: subject-policy-compliancecontrols
-locale: en-us
-document_id: 21d998f3-65a3-7c55-3f0f-dfa2c5e1e8ac
-document_version_independent_id: 0caf0941-dea7-ef99-85ce-d2eeb5c45c3a
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/security-controls-policy.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/security-controls-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/security-controls-policy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/eea02214-631d-404a-92d1-5a3357c32a26
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f42c31d7-eed9-43b7-9757-54caffb53cdc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/security-controls-policy
 platformId: ca009903-cfb6-90b8-42cb-82481f03a95b
+source_path: articles/aks/security-controls-policy.md
 ---
 
-# Azure Policy Regulatory Compliance controls for Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Azure Policy Regulatory Compliance controls for Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 [Regulatory Compliance in Azure Policy](/en-us/azure/governance/policy/concepts/regulatory-compliance) provides initiative definitions (*built-ins*) created and managed by Microsoft, for the compliance domains and security controls related to different compliance standards. This page lists the Azure Kubernetes Service (AKS) compliance domains and security controls.
 

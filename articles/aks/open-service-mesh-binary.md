@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Download the OSM client Library - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/open-service-mesh-binary
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Download and configure the Open Service Mesh (OSM) client library
-ms.topic: concept-article
-ms.subservice: aks-networking
-ms.custom: linux-related-content
-ms.date: 2024-09-25T00:00:00.0000000Z
-ms.author: schaffererin
-author: schaffererin
-zone_pivot_groups: client-operating-system
-locale: en-us
-document_id: 1e5429fc-78bd-76bb-078d-9ac7fbf8fd28
-document_version_independent_id: 6456150f-2431-0c91-c850-eb8fe55a3cfe
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/open-service-mesh-binary.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/open-service-mesh-binary
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/open-service-mesh-binary.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/open-service-mesh-binary
 platformId: a3dede83-da25-ec6c-f20f-ce2560dcbb04
+source_path: articles/aks/open-service-mesh-binary.md
 ---
 
-# Download the OSM client Library - Azure Kubernetes Service | Microsoft Learn
+# Download the OSM client Library - Azure Kubernetes Service
 
 This article shows how to download the OSM client library to operate and configure the OSM add-on for Azure Kubernetes Service (AKS) and how to configure the binary for your environment.
 

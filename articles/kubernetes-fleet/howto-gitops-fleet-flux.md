@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: GitOps-based deployments with Azure Kubernetes Fleet Manager and Flux | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/howto-gitops-fleet-flux
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
 description: Learn how Fleet Manager can use the Flux v2 GitOps extension model to deploy applications across multiple clusters and tenant boundaries using Git and OCI sources.
-ms.date: 2026-11-08T00:00:00.0000000Z
-ms.topic: concept-article
-author: sjwaight
-ms.author: simonwaight
-ms.service: azure-kubernetes-fleet-manager
-ms.custom: devx-track-azurecli, references-regions
-ai-usage: ai-assisted
-locale: en-us
-document_id: 7d8e3fe1-b1b7-7626-fe6c-eba0313915bf
-document_version_independent_id: 513f071c-e0ea-5f13-51cc-1ebd7d7ec162
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/kubernetes-fleet/howto-gitops-fleet-flux.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: kubernetes-fleet/howto-gitops-fleet-flux
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/kubernetes-fleet/howto-gitops-fleet-flux.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
+canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/howto-gitops-fleet-flux
 platformId: f1cc5f12-1dc7-764e-508c-bd93ea6a45b3
+source_path: articles/kubernetes-fleet/howto-gitops-fleet-flux.md
 ---
 
-# GitOps-based deployments with Azure Kubernetes Fleet Manager and Flux | Microsoft Learn
+# GitOps-based deployments with Azure Kubernetes Fleet Manager and Flux
 
 **Applies to**: ✔️ Fleet Manager with hub cluster
 

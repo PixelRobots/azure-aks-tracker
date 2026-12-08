@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: API Server VNet Integration in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/api-server-vnet-integration
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to use API Server VNet Integration in Azure Kubernetes Service (AKS), including AKS Automatic where it's preconfigured and AKS Standard where you enable it explicitly.
-author: schaffererin
-ms.author: schaffererin
-ms.subservice: aks-networking
-ms.topic: how-to
-ms.date: 2026-04-15T00:00:00.0000000Z
-ms.custom: references_regions, devx-track-azurecli
-locale: en-us
-document_id: 5c8d52f7-77c7-03f6-39b6-64d2efe5fd0a
-document_version_independent_id: b8795965-fb37-b865-2a88-b1ce5b5454a7
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/api-server-vnet-integration.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/api-server-vnet-integration
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/api-server-vnet-integration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/api-server-vnet-integration
 platformId: a184a442-7b03-08e1-dc6f-311dc8790920
+source_path: articles/aks/api-server-vnet-integration.md
 ---
 
-# API Server VNet Integration in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# API Server VNet Integration in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 **Applies to**: ✔️ AKS Automatic ✔️ AKS Standard
 

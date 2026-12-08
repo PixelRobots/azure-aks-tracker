@@ -1,49 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot InsufficientSubnetSize error code in AKS - Azure | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/connectivity/insufficientsubnetsize-error-advanced-networking
-breadcrumb_path: /support/breadcrumb/toc.json
-feedback_system: Standard
-recommendations: true
-uhfHeaderId: Azure
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-manager: dcscontentpm
-audience: itpro
-author: kaushika-msft
-ms.author: kaushika
-ms.topic: troubleshooting
 description: Fix the InsufficientSubnetSize error in AKS advanced networking. Learn how to restore subnet IP capacity and deploy your cluster successfully today.
-ms.date: 2026-11-02T00:00:00.0000000Z
-ms.reviewer: chiragpa, nickoman, v-leedennis, jotavar, kaushika
-ms.service: azure-kubernetes-service
-ms.custom: sap:Connectivity
-ai-usage: ai-assisted
-locale: en-us
-document_id: c55da4b6-33fb-a282-a9db-85224be315bc
-document_version_independent_id: c55da4b6-33fb-a282-a9db-85224be315bc
-original_content_git_url: https://github.com/MicrosoftDocs/SupportArticles-docs-pr/blob/live/support/azure/azure-kubernetes/connectivity/insufficientsubnetsize-error-advanced-networking.md
-site_name: Docs
-depot_name: MSDN.support1-docset
-page_type: conceptual
-toc_rel: ../toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.support1-docset/{branchName}{pdfName}
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: azure/azure-kubernetes/connectivity/insufficientsubnetsize-error-advanced-networking
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: support/azure/azure-kubernetes/connectivity/insufficientsubnetsize-error-advanced-networking.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/connectivity/insufficientsubnetsize-error-advanced-networking
 platformId: c032dc9a-b7b2-9f1f-a593-7c5f05e3ec39
+source_path: support/azure/azure-kubernetes/connectivity/insufficientsubnetsize-error-advanced-networking.md
 ---
 
-# Troubleshoot InsufficientSubnetSize error code in AKS - Azure | Microsoft Learn
+# Troubleshoot InsufficientSubnetSize error code in AKS - Azure
 
 ## Summary
 

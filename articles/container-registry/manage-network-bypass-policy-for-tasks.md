@@ -1,50 +1,12 @@
 ---
-layout: Conceptual
 title: Manage network bypass policy for tasks - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/manage-network-bypass-policy-for-tasks
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: This article provides guidance on managing network bypass policy for ACR tasks.
-ms.topic: how-to
-ms.date: 2025-05-15T00:00:00.0000000Z
-locale: en-us
-document_id: a9ae624f-cef0-f678-4571-ae1d45e166fc
-document_version_independent_id: 8d2d7ed9-4f9c-c3f5-eea7-4254c6ab1400
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/manage-network-bypass-policy-for-tasks.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/manage-network-bypass-policy-for-tasks
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/manage-network-bypass-policy-for-tasks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/manage-network-bypass-policy-for-tasks
 platformId: 83d04fb2-19c2-dfdd-ab12-d48d33548915
+source_path: articles/container-registry/manage-network-bypass-policy-for-tasks.md
 ---
 
-# Manage network bypass policy for tasks - Azure Container Registry | Microsoft Learn
+# Manage network bypass policy for tasks - Azure Container Registry
 
 The ACR tasks `networkRuleBypassAllowedForTasks` setting is a policy setting that allows customers to opt in to network bypass for tasks. As discussed in [ACR trusted services](allow-access-trusted-services), some users require network restricted access to a container registry. This network restriction allows for certain services or identities to bypass network controls based on defined rule access.
 
@@ -64,8 +26,8 @@ To enable the network rule bypass policy setting on your registry, run the follo
 
 ```azurecli
 registry="myregistry"
-resourceGroup="myresourcegroup"  
- 
+resourceGroup="myresourcegroup"  
+ 
 az resource update \
 --namespace Microsoft.ContainerRegistry \
 --resource-type registries \
@@ -80,10 +42,10 @@ To disable the network rule bypass policy setting on your registry, run the foll
 ```azurecli
 registry="myregistry"
 resourceGroup="myresourcegroup"
- 
+ 
 az resource update \
 --namespace Microsoft.ContainerRegistry \
---resource-type registries \ --name $registry \
+--resource-type registries \ --name $registry \
 --resource-group $resourceGroup \
 --api-version 2025-06-01-preview \
 --set properties.networkRuleBypassAllowedForTasks=false
@@ -93,7 +55,7 @@ You can check the status of the setting using the following command:
 
 ```azurecli
 registry="myregistry"
-resourceGroup="myresourcegroup"  
+resourceGroup="myresourcegroup"  
 
 az resource show \  
 --namespace Microsoft.ContainerRegistry \  
@@ -162,7 +124,7 @@ az acr task run \
 
 ```azurecli
 registry="myregistry"
-resourceGroup="myresourcegroup"  
+resourceGroup="myresourcegroup"  
 
 az resource update \
 --namespace Microsoft.ContainerRegistry \

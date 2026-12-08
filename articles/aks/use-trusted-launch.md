@@ -1,60 +1,12 @@
 ---
-layout: Conceptual
 title: Trusted Launch with Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-trusted-launch
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how Trusted Launch protects the Azure Kubernetes Cluster (AKS) nodes against boot kits, rootkits, and kernel-level malware.
-ms.topic: how-to
-ms.custom: devx-track-azurecli
-ms.subservice: aks-security
-ms.date: 2026-11-17T00:00:00.0000000Z
-ai-usage: ai-assisted
-author: allyford
-ms.author: allyford
-zone_pivot_groups: azure-cli-arm-bicep-terraform-portal
-locale: en-us
-document_id: d3399c58-2e65-06a0-fe31-2bf43ce87588
-document_version_independent_id: 62d7c1ae-b9a5-8555-a2f9-b7a0ef0ca8e9
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/use-trusted-launch.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/use-trusted-launch
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/use-trusted-launch.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-trusted-launch
 platformId: 52ac43ef-f87c-4a1f-1e49-89a468b68374
+source_path: articles/aks/use-trusted-launch.md
 ---
 
-# Trusted Launch with Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Trusted Launch with Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 [Trusted Launch](/en-us/azure/virtual-machines/trusted-launch) improves the security of generation 2 virtual machines (VMs) by protecting against advanced and persistent attack techniques. It enables administrators to deploy AKS nodes, which contain the underlying virtual machines, with verified and signed bootloaders, OS kernels, and drivers. By using secure and measured boot, administrators gain insights and confidence of the entire boot chain's integrity.
 

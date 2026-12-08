@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Use Virtual Machines Node Pools in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/virtual-machines-node-pools
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to add multiple Virtual Machine types of a similar family to a Virtual Machines node pool in an AKS cluster.
-ms.topic: how-to
-ms.custom: devx-track-azurecli
-ms.date: 2026-07-28T00:00:00.0000000Z
-ms.author: wilsondarko
-author: wdarko1
-locale: en-us
-document_id: b0816ba3-7445-edd0-7751-65296e400eb7
-document_version_independent_id: 5b8d05eb-273f-e369-a3f5-4c739008b3e3
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/virtual-machines-node-pools.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/virtual-machines-node-pools
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/virtual-machines-node-pools.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/virtual-machines-node-pools
 platformId: ed4bf53b-802f-cb77-3c46-974d52fa46a5
+source_path: articles/aks/virtual-machines-node-pools.md
 ---
 
-# Use Virtual Machines Node Pools in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Use Virtual Machines Node Pools in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 In this article, you'll learn about the new Virtual Machines node pool type for AKS.
 

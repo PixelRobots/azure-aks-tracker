@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Rollback Strategies for Kubernetes Migration on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/kubernetes-migration-rollback-strategies
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Guidance on rollback strategies for Kubernetes migration on Azure Kubernetes Service (AKS)
-ms.topic: overview
-ms.date: 2026-07-10T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.custom: aks-migration
-ms.collection:
-- migration
-ai-usage: ai-assisted
-locale: en-us
-document_id: 9d492cc9-1c18-3ca6-2f78-caf5cc2a757d
-document_version_independent_id: 37ae61bb-28e1-5cca-ad62-b08c06628347
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/kubernetes-migration-rollback-strategies.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/kubernetes-migration-rollback-strategies
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/kubernetes-migration-rollback-strategies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/kubernetes-migration-rollback-strategies
 platformId: 562be98c-96d7-8d9f-c721-1ad2cb2604d7
+source_path: articles/aks/kubernetes-migration-rollback-strategies.md
 ---
 
-# Rollback Strategies for Kubernetes Migration on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Rollback Strategies for Kubernetes Migration on Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 When a Kubernetes migration fails at any stage — traffic cutover, data sync, or infrastructure swap — well-prepared rollback strategies let you revert to your source environment with minimal downtime and clear remediation steps. This guide focuses on practical, AKS-specific rollback patterns for traffic, application, data, and infrastructure layers, with command snippets you can copy and adapt.
 

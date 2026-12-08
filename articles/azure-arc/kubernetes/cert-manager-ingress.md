@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Ingress support for Certificate Management for Azure Arc-enabled Kubernetes - Azure Arc | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/cert-manager-ingress
-breadcrumb_path: ../../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: davidsmatlak
-learn_banner_products:
-- azure
-ms.reviewer: davidsmatlak
-ms.author: ponatara
-ms.service: azure-arc
-ms.subservice: azure-arc-kubernetes
-ms.date: 2026-08-28T00:00:00.0000000Z
-ms.topic: how-to
 description: Learn how to secure external ingress traffic when using Certificate Management for Azure Arc extension.
-locale: en-us
-document_id: 25cdd317-49ee-80ad-983d-4b01061c58e8
-document_version_independent_id: b6b1ddee-3b2d-2215-37f1-fbf30076d73d
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/cert-manager-ingress.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-arc/kubernetes/cert-manager-ingress
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-arc/kubernetes/cert-manager-ingress.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/cert-manager-ingress
 platformId: 48301ae2-757a-893b-5fd3-d4cb47afd8cb
+source_path: articles/azure-arc/kubernetes/cert-manager-ingress.md
 ---
 
-# Ingress support for Certificate Management for Azure Arc-enabled Kubernetes - Azure Arc | Microsoft Learn
+# Ingress support for Certificate Management for Azure Arc-enabled Kubernetes - Azure Arc
 
 You need ingress TLS support if your Kubernetes deployment accepts traffic securely from outside the cluster (and you're working within a zero-trust security model). Certificate Management for Azure Arc extension can observe ingress and gateway resources, create a certificate resource, store the resulting key pair in a Kubernetes secret, and renew it before expiration. The ingress or gateway controller uses that secret to terminate TLS and route traffic to your services.
 

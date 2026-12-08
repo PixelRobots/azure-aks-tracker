@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: eBPF Host Routing with Advanced Container Networking Services (ACNS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/container-network-performance-ebpf-host-routing
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: An overview of eBPF Host Routing on Advanced Container Networking Services with Azure Kubernetes Service (AKS).
-author: sf-msft
-ms.author: samfoo
-ms.subservice: aks-networking
-ms.topic: concept-article
-ms.date: 2025-09-23T00:00:00.0000000Z
-locale: en-us
-document_id: 596c9776-eb3f-dce5-770d-f1e02bd37dda
-document_version_independent_id: 08f423dc-5911-c30c-37c4-2e8a7f32c128
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/container-network-performance-ebpf-host-routing.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/container-network-performance-ebpf-host-routing
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/container-network-performance-ebpf-host-routing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/container-network-performance-ebpf-host-routing
 platformId: 77116777-ca7d-d308-02e6-89b0ca1b56f6
+source_path: articles/aks/container-network-performance-ebpf-host-routing.md
 ---
 
-# eBPF Host Routing with Advanced Container Networking Services (ACNS) - Azure Kubernetes Service | Microsoft Learn
+# eBPF Host Routing with Advanced Container Networking Services (ACNS) - Azure Kubernetes Service
 
 As containerized workloads scale across distributed environments, the need for high-performance, low-latency networking becomes critical. eBPF Host Routing is a performance-focused feature within [Advanced Container Networking Services (ACNS)](advanced-container-networking-services-overview) that uses extended Berkeley Packet Filter (eBPF) technology to optimize traffic flow in Kubernetes clusters. Legacy routing on Kubernetes hosts introduces overhead in the form of iptables and netfilter rule processing in the host network namespace. eBPF Host Routing has benefits over legacy host routing by:
 

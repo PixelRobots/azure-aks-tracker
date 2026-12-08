@@ -1,50 +1,12 @@
 ---
-layout: Conceptual
 title: Report Issues and Request Features for Azure Linux | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/report-issues-request-features
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-manager: kumud
 description: Learn how to report bugs, documentation issues, and security vulnerabilities and make feature requests for Azure Linux.
-author: kavyamsft
-ms.author: schaffererin
-ms.service: microsoft-linux
-ms.custom: linux-related-content
-ms.topic: how-to
-ms.date: 2026-04-27T00:00:00.0000000Z
-locale: en-us
-document_id: e8ec4a46-4000-23a4-70cf-6a8635733636
-document_version_independent_id: 6f08a9d7-d85a-75df-2c2e-d549773402d3
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-linux/report-issues-request-features.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-linux/report-issues-request-features
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-linux/report-issues-request-features.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/report-issues-request-features
 platformId: bf336f63-bf85-1b09-6887-c509411a2226
+source_path: articles/azure-linux/report-issues-request-features.md
 ---
 
-# Report Issues and Request Features for Azure Linux | Microsoft Learn
+# Report Issues and Request Features for Azure Linux
 
 This article explains how to report bugs, documentation issues, and security vulnerabilities, and how to request new features for Azure Linux. Following the guidance here ensures that your issues and requests are routed to the correct channels and can be addressed efficiently.
 

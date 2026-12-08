@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Hyperscale Configuration for Azure Kubernetes Service (AKS) using a Control Plane Scaling Profile (Preview) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/hyperscale-configuration-aks
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Configure a hyperscale AKS cluster using a control plane scaling profile (preview) to ensure predictable performance for large-scale workloads.
-ms.author: schaffererin
-author: schaffererin
-ms.topic: how-to
-ms.date: 2026-08-19T00:00:00.0000000Z
-ms.custom: references_regions
-locale: en-us
-document_id: af3a9c57-8f16-66bb-bf19-37192d4accfb
-document_version_independent_id: 36bad9cd-9021-5395-153c-0412376aecf2
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/hyperscale-configuration-aks.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/hyperscale-configuration-aks
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/hyperscale-configuration-aks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/hyperscale-configuration-aks
 platformId: 698ac16c-c239-3f20-3bf3-7733f9b11e6c
+source_path: articles/aks/hyperscale-configuration-aks.md
 ---
 
-# Hyperscale Configuration for Azure Kubernetes Service (AKS) using a Control Plane Scaling Profile (Preview) - Azure Kubernetes Service | Microsoft Learn
+# Hyperscale Configuration for Azure Kubernetes Service (AKS) using a Control Plane Scaling Profile (Preview) - Azure Kubernetes Service
 
 By default, Azure Kubernetes Service (AKS) uses the standard control plane scaling behavior, which dynamically adjusts capacity based on cluster needs. This default mode is suitable for most workloads. For workloads that require guaranteed control plane capacity, high Kubernetes API request concurrency, high pod scheduling throughput, or consistent performance across large node counts, enable hyperscale configuration.
 

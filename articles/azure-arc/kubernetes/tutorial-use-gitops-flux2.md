@@ -1,59 +1,12 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Deploy applications using GitOps with Flux v2 - Azure Arc | Microsoft Learn'
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/tutorial-use-gitops-flux2
-breadcrumb_path: ../../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: davidsmatlak
-learn_banner_products:
-- azure
-ms.reviewer: davidsmatlak
-ms.author: ponatara
-ms.service: azure-arc
-ms.subservice: azure-arc-kubernetes
 description: This tutorial shows how to use GitOps with Flux v2 to manage configuration and application deployment in Azure Arc and AKS clusters.
-ms.date: 2026-08-24T00:00:00.0000000Z
-ms.topic: tutorial
-ms.custom:
-- template-tutorial
-- devx-track-azurecli
-- references_regions
-- sfi-image-nochange
-locale: en-us
-document_id: 4d674084-1d8f-b845-9781-d3a144ecfe9b
-document_version_independent_id: b4b5514f-1b86-5851-5e2f-ef3b592b9600
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/tutorial-use-gitops-flux2.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-arc/kubernetes/tutorial-use-gitops-flux2
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-arc/kubernetes/tutorial-use-gitops-flux2.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/tutorial-use-gitops-flux2
 platformId: e11d66b7-4043-14bf-d036-0ec9698cea43
+source_path: articles/azure-arc/kubernetes/tutorial-use-gitops-flux2.md
 ---
 
-# Tutorial: Deploy applications using GitOps with Flux v2 - Azure Arc | Microsoft Learn
+# Tutorial: Deploy applications using GitOps with Flux v2 - Azure Arc
 
 This tutorial describes how to use GitOps in a Kubernetes cluster. GitOps with Flux v2 is a [cluster extension](conceptual-extensions) for Azure Arc-enabled Kubernetes clusters or Azure Kubernetes Service (AKS) clusters. After you install the `microsoft.flux` cluster extension, you can create one or more `fluxConfigurations` resources that sync your Git repository sources to the cluster and reconcile the cluster to the desired state. By using GitOps, you can use your Git repository as the source of truth for cluster configuration and application deployment.
 

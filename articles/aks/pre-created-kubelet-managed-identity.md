@@ -1,59 +1,12 @@
 ---
-layout: Conceptual
 title: Use a Pre-Created Kubelet Managed Identity in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/pre-created-kubelet-managed-identity
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: This article explains how to enable a pre-created kubelet managed identity on a new or existing AKS cluster, get the properties of the kubelet managed identity, and add a role assignment for the kubelet managed identity.
-author: schaffererin
-ms.author: schaffererin
-ms.topic: how-to
-ms.subservice: aks-security
-ms.custom:
-- devx-track-azurecli
-- ignite-2023
-ms.date: 2024-06-07T00:00:00.0000000Z
-zone_pivot_groups: azure-cli-or-terraform
-locale: en-us
-document_id: 6801b57a-3671-0bd9-54d0-532662a7d2fe
-document_version_independent_id: d09015d5-29c1-072d-1eb8-75abd7d7b28f
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/pre-created-kubelet-managed-identity.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/pre-created-kubelet-managed-identity
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/pre-created-kubelet-managed-identity.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/pre-created-kubelet-managed-identity
 platformId: 0bd70774-9517-c58b-4620-9fd83bbed9b0
+source_path: articles/aks/pre-created-kubelet-managed-identity.md
 ---
 
-# Use a Pre-Created Kubelet Managed Identity in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Use a Pre-Created Kubelet Managed Identity in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 This article explains how to enable a pre-created kubelet managed identity on a new or existing AKS cluster, get the properties of the kubelet managed identity, and add a role assignment for the kubelet managed identity.
 

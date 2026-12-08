@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Multi-site hosting with Application Gateway for Containers - Ingress API | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-multiple-site-hosting-ingress-api
-breadcrumb_path: /azure/bread/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/148/azure-application-gateway/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/8ae9bf04-8326-ec11-b6e6-000d3a4f0789?c=8d429912-8326-ec11-b6e6-000d3a4f0789
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: mbender
 description: Learn how to host multiple sites with Application Gateway for Containers using the Ingress API.
-services: application-gateway
-author: mbender-ms
-ms.service: azure-application-gateway-containers
-ms.topic: how-to
-ms.date: 2024-11-05T00:00:00.0000000Z
-ms.author: mbender
-locale: en-us
-document_id: dfbbb18f-dfa2-210c-1a5c-f7e46f8526f6
-document_version_independent_id: 26684150-8201-5983-be18-be99e900c09b
-original_content_git_url: https://github.com/MicrosoftDocs/azure-docs-pr/blob/live/articles/application-gateway/for-containers/how-to-multiple-site-hosting-ingress-api.md
-site_name: Docs
-depot_name: Azure.azure-documents
-page_type: conceptual
-toc_rel: toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/Azure.azure-documents/{branchName}{pdfName}
-asset_id: application-gateway/for-containers/how-to-multiple-site-hosting-ingress-api
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/application-gateway/for-containers/how-to-multiple-site-hosting-ingress-api.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d4cf20b3-3e54-4ed9-8b09-370a52eee81b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f98c9a19-e481-4f15-8047-76b641e6ed57
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9ecc2643-be13-4271-a1f4-87114737d63a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f5685781-a4fd-40f1-8126-59abde4643bf
+canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-multiple-site-hosting-ingress-api
 platformId: a1c33b39-275c-551c-a805-d3fc4b68b341
+source_path: articles/application-gateway/for-containers/how-to-multiple-site-hosting-ingress-api.md
 ---
 
-# Multi-site hosting with Application Gateway for Containers - Ingress API | Microsoft Learn
+# Multi-site hosting with Application Gateway for Containers - Ingress API
 
 This document helps you set up an example application that uses the Ingress API to demonstrate hosting multiple sites on the same Kubernetes Ingress resource / Application Gateway for Containers frontend. Steps are provided to:
 

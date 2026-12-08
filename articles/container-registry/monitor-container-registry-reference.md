@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Monitoring Data Reference for Azure Container Registry - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/monitor-container-registry-reference
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: jeburke
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: jeburke
-ms.service: azure-container-registry
 description: Access essential reference material for monitoring Azure Container Registry, including metrics, logs, and activity logs for comprehensive insights.
-ms.date: 2026-10-09T00:00:00.0000000Z
-ms.custom: horz-monitor, subject-monitoring
-ms.topic: reference
-ai-usage: ai-assisted
-locale: en-us
-document_id: 2980c5e5-8758-47d6-4b9c-1858d41d5e47
-document_version_independent_id: 785d9f4d-d5da-24be-7536-48b65da04ba5
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/monitor-container-registry-reference.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/monitor-container-registry-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/monitor-container-registry-reference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/monitor-container-registry-reference
 platformId: 5473cbdf-87a8-0677-4e19-2d2316a8103b
+source_path: articles/container-registry/monitor-container-registry-reference.md
 ---
 
-# Monitoring Data Reference for Azure Container Registry - Azure Container Registry | Microsoft Learn
+# Monitoring Data Reference for Azure Container Registry - Azure Container Registry
 
 This article contains all the monitoring reference information for this service.
 

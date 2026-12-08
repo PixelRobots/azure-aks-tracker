@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Verify Container Image Signatures with Ratify and Azure Policy - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tutorial-verify-with-ratify-aks
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: yizha1
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: yizha1
-ms.service: security
 description: Learn how to set up Ratify and Azure policies on Azure Kubernetes Service (AKS) clusters to verify container image signatures during deployment.
-ms.topic: how-to
-ms.date: 2025-09-24T00:00:00.0000000Z
-locale: en-us
-document_id: 9eff1c04-56f8-9519-0dd0-d20fdd2eb45f
-document_version_independent_id: 4bd7fa96-479f-018d-0752-81a67762933e
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-tutorial-verify-with-ratify-aks.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/container-registry-tutorial-verify-with-ratify-aks
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/container-registry-tutorial-verify-with-ratify-aks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tutorial-verify-with-ratify-aks
 platformId: 857c54b0-5624-2db6-2620-ed12eff955e4
+source_path: articles/container-registry/container-registry-tutorial-verify-with-ratify-aks.md
 ---
 
-# Verify Container Image Signatures with Ratify and Azure Policy - Azure Container Registry | Microsoft Learn
+# Verify Container Image Signatures with Ratify and Azure Policy - Azure Container Registry
 
 Container security is crucial in the cloud-native landscape to help protect workloads. To enhance security throughout the lifecycle of container images, Microsoft introduced the [Containers Secure Supply Chain (CSSC) framework](/en-us/azure/security/container-secure-supply-chain/articles/container-secure-supply-chain-implementation/containers-secure-supply-chain-overview). In the Deploy stage of the framework, container images are deployed to production environments, such as Azure Kubernetes Service (AKS) clusters.
 

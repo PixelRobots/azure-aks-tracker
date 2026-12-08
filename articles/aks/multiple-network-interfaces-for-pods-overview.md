@@ -1,50 +1,12 @@
 ---
-layout: Conceptual
 title: Multi-NIC Pods on Azure Kubernetes Service (AKS) (Preview) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/multiple-network-interfaces-for-pods-overview
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn about multi-NIC pod support in AKS using Dynamic Resource Allocation (DRA) and the DRAnet network driver to attach secondary network interfaces to pods.
-ms.topic: concept-article
-ms.date: 2026-06-16T00:00:00.0000000Z
-ms.author: josephyostos
-author: JosephYostos
-locale: en-us
-document_id: d58bbff2-36d7-bea4-fc2d-112579453f29
-document_version_independent_id: f6f8f668-59b1-e1d7-ecfe-f1281a695205
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/multiple-network-interfaces-for-pods-overview.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/multiple-network-interfaces-for-pods-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/multiple-network-interfaces-for-pods-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/multiple-network-interfaces-for-pods-overview
 platformId: afb2b5e3-06e8-b85b-9e09-674efa992539
+source_path: articles/aks/multiple-network-interfaces-for-pods-overview.md
 ---
 
-# Multi-NIC Pods on Azure Kubernetes Service (AKS) (Preview) - Azure Kubernetes Service | Microsoft Learn
+# Multi-NIC Pods on Azure Kubernetes Service (AKS) (Preview) - Azure Kubernetes Service
 
 By using multi-NIC pod support in Azure Kubernetes Service (AKS), you can attach one or more secondary network interfaces to pods running on your cluster, along with the standard CNI-assigned primary interface. This capability uses Kubernetes [Dynamic Resource Allocation (DRA)](https://kubernetes.io/docs/concepts/scheduling-eviction/dynamic-resource-allocation/) and a managed [DRAnet network driver](https://github.com/kubernetes-sigs/dranet), which automatically discover and inject secondary NICs into pods at runtime.
 

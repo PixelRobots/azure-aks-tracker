@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: AKS cluster creation fails on Azure Local 2511 or 2512 after upgrade from 2510 | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/cluster-create-fails-after-azure-local-upgrade
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Learn how to troubleshoot and resolve an issue where new AKS cluster creation fails after upgrading Azure Local from version 2510 to 2511 or 2512.
-ms.topic: troubleshooting
-author: schaffererin
-ms.author: schaffererin
-ms.date: 2026-09-01T00:00:00.0000000Z
-ms.lastreviewed: 2026-01-26T00:00:00.0000000Z
-ms.custom: hyperconverged
-locale: en-us
-document_id: 989f4a17-d8f8-699a-1ce7-c9c3b5c95aee
-document_version_independent_id: 2f06c341-1e2c-4c46-a0f8-46a703f527c3
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/local/hyperconverged/cluster-create-fails-after-azure-local-upgrade.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../../aks/toc.json
-asset_id: aks-hybrid-edge/local/hyperconverged/cluster-create-fails-after-azure-local-upgrade
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/local/hyperconverged/cluster-create-fails-after-azure-local-upgrade.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/cluster-create-fails-after-azure-local-upgrade
 platformId: c6ad3c2c-e913-bc7d-f24a-cc7fd6088b85
+source_path: articles/aks-hybrid-edge/local/hyperconverged/cluster-create-fails-after-azure-local-upgrade.md
 ---
 
-# AKS cluster creation fails on Azure Local 2511 or 2512 after upgrade from 2510 | Microsoft Learn
+# AKS cluster creation fails on Azure Local 2511 or 2512 after upgrade from 2510
 
 After you upgrade Azure Local from version 2510 to 2511 or 2512, new AKS cluster creation fails while existing clusters and other operations continue to work normally.
 

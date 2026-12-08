@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Customize cluster egress with outbound types in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/egress-outboundtype
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to define a custom egress route in Azure Kubernetes Service (AKS).
-author: schaffererin
-ms.subservice: aks-networking
-ms.author: schaffererin
-ms.topic: how-to
-ms.date: 2026-09-28T00:00:00.0000000Z
-ai-usage: ai-assisted
-locale: en-us
-document_id: 50619fa7-4a03-d6d0-ad3c-4868143b76fb
-document_version_independent_id: e0604f0b-ed0f-913b-5d8b-3a874b3a75de
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/egress-outboundtype.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/egress-outboundtype
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/egress-outboundtype.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f98c9a19-e481-4f15-8047-76b641e6ed57
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f5685781-a4fd-40f1-8126-59abde4643bf
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/egress-outboundtype
 platformId: 232436ce-051a-3f33-8d1a-51f94afa9c89
+source_path: articles/aks/egress-outboundtype.md
 ---
 
-# Customize cluster egress with outbound types in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Customize cluster egress with outbound types in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 Important
 

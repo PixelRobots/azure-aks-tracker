@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Use managed Kueue extension with the cluster autoscaler on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-managed-kueue-extension-with-the-cluster-autoscaler-on-aks
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to use the managed Kueue extension with the AKS cluster autoscaler to autoscale your AI workloads.
-ms.topic: how-to
-ms.date: 2026-10-28T00:00:00.0000000Z
-author: AaronLiChen
-ms.author: lichen5
-ms.reviewer: josebl
-ms.custom: stateful-workloads
-ai-usage: ai-assisted
-locale: en-us
-document_id: 2945c0e8-f98c-faef-8612-250fb33d9ad0
-document_version_independent_id: d5c3d80e-c9f0-0eaa-ad9c-61362ff3cc28
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/use-managed-kueue-extension-with-the-cluster-autoscaler-on-aks.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/use-managed-kueue-extension-with-the-cluster-autoscaler-on-aks
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/use-managed-kueue-extension-with-the-cluster-autoscaler-on-aks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-managed-kueue-extension-with-the-cluster-autoscaler-on-aks
 platformId: 6de4068b-0308-85cf-6150-aa9afb628ed2
+source_path: articles/aks/use-managed-kueue-extension-with-the-cluster-autoscaler-on-aks.md
 ---
 
-# Use managed Kueue extension with the cluster autoscaler on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Use managed Kueue extension with the cluster autoscaler on Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 In this article, you pair the [managed Kueue extension](install-the-managed-kueue-extension-on-aks) with the Azure Kubernetes Service (AKS) [cluster autoscaler](cluster-autoscaler-overview) to request or provision capacity before batch jobs are admitted. Create jobs with `suspend: true` and a queue label. Kueue creates a Kubernetes [ProvisioningRequest](https://github.com/kubernetes-sigs/cluster-autoscaler/tree/main/pkg/provisioningrequest) on their behalf. The cluster autoscaler can scale up the node pool's virtual machine scale set (VMSS) to satisfy the request.
 

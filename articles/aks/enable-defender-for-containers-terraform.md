@@ -1,59 +1,12 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Use Terraform for Defender for Containers on Azure - Azure Kubernetes Service | Microsoft Learn'
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/enable-defender-for-containers-terraform
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Use Terraform to deploy an AKS cluster, enable Microsoft Defender for Containers at the subscription level, and verify runtime protection.
-author: schaffererin
-ms.author: schaffererin
-ms.topic: quickstart
-ms.custom: devx-track-terraform
-ms.date: 2026-08-31T00:00:00.0000000Z
-content_well_notification:
-- AI-contribution
-ai-usage: ai-assisted
-locale: en-us
-document_id: cdb6a918-8b27-f369-4e56-05ba27c3a235
-document_version_independent_id: d17fb683-a6ab-7653-2dd1-826cabb7e1d8
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/enable-defender-for-containers-terraform.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/enable-defender-for-containers-terraform
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/enable-defender-for-containers-terraform.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/enable-defender-for-containers-terraform
 platformId: 3b79d37e-6467-9d1a-798d-988de38f85cc
+source_path: articles/aks/enable-defender-for-containers-terraform.md
 ---
 
-# Quickstart: Use Terraform for Defender for Containers on Azure - Azure Kubernetes Service | Microsoft Learn
+# Quickstart: Use Terraform for Defender for Containers on Azure - Azure Kubernetes Service
 
 Microsoft Defender for Containers is a cloud workload protection plan in Microsoft Defender for Cloud that provides security monitoring, vulnerability assessment, and threat detection for your Kubernetes environments. In this quickstart, you use Terraform to enable the Defender for Containers plan at the subscription level and deploy an Azure Kubernetes Service (AKS) cluster with Microsoft Defender security monitoring connected to a Log Analytics workspace.
 

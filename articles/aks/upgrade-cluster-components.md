@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Overview of Upgrading Azure Kubernetes Service (AKS) Clusters and Components - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/upgrade-cluster-components
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn about the various upgradeable components of an Azure Kubernetes Service (AKS) cluster and how to maintain them.
-author: schaffererin
-ms.author: schaffererin
-ms.topic: overview
-ms.subservice: aks-upgrade
-ms.date: 2026-07-07T00:00:00.0000000Z
-locale: en-us
-document_id: af510abc-f52e-91d0-aa8a-01c7d2bfe709
-document_version_independent_id: ffe77e63-938f-c40c-168e-9afbd5d91c49
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/upgrade-cluster-components.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/upgrade-cluster-components
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/upgrade-cluster-components.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/upgrade-cluster-components
 platformId: 53b7d759-4d69-6e93-30de-a47cd8cd04c0
+source_path: articles/aks/upgrade-cluster-components.md
 ---
 
-# Overview of Upgrading Azure Kubernetes Service (AKS) Clusters and Components - Azure Kubernetes Service | Microsoft Learn
+# Overview of Upgrading Azure Kubernetes Service (AKS) Clusters and Components - Azure Kubernetes Service
 
 **Applies to**: ✔️ AKS Automatic ✔️ AKS Standard
 

@@ -1,57 +1,12 @@
 ---
-layout: Conceptual
 title: JWT validation for Application Gateway for Containers | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/jwt-validation
-breadcrumb_path: /azure/bread/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/148/azure-application-gateway/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/8ae9bf04-8326-ec11-b6e6-000d3a4f0789?c=8d429912-8326-ec11-b6e6-000d3a4f0789
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: mbender
 description: Learn how Application Gateway for Containers uses AuthPolicy resources to validate JSON Web Tokens and protect backend applications.
-services: application gateway
-author: mbender-ms
-ms.service: azure-application-gateway-containers
-ms.topic: concept-article
-ms.date: 2026-10-26T00:00:00.0000000Z
-ms.author: mbender
-locale: en-us
-document_id: 368b5b68-a8c6-eb94-82cb-f42ba75a23fe
-document_version_independent_id: 0fd129bb-1220-1085-567f-d1ef79c44180
-original_content_git_url: https://github.com/MicrosoftDocs/azure-docs-pr/blob/live/articles/application-gateway/for-containers/jwt-validation.md
-site_name: Docs
-depot_name: Azure.azure-documents
-page_type: conceptual
-toc_rel: toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/Azure.azure-documents/{branchName}{pdfName}
-asset_id: application-gateway/for-containers/jwt-validation
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/application-gateway/for-containers/jwt-validation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d4cf20b3-3e54-4ed9-8b09-370a52eee81b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e8fdebed-2921-4997-a75a-fa863723a535
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9ecc2643-be13-4271-a1f4-87114737d63a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf1e63a8-325f-42be-b60c-d84a95a42b1f
+canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/jwt-validation
 platformId: 70c566c3-92df-c83a-2bf6-50366dd1fc51
+source_path: articles/application-gateway/for-containers/jwt-validation.md
 ---
 
-# JWT validation for Application Gateway for Containers | Microsoft Learn
+# JWT validation for Application Gateway for Containers
 
 Application Gateway for Containers can authenticate requests before they reach your backend applications. By attaching an `AuthPolicy` resource to an Application Gateway for Containers resource, Gateway, or route, you can centralize JSON Web Token (JWT) validation at the gateway instead of implementing the same validation in every application.
 

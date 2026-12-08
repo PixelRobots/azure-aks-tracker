@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Secure your Azure Kubernetes Service (AKS) deployment - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/secure-aks
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to secure Azure Kubernetes Service (AKS), with best practices for protecting your clusters, nodes, workloads, and data.
-author: msmbaldwin
-ms.author: mbaldwin
-ms.topic: best-practice
-ms.custom: horz-security
-ms.date: 2026-09-11T00:00:00.0000000Z
-ai-usage: ai-generated
-locale: en-us
-document_id: 0f918d42-f63b-78b0-8cd6-d441e179a711
-document_version_independent_id: 921ada2b-9275-0691-8057-98dcdf83c4bc
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/secure-aks.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/secure-aks
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/secure-aks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/secure-aks
 platformId: 6688a338-266a-9d56-e88b-620a5ce05d92
+source_path: articles/aks/secure-aks.md
 ---
 
-# Secure your Azure Kubernetes Service (AKS) deployment - Azure Kubernetes Service | Microsoft Learn
+# Secure your Azure Kubernetes Service (AKS) deployment - Azure Kubernetes Service
 
 Azure Kubernetes Service (AKS) provides a managed Kubernetes environment for deploying and operating containerized applications. Microsoft manages the Kubernetes control plane, while you're responsible for securing the workloads, node configuration, networking, identity, and data in your clusters. When you deploy AKS, it's important to follow security best practices to protect this shared surface across the cluster lifecycle.
 

@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Control access using Microsoft Entra ID and Kubernetes RBAC in AKS Hybrid and Edge | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/kubernetes-rbac-local
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Learn how to use Microsoft Entra group membership to restrict access to cluster resources using Kubernetes role-based access control (Kubernetes RBAC) in AKS.
-author: schaffererin
-ms.author: schaffererin
-ms.lastreviewed: 2025-07-25T00:00:00.0000000Z
-ms.reviewer: leslielin
-ms.topic: how-to
-ms.custom: hyperconverged - devx-track-azurecli
-ms.date: 2026-09-01T00:00:00.0000000Z
-locale: en-us
-document_id: cd029043-1d75-9c45-32f7-179902ea85a8
-document_version_independent_id: 75c35375-88a4-63bd-7ef4-f183dd32a09d
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/local/hyperconverged/kubernetes-rbac-local.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../../aks/toc.json
-asset_id: aks-hybrid-edge/local/hyperconverged/kubernetes-rbac-local
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/local/hyperconverged/kubernetes-rbac-local.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/kubernetes-rbac-local
 platformId: abd62ed7-5e08-7408-a61a-23f84782e962
+source_path: articles/aks-hybrid-edge/local/hyperconverged/kubernetes-rbac-local.md
 ---
 
-# Control access using Microsoft Entra ID and Kubernetes RBAC in AKS Hybrid and Edge | Microsoft Learn
+# Control access using Microsoft Entra ID and Kubernetes RBAC in AKS Hybrid and Edge
 
 > 
 > Applies to: AKS on Azure Local

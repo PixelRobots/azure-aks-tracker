@@ -1,57 +1,12 @@
 ---
-layout: Conceptual
 title: Deploy an AI model on Azure Kubernetes Service (AKS) with the AI toolchain operator add-on - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/ai-toolchain-operator
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to enable the AI toolchain operator add-on on Azure Kubernetes Service (AKS) to simplify OSS AI model management and deployment.
-ms.topic: how-to
-ms.custom: azure-kubernetes-service, devx-track-azurecli, aks-ai-ml
-ms.date: 2026-09-12T00:00:00.0000000Z
-ai-usage: ai-assisted
-author: schaffererin
-ms.author: schaffererin
-locale: en-us
-document_id: 3bcfce58-ea6b-d4c1-f6f0-302eade20f89
-document_version_independent_id: 62aa5b4b-91ce-8c0c-bdec-36be29b51ede
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/ai-toolchain-operator.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/ai-toolchain-operator
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/ai-toolchain-operator.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/ai-toolchain-operator
 platformId: f249e56b-031d-6b50-7a0b-8657bccb553f
+source_path: articles/aks/ai-toolchain-operator.md
 ---
 
-# Deploy an AI model on Azure Kubernetes Service (AKS) with the AI toolchain operator add-on - Azure Kubernetes Service | Microsoft Learn
+# Deploy an AI model on Azure Kubernetes Service (AKS) with the AI toolchain operator add-on - Azure Kubernetes Service
 
 In this article, you learn how to use the AI toolchain operator add-on to efficiently self-host large language models on Kubernetes, reducing costs and resource complexity, enhancing customization, and maintaining full control over your data.
 

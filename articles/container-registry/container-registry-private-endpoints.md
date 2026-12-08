@@ -1,57 +1,12 @@
 ---
-layout: Conceptual
 title: Set Up Private Endpoint with Private Link for ACR - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-private-endpoints
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Set up a private endpoint on a container registry and enable access over a private link in a local virtual network.
-ms.topic: how-to
-ms.date: 2026-02-11T00:00:00.0000000Z
-ms.custom:
-- devx-track-azurecli
-- sfi-image-nochange
-locale: en-us
-document_id: 8e01945a-5892-a416-716f-c499f110586c
-document_version_independent_id: e2aef346-266f-3e69-842d-58004084609b
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-private-endpoints.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/container-registry-private-endpoints
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/container-registry-private-endpoints.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-private-endpoints
 platformId: c603eaa7-819d-cab7-b20b-8999be59548d
+source_path: articles/container-registry/container-registry-private-endpoints.md
 ---
 
-# Set Up Private Endpoint with Private Link for ACR - Azure Container Registry | Microsoft Learn
+# Set Up Private Endpoint with Private Link for ACR - Azure Container Registry
 
 Limit access to a registry by assigning virtual network private IP addresses to the registry endpoints and using [Azure Private Link](/en-us/azure/private-link/private-link-overview). Network traffic between the clients on the virtual network and the registry's private endpoints traverses the virtual network and a private link on the Microsoft backbone network, eliminating exposure from the public internet. Private Link also enables private registry access from on-premises through [Azure ExpressRoute](/en-us/azure/expressroute/expressroute-introduction), private peering, or a [VPN gateway](/en-us/azure/vpn-gateway/vpn-gateway-about-vpngateways).
 

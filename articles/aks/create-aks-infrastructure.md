@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Create Azure AKS Infrastructure - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/create-aks-infrastructure
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to build the foundational Azure infrastructure for a generic AKS cluster that can host any containerized workload.
-ms.topic: how-to
-ms.author: allyford
-author: allyford
-ms.reviewer: rogardle
-ms.date: 2025-11-20T00:00:00.0000000Z
-locale: en-us
-document_id: 0c47eca7-8123-c544-df94-d11e7dfc91e3
-document_version_independent_id: 72e379c6-0abd-b147-2981-af3a1a7f4e51
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/create-aks-infrastructure.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/create-aks-infrastructure
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/create-aks-infrastructure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/create-aks-infrastructure
 platformId: 23ae8a96-5245-5a81-3c62-af860aebd0aa
+source_path: articles/aks/create-aks-infrastructure.md
 ---
 
-# Create Azure AKS Infrastructure - Azure Kubernetes Service | Microsoft Learn
+# Create Azure AKS Infrastructure - Azure Kubernetes Service
 
 In this article, you provision the core Azure resources required for a production-ready AKS deployment. This article validates Azure access, creates a resource group, establishes an Azure Container Registry (ACR), deploys a baseline AKS cluster, optionally adds an additional node pool for user workloads, and grants the cluster permission to pull from ACR. All commands rely on parameterized environment variables so the workflow remains repeatable across regions and subscriptions.
 

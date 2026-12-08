@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Create an Azure Kubernetes Fleet Manager and join member clusters using Terraform | Microsoft Learn'
-canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/quickstart-create-fleet-resources-terraform
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
 description: In this quickstart, you learn how to create an Azure Kubernetes Fleet Manager and join member clusters using Terraform.
-ms.date: 2025-12-16T00:00:00.0000000Z
-author: MuhammadAli
-ms.author: alimuhammad
-ms.service: azure-kubernetes-fleet-manager
-ms.custom: template-quickstart, mode-other
-ms.devlang: azurecli
-ms.topic: quickstart
-locale: en-us
-document_id: 21c87c14-5ff2-a880-1cd9-f00996c65342
-document_version_independent_id: e4d92bed-2f2c-8495-7840-bd1eef41dc11
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/kubernetes-fleet/quickstart-create-fleet-resources-terraform.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: kubernetes-fleet/quickstart-create-fleet-resources-terraform
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/kubernetes-fleet/quickstart-create-fleet-resources-terraform.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/quickstart-create-fleet-resources-terraform
 platformId: e1c01337-640f-7b4b-71ea-491e858f2f72
+source_path: articles/kubernetes-fleet/quickstart-create-fleet-resources-terraform.md
 ---
 
-# Quickstart: Create an Azure Kubernetes Fleet Manager and join member clusters using Terraform | Microsoft Learn
+# Quickstart: Create an Azure Kubernetes Fleet Manager and join member clusters using Terraform
 
 **Applies to:** ✔️ Fleet Manager ✔️ Fleet Manager with hub cluster
 

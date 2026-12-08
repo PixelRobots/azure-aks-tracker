@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Scale Node Pools in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/scale-node-pools
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to manually and automatically scale node pools in Azure Kubernetes Service (AKS).
-ms.topic: how-to
-ms.date: 2023-08-19T00:00:00.0000000Z
-author: allyford
-ms.author: allyford
-ms.subservice: aks-nodes
-ai-usage: ai-assisted
-locale: en-us
-document_id: cb26992c-540d-2750-1a63-c4ed067ad742
-document_version_independent_id: 43b99352-8f50-1a0d-83bd-8feb07532eef
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/scale-node-pools.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/scale-node-pools
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/scale-node-pools.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/scale-node-pools
 platformId: ff8f3a28-1b33-faea-a48a-eb43f9794096
+source_path: articles/aks/scale-node-pools.md
 ---
 
-# Scale Node Pools in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Scale Node Pools in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 As your application workload demands change, you might need to scale the number of nodes in a node pool in Azure Kubernetes Service (AKS). In this article, you learn how to manually and automatically scale node pools in AKS.
 

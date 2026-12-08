@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: How to Use Managed Namespaces in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/managed-namespaces
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Step-by-step guide on using managed namespaces in Azure Kubernetes Service (AKS).
-ms.topic: how-to
-ms.date: 2025-11-18T00:00:00.0000000Z
-ms.author: schaffererin
-author: schaffererin
-zone_pivot_groups: bicep-azure-cli-portal
-locale: en-us
-document_id: 0aa0ed31-870b-549f-94f9-d119e949a6d3
-document_version_independent_id: 3f1d8d06-0257-6469-02ae-3c2300e13b27
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/managed-namespaces.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/managed-namespaces
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/managed-namespaces.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/managed-namespaces
 platformId: fbc18cdc-197f-762d-27aa-4b30d757f2a2
+source_path: articles/aks/managed-namespaces.md
 ---
 
-# How to Use Managed Namespaces in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# How to Use Managed Namespaces in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 **Applies to:** ✔️ AKS Automatic ✔️ AKS Standard
 

@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: URL Redirect for Azure Application Gateway for Containers - Gateway API | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-url-redirect-gateway-api
-breadcrumb_path: /azure/bread/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/148/azure-application-gateway/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/8ae9bf04-8326-ec11-b6e6-000d3a4f0789?c=8d429912-8326-ec11-b6e6-000d3a4f0789
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: mbender
 description: Learn how to redirect URLs in Gateway API for Application Gateway for Containers, including 301, 302, 307, and 308 redirects.
-services: application gateway
-author: mbender-ms
-ms.service: azure-application-gateway-containers
-ms.topic: how-to
-ms.date: 2026-11-23T00:00:00.0000000Z
-ms.author: mbender
-locale: en-us
-document_id: edaddef6-393e-9cf3-ad97-c7976bd23dab
-document_version_independent_id: 22dd72a9-14f1-f507-ceb4-18fce1a97ffd
-original_content_git_url: https://github.com/MicrosoftDocs/azure-docs-pr/blob/live/articles/application-gateway/for-containers/how-to-url-redirect-gateway-api.md
-site_name: Docs
-depot_name: Azure.azure-documents
-page_type: conceptual
-toc_rel: toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/Azure.azure-documents/{branchName}{pdfName}
-asset_id: application-gateway/for-containers/how-to-url-redirect-gateway-api
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/application-gateway/for-containers/how-to-url-redirect-gateway-api.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d4cf20b3-3e54-4ed9-8b09-370a52eee81b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9ecc2643-be13-4271-a1f4-87114737d63a
+canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-url-redirect-gateway-api
 platformId: 327b73c5-6a59-cd57-2323-95a2e667f92f
+source_path: articles/application-gateway/for-containers/how-to-url-redirect-gateway-api.md
 ---
 
-# URL Redirect for Azure Application Gateway for Containers - Gateway API | Microsoft Learn
+# URL Redirect for Azure Application Gateway for Containers - Gateway API
 
 Application Gateway for Containers can return a redirect response to the client based on three aspects of a URL: protocol, hostname, and path. For each redirect, you choose the HTTP status code returned to the client, which tells the client whether the redirect is permanent or temporary and whether the request method and body must be preserved.
 

@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Use External Identity Providers with AKS Structured Authentication (Preview) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/external-identity-provider-authentication-overview
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to use external identity providers for Azure Kubernetes Service (AKS) control plane authentication using structured authentication, enabling integration with your organization's existing identity infrastructure.
-author: shashankbarsin
-ms.author: shasb
-ms.topic: overview
-ms.subservice: aks-security
-ms.custom: preview
-ms.date: 2026-01-26T00:00:00.0000000Z
-locale: en-us
-document_id: e320eea3-ca4c-4c04-5587-eab632b7a366
-document_version_independent_id: 3696a33c-ace1-070b-b777-e5c34bafabab
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/external-identity-provider-authentication-overview.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/external-identity-provider-authentication-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/external-identity-provider-authentication-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/external-identity-provider-authentication-overview
 platformId: bf72d89b-6b04-c269-3970-abd644700d0a
+source_path: articles/aks/external-identity-provider-authentication-overview.md
 ---
 
-# Use External Identity Providers with AKS Structured Authentication (Preview) - Azure Kubernetes Service | Microsoft Learn
+# Use External Identity Providers with AKS Structured Authentication (Preview) - Azure Kubernetes Service
 
 Azure Kubernetes Service (AKS) supports structured authentication, which allows you to configure external identity providers for authenticating users to the Kubernetes API server. This feature is based on the upstream [Kubernetes structured authentication configuration](https://kubernetes.io/blog/2024/04/25/structured-authentication-moves-to-beta/). AKS implements this functionality through JSON Web Token (JWT) authenticators that validate tokens from external identity providers according to your configuration. With structured authentication, organizations can integrate AKS with their existing identity infrastructure beyond Microsoft Entra ID.
 

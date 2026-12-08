@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot an Application using Insights in AKS Desktop (preview) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/aks-desktop-deploy-troubleshooting
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to troubleshoot Kubernetes applications in AKS desktop using the built-in Insights feature powered by Inspektor Gadget.
-ms.subservice: aks-developer
-author: danielsollondon
-ms.reviewer: schaffererin
-ms.topic: how-to
-ms.date: 2026-04-16T00:00:00.0000000Z
-ms.author: danis
-locale: en-us
-document_id: 0afd2c33-2b4c-3f93-0e7c-d00155739b4a
-document_version_independent_id: 3198d759-3997-7cb2-0a23-98836713b50b
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/aks-desktop-deploy-troubleshooting.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/aks-desktop-deploy-troubleshooting
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/aks-desktop-deploy-troubleshooting.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/aks-desktop-deploy-troubleshooting
 platformId: cfd3d4bb-205d-c4f5-97e8-aec45072eb90
+source_path: articles/aks/aks-desktop-deploy-troubleshooting.md
 ---
 
-# Troubleshoot an Application using Insights in AKS Desktop (preview) - Azure Kubernetes Service | Microsoft Learn
+# Troubleshoot an Application using Insights in AKS Desktop (preview) - Azure Kubernetes Service
 
 AKS desktop includes an integrated troubleshooting suite called **Insights**, powered by [Inspektor Gadget](https://inspektor-gadget.io/), an open-source eBPF (extended Berkeley Packet Filter)-based debugging tool. Without modifying your code or restarting anything, it lets you understand network traffic between pods, trace DNS failures, and explore running processes to spot unexpected or resource-heavy activity, all through an intuitive UI with a few clicks.
 

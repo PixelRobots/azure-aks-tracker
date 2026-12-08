@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Multi-instance GPU (MIG) partitioning strategies in AKS - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/multi-instance-gpu-overview
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Understand single and mixed multi-instance GPU strategies in AKS, compare workload resource requests, and choose a partition layout for your applications.
-author: sdesai345
-ms.author: sachidesai
-ms.topic: overview
-ms.date: 2026-11-10T00:00:00.0000000Z
-ms.subservice: aks-nodes
-ai-usage: ai-assisted
-locale: en-us
-document_id: 99fafa51-03b9-766a-07d3-dd01ffd35313
-document_version_independent_id: 8384e4a4-6c39-da76-c656-1eaf4ef97be9
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/multi-instance-gpu-overview.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/multi-instance-gpu-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/multi-instance-gpu-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f3e14dd4-3b72-445a-a3c6-dc32ea965a1a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/2263a632-bbca-49e8-acf1-589e723ad155
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/multi-instance-gpu-overview
 platformId: 82a53e01-5f40-6da7-1529-17885f828acc
+source_path: articles/aks/multi-instance-gpu-overview.md
 ---
 
-# Multi-instance GPU (MIG) partitioning strategies in AKS - Azure Kubernetes Service | Microsoft Learn
+# Multi-instance GPU (MIG) partitioning strategies in AKS - Azure Kubernetes Service
 
 Teams running GPU workloads in production often need to balance utilization with memory, throughput, and latency requirements. GPU types have different capacities, and certain workloads don't require all the resources offered by a physical GPU. Assigning a whole GPU to each workload can leave capacity idle, while choosing a smaller GPU size might not meet the job's requirements. These mismatches make it harder to use available capacity efficiently as demand changes.
 

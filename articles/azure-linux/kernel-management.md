@@ -1,50 +1,12 @@
 ---
-layout: Conceptual
 title: Manage the Azure Linux Kernel | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/kernel-management
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-manager: kumud
 description: Learn how to inspect the running Azure Linux kernel, manage kernel modules, and view or modify kernel parameters at runtime.
-author: kavyamsft
-ms.author: schaffererin
-ms.service: microsoft-linux
-ms.custom: linux-related-content
-ms.topic: how-to
-ms.date: 2026-04-29T00:00:00.0000000Z
-locale: en-us
-document_id: 206ac45e-2eca-cbd3-1806-0fd884cc3815
-document_version_independent_id: 953422ba-13c8-a2d8-7d79-7fc6bd529a02
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-linux/kernel-management.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-linux/kernel-management
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-linux/kernel-management.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/kernel-management
 platformId: 71c61bec-7729-1da6-e98b-6eb8e978becd
+source_path: articles/azure-linux/kernel-management.md
 ---
 
-# Manage the Azure Linux Kernel | Microsoft Learn
+# Manage the Azure Linux Kernel
 
 Azure Linux is built on the latest declared long-term support (LTS) Linux kernel, version 6.18. This kernel provides a balanced combination of stability, security, and modern hardware and cloud support, and it serves as the foundation for every Azure Linux deployment.
 

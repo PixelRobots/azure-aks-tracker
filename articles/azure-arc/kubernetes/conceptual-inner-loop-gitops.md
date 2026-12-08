@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Inner loop developer experience for teams adopting GitOps - Azure Arc | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/conceptual-inner-loop-gitops
-breadcrumb_path: ../../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: davidsmatlak
-learn_banner_products:
-- azure
-ms.reviewer: davidsmatlak
-ms.author: ponatara
-ms.service: azure-arc
-ms.subservice: azure-arc-kubernetes
-ms.date: 2025-01-23T00:00:00.0000000Z
-ms.topic: concept-article
 description: Learn how an established inner loop can enhance developer productivity and help in a seamless transition for teams adopting GitOps.
-locale: en-us
-document_id: 073834c0-5fd8-7944-9b7f-3a4092f94900
-document_version_independent_id: 83e3a171-2255-7d1a-f1bd-0978be1c8e17
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/conceptual-inner-loop-gitops.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-arc/kubernetes/conceptual-inner-loop-gitops
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-arc/kubernetes/conceptual-inner-loop-gitops.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/0850fefd-e402-4507-ae98-46cfdfc2e16c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6ecf98a5-97c7-4249-b209-a9d9e42633a0
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/conceptual-inner-loop-gitops
 platformId: 7e665b0c-ab62-1164-6253-451aed8e9987
+source_path: articles/azure-arc/kubernetes/conceptual-inner-loop-gitops.md
 ---
 
-# Inner loop developer experience for teams adopting GitOps - Azure Arc | Microsoft Learn
+# Inner loop developer experience for teams adopting GitOps - Azure Arc
 
 This article describes how an established inner loop dev framework can enhance developer productivity for teams adopting GitOps with Arc-enabled Kubernetes or Azure Container Service (AKS) clusters.
 

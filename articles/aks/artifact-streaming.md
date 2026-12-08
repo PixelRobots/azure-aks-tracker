@@ -1,57 +1,12 @@
 ---
-layout: Conceptual
 title: Reduce Time to Deployment with Artifact Streaming on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/artifact-streaming
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to enable Artifact Streaming on Azure Kubernetes Service (AKS) to reduce time to deployment and idle compute time.
-author: allyford
-ms.author: allyford
-ms.custom: devx-track-azurecli
-ms.topic: how-to
-ms.date: 2026-11-12T00:00:00.0000000Z
-ms.subservice: aks-nodes
-locale: en-us
-document_id: 7860af15-751c-b6b4-4159-bec0876ed807
-document_version_independent_id: 06da3fac-2635-696c-d503-4bf0ef16f91c
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/artifact-streaming.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/artifact-streaming
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/artifact-streaming.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d774b87-7dcb-40bf-a0b9-5a7a9efff0d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/89dc5f37-0e4e-4b05-ad87-5fcd2b941a8a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/artifact-streaming
 platformId: a8f390c6-80c7-f7bd-3652-4304bbe774a1
+source_path: articles/aks/artifact-streaming.md
 ---
 
-# Reduce Time to Deployment with Artifact Streaming on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Reduce Time to Deployment with Artifact Streaming on Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 Large container images can increase image pull time and delay workload deployment. [Artifact Streaming](artifact-streaming-overview) allows you to stream container images from Azure Container Registry (ACR) to Azure Kubernetes Service (AKS). AKS only pulls the necessary layers for initial pod startup, reducing the time it takes to deploy your workloads.
 

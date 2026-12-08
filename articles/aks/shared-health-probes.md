@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Use Shared Health Probes for externalTrafficPolicy Cluster Services in Azure Kubernetes Service (AKS) (preview) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/shared-health-probes
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to use shared health probes for Services with externalTrafficPolicy set to Cluster in Azure Kubernetes Service (AKS) to improve load balancer efficiency and reduce configuration complexity.
-ms.subservice: aks-networking
-ms.custom: devx-track-azurecli
-ms.topic: how-to
-ms.date: 2024-01-23T00:00:00.0000000Z
-ms.author: schaffererin
-author: schaffererin
-locale: en-us
-document_id: 7eb86336-92cf-9b1f-3ed4-072f908d8b0e
-document_version_independent_id: b6b9c566-cf9b-9a6e-3fd9-b13633f3dfe3
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/shared-health-probes.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/shared-health-probes
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/shared-health-probes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/shared-health-probes
 platformId: 821f9c0d-174b-62dd-84bd-7abc7f4dd1a4
+source_path: articles/aks/shared-health-probes.md
 ---
 
-# Use Shared Health Probes for externalTrafficPolicy Cluster Services in Azure Kubernetes Service (AKS) (preview) - Azure Kubernetes Service | Microsoft Learn
+# Use Shared Health Probes for externalTrafficPolicy Cluster Services in Azure Kubernetes Service (AKS) (preview) - Azure Kubernetes Service
 
 This article describes how to enable **shared health probe mode** (preview) for Services with `externalTrafficPolicy: Cluster` in Azure Kubernetes Service (AKS). Shared probe mode improves load balancer efficiency, reduces configuration complexity, and provides more accurate node health monitoring.
 

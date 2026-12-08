@@ -1,58 +1,12 @@
 ---
-layout: Conceptual
 title: Integrate Azure Container Registry with Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/cluster-container-registry-integration
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to integrate Azure Kubernetes Service (AKS) with Azure Container Registry (ACR).
-ms.topic: concept-article
-ms.date: 2026-05-08T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.tool: azure-cli, azure-powershell
-ms.devlang: azurecli
-ms.custom: devx-track-azurepowershell, devx-track-azurecli
-zone_pivot_groups: cli-powershell-terraform
-locale: en-us
-document_id: 2b763207-633e-1db2-cdd4-47fdfebffe7f
-document_version_independent_id: 28c9adc6-cc1a-34ee-3274-29f60cf54a3c
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/cluster-container-registry-integration.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli,azurepowershell
-toc_rel: toc.json
-asset_id: aks/cluster-container-registry-integration
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/cluster-container-registry-integration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/cluster-container-registry-integration
 platformId: 93e4cb01-3b16-663a-d938-e749e3dfe380
+source_path: articles/aks/cluster-container-registry-integration.md
 ---
 
-# Integrate Azure Container Registry with Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Integrate Azure Container Registry with Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 When using [Azure Container Registry (ACR)](/en-us/azure/container-registry/container-registry-intro) with Azure Kubernetes Service (AKS), you need to establish an authentication mechanism. You can configure the required permissions between ACR and AKS using the Azure CLI, Azure PowerShell, or Azure portal. This article provides examples to configure authentication between these Azure services using the Azure CLI or Azure PowerShell.
 

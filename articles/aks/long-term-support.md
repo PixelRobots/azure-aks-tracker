@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Long-Term Support for Azure Kubernetes Service (AKS) Versions - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/long-term-support
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn about Azure Kubernetes Service (AKS) long-term support for Kubernetes
-author: schaffererin
-ms.author: schaffererin
-ms.date: 2026-08-05T00:00:00.0000000Z
-ms.topic: how-to
-ms.custom:
-- devx-track-azurecli
-- build-2025
-ai-usage: ai-assisted
-locale: en-us
-document_id: 97377a85-3ab2-e897-aced-07545bae5191
-document_version_independent_id: 7fb52f89-abcf-49fe-d354-25dfb314e3cc
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/long-term-support.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/long-term-support
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/long-term-support.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/long-term-support
 platformId: a69d6c45-0a88-dbdc-103a-fe643d373841
+source_path: articles/aks/long-term-support.md
 ---
 
-# Long-Term Support for Azure Kubernetes Service (AKS) Versions - Azure Kubernetes Service | Microsoft Learn
+# Long-Term Support for Azure Kubernetes Service (AKS) Versions - Azure Kubernetes Service
 
 Important
 

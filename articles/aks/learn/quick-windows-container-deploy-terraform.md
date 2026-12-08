@@ -1,57 +1,12 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Create a Windows-based Azure Kubernetes Service (AKS) cluster using Terraform - Azure Kubernetes Service | Microsoft Learn'
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/learn/quick-windows-container-deploy-terraform
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: In this quickstart, you create an Azure Kubernetes cluster with a default node pool and a separate Windows node pool.
-ms.author: schaffererin
-author: schaffererin
-ms.topic: quickstart
-ms.date: 2024-07-15T00:00:00.0000000Z
-ms.custom: devx-track-terraform, aks-windows
-content_well_notification:
-- AI-contribution
-ai-usage: ai-assisted
-locale: en-us
-document_id: bec9d059-efb6-9d7a-4fcf-53305b8b5132
-document_version_independent_id: f0c898b1-09a5-1531-4076-86691ad7f8e9
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/learn/quick-windows-container-deploy-terraform.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../toc.json
-asset_id: aks/learn/quick-windows-container-deploy-terraform
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/learn/quick-windows-container-deploy-terraform.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/learn/quick-windows-container-deploy-terraform
 platformId: 9bc9c52d-19be-1d00-977a-f41a828a285b
+source_path: articles/aks/learn/quick-windows-container-deploy-terraform.md
 ---
 
-# Quickstart: Create a Windows-based Azure Kubernetes Service (AKS) cluster using Terraform - Azure Kubernetes Service | Microsoft Learn
+# Quickstart: Create a Windows-based Azure Kubernetes Service (AKS) cluster using Terraform - Azure Kubernetes Service
 
 In this quickstart, you create an Azure Kubernetes cluster with a Windows node pool using Terraform. Azure Kubernetes Service (AKS) is a managed container orchestration service provided by Azure. It simplifies the deployment, scaling, and operations of containerized applications. The service uses Kubernetes, an open-source system for automating the deployment, scaling, and management of containerized applications. The Windows node pool allows you to run Windows containers in your Kubernetes cluster.
 

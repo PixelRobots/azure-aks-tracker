@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Platform-initiated upgrades in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/platform-initiated-upgrades
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how Azure Kubernetes Service (AKS) automatically upgrades clusters that stay on an unsupported Kubernetes version, and how to keep control of your own upgrades.
-author: kaarthis
-ms.author: kaarthis
-ms.date: 2026-09-17T00:00:00.0000000Z
-ms.topic: concept-article
-ms.subservice: aks-upgrade
-ms.custom: azure-kubernetes-service
-ai-usage: ai-assisted
-locale: en-us
-document_id: 04c582d9-60cb-bba0-4d68-ad5186435414
-document_version_independent_id: a5736941-ac9a-f165-fba1-df36ed2fa0b1
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/platform-initiated-upgrades.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/platform-initiated-upgrades
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/platform-initiated-upgrades.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/platform-initiated-upgrades
 platformId: 6d8dbd98-ec7d-84e2-4cdf-26b3e1847116
+source_path: articles/aks/platform-initiated-upgrades.md
 ---
 
-# Platform-initiated upgrades in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Platform-initiated upgrades in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 Azure Kubernetes Service (AKS) automatically upgrades any cluster that stays on an unsupported Kubernetes version after its platform support grace period ends. This automatic upgrade is called a **platform-initiated upgrade**.
 

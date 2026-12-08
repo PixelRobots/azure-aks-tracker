@@ -1,57 +1,12 @@
 ---
-layout: Conceptual
 title: Configure Azure DNS and TLS with the Application Routing Gateway API Implementation - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/app-routing-gateway-api-dns-tls
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Use the Application Routing add-on to automatically manage Azure DNS records and Azure Key Vault TLS certificates for ingress traffic on Azure Kubernetes Service (AKS) with the Kubernetes Gateway API.
-ms.subservice: aks-networking
-ms.custom: devx-track-azurecli, biannual
-author: allyford
-ms.topic: how-to
-ms.date: 2026-08-06T00:00:00.0000000Z
-ms.author: allyford
-locale: en-us
-document_id: 1daa8d42-b17b-ab43-74fe-4e82c519a449
-document_version_independent_id: 20ba0139-6513-f69e-9aa0-d5104f34f9e4
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/app-routing-gateway-api-dns-tls.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/app-routing-gateway-api-dns-tls
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/app-routing-gateway-api-dns-tls.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/56421ca4-1511-4101-aef6-352d15722ed5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
-- https://authoring-docs-microsoft.poolparty.biz/devrel/562139fb-b770-4881-bcb1-f983cafe18c6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/app-routing-gateway-api-dns-tls
 platformId: 5c79fe05-6b68-4254-ee23-7b913a572efa
+source_path: articles/aks/app-routing-gateway-api-dns-tls.md
 ---
 
-# Configure Azure DNS and TLS with the Application Routing Gateway API Implementation - Azure Kubernetes Service | Microsoft Learn
+# Configure Azure DNS and TLS with the Application Routing Gateway API Implementation - Azure Kubernetes Service
 
 With the [Application Routing Gateway API](app-routing-gateway-api), users can easily expose HTTPS applications on AKS with their own Azure Key Vault certificates, including automatic Domain Name publication. The Application Routing operator integrates with Azure DNS and Azure Key Vault, and reconciles a `SecretProviderClass`, a Kubernetes Secret for TLS certificates, the listener `certificateRefs` field, and the separate `external-dns` Deployment so you don't have to manage these resources manually.
 

@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot app connection issues in an AKS cluster - Azure | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/connectivity/connection-issues-application-hosted-aks-cluster
-breadcrumb_path: /support/breadcrumb/toc.json
-feedback_system: Standard
-recommendations: true
-uhfHeaderId: Azure
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-manager: dcscontentpm
-audience: itpro
-author: kaushika-msft
-ms.author: kaushika
-ms.topic: troubleshooting
 description: Troubleshoot app connection issues in an AKS cluster with basic steps to find the cause and restore connectivity. Start resolving issues now.
-ms.date: 2026-10-30T00:00:00.0000000Z
-ms.reviewer: chiragpa, pkc, rissing, ookour, v-leedennis, v-weizhu, dandshi, kaushika
-ms.service: azure-kubernetes-service
-ms.custom: sap:Connectivity
-ai-usage: ai-assisted
-locale: en-us
-document_id: c7f8e43c-0c81-1507-6b08-a2451e75d90d
-document_version_independent_id: c7f8e43c-0c81-1507-6b08-a2451e75d90d
-original_content_git_url: https://github.com/MicrosoftDocs/SupportArticles-docs-pr/blob/live/support/azure/azure-kubernetes/connectivity/connection-issues-application-hosted-aks-cluster.md
-site_name: Docs
-depot_name: MSDN.support1-docset
-page_type: conceptual
-toc_rel: ../toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.support1-docset/{branchName}{pdfName}
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: azure/azure-kubernetes/connectivity/connection-issues-application-hosted-aks-cluster
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: support/azure/azure-kubernetes/connectivity/connection-issues-application-hosted-aks-cluster.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f98c9a19-e481-4f15-8047-76b641e6ed57
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f5685781-a4fd-40f1-8126-59abde4643bf
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
+canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/connectivity/connection-issues-application-hosted-aks-cluster
 platformId: adad3a9f-f2d1-3837-7510-7dc6ce69d366
+source_path: support/azure/azure-kubernetes/connectivity/connection-issues-application-hosted-aks-cluster.md
 ---
 
-# Troubleshoot app connection issues in an AKS cluster - Azure | Microsoft Learn
+# Troubleshoot app connection issues in an AKS cluster - Azure
 
 ## Summary
 

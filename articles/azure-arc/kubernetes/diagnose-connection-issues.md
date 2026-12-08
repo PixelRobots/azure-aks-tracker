@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Diagnose connection issues for Azure Arc-enabled Kubernetes clusters - Azure Arc | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/diagnose-connection-issues
-breadcrumb_path: ../../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: davidsmatlak
-learn_banner_products:
-- azure
-ms.reviewer: davidsmatlak
-ms.author: ponatara
-ms.service: azure-arc
-ms.subservice: azure-arc-kubernetes
-ms.date: 2026-03-30T00:00:00.0000000Z
-ms.topic: how-to
 description: Learn how to resolve common issues when connecting Kubernetes clusters to Azure Arc.
-ms.custom:
-- devx-track-azurecli
-- sfi-image-nochange
-locale: en-us
-document_id: 932d8142-8768-f6da-f648-624446b072e9
-document_version_independent_id: a7bebf00-26be-c5bd-38b7-7955ded556b9
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/diagnose-connection-issues.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-arc/kubernetes/diagnose-connection-issues
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-arc/kubernetes/diagnose-connection-issues.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/diagnose-connection-issues
 platformId: 42aeea70-e96b-5cfc-651e-1f9688e468fb
+source_path: articles/azure-arc/kubernetes/diagnose-connection-issues.md
 ---
 
-# Diagnose connection issues for Azure Arc-enabled Kubernetes clusters - Azure Arc | Microsoft Learn
+# Diagnose connection issues for Azure Arc-enabled Kubernetes clusters - Azure Arc
 
 If you have trouble connecting a cluster to Azure Arc, the problem is likely one of the issues listed in this article. Two flowcharts provide guided help: one if you're not using a proxy server, and one that applies if your network connection uses a proxy server.
 

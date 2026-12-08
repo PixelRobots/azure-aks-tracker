@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Use Cluster Health Monitor checker in Azure Kubernetes Service (AKS) (preview) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/cluster-health-monitor
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how Cluster Health Monitor in AKS runs continuous control plane and add-on health checks and on-demand node health checks with automatic remediation.
-ms.topic: how-to
-ms.subservice: aks-monitoring
-author: kevinkrp93
-ms.author: kevinthomas
-ms.date: 2026-09-08T00:00:00.0000000Z
-ai-usage: ai-assisted
-locale: en-us
-document_id: 33e8fbeb-afd5-3c34-e6b4-01ade51e107e
-document_version_independent_id: 9a9f6ee3-9d85-57c7-1f04-9d076b943da5
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/cluster-health-monitor.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/cluster-health-monitor
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/cluster-health-monitor.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/cluster-health-monitor
 platformId: 2a3aa6d3-eb05-1bc8-0358-5a698fc06089
+source_path: articles/aks/cluster-health-monitor.md
 ---
 
-# Use Cluster Health Monitor checker in Azure Kubernetes Service (AKS) (preview) - Azure Kubernetes Service | Microsoft Learn
+# Use Cluster Health Monitor checker in Azure Kubernetes Service (AKS) (preview) - Azure Kubernetes Service
 
 This article shows you how to deploy Cluster Health Monitor in Azure Kubernetes Service (AKS).
 

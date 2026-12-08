@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot Istio service mesh add-on ingress gateway in AKS - Azure | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/extensions/istio-add-on-ingress-gateway
-breadcrumb_path: /support/breadcrumb/toc.json
-feedback_system: Standard
-recommendations: true
-uhfHeaderId: Azure
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-manager: dcscontentpm
-audience: itpro
-author: kaushika-msft
-ms.author: kaushika
-ms.topic: troubleshooting
 description: Troubleshoot Istio service mesh add-on ingress gateway issues in Azure Kubernetes Service (AKS) and restore traffic flow—follow the checklist now.
-ms.date: 2026-11-30T00:00:00.0000000Z
-ms.reviewer: fuyuanbie, shasb, kochhars, ddama, v-leedennis, nshankar, dandshi
-ms.service: azure-kubernetes-service
-ms.custom: sap:Extensions, Policies and Add-Ons
-ai-usage: ai-assisted
-locale: en-us
-document_id: 8205eddf-32fc-8cd8-4f00-8e451b0269f4
-document_version_independent_id: 8205eddf-32fc-8cd8-4f00-8e451b0269f4
-original_content_git_url: https://github.com/MicrosoftDocs/SupportArticles-docs-pr/blob/live/support/azure/azure-kubernetes/extensions/istio-add-on-ingress-gateway.md
-site_name: Docs
-depot_name: MSDN.support1-docset
-page_type: conceptual
-toc_rel: ../toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.support1-docset/{branchName}{pdfName}
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: azure/azure-kubernetes/extensions/istio-add-on-ingress-gateway
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: support/azure/azure-kubernetes/extensions/istio-add-on-ingress-gateway.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/extensions/istio-add-on-ingress-gateway
 platformId: 8674a6cc-aedf-3b40-30d8-9c58acf1aad1
+source_path: support/azure/azure-kubernetes/extensions/istio-add-on-ingress-gateway.md
 ---
 
-# Troubleshoot Istio service mesh add-on ingress gateway in AKS - Azure | Microsoft Learn
+# Troubleshoot Istio service mesh add-on ingress gateway in AKS - Azure
 
 ## Summary
 

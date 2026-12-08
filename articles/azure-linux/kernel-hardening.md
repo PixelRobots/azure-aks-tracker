@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Inspect kernel hardening in Azure Linux | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/kernel-hardening
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-manager: kumud
 description: Inspect and interpret kernel memory protections, information disclosure limits, processor mitigations, and service sandboxing on Azure Linux.
-author: pallakatos
-ms.author: schaffererin
-ms.service: microsoft-linux
-ms.custom: linux-related-content
-ms.topic: how-to
-ai-usage: ai-assisted
-ms.date: 2026-10-30T00:00:00.0000000Z
-locale: en-us
-document_id: df45119a-8f6d-7c91-44bd-53d2f404907a
-document_version_independent_id: 7a78f9f8-b31f-15cf-825a-a8da2b445332
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-linux/kernel-hardening.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-linux/kernel-hardening
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-linux/kernel-hardening.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/kernel-hardening
 platformId: 25b8b1a6-f16a-6760-4ed2-a79efce05a8e
+source_path: articles/azure-linux/kernel-hardening.md
 ---
 
-# Inspect kernel hardening in Azure Linux | Microsoft Learn
+# Inspect kernel hardening in Azure Linux
 
 Azure Linux 4 uses kernel build options, runtime parameters, and processor features to reduce exploit opportunities.
 

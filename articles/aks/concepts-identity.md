@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Concepts - Access and Identity in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/concepts-identity
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn the five identity scenarios in Azure Kubernetes Service (AKS), how they map to AKS Automatic and AKS Standard, and where to find the right deep-dive documentation.
-ms.topic: concept-article
-ms.subservice: aks-security
-ms.date: 2026-04-18T00:00:00.0000000Z
-author: shashankbarsin
-ms.author: shasb
-ai-usage: ai-assisted
-locale: en-us
-document_id: e5760320-220e-03fd-f72b-3a0075587ac0
-document_version_independent_id: b2630e0a-ce96-0dca-54ac-8d799079d99e
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/concepts-identity.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/concepts-identity
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/concepts-identity.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/concepts-identity
 platformId: bd3f513f-33e9-cac8-677e-932b998bef49
+source_path: articles/aks/concepts-identity.md
 ---
 
-# Concepts - Access and Identity in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Concepts - Access and Identity in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 **Applies to**: ✔️ AKS Automatic ✔️ AKS Standard
 

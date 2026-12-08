@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Azure Kubernetes Application Network for AKS (Preview) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/application-network-overview
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Explore managed, sidecar-free service networking for AKS and find the Azure Kubernetes Application Network documentation.
-author: jack4it
-ms.author: mjac
-ms.subservice: aks-networking
-ms.topic: overview
-ms.date: 2026-11-09T00:00:00.0000000Z
-ai-usage: ai-generated
-locale: en-us
-document_id: e2f8e889-7ba7-1e17-4ba8-2e38c4d9cd86
-document_version_independent_id: 71a4f2ff-3de5-a698-bcdb-40229b9bd051
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/application-network-overview.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/application-network-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/application-network-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/application-network-overview
 platformId: 896d2fc4-77a4-6c72-176f-8483308b61cf
+source_path: articles/aks/application-network-overview.md
 ---
 
-# Azure Kubernetes Application Network for AKS (Preview) - Azure Kubernetes Service | Microsoft Learn
+# Azure Kubernetes Application Network for AKS (Preview) - Azure Kubernetes Service
 
 Important
 

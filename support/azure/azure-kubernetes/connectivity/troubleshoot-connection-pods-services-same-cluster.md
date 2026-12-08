@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot connections to pods and services within an AKS cluster - Azure | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/connectivity/troubleshoot-connection-pods-services-same-cluster
-breadcrumb_path: /support/breadcrumb/toc.json
-feedback_system: Standard
-recommendations: true
-uhfHeaderId: Azure
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-manager: dcscontentpm
-audience: itpro
-author: kaushika-msft
-ms.author: kaushika
-ms.topic: troubleshooting
 description: Troubleshoot connections to pods and services in an AKS cluster to find internal traffic failures fast and restore app communication. Start now.
-ms.date: 2026-11-04T00:00:00.0000000Z
-ms.reviewer: chiragpa, rissing, v-leedennis, andraciobanu, kaushika
-ms.service: azure-kubernetes-service
-ms.custom: sap:Connectivity
-ai-usage: ai-assisted
-locale: en-us
-document_id: b51152dc-bfae-2a77-5718-0bda09a85dc9
-document_version_independent_id: b51152dc-bfae-2a77-5718-0bda09a85dc9
-original_content_git_url: https://github.com/MicrosoftDocs/SupportArticles-docs-pr/blob/live/support/azure/azure-kubernetes/connectivity/troubleshoot-connection-pods-services-same-cluster.md
-site_name: Docs
-depot_name: MSDN.support1-docset
-page_type: conceptual
-toc_rel: ../toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.support1-docset/{branchName}{pdfName}
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: azure/azure-kubernetes/connectivity/troubleshoot-connection-pods-services-same-cluster
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: support/azure/azure-kubernetes/connectivity/troubleshoot-connection-pods-services-same-cluster.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/connectivity/troubleshoot-connection-pods-services-same-cluster
 platformId: 1ddcc3c6-b9a0-45b1-46b5-f0d4a138624d
+source_path: support/azure/azure-kubernetes/connectivity/troubleshoot-connection-pods-services-same-cluster.md
 ---
 
-# Troubleshoot connections to pods and services within an AKS cluster - Azure | Microsoft Learn
+# Troubleshoot connections to pods and services within an AKS cluster - Azure
 
 ## Summary
 

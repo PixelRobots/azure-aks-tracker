@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Cross-Registry Authentication from ACR Task - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-cross-registry-authentication
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Configure an Azure Container Registry Task (ACR Task) to access another private Azure container registry using a managed identity for Azure resources.
-ms.topic: how-to
-ms.custom: devx-track-azurecli
-ms.date: 2023-10-31T00:00:00.0000000Z
-locale: en-us
-document_id: 9c6d984d-0f22-197d-ed81-fa400a9a912a
-document_version_independent_id: ebd56c05-a9c6-5c22-de67-6ea4e429f37f
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-tasks-cross-registry-authentication.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/container-registry-tasks-cross-registry-authentication
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/container-registry-tasks-cross-registry-authentication.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-cross-registry-authentication
 platformId: 12570715-f5ad-da40-fa74-c2cc69d3137e
+source_path: articles/container-registry/container-registry-tasks-cross-registry-authentication.md
 ---
 
-# Cross-Registry Authentication from ACR Task - Azure Container Registry | Microsoft Learn
+# Cross-Registry Authentication from ACR Task - Azure Container Registry
 
 In an [ACR task](container-registry-tasks-overview), you can [enable a managed identity for Azure resources](container-registry-tasks-authentication-managed-identity). The task can use the identity to access other Azure resources, without needing to provide or manage credentials.
 

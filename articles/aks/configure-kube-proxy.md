@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Configure kube-proxy (iptables/IPVS/nftables) (Preview) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/configure-kube-proxy
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to configure kube-proxy to utilize different load balancing configurations with Azure Kubernetes Service (AKS).
-ms.subservice: aks-networking
-ms.custom: devx-track-azurecli
-ms.topic: how-to
-ms.date: 2026-01-28T00:00:00.0000000Z
-ms.author: schaffererin
-author: schaffererin
-locale: en-us
-document_id: 50af023d-d649-47e5-28d9-cd446c6b0f4a
-document_version_independent_id: 357152e5-d627-568c-78f6-b77138c71ff3
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/configure-kube-proxy.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/configure-kube-proxy
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/configure-kube-proxy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/configure-kube-proxy
 platformId: 46590a81-7299-d995-812f-e0d35102cd48
+source_path: articles/aks/configure-kube-proxy.md
 ---
 
-# Configure kube-proxy (iptables/IPVS/nftables) (Preview) - Azure Kubernetes Service | Microsoft Learn
+# Configure kube-proxy (iptables/IPVS/nftables) (Preview) - Azure Kubernetes Service
 
 `kube-proxy` is a component of Kubernetes that handles routing traffic for services within the cluster. There are three backends available for Layer 3/4 load balancing in upstream `kube-proxy`: `iptables`, `IPVS`, and `nftables`.
 

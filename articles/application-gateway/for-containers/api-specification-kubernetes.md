@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Application Gateway for Containers API Specification for Kubernetes | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/api-specification-kubernetes
-breadcrumb_path: /azure/bread/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/148/azure-application-gateway/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/8ae9bf04-8326-ec11-b6e6-000d3a4f0789?c=8d429912-8326-ec11-b6e6-000d3a4f0789
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: mbender
 description: This article provides documentation for Application Gateway for Containers' API specification for Kubernetes.
-services: application-gateway
-author: mbender-ms
-ms.service: azure-application-gateway-containers
-ms.topic: concept-article
-ms.date: 2026-11-03T00:00:00.0000000Z
-ms.author: mbender
-locale: en-us
-document_id: 8d4cfd14-d33a-dfbb-10b6-b296414c48be
-document_version_independent_id: 6a9f27a1-b5a8-4e9c-91a5-9411c5ba03f1
-original_content_git_url: https://github.com/MicrosoftDocs/azure-docs-pr/blob/live/articles/application-gateway/for-containers/api-specification-kubernetes.md
-site_name: Docs
-depot_name: Azure.azure-documents
-page_type: conceptual
-toc_rel: toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/Azure.azure-documents/{branchName}{pdfName}
-asset_id: application-gateway/for-containers/api-specification-kubernetes
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/application-gateway/for-containers/api-specification-kubernetes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d4cf20b3-3e54-4ed9-8b09-370a52eee81b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9ecc2643-be13-4271-a1f4-87114737d63a
+canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/api-specification-kubernetes
 platformId: 072e93e0-1b9e-c104-03be-e787dc16c325
+source_path: articles/application-gateway/for-containers/api-specification-kubernetes.md
 ---
 
-# Application Gateway for Containers API Specification for Kubernetes | Microsoft Learn
+# Application Gateway for Containers API Specification for Kubernetes
 
 ## Packages
 
@@ -97,7 +56,7 @@ AlbSpec defines the specifications for the Application Gateway for Containers re
 
 | Field | Description |
 | --- | --- |
-| `associations`* []string * | Associations are subnet resource IDs the Application Gateway for Containers resource are associated with. |
+| `associations` *[]string* | Associations are subnet resource IDs the Application Gateway for Containers resource are associated with. |
 
 ### AlbStatus
 
@@ -116,7 +75,7 @@ ApplicationLoadBalancer is the schema for the Application Gateway for Containers
 | Field | Description |
 | --- | --- |
 | `metadata`*[Kubernetes meta/v1.ObjectMeta](https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.24/#objectmeta-v1-meta)* | *(Optional)*<br>Object’s metadata.<br> Refer to the Kubernetes API documentation for the fields of the `metadata` field. |
-| `spec`*AlbSpec* | Spec is the specifications for Application Gateway for Containers resource.<br><br><br>| `associations`* []string * | Associations are subnet resource IDs the Application Gateway for Containers resource are associated with. |<br>| --- | --- | |
+| `spec`*AlbSpec* | Spec is the specifications for Application Gateway for Containers resource.<br><br><br>| `associations` *[]string* | Associations are subnet resource IDs the Application Gateway for Containers resource are associated with. |<br>| --- | --- | |
 | `status`*AlbStatus* | Status defines the current state of Application Gateway for Containers resource. |
 
 ### BackendLoadBalancingPolicy
@@ -163,7 +122,7 @@ BackendLoadBalancingPolicyPort defines the port configuration for the backend lo
 
 | Field | Description |
 | --- | --- |
-| `port`* int32 * | Port is the port to use for connection to the backend |
+| `port` *int32* | Port is the port to use for connection to the backend |
 
 ### BackendLoadBalancingPolicySpec
 
@@ -227,7 +186,7 @@ BackendTLSPolicyConfig defines the policy specification for the Backend TLS Poli
 | Field | Description |
 | --- | --- |
 | `CommonTLSPolicy`*CommonTLSPolicy* | (Members of `CommonTLSPolicy` are embedded into this type.) |
-| `sni`* string * | *(Optional)*<br>Sni is the server name to use for the TLS connection to the backend. |
+| `sni` *string* | *(Optional)*<br>Sni is the server name to use for the TLS connection to the backend. |
 | `ports`*[]BackendTLSPolicyPort* | Ports specifies the list of ports where the policy is applied. |
 | `clientCertificateRef`*[Gateway API .SecretObjectReference](https://gateway-api.sigs.k8s.io/reference/api-spec/1.6/spec/#secretobjectreference)* | *(Optional)*<br>ClientCertificateRef is the reference to the client certificate to use for the TLS connection to the backend. |
 
@@ -239,7 +198,7 @@ BackendTLSPolicyPort defines the port to use for the TLS connection to the backe
 
 | Field | Description |
 | --- | --- |
-| `port`* int * | Port is the port to use for the TLS connection to the backend |
+| `port` *int* | Port is the port to use for the TLS connection to the backend |
 
 ### BackendTLSPolicySpec
 
@@ -282,7 +241,7 @@ CommonTLSPolicyVerify defines the schema for the CommonTLSPolicyVerify API.
 | Field | Description |
 | --- | --- |
 | `caCertificateRef`*[Gateway API .SecretObjectReference](https://gateway-api.sigs.k8s.io/reference/api-spec/1.6/spec/#secretobjectreference)* | CaCertificateRef is the CA certificate used to verify peer certificate. |
-| `subjectAltName`* string * | *(Optional)*<br>SubjectAltName is the subject alternative name used to verify peer certificate. |
+| `subjectAltName` *string* | *(Optional)*<br>SubjectAltName is the subject alternative name used to verify peer certificate. |
 
 ### CustomTargetRef
 
@@ -293,7 +252,7 @@ CustomTargetRef is a reference to a custom resource that isn’t part of the Kub
 | Field | Description |
 | --- | --- |
 | `NamespacedPolicyTargetReference`*[Gateway API .NamespacedPolicyTargetReference](https://gateway-api.sigs.k8s.io/reference/api-spec/1.6/spec/#namespacedpolicytargetreference)* | (Members of `NamespacedPolicyTargetReference` are embedded into this type.) |
-| `sectionNames`* []string * | *(Optional)*<br>SectionNames is the name of the section within the target resource. When unspecified, this targetRef targets the entire resource. In the following resources, SectionNames is interpreted as the following:<br><br>- Gateway: Listener Name<br>- Service: Port Name<br><br><br>If a SectionNames is specified, but doesn’t exist on the targeted object, the Policy fails to attach, and the policy implementation will record a `ResolvedRefs` or similar Condition in the Policy’s status. |
+| `sectionNames` *[]string* | *(Optional)*<br>SectionNames is the name of the section within the target resource. When unspecified, this targetRef targets the entire resource. In the following resources, SectionNames is interpreted as the following:<br><br>- Gateway: Listener Name<br>- Service: Port Name<br><br><br>If a SectionNames is specified, but doesn’t exist on the targeted object, the Policy fails to attach, and the policy implementation will record a `ResolvedRefs` or similar Condition in the Policy’s status. |
 
 ### FrontendTLSPolicy
 
@@ -367,8 +326,8 @@ GRPCSpecifiers defines the schema for GRPC HealthCheck.
 
 | Field | Description |
 | --- | --- |
-| `authority`* string * | *(Optional)*<br>Authority if present is used as the value of the Authority header in the health check. |
-| `service`* string * | *(Optional)*<br>Service allows the configuration of a Health check registered under a different service name. |
+| `authority` *string* | *(Optional)*<br>Authority if present is used as the value of the Authority header in the health check. |
+| `service` *string* | *(Optional)*<br>Service allows the configuration of a Health check registered under a different service name. |
 
 ### HTTPHeader
 
@@ -379,7 +338,7 @@ HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.
 | Field | Description |
 | --- | --- |
 | `name`*HTTPHeaderName* | Name is the name of the HTTP Header to be matched. Name matching MUST be case insensitive. (See https://tools.ietf.org/html/rfc7230#section-3.2).<br><br>If multiple entries specify equivalent header names, the first entry with an equivalent name MUST be considered for a match. Subsequent entries with an equivalent header name MUST be ignored. Due to the case-insensitivity of header names, “foo” and “Foo” are considered equivalent. |
-| `value`* string * | Value is the value of HTTP Header to be matched. |
+| `value` *string* | Value is the value of HTTP Header to be matched. |
 
 ### HTTPHeaderName (`string` alias)
 
@@ -405,7 +364,7 @@ HTTPMatch defines the HTTP matchers to use for HealthCheck checks.
 
 | Field | Description |
 | --- | --- |
-| `body`* string * | *(Optional)*<br>Body defines the HTTP body matchers to use for HealthCheck checks. |
+| `body` *string* | *(Optional)*<br>Body defines the HTTP body matchers to use for HealthCheck checks. |
 | `statusCodes`*[]StatusCodes* | *(Optional)*<br>StatusCodes defines the HTTP status code matchers to use for HealthCheck checks. |
 
 ### HTTPPathModifier
@@ -417,8 +376,8 @@ HTTPPathModifier defines configuration for path modifiers.
 | Field | Description |
 | --- | --- |
 | `type`*HTTPPathModifierType* | Type defines the type of path modifier. More types may be added in a future release of the API.<br><br>This enum might be extended in the future. Implementations must handle unknown values without crashing.<br><br>Unknown values here must result in the implementation setting the Accepted Condition for the rule to be false |
-| `replaceFullPath`* string * | *(Optional)*<br>ReplaceFullPath specifies the value with which to replace the full path of a request during a rewrite or redirect. |
-| `replacePrefixMatch`* string * | *(Optional)*<br>ReplacePrefixMatch specifies the value with which to replace the prefix match of a request during a rewrite or redirect. For example, a request to “/foo/bar” with a prefix match of “/foo” and a ReplacePrefixMatch of “/xyz” would be modified to “/xyz/bar”.<br><br>This matches the behavior of the PathPrefix match type. This matches full path elements. A path element refers to the list of labels in the path split by the `/` separator. When specified, a trailing `/` is ignored. For example, the paths `/abc`, `/abc/`, and `/abc/def` would all match the prefix `/abc`, but the path `/abcd` wouldn’t.<br><br>ReplacePrefixMatch is only compatible with a `PathPrefix` HTTPRouteMatch. Using any other HTTPRouteMatch type on the same HTTPRouteRule results in the implementation setting the Accepted Condition for the Route to `status: False`.<br><br><br>| Request Path | Prefix Match | Replace Prefix | Modified Path |<br>| --- | --- | --- | --- |<br>| /foo/bar | /foo | /xyz | /xyz/bar |<br>| /foo/bar | /foo | /xyz/ | /xyz/bar |<br>| /foo/bar | /foo/ | /xyz | /xyz/bar |<br>| /foo/bar | /foo/ | /xyz/ | /xyz/bar |<br>| /foo | /foo | /xyz | /xyz |<br>| /foo/ | /foo | /xyz | /xyz/ |<br>| /foo/bar | /foo |  | /bar |<br>| /foo/ | /foo |  | / |<br>| /foo | /foo |  | / |<br>| /foo/ | /foo | / | / |<br>| /foo | /foo | / | / | |
+| `replaceFullPath` *string* | *(Optional)*<br>ReplaceFullPath specifies the value with which to replace the full path of a request during a rewrite or redirect. |
+| `replacePrefixMatch` *string* | *(Optional)*<br>ReplacePrefixMatch specifies the value with which to replace the prefix match of a request during a rewrite or redirect. For example, a request to “/foo/bar” with a prefix match of “/foo” and a ReplacePrefixMatch of “/xyz” would be modified to “/xyz/bar”.<br><br>This matches the behavior of the PathPrefix match type. This matches full path elements. A path element refers to the list of labels in the path split by the `/` separator. When specified, a trailing `/` is ignored. For example, the paths `/abc`, `/abc/`, and `/abc/def` would all match the prefix `/abc`, but the path `/abcd` wouldn’t.<br><br>ReplacePrefixMatch is only compatible with a `PathPrefix` HTTPRouteMatch. Using any other HTTPRouteMatch type on the same HTTPRouteRule results in the implementation setting the Accepted Condition for the Route to `status: False`.<br><br><br>| Request Path | Prefix Match | Replace Prefix | Modified Path |<br>| --- | --- | --- | --- |<br>| /foo/bar | /foo | /xyz | /xyz/bar |<br>| /foo/bar | /foo | /xyz/ | /xyz/bar |<br>| /foo/bar | /foo/ | /xyz | /xyz/bar |<br>| /foo/bar | /foo/ | /xyz/ | /xyz/bar |<br>| /foo | /foo | /xyz | /xyz |<br>| /foo/ | /foo | /xyz | /xyz/ |<br>| /foo/bar | /foo |  | /bar |<br>| /foo/ | /foo |  | / |<br>| /foo | /foo |  | / |<br>| /foo/ | /foo | / | / |<br>| /foo | /foo | / | / | |
 | --- | --- |
 
 ### HTTPPathModifierType (`string` alias)
@@ -440,8 +399,8 @@ HTTPSpecifiers defines the schema for HTTP HealthCheck check specification.
 
 | Field | Description |
 | --- | --- |
-| `host`* string * | *(Optional)*<br>Host is the host header value to use for HealthCheck checks. |
-| `path`* string * | *(Optional)*<br>Path is the path to use for HealthCheck checks. |
+| `host` *string* | *(Optional)*<br>Host is the host header value to use for HealthCheck checks. |
+| `path` *string* | *(Optional)*<br>Path is the path to use for HealthCheck checks. |
 | `match`*HTTPMatch* | *(Optional)*<br>Match defines the HTTP matchers to use for HealthCheck checks. |
 
 ### HeaderFilter
@@ -454,7 +413,7 @@ HeaderFilter defines a filter that modifies the headers of an HTTP request or re
 | --- | --- |
 | `set`*[]HTTPHeader* | *(Optional)*<br>Set overwrites the request with the given header (name, value) before the action.<br><br>Input: GET /foo HTTP/1.1 my-header: foo<br><br>Config: set: - name: “my-header” value: “bar”<br><br>Output: GET /foo HTTP/1.1 my-header: bar |
 | `add`*[]HTTPHeader* | *(Optional)*<br>Add adds the given header(s) (name, value) to the request before the action. It appends to any existing values associated with the header name.<br><br>Input: GET /foo HTTP/1.1 my-header: foo<br><br>Config: add: - name: “my-header” value: “bar,baz”<br><br>Output: GET /foo HTTP/1.1 my-header: foo,bar,baz |
-| `remove`* []string * | *(Optional)*<br>Remove the given header(s) from the HTTP request before the action. The value of Remove is a list of HTTP header names. Header names are case-insensitive (see [https://datatracker.ietf.org/doc/html/rfc2616#section-4.2)](https://datatracker.ietf.org/doc/html/rfc2616#section-4.2%29).<br><br>Input: GET /foo HTTP/1.1 my-header1: foo my-header2: bar my-header3: baz<br><br>Config: remove: [“my-header1”, “my-header3”]<br><br>Output: GET /foo HTTP/1.1 my-header2: bar |
+| `remove` *[]string* | *(Optional)*<br>Remove the given header(s) from the HTTP request before the action. The value of Remove is a list of HTTP header names. Header names are case-insensitive (see [https://datatracker.ietf.org/doc/html/rfc2616#section-4.2)](https://datatracker.ietf.org/doc/html/rfc2616#section-4.2%29).<br><br>Input: GET /foo HTTP/1.1 my-header1: foo my-header2: bar my-header3: baz<br><br>Config: remove: [“my-header1”, “my-header3”]<br><br>Output: GET /foo HTTP/1.1 my-header2: bar |
 
 ### HeaderName (`string` alias)
 
@@ -510,10 +469,10 @@ HealthCheckPolicyConfig defines the schema for HealthCheck check specification.
 | --- | --- |
 | `interval`*[Kubernetes meta/v1.Duration](https://pkg.go.dev/k8s.io/apimachinery/pkg/apis/meta/v1#Duration)* | *(Optional)*<br>Interval is the number of seconds between HealthCheck checks. |
 | `timeout`*[Kubernetes meta/v1.Duration](https://pkg.go.dev/k8s.io/apimachinery/pkg/apis/meta/v1#Duration)* | *(Optional)*<br>Timeout is the number of seconds after which the HealthCheck check is considered failed. |
-| `port`* int32 * | *(Optional)*<br>Port is the port to use for HealthCheck checks. |
-| `unhealthyThreshold`* int32 * | *(Optional)*<br>UnhealthyThreshold is the number of consecutive failed HealthCheck checks. |
-| `healthyThreshold`* int32 * | *(Optional)*<br>HealthyThreshold is the number of consecutive successful HealthCheck checks. |
-| `useTLS`* bool * | *(Optional)*<br>UseTLS indicates whether health check should enforce TLS. By default, health check will use the same protocol as the service if the same port is used for health check. If the port is different, health check will be plaintext. |
+| `port` *int32* | *(Optional)*<br>Port is the port to use for HealthCheck checks. |
+| `unhealthyThreshold` *int32* | *(Optional)*<br>UnhealthyThreshold is the number of consecutive failed HealthCheck checks. |
+| `healthyThreshold` *int32* | *(Optional)*<br>HealthyThreshold is the number of consecutive successful HealthCheck checks. |
+| `useTLS` *bool* | *(Optional)*<br>UseTLS indicates whether health check should enforce TLS. By default, health check will use the same protocol as the service if the same port is used for health check. If the port is different, health check will be plaintext. |
 | `http`*HTTPSpecifiers* | *(Optional)*<br>HTTP defines the HTTP constraint specification for the HealthCheck of a target resource. |
 | `grpc`*GRPCSpecifiers* | GRPC configures a gRPC v1 HealthCheck (https://github.com/grpc/grpc-proto/blob/master/grpc/health/v1/health.proto) against the target resource. |
 
@@ -547,8 +506,8 @@ IngressBackendPort describes a port on a backend. Only one of Name/Number should
 
 | Field | Description |
 | --- | --- |
-| `port`* int32 * | *(Optional)*<br>Port indicates the port on the backend service |
-| `name`* string * | *(Optional)*<br>Name must refer to a name on a port on the backend service |
+| `port` *int32* | *(Optional)*<br>Port indicates the port on the backend service |
+| `name` *string* | *(Optional)*<br>Name must refer to a name on a port on the backend service |
 | `protocol`*Protocol* | Protocol should be one of “HTTP”, “HTTPS” |
 
 ### IngressBackendSettingStatus
@@ -559,9 +518,9 @@ IngressBackendSettingStatus describes the state of a BackendSetting
 
 | Field | Description |
 | --- | --- |
-| `service`* string * | Service identifies the BackendSetting this status describes |
-| `validationErrors`* []string * | *(Optional)*<br>Errors are a list of errors relating to this setting |
-| `valid`* bool * | Valid indicates that there are no validation errors present on this BackendSetting |
+| `service` *string* | Service identifies the BackendSetting this status describes |
+| `validationErrors` *[]string* | *(Optional)*<br>Errors are a list of errors relating to this setting |
+| `valid` *bool* | Valid indicates that there are no validation errors present on this BackendSetting |
 
 ### IngressBackendSettings
 
@@ -571,9 +530,9 @@ IngressBackendSettings provides extended configuration options for a backend ser
 
 | Field | Description |
 | --- | --- |
-| `service`* string * | Service is the name of a backend service that this configuration applies to |
+| `service` *string* | Service is the name of a backend service that this configuration applies to |
 | `ports`*[]IngressBackendPort* | *(Optional)*<br>Ports can be used to indicate if the backend service is listening on HTTP or HTTPS |
-| `trustedRootCertificate`* string * | *(Optional)*<br>TrustedRootCertificate can be used to supply a certificate for the gateway to trust when communicating to the backend on a port specified as https |
+| `trustedRootCertificate` *string* | *(Optional)*<br>TrustedRootCertificate can be used to supply a certificate for the gateway to trust when communicating to the backend on a port specified as https |
 | `sessionAffinity`*SessionAffinity* | *(Optional)*<br>SessionAffinity allows client requests to be consistently given to the same backend |
 | `timeouts`*IngressTimeouts* | *(Optional)*<br>Timeouts define a set of timeout parameters to be applied to an Ingress |
 | `loadBalancingPolicySpec`*BackendLoadBalancingPolicySpec* | *(Optional)*<br>LoadBalancing defines the load balancing policy for the backend service |
@@ -652,8 +611,8 @@ IngressRuleSetting provides configuration options for rules
 
 | Field | Description |
 | --- | --- |
-| `host`* string * | Host is used to match against Ingress rules with the same hostname in order to identify which rules affect these settings |
-| `additionalHostnames`* []string * | *(Optional)*<br>AdditionalHostnames specifies more hostnames to listen on |
+| `host` *string* | Host is used to match against Ingress rules with the same hostname in order to identify which rules affect these settings |
+| `additionalHostnames` *[]string* | *(Optional)*<br>AdditionalHostnames specifies more hostnames to listen on |
 | `rewrites`*[]IngressRewrites* | *(Optional)*<br>Rewrites defines the rewrites for the rule |
 | `requestRedirect`*Redirect* | *(Optional)*<br>RequestRedirect defines the redirect behavior for the rule |
 
@@ -665,9 +624,9 @@ IngressRuleStatus describes the state of a rule
 
 | Field | Description |
 | --- | --- |
-| `host`* string * | Host identifies the rule this status describes |
-| `validationErrors`* []string * | *(Optional)*<br>Errors are a list of errors relating to this setting |
-| `valid`* bool * | *(Optional)*<br>Valid indicates that there are no validation errors present on this rule |
+| `host` *string* | Host identifies the rule this status describes |
+| `validationErrors` *[]string* | *(Optional)*<br>Errors are a list of errors relating to this setting |
+| `valid` *bool* | *(Optional)*<br>Valid indicates that there are no validation errors present on this rule |
 
 ### IngressTimeouts
 
@@ -689,8 +648,8 @@ LoadAwareConfig defines the configuration for load aware routing.
 | --- | --- |
 | `blackoutPeriod`*[Kubernetes meta/v1.Duration](https://pkg.go.dev/k8s.io/apimachinery/pkg/apis/meta/v1#Duration)* | *(Optional)*<br>An endpoint must report load metrics continuously for at least this long before the endpoint metrics will be used to influence load balancing decisions. Takes effect both immediately after we establish a connection to an endpoint and after `metricExpirationPeriod` has elapsed. Default is 10 seconds. |
 | `metricExpirationPeriod`*[Kubernetes meta/v1.Duration](https://pkg.go.dev/k8s.io/apimachinery/pkg/apis/meta/v1#Duration)* | *(Optional)*<br>If the endpoint does not report load metrics for this duration, metrics will stop being used to influence load balancing decisions. Default is 3 minutes. |
-| `errorUtilizationPenalty`* string * | *(Optional)*<br>The multiplier used to adjust endpoint weights with the error rated calculated based on the reported `rps_fractional` and `eps` load metrics. Must not be a negative value. Default is 1.0. |
-| `namedMetrics`* []string * | *(Optional)*<br>A list of custom metrics reported by endpoints to be used for reporting utilization and influencing load balancing decisions. Compute utilization by taking the max of the values of metrics specified in this list. |
+| `errorUtilizationPenalty` *string* | *(Optional)*<br>The multiplier used to adjust endpoint weights with the error rated calculated based on the reported `rps_fractional` and `eps` load metrics. Must not be a negative value. Default is 1.0. |
+| `namedMetrics` *[]string* | *(Optional)*<br>A list of custom metrics reported by endpoints to be used for reporting utilization and influencing load balancing decisions. Compute utilization by taking the max of the values of metrics specified in this list. |
 
 ### LoadBalancingConfig
 
@@ -726,7 +685,7 @@ MTLSPolicyVerify defines the schema for the MTLSPolicyVerify API.
 | Field | Description |
 | --- | --- |
 | `caCertificateRef`*[Gateway API .SecretObjectReference](https://gateway-api.sigs.k8s.io/reference/api-spec/1.6/spec/#secretobjectreference)* | CaCertificateRef is the CA certificate used to verify peer certificate. |
-| `subjectAltNames`* []string * | *(Optional)*<br>SubjectAltNames is the list of subject alternative names used to verify peer certificate. |
+| `subjectAltNames` *[]string* | *(Optional)*<br>SubjectAltNames is the list of subject alternative names used to verify peer certificate. |
 
 ### PolicyConditionReason (`string` alias)
 
@@ -826,11 +785,11 @@ Redirect defines a filter that redirects a request. This MUST NOT be used on the
 
 | Field | Description |
 | --- | --- |
-| `scheme`* string * | *(Optional)*<br>Scheme is the scheme to be used in the value of the `Location` header in the response. When empty, the scheme of the request is used. |
+| `scheme` *string* | *(Optional)*<br>Scheme is the scheme to be used in the value of the `Location` header in the response. When empty, the scheme of the request is used. |
 | `hostname`*PreciseHostname* | *(Optional)*<br>Hostname is the hostname to be used in the value of the `Location` header in the response. When empty, the hostname in the `Host` header of the request is used. |
 | `path`*HTTPPathModifier* | *(Optional)*<br>Path defines parameters used to modify the path of the incoming request. The modified path is then used to construct the `Location` header. When empty, the request path is used as-is. |
 | `port`*PortNumber* | *(Optional)*<br>Port is the port to be used in the value of the `Location` header in the response.<br><br>If no port is specified, the redirect port MUST be derived using the following rules:<br><br>- If redirect scheme is not-empty, the redirect port MUST be the well-known port associated with the redirect scheme. Specifically “http” to port 80 and “https” to port 443. If the redirect scheme doesn’t have a well-known port, the listener port of the Gateway SHOULD be used.<br>- If redirect scheme is empty, the redirect port MUST be the Gateway Listener port.<br><br><br>Implementations SHOULD NOT add the port number in the ‘Location’ header in the following cases:<br><br>- A Location header that uses HTTP (whether that is determined via the Listener protocol or the Scheme field) *and* use port 80.<br>- A Location header that uses HTTPS (whether that is determined via the Listener protocol or the Scheme field) *and* use port 443. |
-| `statusCode`* int * | *(Optional)*<br>StatusCode is the HTTP status code to be used in response.<br><br>This enum might be extended in the future. Implementations must handle unknown values without crashing. |
+| `statusCode` *int* | *(Optional)*<br>StatusCode is the HTTP status code to be used in response.<br><br>This enum might be extended in the future. Implementations must handle unknown values without crashing. |
 
 ### RewriteType (`string` alias)
 
@@ -934,7 +893,7 @@ SessionAffinity defines the schema for Session Affinity specification.
 | Field | Description |
 | --- | --- |
 | `affinityType`*AffinityType* |  |
-| `cookieName`* string * | *(Optional)* |
+| `cookieName` *string* | *(Optional)* |
 | `cookieDuration`*[Kubernetes meta/v1.Duration](https://pkg.go.dev/k8s.io/apimachinery/pkg/apis/meta/v1#Duration)* | *(Optional)* |
 
 ### SlowStartConfig
@@ -946,8 +905,8 @@ SlowStartConfig defines the configuration for slow start.
 | Field | Description |
 | --- | --- |
 | `window`*[Kubernetes meta/v1.Duration](https://pkg.go.dev/k8s.io/apimachinery/pkg/apis/meta/v1#Duration)* | The duration of the slow start window. |
-| `aggression`* string * | *(Optional)*<br>The speed of traffic increase over the slow start window, must be greater than 0.0. Defaults to 1.0 if unspecified. |
-| `startWeightPercent`* uint32 * | *(Optional)*<br>The minimum or starting percentage of traffic to send to new endpoints. Defaults to 10% if unspecified. |
+| `aggression` *string* | *(Optional)*<br>The speed of traffic increase over the slow start window, must be greater than 0.0. Defaults to 1.0 if unspecified. |
+| `startWeightPercent` *uint32* | *(Optional)*<br>The minimum or starting percentage of traffic to send to new endpoints. Defaults to 10% if unspecified. |
 
 ### StatusCodes
 
@@ -957,8 +916,8 @@ StatusCodes defines the HTTP status code matchers to use for HealthCheck checks.
 
 | Field | Description |
 | --- | --- |
-| `start`* int32 * | *(Optional)*<br>Start defines the start of the range of status codes to use for HealthCheck checks. This is inclusive. |
-| `end`* int32 * | *(Optional)*<br>End defines the end of the range of status codes to use for HealthCheck checks. This is inclusive. |
+| `start` *int32* | *(Optional)*<br>Start defines the start of the range of status codes to use for HealthCheck checks. This is inclusive. |
+| `end` *int32* | *(Optional)*<br>End defines the end of the range of status codes to use for HealthCheck checks. This is inclusive. |
 
 ### URLRewriteFilter
 
@@ -979,7 +938,7 @@ WebApplicationFirewallConfig defines the web application firewall policy configu
 
 | Field | Description |
 | --- | --- |
-| `id`* string * |  |
+| `id` *string* |  |
 
 ### WebApplicationFirewallPolicy
 

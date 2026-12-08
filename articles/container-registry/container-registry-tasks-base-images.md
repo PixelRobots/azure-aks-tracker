@@ -1,50 +1,12 @@
 ---
-layout: Conceptual
 title: Base Image Updates - Azure Container Registry Tasks - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-base-images
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Learn about base images for application container images, and about how a base image update can trigger an Azure Container Registry task.
-ms.topic: how-to
-ms.date: 2023-10-31T00:00:00.0000000Z
-locale: en-us
-document_id: e0236053-cc8e-d48c-d16a-85e6c270b4ac
-document_version_independent_id: 885b4e81-a7ab-5fb5-9e55-10ef41ca5450
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-tasks-base-images.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/container-registry-tasks-base-images
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/container-registry-tasks-base-images.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-base-images
 platformId: 82d6ccfd-600f-9fa8-5485-0046e47419c4
+source_path: articles/container-registry/container-registry-tasks-base-images.md
 ---
 
-# Base Image Updates - Azure Container Registry Tasks - Azure Container Registry | Microsoft Learn
+# Base Image Updates - Azure Container Registry Tasks - Azure Container Registry
 
 This article provides background information about updates to an application's base image and how these updates can trigger an Azure Container Registry task.
 

@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Impact to AKS clusters when Azure Arc resource bridge is deleted or recovered | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/azure-arc-resource-bridge-deleted-recovered
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Learn what happens to AKS clusters on Azure Local when the Azure Arc resource bridge is deleted, becomes unavailable, or is recovered, and how to plan for recovery.
-ms.topic: troubleshooting
-author: schaffererin
-ms.author: schaffererin
-ms.date: 2026-09-11T00:00:00.0000000Z
-ms.custom: hyperconverged
-locale: en-us
-document_id: df3a1d83-24b4-1286-999b-9e42f2462794
-document_version_independent_id: 8f15417c-f844-2ba9-2186-640502447638
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/local/hyperconverged/azure-arc-resource-bridge-deleted-recovered.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../../aks/toc.json
-asset_id: aks-hybrid-edge/local/hyperconverged/azure-arc-resource-bridge-deleted-recovered
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/local/hyperconverged/azure-arc-resource-bridge-deleted-recovered.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/azure-arc-resource-bridge-deleted-recovered
 platformId: 19bbdda2-d5fe-c50a-c52d-57a08a403823
+source_path: articles/aks-hybrid-edge/local/hyperconverged/azure-arc-resource-bridge-deleted-recovered.md
 ---
 
-# Impact to AKS clusters when Azure Arc resource bridge is deleted or recovered | Microsoft Learn
+# Impact to AKS clusters when Azure Arc resource bridge is deleted or recovered
 
 This article describes what happens to existing AKS clusters on Azure Local when the Azure Arc resource bridge (ARB) is deleted, goes offline, or is recovered. It also describes the support boundaries you should be aware of when planning for this scenario.
 

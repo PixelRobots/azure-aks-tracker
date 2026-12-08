@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Inspektor Gadget gadget catalog for AKS (preview) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/inspektor-gadget-catalog
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Browse the catalog of official gadgets available with the Inspektor Gadget cluster extension on Azure Kubernetes Service (AKS), grouped by category.
-author: mqasimsarfraz
-ms.author: qasimsarfraz
-ms.date: 2026-06-26T00:00:00.0000000Z
-ms.topic: concept-article
-ai-usage: ai-assisted
-locale: en-us
-document_id: ff615184-edd7-e857-5e7b-33d3023bd7b8
-document_version_independent_id: 987ef7d2-845e-2bc9-ecda-11482de4c24a
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/inspektor-gadget-catalog.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/inspektor-gadget-catalog
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/inspektor-gadget-catalog.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/inspektor-gadget-catalog
 platformId: 61aa937b-54e6-7179-1430-71fdd6403dc9
+source_path: articles/aks/inspektor-gadget-catalog.md
 ---
 
-# Inspektor Gadget gadget catalog for AKS (preview) - Azure Kubernetes Service | Microsoft Learn
+# Inspektor Gadget gadget catalog for AKS (preview) - Azure Kubernetes Service
 
 [Inspektor Gadget](https://go.microsoft.com/fwlink/?LinkId=2260072) ships a catalog of *gadgets*. Each gadget is a self-contained, eBPF-based tool that captures one kind of system activity and correlates it with Kubernetes metadata. This article lists the official gadgets, grouped by category, so you can pick the right tool for your specific task. The applications of the gadgets are far reaching, from DNS troubleshooting to file access observability, so feel free to explore the full catalog.
 

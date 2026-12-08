@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Assign Capacity Reservation Groups to Node Pools in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-capacity-reservation-groups
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to associate capacity reservation groups with Azure Kubernetes Service (AKS) node pools to guarantee allocated capacity for your nodes.
-ms.topic: how-to
-ms.date: 2026-11-05T00:00:00.0000000Z
-ai-usage: ai-generated
-author: schaffererin
-ms.author: stgriffi
-ms.subservice: aks-nodes
-locale: en-us
-document_id: c77d8051-4c76-0c20-ef96-1eaed858eaee
-document_version_independent_id: 9a3df3d1-b259-3fdc-0227-7effd58fc7ef
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/use-capacity-reservation-groups.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/use-capacity-reservation-groups
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/use-capacity-reservation-groups.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-capacity-reservation-groups
 platformId: c74641cb-3f16-9f86-2838-9830c00e7177
+source_path: articles/aks/use-capacity-reservation-groups.md
 ---
 
-# Assign Capacity Reservation Groups to Node Pools in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Assign Capacity Reservation Groups to Node Pools in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 As your workload demands change, you can associate existing [capacity reservation groups (CRGs)](/en-us/azure/virtual-machines/capacity-reservation-associate-virtual-machine-scale-set) to your Azure Kubernetes Service (AKS) node pools to guarantee allocated capacity for them. Capacity reservation groups allow you to reserve compute capacity in an Azure region or availability zone for any duration of time. This feature is useful for workloads that require guaranteed capacity, such as those with predictable traffic patterns or those that need to meet specific performance requirements.
 

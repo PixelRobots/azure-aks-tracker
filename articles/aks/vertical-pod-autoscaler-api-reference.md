@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Vertical Pod Autoscaler API reference in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/vertical-pod-autoscaler-api-reference
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn about the Vertical Pod Autoscaler API reference for Azure Kubernetes Service (AKS).
-ms.topic: concept-article
-ms.custom: aks-scaling
-ms.date: 2023-09-26T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-locale: en-us
-document_id: d7512b04-e46f-3750-6928-41a063167a52
-document_version_independent_id: b47f1ef4-20b4-8617-8aae-c74b09db3efa
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/vertical-pod-autoscaler-api-reference.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/vertical-pod-autoscaler-api-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/vertical-pod-autoscaler-api-reference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/vertical-pod-autoscaler-api-reference
 platformId: 8636f15b-ff13-dfc7-5aa1-7fb88afc8d21
+source_path: articles/aks/vertical-pod-autoscaler-api-reference.md
 ---
 
-# Vertical Pod Autoscaler API reference in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Vertical Pod Autoscaler API reference in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 This article provides the API reference for the Vertical Pod Autoscaler feature of Azure Kubernetes Service.
 

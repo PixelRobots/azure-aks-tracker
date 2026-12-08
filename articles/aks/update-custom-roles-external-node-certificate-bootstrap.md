@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Update custom Azure roles for external-node certificate bootstrap - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/update-custom-roles-external-node-certificate-bootstrap
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Update custom Azure roles with the DataAction required for external-node bootstrap and kubelet client certificate renewal in AKS.
-author: schaffererin
-ms.author: schaffererin
-ms.topic: how-to
-ms.subservice: aks-security
-ms.date: 2026-10-13T00:00:00.0000000Z
-ai-usage: ai-assisted
-locale: en-us
-document_id: 4ef49144-e95c-3764-3a35-9018b31e9367
-document_version_independent_id: a13a62c4-c2ef-4db0-8a21-e05cbe4d61a9
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/update-custom-roles-external-node-certificate-bootstrap.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/update-custom-roles-external-node-certificate-bootstrap
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/update-custom-roles-external-node-certificate-bootstrap.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8046779e-b7d2-4c26-a33a-778fd8bd444c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ce51d519-8846-4bc1-819c-a72fbd6651b2
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/update-custom-roles-external-node-certificate-bootstrap
 platformId: 5c8b3da5-c72e-ba89-2dec-28026f9e98de
+source_path: articles/aks/update-custom-roles-external-node-certificate-bootstrap.md
 ---
 
-# Update custom Azure roles for external-node certificate bootstrap - Azure Kubernetes Service | Microsoft Learn
+# Update custom Azure roles for external-node certificate bootstrap - Azure Kubernetes Service
 
 Starting on November 30, 2026, Azure Kubernetes Service (AKS) requires a dedicated Azure role-based access control (Azure RBAC) DataAction to authorize kubelet client certificate issuance.
 

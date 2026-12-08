@@ -1,57 +1,12 @@
 ---
-layout: Conceptual
 title: Access a Private API Server VNet Integration Cluster from Another Virtual Network - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/private-apiserver-vnet-integration-cluster
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Step‑by‑step guidance for exposing the API server of an AKS cluster that has API Server VNet Integration enabled, by using Azure Private Link and consuming it from a separate virtual network.
-author: schaffererin
-ms.author: schaffererin
-ms.subservice: aks-networking
-ms.topic: how-to
-ms.date: 2026-03-03T00:00:00.0000000Z
-ms.custom: devx-track-azurecli
-locale: en-us
-document_id: 6754aac3-f509-54c8-c03c-b95ce2880f37
-document_version_independent_id: 0abe4ce9-70da-dd65-7580-9d4bacacf46b
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/private-apiserver-vnet-integration-cluster.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/private-apiserver-vnet-integration-cluster
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/private-apiserver-vnet-integration-cluster.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/16cd61cd-9ecf-429b-b494-91576c41f8e4
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/c4bdb33a-5524-4b66-b162-03f5621d7902
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/private-apiserver-vnet-integration-cluster
 platformId: 76eb244c-2e9c-8bf4-6b3c-2fe12bd4e9ab
+source_path: articles/aks/private-apiserver-vnet-integration-cluster.md
 ---
 
-# Access a Private API Server VNet Integration Cluster from Another Virtual Network - Azure Kubernetes Service | Microsoft Learn
+# Access a Private API Server VNet Integration Cluster from Another Virtual Network - Azure Kubernetes Service
 
 With API Server VNet Integration, the AKS control plane is reachable through a private IP inside your cluster's virtual network (VNet). This configuration works well for workloads running in the same VNet, but it doesn't automatically cover external networks, such as a hub network, a dedicated operations VNet, or a jump-host environment that need to reach the API server without exposing it to the public internet. This article shows you how to bridge that gap by fronting the API server with a Private Link Service, then connecting to it from a separate virtual network through a Private Endpoint.
 

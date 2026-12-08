@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Error Reference for Registry Health Checks - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-health-error-reference
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Error codes and possible solutions to problems found by running the az acr check-health diagnostic command in Azure Container Registry
-ms.topic: reference
-ms.date: 2023-10-31T00:00:00.0000000Z
-locale: en-us
-document_id: 63a4a6d7-2f3b-1f3a-fbfe-f10b55a35c03
-document_version_independent_id: 8acdf23c-1d6b-0734-a345-a7a1863440e1
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-health-error-reference.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/container-registry-health-error-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/container-registry-health-error-reference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-health-error-reference
 platformId: bf910b0b-d35d-5152-f6bc-5ffd4479d24c
+source_path: articles/container-registry/container-registry-health-error-reference.md
 ---
 
-# Error Reference for Registry Health Checks - Azure Container Registry | Microsoft Learn
+# Error Reference for Registry Health Checks - Azure Container Registry
 
 Following are details about error codes returned by the [az acr check-health](/en-us/cli/azure/acr#az-acr-check-health) command. For each error, possible solutions are listed.
 

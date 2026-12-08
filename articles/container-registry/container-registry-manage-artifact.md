@@ -1,50 +1,12 @@
 ---
-layout: Conceptual
 title: Manage OCI Artifacts and Supply Chain Artifacts with ORAS - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-manage-artifact
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: A comprehensive guide on how to use Azure Container Registry to store, manage, and retrieve OCI and supply chain artifacts.
-ms.topic: how-to
-ms.date: 2024-01-24T00:00:00.0000000Z
-locale: en-us
-document_id: 19b95998-75e7-5431-9178-8232d82dd6c9
-document_version_independent_id: da67afde-6161-08ff-2a3e-192b21d2c8ea
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-manage-artifact.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/container-registry-manage-artifact
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/container-registry-manage-artifact.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-manage-artifact
 platformId: 37437824-f9e9-6b01-3dbb-968c10af464d
+source_path: articles/container-registry/container-registry-manage-artifact.md
 ---
 
-# Manage OCI Artifacts and Supply Chain Artifacts with ORAS - Azure Container Registry | Microsoft Learn
+# Manage OCI Artifacts and Supply Chain Artifacts with ORAS - Azure Container Registry
 
 Azure container registry (ACR) helps you manage both the Open container initiative (OCI) artifacts and supply chain artifacts. This article guides you how to use ACR for managing OCI artifacts and supply chain artifacts effectively. Learn to store, manage, and retrieve both OCI artifacts and a graph of supply chain artifacts, including signatures, software bill of materials (SBOM), security scan results, and other types.
 
@@ -385,11 +347,11 @@ Generates the following output:
 ```output
 myregistry.azurecr.io/net-monitor:v1
 ├── sbom/example
-│   └── sha256:4f1843833c029ecf0524bc214a0df9a5787409fd27bed2160d83f8cc39fedef5
-│       └── signature/example
-│           └── sha256:3c43b8cb0c941ec165c9f33f197d7f75980a292400d340f1a51c6b325764aa93
+│   └── sha256:4f1843833c029ecf0524bc214a0df9a5787409fd27bed2160d83f8cc39fedef5
+│       └── signature/example
+│           └── sha256:3c43b8cb0c941ec165c9f33f197d7f75980a292400d340f1a51c6b325764aa93
 ├── readme/example
-│   └── sha256:5fafd40589e2c980e2864a78818bff51ee641119cf96ebb0d5be83f42aa215af
+│   └── sha256:5fafd40589e2c980e2864a78818bff51ee641119cf96ebb0d5be83f42aa215af
 └── signature/example
     └── sha256:00da2c1c3ceea087b16e70c3f4e80dbce6f5b7625d6c8308ad095f7d3f6107b5
 ```
@@ -435,11 +397,11 @@ Output of `oras discover`:
 ```console
 myregistry.azurecr.io/sample-staging/net-monitor:v1
 ├── sbom/example
-│   └── sha256:4f1843833c029ecf0524bc214a0df9a5787409fd27bed2160d83f8cc39fedef5
-│       └── signature/example
-│           └── sha256:3c43b8cb0c941ec165c9f33f197d7f75980a292400d340f1a51c6b325764aa93
+│   └── sha256:4f1843833c029ecf0524bc214a0df9a5787409fd27bed2160d83f8cc39fedef5
+│       └── signature/example
+│           └── sha256:3c43b8cb0c941ec165c9f33f197d7f75980a292400d340f1a51c6b325764aa93
 ├── readme/example
-│   └── sha256:5fafd40589e2c980e2864a78818bff51ee641119cf96ebb0d5be83f42aa215af
+│   └── sha256:5fafd40589e2c980e2864a78818bff51ee641119cf96ebb0d5be83f42aa215af
 └── signature/example
     └── sha256:00da2c1c3ceea087b16e70c3f4e80dbce6f5b7625d6c8308ad095f7d3f6107b5
 ```
@@ -477,8 +439,8 @@ The output of `tree`:
 ```output
 ./download
 ├── details
-│   ├── readme-details.md
-│   └── readme-more-details.md
+│   ├── readme-details.md
+│   └── readme-more-details.md
 └── readme.md
 ```
 

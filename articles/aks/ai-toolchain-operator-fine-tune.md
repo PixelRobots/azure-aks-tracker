@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Fine-tune and deploy an AI model on Azure Kubernetes Service (AKS) with the AI toolchain operator add-on - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/ai-toolchain-operator-fine-tune
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to fine-tune and deploy a language model with the AI toolchain operator add-on on your AKS cluster.
-ms.topic: how-to
-ms.author: schaffererin
-author: schaffererin
-ms.custom: aks-ai-ml
-ms.date: 2026-09-12T00:00:00.0000000Z
-ai-usage: ai-assisted
-locale: en-us
-document_id: e1d8fe7d-e6b6-29b1-5ba8-9f532587578b
-document_version_independent_id: 91754425-85a3-6471-f194-f70fe8f55c68
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/ai-toolchain-operator-fine-tune.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/ai-toolchain-operator-fine-tune
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/ai-toolchain-operator-fine-tune.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/ai-toolchain-operator-fine-tune
 platformId: b4359f61-ce59-2475-450e-dfc71e67b9c3
+source_path: articles/aks/ai-toolchain-operator-fine-tune.md
 ---
 
-# Fine-tune and deploy an AI model on Azure Kubernetes Service (AKS) with the AI toolchain operator add-on - Azure Kubernetes Service | Microsoft Learn
+# Fine-tune and deploy an AI model on Azure Kubernetes Service (AKS) with the AI toolchain operator add-on - Azure Kubernetes Service
 
 This article shows you how to fine-tune and deploy a language model inferencing workload on AKS with the AI toolchain operator add-on. You learn how to accomplish the following tasks:
 

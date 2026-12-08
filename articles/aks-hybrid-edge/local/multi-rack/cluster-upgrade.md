@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Upgrade an Azure Kubernetes Service (AKS) on Azure Local for multi-rack deployments | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/multi-rack/cluster-upgrade
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Learn how to upgrade an AKS cluster to a newer Kubernetes version on Azure Local.
-ms.topic: overview
-ms.date: 2026-10-06T00:00:00.0000000Z
-ms.author: ekarandjeff
-ms.custom: multi-rack
-author: eak13
-locale: en-us
-document_id: 67dfbe7d-5806-c88c-0e64-1915f7b9e499
-document_version_independent_id: 4340dccc-fb65-39ea-6aac-d5e3e3a9440b
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/local/multi-rack/cluster-upgrade.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../../aks/toc.json
-asset_id: aks-hybrid-edge/local/multi-rack/cluster-upgrade
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/local/multi-rack/cluster-upgrade.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/multi-rack/cluster-upgrade
 platformId: d666b670-b8c6-2c32-d2af-8aabcbfc0e71
+source_path: articles/aks-hybrid-edge/local/multi-rack/cluster-upgrade.md
 ---
 
-# Upgrade an Azure Kubernetes Service (AKS) on Azure Local for multi-rack deployments | Microsoft Learn
+# Upgrade an Azure Kubernetes Service (AKS) on Azure Local for multi-rack deployments
 
 As part of managing the application and cluster lifecycle, you might want to upgrade to the latest available version of Kubernetes. AKS on Azure Local multi-rack deployments supports upgrades that involve a move to a newer version of Kubernetes.
 

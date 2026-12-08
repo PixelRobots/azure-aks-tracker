@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Create a private Azure Kubernetes Service (AKS) Automatic cluster in a custom virtual network - Azure Kubernetes Service | Microsoft Learn'
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/automatic/quick-automatic-private-custom-network
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to quickly deploy a private Kubernetes cluster and deploy an application in Azure Kubernetes Service (AKS) Automatic in a custom virtual network.
-ms.topic: quickstart
-ms.date: 2026-09-15T00:00:00.0000000Z
-ms.custom: devx-track-azurecli, devx-track-bicep, devx-track-terraform
-author: wangyira
-ms.author: wangamanda
-zone_pivot_groups: bicep-azure-cli-terraform
-locale: en-us
-document_id: 43f08456-247f-37c0-9312-94f89fb0403e
-document_version_independent_id: cdf18a1c-f88f-4dea-0b25-d1710e80d736
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/automatic/quick-automatic-private-custom-network.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: ../toc.json
-asset_id: aks/automatic/quick-automatic-private-custom-network
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/automatic/quick-automatic-private-custom-network.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/automatic/quick-automatic-private-custom-network
 platformId: db5e2391-0c38-33bb-b95c-2a195895b407
+source_path: articles/aks/automatic/quick-automatic-private-custom-network.md
 ---
 
-# Quickstart: Create a private Azure Kubernetes Service (AKS) Automatic cluster in a custom virtual network - Azure Kubernetes Service | Microsoft Learn
+# Quickstart: Create a private Azure Kubernetes Service (AKS) Automatic cluster in a custom virtual network - Azure Kubernetes Service
 
 **Applies to:** ✔️ AKS Automatic
 

@@ -1,57 +1,12 @@
 ---
-layout: Conceptual
 title: Monitor Azure Container Registry - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/monitor-container-registry
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Start here to learn how you can use the features of Azure Monitor to analyze and alert data in Azure Container Registry.
-ms.date: 2026-10-09T00:00:00.0000000Z
-ms.topic: concept-article
-ms.custom:
-- horz-monitor
-- subject-monitoring
-- sfi-image-nochange
-ai-usage: ai-assisted
-locale: en-us
-document_id: 2220d184-67f8-68a3-6ea9-2b0767713802
-document_version_independent_id: 50dc3837-1b8e-e062-f01d-db18a0daa801
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/monitor-container-registry.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/monitor-container-registry
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/monitor-container-registry.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/monitor-container-registry
 platformId: 19d28dc3-e6ec-e8e3-1744-05ea2c0916b2
+source_path: articles/container-registry/monitor-container-registry.md
 ---
 
-# Monitor Azure Container Registry - Azure Container Registry | Microsoft Learn
+# Monitor Azure Container Registry - Azure Container Registry
 
 This article describes:
 

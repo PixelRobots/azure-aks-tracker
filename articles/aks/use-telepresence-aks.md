@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Use Telepresence to develop and test microservices locally - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-telepresence-aks
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to use Telepresence to debug microservices on AKS
-ms.topic: tutorial
-ms.custom: devx-track-azurecli
-ms.subservice: aks-developer
-ms.date: 2025-01-16T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-locale: en-us
-document_id: afba5548-7d59-2890-140c-3da9da621668
-document_version_independent_id: 27c7f95d-89b4-2613-1c8b-2d19676bfdca
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/use-telepresence-aks.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/use-telepresence-aks
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/use-telepresence-aks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-telepresence-aks
 platformId: a5147b4d-ed4b-b049-6fbe-7cfc02292041
+source_path: articles/aks/use-telepresence-aks.md
 ---
 
-# Use Telepresence to develop and test microservices locally - Azure Kubernetes Service | Microsoft Learn
+# Use Telepresence to develop and test microservices locally - Azure Kubernetes Service
 
 [Telepresence](https://www.telepresence.io/#gsc.tab=0) is a Cloud Native Computing Foundation (CNCF) Sandbox project created by the team at Ambassador Labs. Telepresence allows developers to run services locally on their development machine while connected to a remote Kubernetes cluster. This setup makes it easier to develop, debug, and test applications that interact with other services in the cluster without having to redeploy or rebuild the entire application in Kubernetes every time changes are made.
 

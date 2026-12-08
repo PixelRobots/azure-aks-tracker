@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Use the managed default domain with the application routing add-on for Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/app-routing-default-domain
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to give an AKS cluster a free managed domain and TLS certificate by using the default domain feature of the application routing add-on.
-ms.subservice: aks-networking
-ms.author: kingoliver
-author: KingOliver
-ms.custom: devx-track-azurecli, references_regions
-ms.topic: how-to
-ms.date: 2026-11-04T00:00:00.0000000Z
-locale: en-us
-document_id: 75d05ec6-2f8b-135f-5422-c89773530c36
-document_version_independent_id: 3e88e22c-5d28-a1b7-2080-bdc236e6eafb
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/app-routing-default-domain.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/app-routing-default-domain
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/app-routing-default-domain.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/app-routing-default-domain
 platformId: 6d877d42-3411-50d6-20a2-66670f887688
+source_path: articles/aks/app-routing-default-domain.md
 ---
 
-# Use the managed default domain with the application routing add-on for Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Use the managed default domain with the application routing add-on for Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 The default domain feature of the [application routing add-on](app-routing) gives your cluster a free, fully managed domain and a trusted TLS certificate. When you enable the feature, Azure Kubernetes Service (AKS) assigns your cluster a unique domain in the form `<id>.<region>.aksapp.io`. AKS then issues a publicly trusted wildcard TLS certificate for `*.<id>.<region>.aksapp.io` and publishes the Domain Name System (DNS) records automatically.
 

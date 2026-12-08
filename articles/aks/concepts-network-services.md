@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Concepts - Services in Azure Kubernetes Services (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/concepts-network-services
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn about networking services in Azure Kubernetes Service (AKS), including what Kubernetes Services are and what types of services are available in AKS.
-ms.topic: concept-article
-ms.date: 2024-04-08T00:00:00.0000000Z
-ms.subservice: aks-networking
-ms.custom: fasttrack-edit
-ms.author: schaffererin
-author: schaffererin
-locale: en-us
-document_id: 412f6d82-c337-960e-21cf-9259cd08a040
-document_version_independent_id: 80e6dc23-573c-af25-12ed-933e154d6983
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/concepts-network-services.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/concepts-network-services
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/concepts-network-services.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/concepts-network-services
 platformId: a54ff448-f332-145b-cc56-55d747327136
+source_path: articles/aks/concepts-network-services.md
 ---
 
-# Concepts - Services in Azure Kubernetes Services (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Concepts - Services in Azure Kubernetes Services (AKS) - Azure Kubernetes Service
 
 You can use Kubernetes Services to logically group pods and provide network connectivity by allowing direct access to them through a specific IP address or DNS name on a designated port. This allows you to expose your application workloads to other services within the cluster or to external clients without having to manually manage the network configuration for each pod hosting a workload.
 

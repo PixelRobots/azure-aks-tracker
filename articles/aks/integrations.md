@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Add-ons, extensions, and other integrations with Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/integrations
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn about the add-ons, extensions, and open-source integrations you can use with Azure Kubernetes Service (AKS).
-ms.topic: overview
-ms.subservice: aks-integration
-ms.date: 2023-05-22T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ai-usage: ai-assisted
-locale: en-us
-document_id: 237c3e49-60ed-57dd-46af-72de1cc8b298
-document_version_independent_id: fd078d16-b8b6-c93b-ab9b-ae71105ca367
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/integrations.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/integrations
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/integrations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/integrations
 platformId: 3ebe5052-2498-6ca0-05eb-572da2a81b0b
+source_path: articles/aks/integrations.md
 ---
 
-# Add-ons, extensions, and other integrations with Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Add-ons, extensions, and other integrations with Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 Azure Kubernetes Service (AKS) provides extra functionality for your clusters using add-ons and extensions. Open-source projects and third parties provide by more integrations that are commonly used with AKS. The [AKS support policy](support-policies) doesn't support the open-source and third-party integrations.
 

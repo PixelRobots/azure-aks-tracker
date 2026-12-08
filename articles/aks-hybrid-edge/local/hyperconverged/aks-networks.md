@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Create logical networks for Kubernetes clusters on Azure Local | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/aks-networks
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Learn how to create Arc-enabled logical networks for AKS Hybrid and Edge.
-ms.topic: how-to
-author: schaffererin
-ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: schaffererin
-ms.lastreviewed: 2024-04-01T00:00:00.0000000Z
-ms.reviewer: srikantsarwa
-ms.custom: hyperconverged
-locale: en-us
-document_id: cd09a6b9-bb45-2b2e-efa1-7a215a21263f
-document_version_independent_id: e26faa8e-6429-d165-ecba-ef3c5f756beb
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/local/hyperconverged/aks-networks.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../../aks/toc.json
-asset_id: aks-hybrid-edge/local/hyperconverged/aks-networks
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/local/hyperconverged/aks-networks.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/aks-networks
 platformId: 24792ee6-0702-8644-cf79-2d152e7d5441
+source_path: articles/aks-hybrid-edge/local/hyperconverged/aks-networks.md
 ---
 
-# Create logical networks for Kubernetes clusters on Azure Local | Microsoft Learn
+# Create logical networks for Kubernetes clusters on Azure Local
 
 > 
 > Applies to: AKS on Azure Local

@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: GPU observability best practices for Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/best-practices-gpu-observability
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: This article provides insights into monitoring correlated GPU metrics to help improve long term GPU node utilization and performance on AKS.
-ms.topic: best-practice
-ms.date: 2026-10-14T00:00:00.0000000Z
-author: sachidesai
-ms.author: sachidesai
-ai-usage: ai-assisted
-locale: en-us
-document_id: 8d4c2ecc-5b1e-e427-b171-bcdc56f8136a
-document_version_independent_id: c01ff038-135f-6080-f437-6d69739b6deb
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/best-practices-gpu-observability.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/best-practices-gpu-observability
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/best-practices-gpu-observability.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/best-practices-gpu-observability
 platformId: f198993f-2071-edf5-7669-a0eb55a8b99d
+source_path: articles/aks/best-practices-gpu-observability.md
 ---
 
-# GPU observability best practices for Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# GPU observability best practices for Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 This article provides best practices for monitoring and interpreting GPU signals on Azure Kubernetes Service (AKS). Instead of looking at NVIDIA GPU metrics in isolation, you correlate signals across utilization, memory, and workload context to improve long-term performance and node efficiency.
 

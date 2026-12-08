@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Container network metrics overview - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/container-network-observability-metrics
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: An overview of container network metrics collection and filtering in Advanced Container Networking Services for Azure Kubernetes Service (AKS).
-author: shaifaligargmsft
-ms.author: shaifaligarg
-ms.subservice: aks-networking
-ms.topic: overview
-ms.date: 2026-11-04T00:00:00.0000000Z
-ai-usage: ai-assisted
-locale: en-us
-document_id: 475f19b1-832c-2836-d836-c70fae3c2bb0
-document_version_independent_id: 73e6dc98-d2f2-148b-eefc-635c33e4574e
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/container-network-observability-metrics.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/container-network-observability-metrics
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/container-network-observability-metrics.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/container-network-observability-metrics
 platformId: 13bfda79-4bf2-afba-ad96-bd38dcaf34db
+source_path: articles/aks/container-network-observability-metrics.md
 ---
 
-# Container network metrics overview - Azure Kubernetes Service | Microsoft Learn
+# Container network metrics overview - Azure Kubernetes Service
 
 Container network metrics in [Advanced Container Networking Services](advanced-container-networking-services-overview) for Azure Kubernetes Service (AKS) help you identify packet drops, track network activity, and investigate DNS behavior. Start with node-level metrics to find a network-health issue, then use pod-level metrics to identify the workloads involved.
 

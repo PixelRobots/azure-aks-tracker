@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Certificate Management and Rotation in Azure Kubernetes Service (AKS) Overview - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/certificate-rotation
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn about certificate management and rotation in Azure Kubernetes Service (AKS) clusters, including how to manually rotate certificates and enable autorotation for enhanced security.
-author: schaffererin
-ms.author: schaffererin
-ms.topic: overview
-ms.subservice: aks-security
-ms.custom: devx-track-azurecli
-ms.date: 2026-10-13T00:00:00.0000000Z
-ai-usage: ai-assisted
-locale: en-us
-document_id: a7e9545e-8f84-f5b1-b25e-5aad8f2f05a1
-document_version_independent_id: 27235dc6-a3e6-8992-49bc-8c2c7d25e649
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/certificate-rotation.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/certificate-rotation
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/certificate-rotation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/certificate-rotation
 platformId: 6f3aa43f-a196-9226-2c00-a0c04e004a1e
+source_path: articles/aks/certificate-rotation.md
 ---
 
-# Certificate Management and Rotation in Azure Kubernetes Service (AKS) Overview - Azure Kubernetes Service | Microsoft Learn
+# Certificate Management and Rotation in Azure Kubernetes Service (AKS) Overview - Azure Kubernetes Service
 
 Azure Kubernetes Service (AKS) clusters use certificates for authentication between various components, including AKS managed control plane components and data plane components. This article provides an overview of certificate management and rotation in AKS.
 

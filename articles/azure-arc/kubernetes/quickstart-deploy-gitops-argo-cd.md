@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Deploy an application by using GitOps with Argo CD - Azure Arc | Microsoft Learn'
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/quickstart-deploy-gitops-argo-cd
-breadcrumb_path: ../../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: ponatara
-learn_banner_products:
-- azure
-ms.reviewer: davidsmatlak
-ms.author: ponatara
-ms.service: azure-arc
-ms.subservice: azure-arc-kubernetes
 description: Install the Azure-managed Argo CD extension on an AKS or Azure Arc-enabled Kubernetes cluster, and deploy a sample application from Git.
-ms.topic: quickstart
-ms.date: 2026-09-17T00:00:00.0000000Z
-locale: en-us
-document_id: 0d5200b3-30c5-0fa6-39bc-1b9645847e6b
-document_version_independent_id: fa8c8353-4311-0853-5732-ecdaff0c24fd
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/quickstart-deploy-gitops-argo-cd.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: azure-arc/kubernetes/quickstart-deploy-gitops-argo-cd
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-arc/kubernetes/quickstart-deploy-gitops-argo-cd.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/quickstart-deploy-gitops-argo-cd
 platformId: 390fe89a-65e6-f94f-1e8f-a1d328367f42
+source_path: articles/azure-arc/kubernetes/quickstart-deploy-gitops-argo-cd.md
 ---
 
-# Quickstart: Deploy an application by using GitOps with Argo CD - Azure Arc | Microsoft Learn
+# Quickstart: Deploy an application by using GitOps with Argo CD - Azure Arc
 
 In this quickstart, you install the Argo CD cluster extension and create an Argo CD Application that deploys the AKS store demo from Git.
 

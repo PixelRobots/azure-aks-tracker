@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Configure Public Registry Access in Azure - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-access-selected-networks
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Configure IP rules to enable access to an Azure container registry from selected public IP addresses or address ranges.
-ms.topic: how-to
-ms.date: 2025-02-28T00:00:00.0000000Z
-locale: en-us
-document_id: fd78d056-1d75-fd50-e591-58fca2c88731
-document_version_independent_id: df19f1d9-f58b-cda6-3755-2ef4df664cb5
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-access-selected-networks.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/container-registry-access-selected-networks
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/container-registry-access-selected-networks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-access-selected-networks
 platformId: 685e7cd6-db86-bfac-2c24-82fd4d7ad089
+source_path: articles/container-registry/container-registry-access-selected-networks.md
 ---
 
-# Configure Public Registry Access in Azure - Azure Container Registry | Microsoft Learn
+# Configure Public Registry Access in Azure - Azure Container Registry
 
 An Azure container registry by default accepts connections over the internet from hosts on any network. This article shows how to configure your container registry to allow access from only specific public IP addresses or address ranges. It provides equivalent steps using the Azure CLI and Azure portal.
 

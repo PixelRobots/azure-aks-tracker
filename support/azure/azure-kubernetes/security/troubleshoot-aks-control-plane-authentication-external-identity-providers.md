@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot AKS control plane authentication using external identity providers - Azure | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/security/troubleshoot-aks-control-plane-authentication-external-identity-providers
-breadcrumb_path: /support/breadcrumb/toc.json
-feedback_system: Standard
-recommendations: true
-uhfHeaderId: Azure
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-manager: dcscontentpm
-audience: itpro
-author: kaushika-msft
-ms.author: kaushika
-ms.topic: troubleshooting
 description: Troubleshoot AKS control plane authentication with external identity providers and restore secure access quickly. Follow steps to diagnose and fix issues now.
-ms.reviewer: shasb
-ms.service: azure-kubernetes-service
-ms.date: 2025-11-09T00:00:00.0000000Z
-ms.custom: sap:Identity and Security Management
-zone_pivot_groups: aks-external-identity-provider
-locale: en-us
-document_id: 0fd87abd-7a06-7c1a-cb65-86898fbad6b9
-document_version_independent_id: 0fd87abd-7a06-7c1a-cb65-86898fbad6b9
-original_content_git_url: https://github.com/MicrosoftDocs/SupportArticles-docs-pr/blob/live/support/azure/azure-kubernetes/security/troubleshoot-aks-control-plane-authentication-external-identity-providers.md
-site_name: Docs
-depot_name: MSDN.support1-docset
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: ../toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.support1-docset/{branchName}{pdfName}
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: azure/azure-kubernetes/security/troubleshoot-aks-control-plane-authentication-external-identity-providers
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: support/azure/azure-kubernetes/security/troubleshoot-aks-control-plane-authentication-external-identity-providers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8b896464-3b7d-4e1f-84b0-9bb45aeb5f64
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1d2d671-9549-46e8-918c-24349120dbf5
+canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/security/troubleshoot-aks-control-plane-authentication-external-identity-providers
 platformId: ea0f99c7-29ea-542a-b1e0-33c7e17ac3b2
+source_path: support/azure/azure-kubernetes/security/troubleshoot-aks-control-plane-authentication-external-identity-providers.md
 ---
 
-# Troubleshoot AKS control plane authentication using external identity providers - Azure | Microsoft Learn
+# Troubleshoot AKS control plane authentication using external identity providers - Azure
 
 ## Summary
 

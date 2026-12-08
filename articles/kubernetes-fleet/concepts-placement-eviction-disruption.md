@@ -1,49 +1,12 @@
 ---
-layout: Conceptual
 title: Controlling eviction and disruption budgets for Azure Kubernetes Fleet Manager cluster resource placement | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-placement-eviction-disruption
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
 description: This article describes how to manage evictions and voluntary disruption for workloads placed by Fleet Manager's cluster resource placement.
-ms.date: 2026-10-09T00:00:00.0000000Z
-author: sjwaight
-ms.author: simonwaight
-ms.service: azure-kubernetes-fleet-manager
-ms.topic: concept-article
-locale: en-us
-document_id: ed52a891-3015-8e80-6443-fb3d8898082b
-document_version_independent_id: 11099672-30d6-be05-1872-a8a927e54b07
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/kubernetes-fleet/concepts-placement-eviction-disruption.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: kubernetes-fleet/concepts-placement-eviction-disruption
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/kubernetes-fleet/concepts-placement-eviction-disruption.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-placement-eviction-disruption
 platformId: f925208c-f566-b91f-ee01-5a7fbb2ac8d0
+source_path: articles/kubernetes-fleet/concepts-placement-eviction-disruption.md
 ---
 
-# Controlling eviction and disruption budgets for Azure Kubernetes Fleet Manager cluster resource placement | Microsoft Learn
+# Controlling eviction and disruption budgets for Azure Kubernetes Fleet Manager cluster resource placement
 
 **Applies to:** ✔️ Fleet Manager with hub cluster
 

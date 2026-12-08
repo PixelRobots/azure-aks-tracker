@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Support.AksArc diagnostic and remediation tool | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/support-module
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Learn how to run commands in the Support.AksArc PowerShell module to diagnose and remediate issues in AKS environments.
-ms.topic: troubleshooting
-author: schaffererin
-ms.author: schaffererin
-ms.date: 2026-09-01T00:00:00.0000000Z
-ms.reviewer: sumsmith
-ms.lastreviewed: 2025-07-22T00:00:00.0000000Z
-ms.custom: hyperconverged
-locale: en-us
-document_id: 1c0f0433-cd5e-578e-7396-a76a3bac51cd
-document_version_independent_id: c23e6880-cb10-1abb-47e0-694062812e06
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/local/hyperconverged/support-module.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../../aks/toc.json
-asset_id: aks-hybrid-edge/local/hyperconverged/support-module
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/local/hyperconverged/support-module.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/289b8734-3abd-4162-bc19-e661c3f4c940
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a94795e-9024-410d-b38e-b67941440893
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/support-module
 platformId: 4550af0f-c100-6c82-7a83-f9f59b5227a1
+source_path: articles/aks-hybrid-edge/local/hyperconverged/support-module.md
 ---
 
-# Support.AksArc diagnostic and remediation tool | Microsoft Learn
+# Support.AksArc diagnostic and remediation tool
 
 The [**Support Tool**](https://www.powershellgallery.com/packages/Support.AksArc) is a PowerShell module that provides diagnostic and remediation capabilities for AKS environments. Before you open a support request, you can run the specified commands in this module to help diagnose and potentially resolve issues.
 
@@ -100,7 +57,7 @@ Here's an example output:
 
     ```Console
     PS C:\Users\Administrator> $cred = Get-Credential
-      
+      
     cmdlet Get-Credential at command pipeline position 1
     Supply values for the following parameters:
     Credential

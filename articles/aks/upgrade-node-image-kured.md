@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Handle Linux node reboots with kured - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/upgrade-node-image-kured
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to update Linux nodes and automatically reboot them with kured in Azure Kubernetes Service (AKS)
-ms.topic: how-to
-ms.custom: build-2023, linux-related-content
-ms.reviewer: mattmcinnes
-ms.date: 2023-04-19T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.subservice: aks-upgrade
-locale: en-us
-document_id: 22f6fa9d-8d08-c802-1540-7b7faf1dbeee
-document_version_independent_id: 02fd17b6-6787-861d-d9e1-e02abfbf93a5
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/upgrade-node-image-kured.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/upgrade-node-image-kured
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/upgrade-node-image-kured.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/upgrade-node-image-kured
 platformId: 69c55b33-28b5-ad22-199a-74b5b69e999d
+source_path: articles/aks/upgrade-node-image-kured.md
 ---
 
-# Handle Linux node reboots with kured - Azure Kubernetes Service | Microsoft Learn
+# Handle Linux node reboots with kured - Azure Kubernetes Service
 
 To protect your clusters, security updates are automatically applied to Linux nodes in AKS. These updates include OS security fixes or kernel updates. Some of these updates require a node reboot to complete the process. AKS doesn't automatically reboot these Linux nodes to complete the update process.
 

@@ -1,58 +1,12 @@
 ---
-layout: Conceptual
 title: Migrating Legacy .NET / Windows Applications to AKS - A Step-by-Step Guide - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/migrate-legacy-dotnet-to-aks
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: A step-by-step guide for migrating legacy .NET Framework and Windows IIS applications to Azure Kubernetes Service (AKS), covering assessment, planning, and execution.
-ms.topic: how-to
-ms.date: 2026-07-23T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.custom: aks-migration
-ms.collection:
-- migration
-locale: en-us
-document_id: 3eddab12-24a7-88ae-4808-7a393cfb19d2
-document_version_independent_id: daf035ba-3dd2-d4cc-c5bd-fbaa777adac8
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/migrate-legacy-dotnet-to-aks.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/migrate-legacy-dotnet-to-aks
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/migrate-legacy-dotnet-to-aks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7696cda6-0510-47f6-8302-71bb5d2e28cf
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/69c76c32-967e-4c65-b89a-74cc527db725
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/migrate-legacy-dotnet-to-aks
 platformId: 079d99f4-bab5-5e88-af16-4335472ce307
+source_path: articles/aks/migrate-legacy-dotnet-to-aks.md
 ---
 
-# Migrating Legacy .NET / Windows Applications to AKS - A Step-by-Step Guide - Azure Kubernetes Service | Microsoft Learn
+# Migrating Legacy .NET / Windows Applications to AKS - A Step-by-Step Guide - Azure Kubernetes Service
 
 This guide shows how to assess, plan, and execute a migration of legacy .NET Framework and Windows Internet Information Services (IIS) applications into Azure Kubernetes Service (AKS). It's focused on the two practical pathways available for most Microsoft shops:
 

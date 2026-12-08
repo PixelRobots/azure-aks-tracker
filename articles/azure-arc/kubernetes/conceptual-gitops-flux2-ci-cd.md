@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: CI/CD Workflow using GitOps (Flux v2) - Azure Arc-enabled Kubernetes - Azure Arc | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/conceptual-gitops-flux2-ci-cd
-breadcrumb_path: ../../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: eedorenko
-learn_banner_products:
-- azure
-ms.reviewer: davidsmatlak
-ms.author: iefedore
-ms.service: azure-arc
-ms.subservice: azure-arc-kubernetes
 description: This article provides a conceptual overview of a CI/CD workflow using GitOps.
-ms.date: 2025-04-22T00:00:00.0000000Z
-ms.topic: concept-article
-locale: en-us
-document_id: 27022faf-bf5b-fad5-c2fc-0b3cf30136e1
-document_version_independent_id: d4fbcf03-6c3b-1b9b-c0e0-64a23eb40c07
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/conceptual-gitops-flux2-ci-cd.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-arc/kubernetes/conceptual-gitops-flux2-ci-cd
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-arc/kubernetes/conceptual-gitops-flux2-ci-cd.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/conceptual-gitops-flux2-ci-cd
 platformId: d2a6ce9a-20f7-1f34-c02a-78f7d16330b3
+source_path: articles/azure-arc/kubernetes/conceptual-gitops-flux2-ci-cd.md
 ---
 
-# CI/CD Workflow using GitOps (Flux v2) - Azure Arc-enabled Kubernetes - Azure Arc | Microsoft Learn
+# CI/CD Workflow using GitOps (Flux v2) - Azure Arc-enabled Kubernetes - Azure Arc
 
 Modern Kubernetes deployments contain multiple applications, clusters, and environments. With GitOps, you can manage these complex setups more easily, tracking the desired state of the Kubernetes environments declaratively with Git. Using common Git tooling to declare cluster state, you can increase accountability, facilitate fault investigation, and enable automation to manage environments.
 

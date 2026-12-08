@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Prepare to deploy Amazon Web Services (AWS) web application workload to Azure - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/eks-web-prepare
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn the steps to deploy your web application workload to Azure Kubernetes Service (AKS).
-author: schaffererin
-ms.author: schaffererin
-ms.topic: how-to
-ms.date: 2024-10-31T00:00:00.0000000Z
-ms.custom: aks-migration
-locale: en-us
-document_id: 84d552e3-617f-402a-21ff-691f1f54865f
-document_version_independent_id: 6cc56917-1a31-3e74-ce9e-78b6ff0cde12
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/eks-web-prepare.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/eks-web-prepare
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/eks-web-prepare.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d4cf20b3-3e54-4ed9-8b09-370a52eee81b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9ecc2643-be13-4271-a1f4-87114737d63a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/eks-web-prepare
 platformId: d76063e0-b362-6845-a74e-de8e0404e1dc
+source_path: articles/aks/eks-web-prepare.md
 ---
 
-# Prepare to deploy Amazon Web Services (AWS) web application workload to Azure - Azure Kubernetes Service | Microsoft Learn
+# Prepare to deploy Amazon Web Services (AWS) web application workload to Azure - Azure Kubernetes Service
 
 This article provides a comprehensive guide on how to deploy a robust and production-ready infrastructure to facilitate the hosting, protection, scaling, and monitoring of a web application on the Azure platform.
 

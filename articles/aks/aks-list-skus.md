@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: List Available VM SKUs for Azure Kubernetes Service (AKS) Clusters (Preview) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/aks-list-skus
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to view VM SKUs that are available for AKS node pool creation in a specific Azure region.
-ms.topic: how-to
-ms.date: 2026-05-19T00:00:00.0000000Z
-ms.author: sachidesai
-author: sdesai345
-ms.reviewer: schaffererin
-ai-usage: ai-assisted
-locale: en-us
-document_id: a00e6351-0550-b3e5-7c7c-a37ab3b12cae
-document_version_independent_id: 94a19b83-0f52-d0a9-0ec3-fc84dcfad5cb
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/aks-list-skus.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/aks-list-skus
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/aks-list-skus.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/aks-list-skus
 platformId: 3d75c720-571a-ec91-013c-fefb8106d885
+source_path: articles/aks/aks-list-skus.md
 ---
 
-# List Available VM SKUs for Azure Kubernetes Service (AKS) Clusters (Preview) - Azure Kubernetes Service | Microsoft Learn
+# List Available VM SKUs for Azure Kubernetes Service (AKS) Clusters (Preview) - Azure Kubernetes Service
 
 When you create an Azure Kubernetes Service (AKS) cluster or add a new node pool, you need to choose a VM SKU that's available in your target Azure region and supported by AKS. You can use the [`az aks list-vm-skus`](/en-us/cli/azure/aks#az-aks-list-vm-skus) command to quickly view SKUs for AKS in a specific region.
 

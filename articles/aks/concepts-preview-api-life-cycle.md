@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: AKS Preview API life cycle - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/concepts-preview-api-life-cycle
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn about the AKS preview API life cycle.
-ms.custom: azure-kubernetes-service,innovation-engine
-ms.topic: concept-article
-ms.date: 2026-03-31T00:00:00.0000000Z
-author: matthchr
-ms.author: matthchr
-locale: en-us
-document_id: d66c7c38-fb68-7e0f-42d6-ceb4c1a70f7d
-document_version_independent_id: df2e776b-93bd-360f-3ccd-581361f5045f
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/concepts-preview-api-life-cycle.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/concepts-preview-api-life-cycle
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/concepts-preview-api-life-cycle.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/concepts-preview-api-life-cycle
 platformId: 6490098d-bf8c-c2dd-8333-34447679941a
+source_path: articles/aks/concepts-preview-api-life-cycle.md
 ---
 
-# AKS Preview API life cycle - Azure Kubernetes Service | Microsoft Learn
+# AKS Preview API life cycle - Azure Kubernetes Service
 
 The Azure Kubernetes Service (AKS) preview APIs (APIs that end in `-preview`) have a lifespan of ~one year from their release date. This means that you can expect the 2023-01-02-preview API to be deprecated somewhere around January 1st, 2024.
 

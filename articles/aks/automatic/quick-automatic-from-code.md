@@ -1,50 +1,12 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Deploy an application to a new Azure Kubernetes Service (AKS) Automatic cluster from a code repository using Automated Deployments - Azure Kubernetes Service | Microsoft Learn'
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/automatic/quick-automatic-from-code
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to quickly deploy an application from source code to a new Azure Kubernetes Service (AKS) Automatic cluster.
-ms.topic: quickstart
-ms.custom: devx-track-azurecli, devx-track-bicepW
-ms.date: 2026-05-22T00:00:00.0000000Z
-author: wangyira
-ms.author: wangamanda
-locale: en-us
-document_id: c9f04227-bdad-ce3b-f5e7-f178823cd9cf
-document_version_independent_id: 22ad9abc-3fae-44ae-93a5-0d5ed4c76918
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/automatic/quick-automatic-from-code.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../toc.json
-asset_id: aks/automatic/quick-automatic-from-code
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/automatic/quick-automatic-from-code.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/automatic/quick-automatic-from-code
 platformId: 713bd127-f29c-12a2-cad4-7c036c3bf251
+source_path: articles/aks/automatic/quick-automatic-from-code.md
 ---
 
-# Quickstart: Deploy an application to a new Azure Kubernetes Service (AKS) Automatic cluster from a code repository using Automated Deployments - Azure Kubernetes Service | Microsoft Learn
+# Quickstart: Deploy an application to a new Azure Kubernetes Service (AKS) Automatic cluster from a code repository using Automated Deployments - Azure Kubernetes Service
 
 **Applies to:** ✔️ AKS Automatic
 

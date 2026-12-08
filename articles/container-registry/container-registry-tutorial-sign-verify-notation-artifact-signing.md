@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Sign Container Images with Notation and Artifact Signing - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tutorial-sign-verify-notation-artifact-signing
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: yizha1
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: yizha1
-ms.service: azure-container-registry
 description: Learn how to sign and verify container images and OCI artifacts in Azure Container Registry by using Notary Project tooling, Notation, and Artifact Signing.
-ms.custom: devx-track-azurecli
-ms.topic: how-to
-ms.date: 2025-09-05T00:00:00.0000000Z
-locale: en-us
-document_id: a7179ac9-67dd-d0a8-0e7f-78385baa301b
-document_version_independent_id: 93d53dec-1c65-5119-78dd-15e32de2b556
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-tutorial-sign-verify-notation-artifact-signing.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/container-registry-tutorial-sign-verify-notation-artifact-signing
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/container-registry-tutorial-sign-verify-notation-artifact-signing.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/43ed1c2e-9691-4a3c-b165-ac4bf26ee8d4
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8a92bf23-293a-4fa9-b96c-200e5c8aaf1c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tutorial-sign-verify-notation-artifact-signing
 platformId: 45c13c52-0685-d128-4927-d9c7dcddf253
+source_path: articles/container-registry/container-registry-tutorial-sign-verify-notation-artifact-signing.md
 ---
 
-# Sign Container Images with Notation and Artifact Signing - Azure Container Registry | Microsoft Learn
+# Sign Container Images with Notation and Artifact Signing - Azure Container Registry
 
 This article is part of a series on ensuring the integrity and authenticity of container images and other Open Container Initiative (OCI) artifacts. For the complete picture, start with the [overview](overview-sign-verify-artifacts), which explains why signing matters and outlines the various scenarios.
 

@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Best practices for scheduler features in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/operator-best-practices-advanced-scheduler
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn the cluster operator best practices for using advanced scheduler features such as taints and tolerations, node selectors and affinity, or inter-pod affinity and anti-affinity in Azure Kubernetes Service (AKS).
-ms.topic: best-practice
-ms.custom: aeo-round-2, aks-scaling
-ms.date: 2026-08-25T00:00:00.0000000Z
-ms.author: schaffererin
-author: schaffererin
-ai-usage: ai-assisted
-locale: en-us
-document_id: bdafadb7-9083-44aa-7e5b-2d17b51005d1
-document_version_independent_id: e49f2bc7-f59e-f20c-b8c1-e25e65ad097e
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/operator-best-practices-advanced-scheduler.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/operator-best-practices-advanced-scheduler
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/operator-best-practices-advanced-scheduler.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/operator-best-practices-advanced-scheduler
 platformId: 08971d00-112b-7340-8b68-f8afdf5ad96e
+source_path: articles/aks/operator-best-practices-advanced-scheduler.md
 ---
 
-# Best practices for scheduler features in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Best practices for scheduler features in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 The best practices for AKS advanced scheduler features include using taints and tolerations to dedicate nodes, node selectors and node affinity to control pod placement, and inter-pod affinity/anti-affinity to manage workload distribution across your cluster. As you manage clusters in Azure Kubernetes Service (AKS), you often need to isolate teams and workloads. Advanced features provided by the Kubernetes scheduler let you control:
 

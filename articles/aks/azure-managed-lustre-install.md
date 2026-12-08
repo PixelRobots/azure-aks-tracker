@@ -1,57 +1,12 @@
 ---
-layout: Conceptual
 title: Install the Azure Managed Lustre CSI driver - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/azure-managed-lustre-install
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Prepare your AKS cluster and install the Azure Managed Lustre CSI driver with Helm or a script. Find the separate preview AKS CLI installation guide.
-ms.topic: how-to
-ms.subservice: aks-storage
-ms.date: 2026-11-10T00:00:00.0000000Z
-author: pauljewellmsft
-ms.author: akashdubey
-ms.reviewer: brianl
-ms.custom: sfi-image-nochange
-locale: en-us
-document_id: b6be2157-2297-5dd9-9c24-69fa42908caa
-document_version_independent_id: da9cfe77-8cc2-58a8-882f-758438d9ad80
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/azure-managed-lustre-install.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/azure-managed-lustre-install
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/azure-managed-lustre-install.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ae365aa9-5e19-49e1-95cb-6d0af6f19080
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/06cefb7d-f6d5-4371-a867-a6339677d3ad
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/azure-managed-lustre-install
 platformId: 6a0ebcf5-0374-1168-b3ab-a472563ec8e1
+source_path: articles/aks/azure-managed-lustre-install.md
 ---
 
-# Install the Azure Managed Lustre CSI driver - Azure Kubernetes Service | Microsoft Learn
+# Install the Azure Managed Lustre CSI driver - Azure Kubernetes Service
 
 Install the Azure Managed Lustre CSI driver once for either [static provisioning](azure-managed-lustre-static-provisioning) or [dynamic provisioning](azure-managed-lustre-dynamic-provisioning). Use Helm to install the driver. A version-pinned script is also available.
 

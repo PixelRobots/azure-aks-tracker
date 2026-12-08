@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Scan Registry Images with Microsoft Defender for Cloud - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/scan-images-defender
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Learn about using Microsoft Defender for container registries to scan images in your Azure container registries
-ms.topic: how-to
-ms.date: 2023-10-31T00:00:00.0000000Z
-locale: en-us
-document_id: 274f23ce-9e4e-2c6f-a450-b844da948278
-document_version_independent_id: 57a9baaa-43ba-e874-2b63-4ddede0b30e9
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/scan-images-defender.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/scan-images-defender
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/scan-images-defender.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/scan-images-defender
 platformId: cef8c494-c4a2-566b-9d96-82692c84a860
+source_path: articles/container-registry/scan-images-defender.md
 ---
 
-# Scan Registry Images with Microsoft Defender for Cloud - Azure Container Registry | Microsoft Learn
+# Scan Registry Images with Microsoft Defender for Cloud - Azure Container Registry
 
 To scan images in your Azure container registries for vulnerabilities, you can integrate one of the available Azure Marketplace solutions or, if you want to use Microsoft Defender for Cloud, optionally enable **Microsoft Defender for container registries** at the subscription level.
 

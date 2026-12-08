@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Quick Task Run with Template - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-task-run-template
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Queue an ACR task run to build an image using an Azure Resource Manager template in Azure Container Registry.
-ms.topic: how-to
-ms.custom: devx-track-azurecli, devx-track-arm-template
-ms.date: 2023-10-31T00:00:00.0000000Z
-locale: en-us
-document_id: 1c25cfb5-6ec8-950b-ed53-4ead95f4cc7d
-document_version_independent_id: f57ad639-def7-e4d8-125d-6f5d57c403ff
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-task-run-template.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/container-registry-task-run-template
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/container-registry-task-run-template.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-task-run-template
 platformId: 65fc2f49-0ac0-de92-44f1-39ce379a42aa
+source_path: articles/container-registry/container-registry-task-run-template.md
 ---
 
-# Quick Task Run with Template - Azure Container Registry | Microsoft Learn
+# Quick Task Run with Template - Azure Container Registry
 
 [ACR Tasks](container-registry-tasks-overview) is a suite of features within Azure Container Registry to help you manage and modify container images across the container lifecycle.
 

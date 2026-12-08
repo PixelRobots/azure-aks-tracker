@@ -1,50 +1,12 @@
 ---
-layout: Conceptual
 title: Manage and maintain Azure Arc-enabled Kubernetes agent proxy settings - Azure Arc | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/manage-agent-proxy-settings
-breadcrumb_path: ../../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: davidsmatlak
-learn_banner_products:
-- azure
-ms.reviewer: davidsmatlak
-ms.author: ponatara
-ms.service: azure-arc
-ms.subservice: azure-arc-kubernetes
 description: Learn how to set up proxy bypass so Azure Arc and Container insights traffic from Azure Arc-enabled Kubernetes clusters skips the proxy server.
-ms.date: 2026-10-26T00:00:00.0000000Z
-ms.topic: how-to
-locale: en-us
-document_id: 98bbb75a-ee8e-f8d9-c121-18a8d5b45fa9
-document_version_independent_id: 2ea04246-7065-cdd8-1fbe-3891db6a33b3
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/manage-agent-proxy-settings.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-arc/kubernetes/manage-agent-proxy-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-arc/kubernetes/manage-agent-proxy-settings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/manage-agent-proxy-settings
 platformId: 1a8e8a6d-e72b-02a6-8f0d-6c47da031325
+source_path: articles/azure-arc/kubernetes/manage-agent-proxy-settings.md
 ---
 
-# Manage and maintain Azure Arc-enabled Kubernetes agent proxy settings - Azure Arc | Microsoft Learn
+# Manage and maintain Azure Arc-enabled Kubernetes agent proxy settings - Azure Arc
 
 Use the steps in this article to choose which services skip the outbound proxy server that you configure for your Azure Arc-enabled Kubernetes cluster. To connect a cluster through a proxy server, see [Connect using an outbound proxy server](quickstart-connect-cluster#connect-using-an-outbound-proxy-server).
 

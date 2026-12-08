@@ -1,48 +1,12 @@
 ---
-layout: Conceptual
 title: Recommended and useful mountOptions settings on Azure Files - Azure | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/storage/mountoptions-settings-azure-files
-breadcrumb_path: /support/breadcrumb/toc.json
-feedback_system: Standard
-recommendations: true
-uhfHeaderId: Azure
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-manager: dcscontentpm
-audience: itpro
-author: kaushika-msft
-ms.author: kaushika
-ms.topic: troubleshooting
 description: Learn recommended mountOptions settings for Azure Files storage classes in AKS to improve performance and reliability, and use them to optimize your deployments.
-ms.date: 2026-07-24T00:00:00.0000000Z
-ms.reviewer: chiragpa, nickoman, v-leedennis
-ms.service: azure-kubernetes-service
-ms.custom: sap:Storage
-locale: en-us
-document_id: 58fc33f5-1b13-a2df-5eb6-a1b82cab873a
-document_version_independent_id: 58fc33f5-1b13-a2df-5eb6-a1b82cab873a
-original_content_git_url: https://github.com/MicrosoftDocs/SupportArticles-docs-pr/blob/live/support/azure/azure-kubernetes/storage/mountoptions-settings-azure-files.md
-site_name: Docs
-depot_name: MSDN.support1-docset
-page_type: conceptual
-toc_rel: ../toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.support1-docset/{branchName}{pdfName}
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: azure/azure-kubernetes/storage/mountoptions-settings-azure-files
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: support/azure/azure-kubernetes/storage/mountoptions-settings-azure-files.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/01a89bec-e73f-4ce0-a00a-ae34ad62e5fe
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50038ab9-5431-4515-9dfc-c24291ef4fce
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/storage/mountoptions-settings-azure-files
 platformId: 421462e7-53f1-2f03-2003-5678024d07ef
+source_path: support/azure/azure-kubernetes/storage/mountoptions-settings-azure-files.md
 ---
 
-# Recommended and useful mountOptions settings on Azure Files - Azure | Microsoft Learn
+# Recommended and useful mountOptions settings on Azure Files - Azure
 
 ## Summary
 

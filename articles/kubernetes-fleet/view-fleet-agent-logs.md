@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: View agent logs in Azure Kubernetes Fleet Manager | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/view-fleet-agent-logs
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
 description: Learn how to set up, configure, and access Fleet agent logs, for monitoring and troubleshooting in Azure Kubernetes Fleet Manager
-ms.topic: how-to
-ms.service: azure-kubernetes-fleet-manager
-ms.date: 2026-06-01T00:00:00.0000000Z
-author: michaelawyu
-ms.author: chenyu1
-locale: en-us
-document_id: 04aebd3c-ed1b-baf2-2027-eb27924ecbe6
-document_version_independent_id: e95e1320-983e-ca32-4619-3c9089637fe1
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/kubernetes-fleet/view-fleet-agent-logs.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: kubernetes-fleet/view-fleet-agent-logs
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/kubernetes-fleet/view-fleet-agent-logs.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/view-fleet-agent-logs
 platformId: 1b28f3b8-3628-f5f9-b71d-e39b54a5dcb4
+source_path: articles/kubernetes-fleet/view-fleet-agent-logs.md
 ---
 
-# View agent logs in Azure Kubernetes Fleet Manager | Microsoft Learn
+# View agent logs in Azure Kubernetes Fleet Manager
 
 This article shows you how to view Fleet agent logs from your hub and member clusters in Azure Kubernetes Fleet Manager. If you have a Fleet with the hub cluster mode enabled, Azure Kubernetes Fleet Manager installs Fleet agents in both the hub cluster and the member clusters to facilitate communications and orchestrate operations across the Fleet, in support of Fleet's workload orchestration and load balancing capabilities. These agents generate logs that provide insights into:
 

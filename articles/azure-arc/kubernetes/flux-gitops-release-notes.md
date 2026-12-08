@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: What's new for Flux (GitOps) in Azure Arc enabled Kubernetes - Azure Arc | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/flux-gitops-release-notes
-breadcrumb_path: ../../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: davidsmatlak
-learn_banner_products:
-- azure
-ms.reviewer: davidsmatlak
-ms.author: ponatara
-ms.service: azure-arc
-ms.subservice: azure-arc-kubernetes
 description: Learn about supported versions of the microsoft.flux extension, along with important changes and improvements.
-ms.date: 2026-12-01T00:00:00.0000000Z
-ms.topic: release-notes
-ai-usage: ai-assisted
-locale: en-us
-document_id: aa3df5fe-9267-9af4-6960-bfa998e2d694
-document_version_independent_id: 84f5f4b2-f713-7f6b-6968-29909000210a
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/flux-gitops-release-notes.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-arc/kubernetes/flux-gitops-release-notes
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-arc/kubernetes/flux-gitops-release-notes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/flux-gitops-release-notes
 platformId: fc00b0c5-f1e3-4b66-49d9-fc33101b115d
+source_path: articles/azure-arc/kubernetes/flux-gitops-release-notes.md
 ---
 
-# What's new for Flux (GitOps) in Azure Arc enabled Kubernetes - Azure Arc | Microsoft Learn
+# What's new for Flux (GitOps) in Azure Arc enabled Kubernetes - Azure Arc
 
 The Flux (GitOps) extension is updated on an ongoing basis. This article provides information about the most recent releases of the extension.
 

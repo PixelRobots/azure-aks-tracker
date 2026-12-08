@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot Node Auto-Provisioning Managed Add-on - Azure | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/extensions/troubleshoot-node-auto-provision
-breadcrumb_path: /support/breadcrumb/toc.json
-feedback_system: Standard
-recommendations: true
-uhfHeaderId: Azure
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-manager: dcscontentpm
-audience: itpro
-author: kaushika-msft
-ms.author: kaushika
-ms.topic: troubleshooting
 description: Troubleshoot node auto-provisioning (NAP) issues in Azure Kubernetes Service (AKS) and fix scaling, networking, and quota errors to restore reliability. Start now.
-ms.service: azure-kubernetes-service
-ms.date: 2026-04-09T00:00:00.0000000Z
-editor: bsoghigian
-ms.reviewer: wilsondarko, phwilson, v-ryanberg, v-gsitser
-ms.custom: sap:Extensions, Policies and Add-Ons
-locale: en-us
-document_id: 343a8273-d3ea-a745-613b-92508cccce9b
-document_version_independent_id: 343a8273-d3ea-a745-613b-92508cccce9b
-original_content_git_url: https://github.com/MicrosoftDocs/SupportArticles-docs-pr/blob/live/support/azure/azure-kubernetes/extensions/troubleshoot-node-auto-provision.md
-site_name: Docs
-depot_name: MSDN.support1-docset
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: ../toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.support1-docset/{branchName}{pdfName}
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: azure/azure-kubernetes/extensions/troubleshoot-node-auto-provision
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: support/azure/azure-kubernetes/extensions/troubleshoot-node-auto-provision.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/extensions/troubleshoot-node-auto-provision
 platformId: 45907ffc-1cdc-d16f-654f-b81d5ef20fdd
+source_path: support/azure/azure-kubernetes/extensions/troubleshoot-node-auto-provision.md
 ---
 
-# Troubleshoot Node Auto-Provisioning Managed Add-on - Azure | Microsoft Learn
+# Troubleshoot Node Auto-Provisioning Managed Add-on - Azure
 
 ## Summary
 

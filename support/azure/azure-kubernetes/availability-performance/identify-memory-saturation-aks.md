@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot memory saturation in AKS clusters - Azure | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/availability-performance/identify-memory-saturation-aks
-breadcrumb_path: /support/breadcrumb/toc.json
-feedback_system: Standard
-recommendations: true
-uhfHeaderId: Azure
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-manager: dcscontentpm
-audience: itpro
-author: kaushika-msft
-ms.author: kaushika
-ms.topic: troubleshooting
 description: Troubleshoot memory saturation in AKS clusters. Identify saturated nodes, pods, and processes, find the cause, and reduce memory pressure. Start now.
-ms.date: 2026-10-26T00:00:00.0000000Z
-ms.reviewer: chiragpa, aritraghosh, v-leedennis, v-liuamson, mariusbutuc, angrif, kaushika
-ms.service: azure-kubernetes-service
-ms.custom: sap:Node/node pool availability and performance
-ai-usage: ai-assisted
-locale: en-us
-document_id: bed86552-a97e-25cf-c72c-d5bb1ee61fb6
-document_version_independent_id: bed86552-a97e-25cf-c72c-d5bb1ee61fb6
-original_content_git_url: https://github.com/MicrosoftDocs/SupportArticles-docs-pr/blob/live/support/azure/azure-kubernetes/availability-performance/identify-memory-saturation-aks.md
-site_name: Docs
-depot_name: MSDN.support1-docset
-page_type: conceptual
-toc_rel: ../toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.support1-docset/{branchName}{pdfName}
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: azure/azure-kubernetes/availability-performance/identify-memory-saturation-aks
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: support/azure/azure-kubernetes/availability-performance/identify-memory-saturation-aks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/970f20f1-2f12-4aa9-9c95-c00fe1f5e722
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/432c4950-b799-4ed5-93d5-b9b2934edf7d
+canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/availability-performance/identify-memory-saturation-aks
 platformId: 495a59ff-ba84-df7b-32e7-9a8e1593c548
+source_path: support/azure/azure-kubernetes/availability-performance/identify-memory-saturation-aks.md
 ---
 
-# Troubleshoot memory saturation in AKS clusters - Azure | Microsoft Learn
+# Troubleshoot memory saturation in AKS clusters - Azure
 
 ## Summary
 

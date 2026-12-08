@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Get Upgrade Insights for Azure Arc-enabled Kubernetes clusters - Azure Arc | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/tutorial-upgrade-insights-arc-k8s
-breadcrumb_path: ../../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: ponatara
-learn_banner_products:
-- azure
-ms.reviewer: davidsmatlak
-ms.author: ponatara
-ms.service: azure-arc
-ms.subservice: azure-arc-kubernetes
 description: Get Upgrade Insights for Azure Arc-enabled Kubernetes clusters
-ms.topic: tutorial
-ms.date: 2026-11-16T00:00:00.0000000Z
-locale: en-us
-document_id: 1b7b33ed-f1e7-a175-4bb6-a42099889fe7
-document_version_independent_id: 45042939-b537-14df-5bf7-b611e21f60c9
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/tutorial-upgrade-insights-arc-k8s.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-arc/kubernetes/tutorial-upgrade-insights-arc-k8s
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-arc/kubernetes/tutorial-upgrade-insights-arc-k8s.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://authoring-docs-microsoft.poolparty.biz/devrel/970f20f1-2f12-4aa9-9c95-c00fe1f5e722
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/432c4950-b799-4ed5-93d5-b9b2934edf7d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/tutorial-upgrade-insights-arc-k8s
 platformId: 8be236e7-11ee-4f4e-9b92-422fea7e5f83
+source_path: articles/azure-arc/kubernetes/tutorial-upgrade-insights-arc-k8s.md
 ---
 
-# Get Upgrade Insights for Azure Arc-enabled Kubernetes clusters - Azure Arc | Microsoft Learn
+# Get Upgrade Insights for Azure Arc-enabled Kubernetes clusters - Azure Arc
 
 Important
 

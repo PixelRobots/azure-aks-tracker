@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Create a MetalLB load balancer using the Azure CLI | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/deploy-load-balancer-cli
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Learn how to deploy extension for MetalLB for Azure Arc enabled Kubernetes clusters
-ms.topic: how-to
-ms.custom: devx-track-azurecli, hyperconverged
-ms.date: 2026-09-01T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.reviewer: srikantsarwa
-ms.lastreviewed: 2024-04-02T00:00:00.0000000Z
-locale: en-us
-document_id: 4938a563-f2fe-3a51-da56-73e5bbdcc40e
-document_version_independent_id: 6775753b-00cc-501e-b354-4f7c5e18a59b
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/local/hyperconverged/deploy-load-balancer-cli.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../../aks/toc.json
-asset_id: aks-hybrid-edge/local/hyperconverged/deploy-load-balancer-cli
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/local/hyperconverged/deploy-load-balancer-cli.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f98c9a19-e481-4f15-8047-76b641e6ed57
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f5685781-a4fd-40f1-8126-59abde4643bf
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/deploy-load-balancer-cli
 platformId: 44f0b906-a0c5-3c1c-a6dc-4f050a8291e9
+source_path: articles/aks-hybrid-edge/local/hyperconverged/deploy-load-balancer-cli.md
 ---
 
-# Create a MetalLB load balancer using the Azure CLI | Microsoft Learn
+# Create a MetalLB load balancer using the Azure CLI
 
 > 
 > Applies to: AKS on Azure Local

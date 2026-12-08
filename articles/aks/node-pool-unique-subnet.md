@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Create Node Pools with Unique Subnets in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/node-pool-unique-subnet
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to create node pools with unique subnets in Azure Kubernetes Service (AKS).
-ms.topic: how-to
-ms.date: 2025-09-26T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.subservice: aks-nodes
-locale: en-us
-document_id: 2211de24-ee18-a982-5b47-5cefcaa75d57
-document_version_independent_id: bb323b3c-196a-a444-be8c-82a8befa0ffa
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/node-pool-unique-subnet.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/node-pool-unique-subnet
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/node-pool-unique-subnet.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/node-pool-unique-subnet
 platformId: b3f766f5-3013-9f7f-a7ee-3628e916dbb6
+source_path: articles/aks/node-pool-unique-subnet.md
 ---
 
-# Create Node Pools with Unique Subnets in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Create Node Pools with Unique Subnets in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 Certain workloads might require splitting cluster nodes into separate pools for logical isolation. Separate subnets dedicated to each node pool in the cluster can help support this isolation, which can address requirements such as having noncontiguous virtual network address space to split across node pools.
 

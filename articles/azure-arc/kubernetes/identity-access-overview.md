@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Azure Arc-enabled Kubernetes identity and access overview - Azure Arc | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/identity-access-overview
-breadcrumb_path: ../../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: davidsmatlak
-learn_banner_products:
-- azure
-ms.reviewer: davidsmatlak
-ms.author: ponatara
-ms.service: azure-arc
-ms.subservice: azure-arc-kubernetes
-ms.date: 2026-09-14T00:00:00.0000000Z
-ms.topic: concept-article
 description: Understand identity and access options for Arc-enabled Kubernetes clusters.
-locale: en-us
-document_id: 67d3bc82-573e-4c4d-6e33-821be7be66de
-document_version_independent_id: 75cb67f4-3a6b-5fdb-22db-2daeba19dac2
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/identity-access-overview.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-arc/kubernetes/identity-access-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-arc/kubernetes/identity-access-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8046779e-b7d2-4c26-a33a-778fd8bd444c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ce51d519-8846-4bc1-819c-a72fbd6651b2
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/identity-access-overview
 platformId: df1156b7-11dd-5904-2924-2e6f2db4025e
+source_path: articles/azure-arc/kubernetes/identity-access-overview.md
 ---
 
-# Azure Arc-enabled Kubernetes identity and access overview - Azure Arc | Microsoft Learn
+# Azure Arc-enabled Kubernetes identity and access overview - Azure Arc
 
 You can authenticate, authorize, and control access to your Azure Arc-enabled Kubernetes clusters. This article provides an overview of the options for doing so with your Arc-enabled Kubernetes clusters.
 

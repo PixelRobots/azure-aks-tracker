@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Create Kubernetes Clusters by Using the Azure Portal | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/aks-create-clusters-portal
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Create Kubernetes clusters by using the Azure portal.
-author: schaffererin
-ms.author: schaffererin
-ms.topic: how-to
-ms.date: 2026-09-01T00:00:00.0000000Z
-ms.lastreviewed: 2024-01-30T00:00:00.0000000Z
-ms.reviewer: srikantsarwa
-ms.custom: local
-locale: en-us
-document_id: 940552b2-8f1e-34f3-76d8-8196aac2d0fc
-document_version_independent_id: d23bf879-8570-ecad-a00d-fc399043c1fd
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/local/aks-create-clusters-portal.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../aks/toc.json
-asset_id: aks-hybrid-edge/local/aks-create-clusters-portal
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/local/aks-create-clusters-portal.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/970f20f1-2f12-4aa9-9c95-c00fe1f5e722
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/432c4950-b799-4ed5-93d5-b9b2934edf7d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/aks-create-clusters-portal
 platformId: 69ddc60c-08d5-dd16-d42d-c7c79aba8881
+source_path: articles/aks-hybrid-edge/local/aks-create-clusters-portal.md
 ---
 
-# Create Kubernetes Clusters by Using the Azure Portal | Microsoft Learn
+# Create Kubernetes Clusters by Using the Azure Portal
 
 > 
 > Applies to: AKS on Azure Local

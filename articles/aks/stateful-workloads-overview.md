@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Stateful Workloads in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/stateful-workloads-overview
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn about running stateful workloads in Azure Kubernetes Service (AKS).
-ms.topic: overview
-ms.date: 2026-07-10T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.collection:
-- migration
-ms.custom: stateful-workloads
-locale: en-us
-document_id: 5a244316-74f4-15d7-4c09-2ff5584b1951
-document_version_independent_id: 4b1399e0-1c53-230b-7f56-74d03677c272
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/stateful-workloads-overview.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/stateful-workloads-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/stateful-workloads-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/stateful-workloads-overview
 platformId: eeee712e-686a-a42c-7b03-ca5eb2aa945f
+source_path: articles/aks/stateful-workloads-overview.md
 ---
 
-# Stateful Workloads in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Stateful Workloads in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 This article provides an overview of running and migrating stateful workloads on Azure Kubernetes Service (AKS): design patterns, storage options, and migration on‑ramps for databases and stateful services.
 

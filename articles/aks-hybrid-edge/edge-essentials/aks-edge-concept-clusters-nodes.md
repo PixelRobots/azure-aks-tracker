@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: AKS Edge Essentials clusters and nodes | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/edge-essentials/aks-edge-concept-clusters-nodes
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Learn about clusters and nodes running on AKS Edge Essentials.
-author: schaffererin
-ms.author: schaffererin
-ms.topic: concept-article
-ms.date: 2026-09-01T00:00:00.0000000Z
-ms.custom: template-concept, edge-essentials
-locale: en-us
-document_id: c65d2fd6-03c4-7332-b00b-bae69b7982bb
-document_version_independent_id: 3489893a-3377-f5e5-7d29-c722bc5b97cb
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/edge-essentials/aks-edge-concept-clusters-nodes.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../aks/toc.json
-asset_id: aks-hybrid-edge/edge-essentials/aks-edge-concept-clusters-nodes
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/edge-essentials/aks-edge-concept-clusters-nodes.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c21d0a62-47cf-4452-bd24-e1ed14abbeda
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f43eaf81-15c1-41e2-95b2-89fb1560c563
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/edge-essentials/aks-edge-concept-clusters-nodes
 platformId: 64eb0ee6-0a43-6704-d3bd-43056daee8c0
+source_path: articles/aks-hybrid-edge/edge-essentials/aks-edge-concept-clusters-nodes.md
 ---
 
-# AKS Edge Essentials clusters and nodes | Microsoft Learn
+# AKS Edge Essentials clusters and nodes
 
 This article describes how to create AKS Edge Essentials cluster deployments, nodes, and virtual machines.
 

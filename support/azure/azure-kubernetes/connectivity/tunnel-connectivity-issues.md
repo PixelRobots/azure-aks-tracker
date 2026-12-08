@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot tunnel connectivity issues in AKS - Azure | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/connectivity/tunnel-connectivity-issues
-breadcrumb_path: /support/breadcrumb/toc.json
-feedback_system: Standard
-recommendations: true
-uhfHeaderId: Azure
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-manager: dcscontentpm
-audience: itpro
-author: kaushika-msft
-ms.author: kaushika
-ms.topic: troubleshooting
 description: Resolve tunnel connectivity issues in your Azure Kubernetes Service (AKS) cluster to restore kubectl logs, exec, and port-forward access. Learn the causes and fixes.
-ms.date: 2026-11-05T00:00:00.0000000Z
-ms.reviewer: chiragpa, andbar, v-leedennis, v-weizhu, albarqaw, andraciobanu, kaushika
-ms.service: azure-kubernetes-service
-keywords: Azure Kubernetes Service, AKS cluster, Kubernetes cluster, tunnels, connectivity, tunnel-front, aks-link, Konnectivity agent, Cluster Proportional Autoscaler, CPA, Resource allocation, Performance bottlenecks, Networking reliability, Azure Kubernetes troubleshooting, AKS performance issues
-ms.custom: sap:Connectivity
-ai-usage: ai-assisted
-locale: en-us
-document_id: cd1e1d57-0112-d5d7-1453-33397d75a48e
-document_version_independent_id: cd1e1d57-0112-d5d7-1453-33397d75a48e
-original_content_git_url: https://github.com/MicrosoftDocs/SupportArticles-docs-pr/blob/live/support/azure/azure-kubernetes/connectivity/tunnel-connectivity-issues.md
-site_name: Docs
-depot_name: MSDN.support1-docset
-page_type: conceptual
-toc_rel: ../toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.support1-docset/{branchName}{pdfName}
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: azure/azure-kubernetes/connectivity/tunnel-connectivity-issues
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: support/azure/azure-kubernetes/connectivity/tunnel-connectivity-issues.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/connectivity/tunnel-connectivity-issues
 platformId: fdf93b0c-3dc7-41a6-b999-eb9ae4f3bb7f
+source_path: support/azure/azure-kubernetes/connectivity/tunnel-connectivity-issues.md
 ---
 
-# Troubleshoot tunnel connectivity issues in AKS - Azure | Microsoft Learn
+# Troubleshoot tunnel connectivity issues in AKS - Azure
 
 ## Summary
 

@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Use PowerShell to set up Kubernetes on Windows Server clusters | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/windows-server/kubernetes-walkthrough-powershell
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Learn how to set up an AKS host and create Kubernetes clusters using Windows PowerShell.
-author: schaffererin
-ms.topic: quickstart
-ms.date: 2026-09-01T00:00:00.0000000Z
-ms.author: schaffererin
-ms.lastreviewed: 2022-05-02T00:00:00.0000000Z
-ms.reviewer: srikantsarwa
-ms.custom: windows-server - mode-api - kr2b-contr-experiment - devx-track-azurepowershell
-locale: en-us
-document_id: 0ec43449-e2f7-a5eb-cf53-f14c9334bb58
-document_version_independent_id: 42dddddc-52c1-4ddf-7944-f2255a396fbf
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/windows-server/kubernetes-walkthrough-powershell.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../aks/toc.json
-asset_id: aks-hybrid-edge/windows-server/kubernetes-walkthrough-powershell
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/windows-server/kubernetes-walkthrough-powershell.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/windows-server/kubernetes-walkthrough-powershell
 platformId: 1dadaa77-1b76-43e8-a9bc-4a2c4fb367b7
+source_path: articles/aks-hybrid-edge/windows-server/kubernetes-walkthrough-powershell.md
 ---
 
-# Use PowerShell to set up Kubernetes on Windows Server clusters | Microsoft Learn
+# Use PowerShell to set up Kubernetes on Windows Server clusters
 
 > 
 > Applies to: Windows Server Datacenter

@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Use Azure Kubernetes Fleet Manager ResourcePlacement to deploy namespace-scoped resources across multiple clusters - Azure Kubernetes Fleet Manager | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/quickstart-namespace-scoped-resource-propagation
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-adobe-target: true
-learn_banner_products:
-- azure
 description: This article describes how to use Azure Kubernetes Fleet Manager ResourcePlacement to deploy namespace-scoped resources across clusters in a fleet.
-ms.date: 2026-07-28T00:00:00.0000000Z
-author: weiweng
-ms.author: weiweng
-ms.service: azure-kubernetes-fleet-manager
-ms.topic: how-to
-zone_pivot_groups: azure-portal-azure-cli
-locale: en-us
-document_id: 8f0b2c8f-749e-0c15-8089-0c24a73e94a2
-document_version_independent_id: 83ab7a40-85b5-b300-e13d-957e119fc610
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/kubernetes-fleet/quickstart-namespace-scoped-resource-propagation.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: kubernetes-fleet/quickstart-namespace-scoped-resource-propagation
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/kubernetes-fleet/quickstart-namespace-scoped-resource-propagation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/quickstart-namespace-scoped-resource-propagation
 platformId: cfe9d58e-c751-daa6-a654-4460bd0ce101
+source_path: articles/kubernetes-fleet/quickstart-namespace-scoped-resource-propagation.md
 ---
 
-# Use Azure Kubernetes Fleet Manager ResourcePlacement to deploy namespace-scoped resources across multiple clusters - Azure Kubernetes Fleet Manager | Microsoft Learn
+# Use Azure Kubernetes Fleet Manager ResourcePlacement to deploy namespace-scoped resources across multiple clusters - Azure Kubernetes Fleet Manager
 
 **Applies to:** ✔️ Fleet Manager with hub cluster
 

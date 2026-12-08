@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Cross-Tenant Authentication from AKS to ACR - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/authenticate-aks-cross-tenant
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Configure an AKS cluster's service principal with permissions to access your Azure container registry in a different Microsoft Entra tenant.
-ms.topic: how-to
-ms.date: 2026-01-07T00:00:00.0000000Z
-locale: en-us
-document_id: 2bb3308c-4f06-1de3-3ea5-c0f445d23c8e
-document_version_independent_id: 440ce702-5525-b9ee-b189-f0b7181901c0
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/authenticate-aks-cross-tenant.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/authenticate-aks-cross-tenant
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/authenticate-aks-cross-tenant.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/authenticate-aks-cross-tenant
 platformId: 41e9b2eb-59f9-3891-7915-7a7f9de75a33
+source_path: articles/container-registry/authenticate-aks-cross-tenant.md
 ---
 
-# Cross-Tenant Authentication from AKS to ACR - Azure Container Registry | Microsoft Learn
+# Cross-Tenant Authentication from AKS to ACR - Azure Container Registry
 
 If you have an Azure Kubernetes Service (AKS) cluster in one Microsoft Entra tenant, and an Azure container registry in a different tenant, you can configure cross-tenant authentication to enable the AKS cluster to pull images from the container registry. This article walks through the steps to enable cross-tenant authentication by using the AKS service principal credential to pull from the container registry.
 

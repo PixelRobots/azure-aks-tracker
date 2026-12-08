@@ -1,58 +1,12 @@
 ---
-layout: Conceptual
 title: Connect to Azure Kubernetes Service (AKS) cluster nodes - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/node-access
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to connect to Azure Kubernetes Service (AKS) cluster nodes for troubleshooting and maintenance tasks.
-ms.topic: troubleshooting
-ms.subservice: aks-security
-ms.date: 2026-02-28T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.reviewer: mattmcinnes
-ms.custom: 
-ai-usage: ai-assisted
-locale: en-us
-document_id: 22f2abe4-060f-3eba-4c38-957ad0e411c1
-document_version_independent_id: bf73b53b-c52d-f1a3-b419-485ca0f74fa7
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/node-access.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/node-access
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/node-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/node-access
 platformId: dda83daa-8749-74ea-58fa-5a198865acc4
+source_path: articles/aks/node-access.md
 ---
 
-# Connect to Azure Kubernetes Service (AKS) cluster nodes - Azure Kubernetes Service | Microsoft Learn
+# Connect to Azure Kubernetes Service (AKS) cluster nodes - Azure Kubernetes Service
 
 Throughout the lifecycle of your Azure Kubernetes Service (AKS) cluster, you eventually need to directly access an AKS node. This access could be for maintenance, log collection, or troubleshooting operations.
 

@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Use NVIDIA GPU Operator on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/nvidia-gpu-operator
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to install the NVIDIA GPU Operator for advanced GPU deployments on AKS.
-ms.topic: how-to
-ms.custom: devx-track-azurecli
-ms.subservice: aks-developer
-ms.date: 2025-07-02T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-locale: en-us
-document_id: 7ac77465-178e-a592-993b-6359aee8a0c3
-document_version_independent_id: c159ad78-191d-0a85-77f8-a0f4218463a2
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/nvidia-gpu-operator.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/nvidia-gpu-operator
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/nvidia-gpu-operator.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/nvidia-gpu-operator
 platformId: 0b1db971-3979-dff7-cd32-ec5a863817da
+source_path: articles/aks/nvidia-gpu-operator.md
 ---
 
-# Use NVIDIA GPU Operator on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Use NVIDIA GPU Operator on Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 The NVIDIA GPU Operator automates the management and deployment of all NVIDIA software components needed to provision GPU including driver installation, the [NVIDIA device plugin for Kubernetes](https://github.com/NVIDIA/k8s-device-plugin?tab=readme-ov-file), the NVIDIA container runtime, and more. Since the NVIDIA GPU Operator handles these components, it's not necessary to separately install the NVIDIA device plugin on your AKS cluster. This also means that the automatic GPU driver installation should be skipped in order to use the NVIDIA GPU Operator on AKS.
 

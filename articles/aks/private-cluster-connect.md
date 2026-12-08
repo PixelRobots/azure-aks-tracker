@@ -1,59 +1,12 @@
 ---
-layout: Conceptual
 title: Establish network connectivity to a private Azure Kubernetes Service (AKS) cluster - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/private-cluster-connect
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn about the options for connecting to a private AKS cluster, including using Azure Cloud Shell, Azure Bastion, virtual network peering, and private endpoints.
-ms.topic: how-to
-ms.author: schaffererin
-author: schaffererin
-ms.date: 2026-08-13T00:00:00.0000000Z
-ms.subservice: aks-security
-ms.custom: aeo-round-2
-zone_pivot_groups: private-cluster-connect
-locale: en-us
-document_id: c0b3dbc6-bf1a-3667-7aed-93aa6cdb8c8d
-document_version_independent_id: 36d1fedd-ef42-889b-3799-24db834e72ea
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/private-cluster-connect.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/private-cluster-connect
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/private-cluster-connect.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cdc80360-921e-4b45-947f-2719acf06f23
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
-- https://authoring-docs-microsoft.poolparty.biz/devrel/539badf0-028a-4e3e-bda6-770b2552b4d8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/private-cluster-connect
 platformId: bf361304-5536-c1e6-6c8b-b43e13c0c112
+source_path: articles/aks/private-cluster-connect.md
 ---
 
-# Establish network connectivity to a private Azure Kubernetes Service (AKS) cluster - Azure Kubernetes Service | Microsoft Learn
+# Establish network connectivity to a private Azure Kubernetes Service (AKS) cluster - Azure Kubernetes Service
 
 In private AKS clusters, the API server endpoint has no public IP address. To manage the API server, you need to use a virtual machine (VM) or container that has access to the virtual network (VNet) of the AKS cluster. There are several options for establishing network connectivity to the private cluster:
 

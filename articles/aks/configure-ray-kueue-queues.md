@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Configure Kueue queues for Ray workloads on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/configure-ray-kueue-queues
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to configure Kueue ResourceFlavors, ClusterQueues, and LocalQueues to manage admission control for Ray workloads on AKS.
-ms.topic: how-to
-ms.date: 2026-06-26T00:00:00.0000000Z
-author: feiskyer
-ms.author: peni
-ms.custom: stateful-workloads
-locale: en-us
-document_id: f3e15628-c0af-d808-58fe-f508735a5075
-document_version_independent_id: 183a145b-0157-9c2b-543b-7fab79704aa5
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/configure-ray-kueue-queues.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/configure-ray-kueue-queues
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/configure-ray-kueue-queues.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/configure-ray-kueue-queues
 platformId: d0a92d40-55f5-34d2-daac-d2faf39b0892
+source_path: articles/aks/configure-ray-kueue-queues.md
 ---
 
-# Configure Kueue queues for Ray workloads on Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Configure Kueue queues for Ray workloads on Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 In this article, you configure Kueue admission control for Ray workloads on Azure Kubernetes Service (AKS). Kueue gates RayJob submissions: jobs are created with `suspend: true` and a queue label. Kueue admits them when quota is available by setting `suspend: false`, which triggers the KubeRay operator to create the Ray cluster.
 

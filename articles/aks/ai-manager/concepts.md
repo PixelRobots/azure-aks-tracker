@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: AI Manager concepts (preview) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/ai-manager/concepts
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how AI Manager organizes model deployments, cluster resources, and access.
-ai-usage: ai-assisted
-author: asabbour
-ms.author: asabbour
-ms.topic: concept-article
-ms.date: 2026-10-13T00:00:00.0000000Z
-locale: en-us
-document_id: 44391a62-5a5b-bc62-96eb-5bf795294743
-document_version_independent_id: 3f817a6e-7fa8-e66f-982e-2f5193ab34be
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/ai-manager/concepts.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../toc.json
-asset_id: aks/ai-manager/concepts
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/ai-manager/concepts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/ai-manager/concepts
 platformId: 79eb0501-910c-ff41-1958-76a0b0e7be47
+source_path: articles/aks/ai-manager/concepts.md
 ---
 
-# AI Manager concepts (preview) - Azure Kubernetes Service | Microsoft Learn
+# AI Manager concepts (preview) - Azure Kubernetes Service
 
 AI Manager lets you deploy open-weight models on AKS and serve them through an OpenAI-compatible endpoint. You create an AI Manager, organize model deployments into namespaces, and base each deployment on a model from the regional catalog.
 

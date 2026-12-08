@@ -1,57 +1,12 @@
 ---
-layout: Conceptual
 title: Azure RBAC on Azure Arc-enabled Kubernetes clusters - Azure Arc | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/azure-rbac
-breadcrumb_path: ../../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: davidsmatlak
-learn_banner_products:
-- azure
-ms.reviewer: davidsmatlak
-ms.author: ponatara
-ms.service: azure-arc
-ms.subservice: azure-arc-kubernetes
-ms.date: 2025-02-25T00:00:00.0000000Z
-ms.topic: how-to
 description: Use Azure RBAC for authorization checks on Azure Arc-enabled Kubernetes clusters.
-ms.custom:
-- devx-track-azurecli
-- sfi-image-nochange
-locale: en-us
-document_id: 55b2707d-7f51-554d-06dd-2cf71b906237
-document_version_independent_id: ab8a566c-adba-5c99-8a16-713f9c979774
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/azure-rbac.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-arc/kubernetes/azure-rbac
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-arc/kubernetes/azure-rbac.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8046779e-b7d2-4c26-a33a-778fd8bd444c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ce51d519-8846-4bc1-819c-a72fbd6651b2
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/azure-rbac
 platformId: 87cb6abe-48db-3381-d1b0-c1adc92b14d5
+source_path: articles/azure-arc/kubernetes/azure-rbac.md
 ---
 
-# Azure RBAC on Azure Arc-enabled Kubernetes clusters - Azure Arc | Microsoft Learn
+# Azure RBAC on Azure Arc-enabled Kubernetes clusters - Azure Arc
 
 You can use [Microsoft Entra ID](/en-us/entra/fundamentals/whatis)and [Azure role-based access control (Azure RBAC)](/en-us/azure/role-based-access-control/overview) to control authorization checks on your Azure Arc-enabled Kubernetes cluster. Azure role assignments let you granularly control which users can read, write, and delete Kubernetes objects such as deployment, pod, and service. Kubernetes [ClusterRoleBinding and RoleBinding](https://kubernetes.io/docs/reference/access-authn-authz/rbac/#rolebinding-and-clusterrolebinding) object types help to define authorization in Kubernetes natively.
 

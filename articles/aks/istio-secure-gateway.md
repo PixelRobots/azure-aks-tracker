@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Secure ingress gateway for Istio service mesh add-on for Azure Kubernetes Service - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/istio-secure-gateway
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Deploy secure ingress gateway for Istio service mesh add-on for Azure Kubernetes Service.
-ms.topic: how-to
-ms.custom: devx-track-azurecli
-author: deveshdama
-ms.date: 2024-04-30T00:00:00.0000000Z
-ms.author: ddama
-locale: en-us
-document_id: 80c1a593-41b6-af09-a9d6-6e53d6ce1480
-document_version_independent_id: 71845395-d208-2c49-ac6d-8376713f2607
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/istio-secure-gateway.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/istio-secure-gateway
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/istio-secure-gateway.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/istio-secure-gateway
 platformId: 1743ed91-94b3-3f27-84da-fdbaaa397f8e
+source_path: articles/aks/istio-secure-gateway.md
 ---
 
-# Secure ingress gateway for Istio service mesh add-on for Azure Kubernetes Service - Azure Kubernetes Service | Microsoft Learn
+# Secure ingress gateway for Istio service mesh add-on for Azure Kubernetes Service - Azure Kubernetes Service
 
 The [Deploy external or internal Istio Ingress](istio-deploy-ingress) article describes how to configure an ingress gateway to expose an HTTP service to external/internal traffic. This article shows how to expose a secure HTTPS service using either simple or mutual TLS.
 

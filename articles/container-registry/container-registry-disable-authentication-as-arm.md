@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Configure Registry Acceptance of Microsoft Entra Authentication Scopes - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-disable-authentication-as-arm
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Configure Azure Container Registry to accept ARM-scoped Microsoft Entra authentication (broad) or ACR-scoped Microsoft Entra authentication (narrow) for enhanced security.
-ms.custom: devx-track-arm-template, devx-track-azurecli
-ms.topic: how-to
-ms.date: 2026-02-06T00:00:00.0000000Z
-locale: en-us
-document_id: f8cb75e8-b435-b511-6225-fd207be046fe
-document_version_independent_id: 4604b910-4720-7635-8ed7-982345683592
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-disable-authentication-as-arm.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/container-registry-disable-authentication-as-arm
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/container-registry-disable-authentication-as-arm.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-disable-authentication-as-arm
 platformId: c3b6faed-8480-6b98-fbd3-7da6c0a5cd65
+source_path: articles/container-registry/container-registry-disable-authentication-as-arm.md
 ---
 
-# Configure Registry Acceptance of Microsoft Entra Authentication Scopes - Azure Container Registry | Microsoft Learn
+# Configure Registry Acceptance of Microsoft Entra Authentication Scopes - Azure Container Registry
 
 Microsoft Entra authentication with Azure Container Registry (ACR) follows a two-hop process. First, users authenticate with Microsoft Entra ID to get an authentication token with a specific authentication audience scope (for example, `az login`). Next, users authenticate with the registry by using that Microsoft Entra authentication token (for example, `az acr login`). By default, in the second step during registry authentication, registries accept both ARM-scoped Microsoft Entra authentication (broad Azure Resource Manager access) and ACR-scoped Microsoft Entra authentication (narrow registry-specific access). For enhanced security, you can configure your registry to accept only ACR-scoped Microsoft Entra authentication.
 

@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Optimize image pulls with artifact cache in Azure Container Registry - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-overview
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Artifact cache is a feature that allows you to cache container images in Azure Container Registry, improving performance and efficiency.
-ms.topic: concept-article
-ms.custom: devx-track-azurecli
-ms.date: 2025-05-12T00:00:00.0000000Z
-ai-usage: ai-assisted
-locale: en-us
-document_id: 872121ca-5b15-b139-4814-b0e6ca5f4960
-document_version_independent_id: 088542cc-6463-c899-ed4d-6bbb5ffe83e1
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/artifact-cache-overview.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/artifact-cache-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/artifact-cache-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-overview
 platformId: d712863a-d7d3-50ad-a9f5-14803f27958c
+source_path: articles/container-registry/artifact-cache-overview.md
 ---
 
-# Optimize image pulls with artifact cache in Azure Container Registry - Azure Container Registry | Microsoft Learn
+# Optimize image pulls with artifact cache in Azure Container Registry - Azure Container Registry
 
 The artifact cache feature of Azure Container Registry lets you cache container images in both public and private repositories.
 

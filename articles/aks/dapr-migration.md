@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Migrate from Dapr OSS to the Dapr Extension for AKS - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/dapr-migration
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to migrate your managed clusters from Dapr OSS to the Dapr extension for Azure Kubernetes Service (AKS).
-author: shivamkm07
-ms.author: shivamkumar
-ms.reviewer: ramithar
-ms.topic: how-to
-ms.date: 2026-02-06T00:00:00.0000000Z
-ms.subservice: dapr-aks
-ms.custom: devx-track-azurecli
-locale: en-us
-document_id: 6c4c36bb-e31b-8472-4177-33e4871873a2
-document_version_independent_id: 796c81e8-08b2-94bd-2b86-38d1b139bb57
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/dapr-migration.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/dapr-migration
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/dapr-migration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/dapr-migration
 platformId: 9b2bc133-9823-fa1a-6e92-6ab175988b4e
+source_path: articles/aks/dapr-migration.md
 ---
 
-# Migrate from Dapr OSS to the Dapr Extension for AKS - Azure Kubernetes Service | Microsoft Learn
+# Migrate from Dapr OSS to the Dapr Extension for AKS - Azure Kubernetes Service
 
 This article shows you how to migrate from Dapr OSS to the Dapr extension for AKS.
 

@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Use Azure Dedicated Hosts in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-azure-dedicated-hosts
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to create an Azure Dedicated Hosts Group and associate it with Azure Kubernetes Service (AKS)
-ms.topic: how-to
-ms.subservice: aks-nodes
-ms.custom: devx-track-azurecli
-ms.date: 2023-03-10T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-locale: en-us
-document_id: dace6d0e-0e0a-85d7-27e4-9556c21f884a
-document_version_independent_id: b034becb-b8db-3ceb-9a34-a34cdd38c19b
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/use-azure-dedicated-hosts.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/use-azure-dedicated-hosts
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/use-azure-dedicated-hosts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a48df08f-c196-4114-998c-7d0528e51d7a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7853f9c-f51c-437c-a7f2-85bda0416f2e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-azure-dedicated-hosts
 platformId: c437f998-d01a-cf4a-ccda-9366ded85b67
+source_path: articles/aks/use-azure-dedicated-hosts.md
 ---
 
-# Use Azure Dedicated Hosts in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Use Azure Dedicated Hosts in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 Azure Dedicated Host is a service that provides physical servers - able to host one or more virtual machines - dedicated to one Azure subscription. Dedicated hosts are the same physical servers used in our data centers, provided as a resource. You can provision dedicated hosts within a region, availability zone, and fault domain. Then, you can place VMs directly into your provisioned hosts, in whatever configuration best meets your needs.
 

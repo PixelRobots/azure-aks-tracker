@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot Customer-Managed Keys in Azure Container Registry - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/tutorial-troubleshoot-customer-managed-keys
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Learn how to troubleshoot the most common problems for a registry that's enabled with a customer-managed key.
-ms.topic: tutorial
-ms.date: 2026-10-30T00:00:00.0000000Z
-ai-usage: ai-assisted
-locale: en-us
-document_id: 03257e11-5a28-8fd8-f638-a765923bfcc7
-document_version_independent_id: 5b3d2243-3cb3-8b7a-8fa8-9daa7d18391a
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/tutorial-troubleshoot-customer-managed-keys.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: container-registry/tutorial-troubleshoot-customer-managed-keys
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/tutorial-troubleshoot-customer-managed-keys.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/tutorial-troubleshoot-customer-managed-keys
 platformId: 8a34eb66-f96a-c12d-2a21-b4956c181b23
+source_path: articles/container-registry/tutorial-troubleshoot-customer-managed-keys.md
 ---
 
-# Troubleshoot Customer-Managed Keys in Azure Container Registry - Azure Container Registry | Microsoft Learn
+# Troubleshoot Customer-Managed Keys in Azure Container Registry - Azure Container Registry
 
 This article is part four in a four-part tutorial series. [Part one](tutorial-customer-managed-keys) provides an overview of customer-managed keys, their features, and considerations before you enable one on your registry. In [part two](tutorial-enable-customer-managed-keys), you learn how to enable a customer-managed key by using the Azure CLI, the Azure portal, or an Azure Resource Manager template. In [part three](tutorial-rotate-revoke-customer-managed-keys), you learn how to rotate, update, and revoke a customer-managed key. This article helps you troubleshoot and resolve common problems with customer-managed keys.
 

@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Node Disruption Policy in Azure Kubernetes Service (AKS) (Preview) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/node-disruption-policy
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn about Node Disruption Policy and how to control when operations that require node reimage are allowed in Azure Kubernetes Service (AKS).
-author: yudian
-ms.author: yudian
-ms.topic: overview
-ms.subservice: aks-upgrade
-ms.date: 2026-03-11T00:00:00.0000000Z
-locale: en-us
-document_id: 31993ca7-4687-9709-bd0a-1e8538bddfb6
-document_version_independent_id: c2a7210c-c152-768f-4329-b7cef1301f31
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/node-disruption-policy.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/node-disruption-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/node-disruption-policy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/node-disruption-policy
 platformId: 4626e4c8-740c-70bc-950a-9e8a66ce0dcf
+source_path: articles/aks/node-disruption-policy.md
 ---
 
-# Node Disruption Policy in Azure Kubernetes Service (AKS) (Preview) - Azure Kubernetes Service | Microsoft Learn
+# Node Disruption Policy in Azure Kubernetes Service (AKS) (Preview) - Azure Kubernetes Service
 
 As you manage and maintain your AKS clusters, certain configuration changes require nodes to be reimaged. This reimage operation triggers a rolling update that recreates nodes. During a reimage operation, AKS cordons the node (prevents new pod scheduling), drains existing pods (evicting and rescheduling them on other available nodes while respecting Pod Disruption Budgets), and then reimages the node with the updated configuration. This process is a full node recreation, not a reboot - the underlying VM is reimaged with a new OS image. While properly configured persistent volumes (using Azure Disks, Azure Files, or other external storage) aren't affected, any data stored in the node's local ephemeral storage (such as EmptyDir volumes or local paths) is permanently lost. These operations are necessary to apply important updates, but they can disrupt running workloads and impact application availability. Node Disruption Policy gives you fine-grained control over when these disruptive operations are allowed to proceed, helping you balance the need for updates with operational stability.
 

@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Azure Kubernetes Service (AKS) Managed Gateway API Installation - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/managed-gateway-api
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to install the Kubernetes Gateway API Custom Resource Definitions (CRDs) on your Azure Kubernetes Service (AKS) cluster using the Managed Gateway API installation.
-ms.topic: how-to
-author: nshankar
-ms.author: nshankar
-ms.reviewer: schaffererin
-ms.date: 2026-09-10T00:00:00.0000000Z
-locale: en-us
-document_id: 0cf64f3e-e639-a23a-1703-9832b8c8e087
-document_version_independent_id: a7414bc3-378d-c1fd-3880-678276421c78
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/managed-gateway-api.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/managed-gateway-api
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/managed-gateway-api.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/managed-gateway-api
 platformId: ef6d797d-6067-c7ed-ada7-40cb0e0f4e60
+source_path: articles/aks/managed-gateway-api.md
 ---
 
-# Azure Kubernetes Service (AKS) Managed Gateway API Installation - Azure Kubernetes Service | Microsoft Learn
+# Azure Kubernetes Service (AKS) Managed Gateway API Installation - Azure Kubernetes Service
 
 The [Kubernetes Gateway API](https://gateway-api.sigs.k8s.io/) is a specification for traffic management on Kubernetes clusters. The specification enhances [Ingress API](https://kubernetes.io/docs/concepts/services-networking/ingress/), which lacks a unified and provider-agnostic approach for advanced traffic routing.
 

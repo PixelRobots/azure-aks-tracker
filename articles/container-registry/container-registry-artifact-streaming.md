@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Artifact Streaming (Preview) in Azure Container Registry - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-artifact-streaming
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Artifact streaming is a preview feature in Azure Container Registry to enhance managing, scaling, and deploying artifacts through containerized platforms.
-ms.topic: concept-article
-ms.date: 2026-01-08T00:00:00.0000000Z
-ai-usage: ai-assisted
-ms.custom:
-- devx-track-azurecli
-locale: en-us
-document_id: b83a65f1-6365-8b00-47a0-240b4b02d1c7
-document_version_independent_id: 4e2a7e79-c28d-672f-2709-34c10240d0f2
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-artifact-streaming.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: container-registry/container-registry-artifact-streaming
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/container-registry-artifact-streaming.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d774b87-7dcb-40bf-a0b9-5a7a9efff0d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/89dc5f37-0e4e-4b05-ad87-5fcd2b941a8a
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-artifact-streaming
 platformId: 32217f66-2808-4131-9af1-bfbd7ab8729c
+source_path: articles/container-registry/container-registry-artifact-streaming.md
 ---
 
-# Artifact Streaming (Preview) in Azure Container Registry - Azure Container Registry | Microsoft Learn
+# Artifact Streaming (Preview) in Azure Container Registry - Azure Container Registry
 
 Artifact streaming (preview) is a feature in Azure Container Registry that you can use to store and manage container images within a single registry. You can stream the container images to Azure Kubernetes Service (AKS) clusters in multiple regions. This feature accelerates containerized workloads for Azure customers using AKS. By using artifact streaming, you can scale workloads without waiting for slow pull times for your node.
 

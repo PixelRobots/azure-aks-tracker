@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Understanding the status for Azure Kubernetes Fleet Manager resource placement | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/howto-understand-placement
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-adobe-target: true
-learn_banner_products:
-- azure
 description: Learn how to interpret the status fields of Azure Kubernetes Fleet Manager resource placement.
-ms.topic: how-to
-ms.date: 2026-06-19T00:00:00.0000000Z
-author: sjwaight
-ms.author: simonwaight
-ms.service: azure-kubernetes-fleet-manager
-zone_pivot_groups: cluster-namespace-scope
-locale: en-us
-document_id: 27fb9778-ed6e-b313-30d0-41e4f0165253
-document_version_independent_id: 6b61c452-b60c-50fd-daaa-f09053278190
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/kubernetes-fleet/howto-understand-placement.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: kubernetes-fleet/howto-understand-placement
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/kubernetes-fleet/howto-understand-placement.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
+canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/howto-understand-placement
 platformId: e179c8a5-0bae-07b8-1e87-b762a5d34779
+source_path: articles/kubernetes-fleet/howto-understand-placement.md
 ---
 
-# Understanding the status for Azure Kubernetes Fleet Manager resource placement | Microsoft Learn
+# Understanding the status for Azure Kubernetes Fleet Manager resource placement
 
 **Applies to:** ✔️ Fleet Manager with hub cluster
 

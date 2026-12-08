@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Secure the host network in Azure Linux | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/network-security
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-manager: kumud
 description: Understand Azure Linux network filtering, add a host firewall, audit hardened network kernel parameters, and override Azure-generated interface configuration safely.
-author: pallakatos
-ms.author: schaffererin
-ms.service: microsoft-linux
-ms.custom: linux-related-content
-ms.topic: how-to
-ai-usage: ai-assisted
-ms.date: 2026-10-30T00:00:00.0000000Z
-locale: en-us
-document_id: cf1df43b-cfab-db12-8ea0-28dfb4aca5b8
-document_version_independent_id: 245e551b-2bd9-68f3-2f6d-cae926411c62
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-linux/network-security.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-linux/network-security
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-linux/network-security.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/network-security
 platformId: 6db896df-80aa-d4ca-9b39-42b227ec3038
+source_path: articles/azure-linux/network-security.md
 ---
 
-# Secure the host network in Azure Linux | Microsoft Learn
+# Secure the host network in Azure Linux
 
 Azure network security groups (NSGs) filter traffic to an Azure Linux 4 virtual machine (VM) at the subnet or network interface. Kernel parameters harden how the guest handles network traffic. A host firewall inside the guest is optional, and you add it when your workload needs one.
 

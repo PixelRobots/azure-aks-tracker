@@ -1,50 +1,12 @@
 ---
-layout: Conceptual
 title: Azure Container Registry custom roles - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-rbac-custom-roles
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Use Azure RBAC custom roles to create your own fine-grained roles for Azure Container Registry.
-ms.topic: concept-article
-ms.date: 2025-04-24T00:00:00.0000000Z
-locale: en-us
-document_id: 6dc069d2-2819-4eb2-9742-06ecf8fad958
-document_version_independent_id: a00bc472-4ec6-7ab8-65fe-b0c463c6f571
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-rbac-custom-roles.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/container-registry-rbac-custom-roles
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/container-registry-rbac-custom-roles.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-rbac-custom-roles
 platformId: 0bf5bd3f-25e2-722a-a5b6-202058438303
+source_path: articles/container-registry/container-registry-rbac-custom-roles.md
 ---
 
-# Azure Container Registry custom roles - Azure Container Registry | Microsoft Learn
+# Azure Container Registry custom roles - Azure Container Registry
 
 Azure Container Registry (ACR) supports [Azure role-based access control (RBAC)](/en-us/azure/role-based-access-control/) to manage access to your registry. If none of the [Azure Container Registry built-in roles](container-registry-rbac-built-in-roles-overview) suit your needs, you can create custom roles with fine-grained permissions tailored to your scenario. This article describes the steps to define, create, and assign custom roles for Azure Container Registry.
 

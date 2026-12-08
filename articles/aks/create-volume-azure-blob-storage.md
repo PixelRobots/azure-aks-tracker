@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Create and Manage Persistent Volumes with Azure Blob Storage in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/create-volume-azure-blob-storage
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to create and manage persistent volumes using Azure Blob storage with the Container Storage Interface (CSI) driver in Azure Kubernetes Service (AKS) to provide scalable and reliable storage for your containerized applications.
-ms.topic: how-to
-ms.subservice: aks-storage
-ms.date: 2026-08-05T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-locale: en-us
-document_id: 91b05414-0655-b027-a6a9-b91496d10d45
-document_version_independent_id: 3a69c60e-e13e-1ec0-fd37-396ca5cda4a1
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/create-volume-azure-blob-storage.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/create-volume-azure-blob-storage
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/create-volume-azure-blob-storage.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ea957f26-244e-4bd1-9b19-105f0a0a73d6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/85dd85bb-c2e5-412e-96b2-f2765a3fe51c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/create-volume-azure-blob-storage
 platformId: 19c8a79d-aca5-89b4-3143-2651f6b3931f
+source_path: articles/aks/create-volume-azure-blob-storage.md
 ---
 
-# Create and Manage Persistent Volumes with Azure Blob Storage in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Create and Manage Persistent Volumes with Azure Blob Storage in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 If multiple pods need concurrent access to the same storage volume, you can use Azure Blob storage to connect using [blobfuse](https://github.com/Azure/azure-storage-fuse) or [Network File System (NFS)](https://en.wikipedia.org/wiki/Network_File_System).
 
