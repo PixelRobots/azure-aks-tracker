@@ -28,21 +28,11 @@ jobs:
         with:
           path: tracker
 
-      - name: Check out pinned Learn mirror tool
-        uses: actions/checkout@v7
-        with:
-          repository: merill/learn-mirror
-          ref: 4f6c802dd18d00a99397504b8872ae0841ac5c38 # main, SHA pinned; monitored by Renovate
-          path: learn-mirror-tool
-          persist-credentials: false
-
       - uses: actions/setup-node@v5
         with:
           node-version: '22'
 
       - name: Test snapshot configuration
-        env:
-          LEARN_MIRROR_TOOL: ${{ github.workspace }}/learn-mirror-tool/learn-mirror.js
         run: node --test tracker/.github/scripts/tests/learn-mirror.test.cjs tracker/.github/scripts/tests/snapshot-health.test.cjs
 
       - name: Open snapshot branch
@@ -79,7 +69,7 @@ jobs:
           )
           if [ "$FULL" = "true" ]; then args+=(--full); fi
           GITHUB_STEP_SUMMARY="$RUNNER_TEMP/snapshot-summary.md" \
-            node "$GITHUB_WORKSPACE/learn-mirror-tool/learn-mirror.js" "${args[@]}"
+            node "$GITHUB_WORKSPACE/tracker/.github/scripts/learn-mirror.js" "${args[@]}"
           cat "$RUNNER_TEMP/snapshot-summary.md" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Retry page errors
@@ -99,7 +89,7 @@ jobs:
           )
           if [ "$FULL" = "true" ]; then args+=(--full); fi
           GITHUB_STEP_SUMMARY="$RUNNER_TEMP/snapshot-retry-summary.md" \
-            node "$GITHUB_WORKSPACE/learn-mirror-tool/learn-mirror.js" "${args[@]}"
+            node "$GITHUB_WORKSPACE/tracker/.github/scripts/learn-mirror.js" "${args[@]}"
           cat "$RUNNER_TEMP/snapshot-retry-summary.md" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Preserve snapshot provenance

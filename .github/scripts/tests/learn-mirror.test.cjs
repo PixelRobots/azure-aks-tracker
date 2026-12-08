@@ -96,10 +96,8 @@ test('committed seeds are sorted, unique and cover every configured route', () =
   }
 });
 
-test('pinned upstream tool accepts config and preserves content while stripping publish noise', {
-  skip: !process.env.LEARN_MIRROR_TOOL
-}, () => {
-  const tool = require(path.resolve(process.env.LEARN_MIRROR_TOOL));
+test('vendored tool accepts config and preserves content while stripping publish noise', () => {
+  const tool = require('../learn-mirror.js');
   const loaded = tool.loadMirrorConfig(path.join(root, 'learn-mirror.config.json'));
   const toc = { items: [{ href: 'what-is-aks', children: [{ href: '/en-us/azure/kubernetes-fleet/overview' }] }] };
   const urls = tool.selectPageUrls(tool.parseTocHrefs(toc, config.tocs[0]), loaded);
@@ -122,6 +120,39 @@ test('pinned upstream tool accepts config and preserves content while stripping 
   assert.equal(plan.writes[0].path, 'articles/aks/new-article.md');
   assert.deepEqual(plan.deletes, []);
   assert.equal(plan.errors.length, 1);
+});
+
+test('pages without source_path keep their known file or follow the source routes', async () => {
+  const tool = require('../learn-mirror.js');
+  const loaded = tool.loadMirrorConfig(path.join(root, 'learn-mirror.config.json'));
+  const base = 'https://learn.microsoft.com/en-us/';
+  const previous = {
+    [`${base}azure/aks/renamed-page`]: { path: 'articles/aks/original-name.md', sourcePath: 'articles/aks/original-name.md' },
+    [`${base}azure/agent-grid/`]: { sourcePath: 'articles/agent-grid/index.yml', sourceRepo: 'MicrosoftDocs/azure-docs-pr', untracked: true }
+  };
+  loaded.resolveSource = tool.createSourceResolver(previous, sources);
+  tool.setPace(1000);
+  const originalFetch = global.fetch;
+  global.fetch = async url => new Response(
+    `---\ntitle: Page\ncanonicalUrl: ${url}\nupdated_at: 2026-12-07T18:04:00Z\nplatformId: abc\n---\n# Page\nBody\n`,
+    { headers: { 'content-type': 'text/markdown; charset=utf-8', etag: '"new"' } });
+  const fetchPage = url => tool.fetchPage(url, previous[url], root, loaded, true);
+  try {
+    const known = await fetchPage(`${base}azure/aks/renamed-page`);
+    assert.equal(known.entry.path, 'articles/aks/original-name.md');
+    assert.equal(known.content, '---\ntitle: Page\ncanonicalUrl: https://learn.microsoft.com/en-us/azure/aks/renamed-page\nplatformId: abc\nsource_path: articles/aks/original-name.md\n---\n# Page\nBody\n');
+    assert.equal((await fetchPage(`${base}azure/aks/brand-new`)).entry.path, 'articles/aks/brand-new.md');
+    assert.equal((await fetchPage(`${base}troubleshoot/azure/azure-kubernetes/storage/new-fix`)).entry.path,
+      'support/azure/azure-kubernetes/storage/new-fix.md');
+    const landing = await fetchPage(`${base}azure/agent-grid/`);
+    assert.equal(landing.entry.untracked, true);
+    assert.equal(landing.content, undefined);
+    assert.equal((await fetchPage(`${base}azure/aks/automatic/`)).entry.path, 'articles/aks/automatic/index.md');
+    const unrouted = await fetchPage(`${base}azure/virtual-machines/overview`);
+    assert.equal(unrouted.kind, 'error');
+  } finally {
+    global.fetch = originalFetch;
+  }
 });
 
 test('snapshot storage starts empty on an orphan branch and can be reopened', () => {

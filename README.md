@@ -44,7 +44,7 @@ This project fetches updates from multiple Microsoft repos, filters out noise wi
 
 A separate Node.js workflow now snapshots the published Microsoft Learn pages
 for all tracked documentation sources, including Fleet and Application Network.
-It uses a pinned version of [merill/learn-mirror](https://github.com/merill/learn-mirror)
+It uses a vendored, patched copy of [merill/learn-mirror](https://github.com/merill/learn-mirror)
 and stores Markdown history and collection state on the `docs-snapshots` branch
 every six hours and before full publishing runs. The initial collection
 establishes a baseline; it does not report every page as new.
