@@ -1,59 +1,12 @@
 ---
-layout: Conceptual
 title: Configure External Identity Providers with AKS Structured Authentication (Preview) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/external-identity-provider-authentication-configure
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to configure external identity providers for Azure Kubernetes Service (AKS) using structured authentication and JWT authenticators.
-author: shashankbarsin
-ms.author: shasb
-ms.topic: how-to
-ms.subservice: aks-security
-ms.custom: preview, devx-track-azurecli
-ms.date: 2025-11-04T00:00:00.0000000Z
-zone_pivot_groups: external-idp-authn-type
-locale: en-us
-document_id: f998df54-1994-4255-a9eb-a88012da6efb
-document_version_independent_id: fdfbce84-36cb-2196-3da8-273d0c4e782c
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/external-identity-provider-authentication-configure.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/external-identity-provider-authentication-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/external-identity-provider-authentication-configure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/external-identity-provider-authentication-configure
 platformId: d7ab8c88-106c-80b9-56d3-50526af17283
+source_path: articles/aks/external-identity-provider-authentication-configure.md
 ---
 
-# Configure External Identity Providers with AKS Structured Authentication (Preview) - Azure Kubernetes Service | Microsoft Learn
+# Configure External Identity Providers with AKS Structured Authentication (Preview) - Azure Kubernetes Service
 
 This article shows you how to configure GitHub and Google Identity external identity providers for Azure Kubernetes Service (AKS) control plane authentication using structured authentication. You learn how to create JSON Web Token (JWT) authenticators, configure claim validation and mapping, and test the authentication flow.
 

@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Configure pod eviction for freeze events in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/node-auto-drain-evict-on-freeze
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to configure AKS node auto-drain to evict specific pods before freeze events occur on underlying virtual machines.
-ms.topic: how-to
-ms.date: 2026-11-18T00:00:00.0000000Z
-author: allyford
-ms.author: allyford
-ai-usage: ai-assisted
-locale: en-us
-document_id: 0c48353e-e7de-6d9b-6b30-0ab4b0634fb0
-document_version_independent_id: 79978bbe-2cbb-d4bd-ed8f-14872a08c80a
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/node-auto-drain-evict-on-freeze.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/node-auto-drain-evict-on-freeze
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/node-auto-drain-evict-on-freeze.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/node-auto-drain-evict-on-freeze
 platformId: e7347012-4dc4-abef-7fcd-1bc236491342
+source_path: articles/aks/node-auto-drain-evict-on-freeze.md
 ---
 
-# Configure pod eviction for freeze events in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Configure pod eviction for freeze events in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 [Node auto-drain](node-auto-drain) helps protect your workloads from disruptions when [scheduled events](/en-us/azure/virtual-machines/linux/scheduled-events) occur on the underlying virtual machines (VMs) in your node pools. By default, freeze events don't trigger cordon and drain because they usually pause a node only briefly. If you have workloads that can't tolerate short disruptions, you can opt in to evict labeled pods before the freeze begins.
 
@@ -54,7 +15,9 @@ Evict on freeze has two levels of configuration:
 - **Cluster-level configuration**: A `ConfigMap` tells AKS to cordon the affected node when a freeze event is scheduled. Cordoning prevents new pods from being scheduled on the node but doesn't evict any existing pods by itself.
 - **Pod-level configuration**: A label on individual pods opts them in for eviction. When the node is cordoned, AKS evicts only the pods that carry this label. Unlabeled pods remain on the node and aren't disrupted.
 
-The `ConfigMap` alone only cordons the node, and the label alone has no effect without the `ConfigMap`. When both are in place, any node that receives a `VMEventScheduled` condition with a `Freeze` message is cordoned and labeled pods are evicted. Eviction respects [Pod Disruption Budgets (PDBs)](https://kubernetes.io/docs/concepts/workloads/pods/disruptions/#pod-disruption-budgets), so pods can only be evicted if the PDB allows it.
+The `ConfigMap` alone only cordons the node, and the label alone has no effect without the `ConfigMap`. When both are in place, any node that receives a `VMEventScheduled` condition with a `Freeze` message is cordoned and labeled pods are evicted. By default, eviction respects [Pod Disruption Budgets (PDBs)](https://kubernetes.io/docs/concepts/workloads/pods/disruptions/#pod-disruption-budgets), so pods can only be evicted if the PDB allows it.
+
+You can also configure drain options (preview) to control how labeled pods are removed and how long AKS waits for them to terminate.
 
 ## Prerequisites
 
@@ -133,6 +96,98 @@ Important
 
 Ensure your [Pod Disruption Budgets](https://kubernetes.io/docs/concepts/workloads/pods/disruptions/#pod-disruption-budgets) are properly configured. If the PDB doesn't allow disruption at the time of the scheduled event, the eviction fails.
 
+## Configure drain options (preview)
+
+Add a `DrainOptions` block to the `OnFreeze` configuration to control how AKS removes labeled pods during the drain phase. Drain options don't change which pods are drained: only pods with the `remediator.kubernetes.azure.com/onFreeze` label are removed. Configuring drain options is in preview.
+
+Important
+
+AKS preview features are available on a self-service, opt-in basis. Previews are provided "as is" and "as available," and they're excluded from the service-level agreements and limited warranty. AKS previews are partially covered by customer support on a best-effort basis. As such, these features aren't meant for production use. For more information, see the following support articles:
+
+- [AKS support policies](/en-us/azure/aks/support-policies)
+- [Azure support FAQ](/en-us/azure/aks/faq)
+
+The following example evicts labeled pods through the Eviction API and gives each pod 30 seconds to terminate:
+
+```yaml
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: remediator-config
+  namespace: kube-system
+data:
+  appConfig: |
+    {
+      "Cluster": {
+        "OnFreeze": {
+          "Enabled": true,
+          "DrainOptions": {
+            "GracePeriod": {
+              "Mode": "custom",
+              "Duration": "30s"
+            },
+            "Strategy": "evict"
+          }
+        }
+      }
+    }
+```
+
+Apply the updated configuration:
+
+```bash
+kubectl apply -f remediator-config.yaml
+```
+
+If the `ConfigMap` already contains other settings, merge `DrainOptions` into the existing `OnFreeze` block rather than replacing the whole configuration. If you omit `DrainOptions`, AKS uses the defaults described in the following sections. Setting names and values are case-insensitive.
+
+### Drain strategy
+
+`Strategy` controls how labeled pods are removed from the node:
+
+| Value | Behavior |
+| --- | --- |
+| `evict` (default) | Uses the [Eviction API](https://kubernetes.io/docs/concepts/scheduling-eviction/api-eviction/). Respects PDBs. |
+| `delete` | Deletes pods directly, bypassing the Eviction API and PDBs. |
+| `evictwithdeletefallback` | Tries eviction first. If eviction fails with a retryable error, such as a PDB violation, deletes the pod. |
+
+Caution
+
+The `delete` and `evictwithdeletefallback` strategies can remove pods even when a PDB doesn't allow disruption, which can reduce workload availability. Use them only for workloads that you're sure can tolerate the disruption, and make sure you have enough capacity on other nodes for replacement pods.
+
+### Termination grace period
+
+`GracePeriod` controls how long AKS waits for each pod to terminate:
+
+| `Mode` | Behavior | `Duration` |
+| --- | --- | --- |
+| `force` (default) | Removes pods immediately, with a grace period of zero seconds. | Must be omitted. |
+| `pod` | Uses each pod's own `terminationGracePeriodSeconds`. | Must be omitted. |
+| `custom` | Uses `Duration` as the grace period for every evicted or deleted pod. | Required. A duration from `1s` to `300s`, such as `45s` or `2m`. |
+
+The following examples show `DrainOptions` values to use in the `OnFreeze` block.
+
+**Respect each pod's termination grace period:**
+
+```json
+"DrainOptions": {
+  "GracePeriod": { "Mode": "pod" }
+}
+```
+
+**Evict first, and delete pods that a PDB blocks:**
+
+```json
+"DrainOptions": {
+  "GracePeriod": { "Mode": "custom", "Duration": "60s" },
+  "Strategy": "evictwithdeletefallback"
+}
+```
+
+Drain is best-effort. AKS starts the drain about five minutes before the scheduled freeze. If pods don't finish terminating in time, for example because the grace period is long or retries are exhausted, the freeze can begin before the drain completes. Choose a grace period that fits within this window.
+
+If the configuration is invalid, such as a `custom` grace period outside the allowed range or a `Duration` set with `force` or `pod` mode, AKS ignores the update and keeps the last valid configuration.
+
 ## Troubleshoot eviction for freeze events
 
 If you notice freeze events but no cordon or drain events follow, or pods aren't being evicted as expected, use the following steps to investigate.
@@ -169,7 +224,7 @@ Confirm that the cluster-level `ConfigMap` is correctly applied by running the f
 kubectl describe configmap remediator-config -n kube-system
 ```
 
-Compare the output with the configuration described in Enable node cordoning for freeze events.
+Compare the output with the configuration described in Enable node cordoning for freeze events. If you configured drain options, check that the `Mode`, `Duration`, and `Strategy` values are valid. AKS ignores an invalid configuration and keeps using the last valid one, so a change with an invalid value doesn't take effect.
 
 ### Verify pod labels
 
@@ -189,10 +244,11 @@ Confirm that your PDBs allow eviction at the time of the scheduled event:
 kubectl get pdb
 ```
 
-If the PDB doesn't allow disruption, the eviction fails even if the pod is correctly labeled.
+If the PDB doesn't allow disruption, the eviction fails even if the pod is correctly labeled. To remove pods that a PDB blocks, you can set the drain strategy to `evictwithdeletefallback` after you review the availability impact.
 
 ## Limitations
 
 - You can't trigger or simulate freeze events directly. However, freeze events are common in canary environments. To evaluate this feature, create clusters in the `eastus2euap` or `centraluseuap` regions.
 - The `ConfigMap` is read every 30 minutes, so configuration changes might not be applied immediately.
-- Eviction depends on [Pod Disruption Budgets](https://kubernetes.io/docs/concepts/workloads/pods/disruptions/#pod-disruption-budgets). If a PDB doesn't allow disruption, eviction fails.
+- With the default `evict` strategy, eviction depends on [Pod Disruption Budgets](https://kubernetes.io/docs/concepts/workloads/pods/disruptions/#pod-disruption-budgets). If a PDB doesn't allow disruption, eviction fails.
+- Drain is best-effort. If pods don't terminate before the freeze begins, the freeze proceeds without waiting for the drain to complete.

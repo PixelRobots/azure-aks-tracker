@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Intelligent Cross-Cluster Kubernetes Resource Placement Using Azure Kubernetes Fleet Manager | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/intelligent-resource-placement
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
 description: Learn how to use Azure Kubernetes Fleet Manager to intelligently place your workloads on target member clusters based on cost and resource availability.
-ms.topic: how-to
-ms.date: 2026-07-28T00:00:00.0000000Z
-author: sjwaight
-ms.author: simonwaight
-ms.service: azure-kubernetes-fleet-manager
-ms.custom:
-- build-2024
-locale: en-us
-document_id: 25304996-f007-b98c-5672-de14115986e4
-document_version_independent_id: 40c23cff-6b79-0b09-7032-0d80ba828782
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/kubernetes-fleet/intelligent-resource-placement.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: kubernetes-fleet/intelligent-resource-placement
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/kubernetes-fleet/intelligent-resource-placement.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/intelligent-resource-placement
 platformId: 329ba67d-bf55-7893-6509-a7332824468d
+source_path: articles/kubernetes-fleet/intelligent-resource-placement.md
 ---
 
-# Intelligent Cross-Cluster Kubernetes Resource Placement Using Azure Kubernetes Fleet Manager | Microsoft Learn
+# Intelligent Cross-Cluster Kubernetes Resource Placement Using Azure Kubernetes Fleet Manager
 
 Application developers often need to deploy Kubernetes resources into multiple clusters located in cloud and on-premises environments. Fleet operators often need to pick the best clusters for workloads based on heuristics (such as cost of compute) or available resources (such as memory and CPU). It's tedious to create, update, and track these Kubernetes resources across multiple clusters manually. This article covers how you can address these scenarios by using the intelligent Kubernetes resource placement capability in Azure Kubernetes Fleet Manager.
 
@@ -113,39 +71,39 @@ The resulting YAML file contains details (labels and properties) that you can us
 apiVersion: cluster.kubernetes-fleet.io/v1
 kind: MemberCluster
 metadata:
-  annotations:
-    ...
-  labels:
-    fleet.azure.com/location: eastus2
-    fleet.azure.com/resource-group: resource-group
-    fleet.azure.com/subscription-id: aaaa0a0a-bb1b-cc2c-dd3d-eeeeee4e4e4e
-  name: cluster01
-  resourceVersion: "123456"
-  uid: 7xxxxxxx-5xxx-4xxx-bxxx-xxxxxxxxxxx4
+  annotations:
+    ...
+  labels:
+    fleet.azure.com/location: eastus2
+    fleet.azure.com/resource-group: resource-group
+    fleet.azure.com/subscription-id: aaaa0a0a-bb1b-cc2c-dd3d-eeeeee4e4e4e
+  name: cluster01
+  resourceVersion: "123456"
+  uid: 7xxxxxxx-5xxx-4xxx-bxxx-xxxxxxxxxxx4
 spec:
-  ...
+  ...
 status:
-  ...
-  properties:
-    kubernetes-fleet.io/node-count:
-      observationTime: "2024-09-19T01:33:54Z"
-      value: "2"
-    kubernetes.azure.com/per-cpu-core-cost:
-      observationTime: "2024-09-19T01:33:54Z"
-      value: "0.073"
-    kubernetes.azure.com/per-gb-memory-cost:
-      observationTime: "2024-09-19T01:33:54Z"
-      value: "0.022"
-  resourceUsage:
-    allocatable:
-      cpu: 3800m
-      memory: 10320392Ki
-    available:
-      cpu: 2740m
-      memory: 8821256Ki
-    capacity:
-      cpu: "4"
-      memory: 14195208Ki
+  ...
+  properties:
+    kubernetes-fleet.io/node-count:
+      observationTime: "2024-09-19T01:33:54Z"
+      value: "2"
+    kubernetes.azure.com/per-cpu-core-cost:
+      observationTime: "2024-09-19T01:33:54Z"
+      value: "0.073"
+    kubernetes.azure.com/per-gb-memory-cost:
+      observationTime: "2024-09-19T01:33:54Z"
+      value: "0.022"
+  resourceUsage:
+    allocatable:
+      cpu: 3800m
+      memory: 10320392Ki
+    available:
+      cpu: 2740m
+      memory: 8821256Ki
+    capacity:
+      cpu: "4"
+      memory: 14195208Ki
 ```
 
 Repeat this step for each member cluster that you add, to identify the labels and properties that you can use in your policy.

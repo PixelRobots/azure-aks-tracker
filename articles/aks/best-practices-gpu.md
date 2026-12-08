@@ -1,50 +1,12 @@
 ---
-layout: Conceptual
 title: GPU Best Practices for Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/best-practices-gpu
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn best practices for managing GPU-enabled node pools on AKS, including placement, lifecycle management, isolation, and how to use AKS Automatic as the recommended production-ready default for most workloads.
-ms.topic: best-practice
-ms.date: 2026-06-24T00:00:00.0000000Z
-author: sachidesai
-ms.author: sachidesai
-locale: en-us
-document_id: 942f0f73-40ad-0b3a-d142-ade5e9033395
-document_version_independent_id: 214a5b5a-656c-c8f3-50b9-90a003047154
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/best-practices-gpu.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/best-practices-gpu
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/best-practices-gpu.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/best-practices-gpu
 platformId: 77629b1c-91d3-4ed1-77f8-549252013e1d
+source_path: articles/aks/best-practices-gpu.md
 ---
 
-# GPU Best Practices for Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# GPU Best Practices for Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 **Applies to**: ✔️ AKS Automatic ✔️ AKS Standard
 

@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Available extensions for Azure Arc-enabled Kubernetes clusters - Azure Arc | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/extensions-release
-breadcrumb_path: ../../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: davidsmatlak
-learn_banner_products:
-- azure
-ms.reviewer: davidsmatlak
-ms.author: ponatara
-ms.service: azure-arc
-ms.subservice: azure-arc-kubernetes
-ms.date: 2026-11-05T00:00:00.0000000Z
-ms.topic: how-to
 description: See a list of extensions that are currently available for Azure Arc-enabled Kubernetes clusters. View Flux extension release notes.
-ms.custom:
-- build-2025
-locale: en-us
-document_id: 82b950c6-af11-ed3f-cd34-c3bce246a718
-document_version_independent_id: ebfdd45e-1f42-8683-9ce4-f3e2bc1746fa
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/extensions-release.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-arc/kubernetes/extensions-release
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-arc/kubernetes/extensions-release.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/extensions-release
 platformId: 329ebcbc-7964-bff2-af0b-afdc96bb61ee
+source_path: articles/azure-arc/kubernetes/extensions-release.md
 ---
 
-# Available extensions for Azure Arc-enabled Kubernetes clusters - Azure Arc | Microsoft Learn
+# Available extensions for Azure Arc-enabled Kubernetes clusters - Azure Arc
 
 [Cluster extensions for Azure Arc-enabled Kubernetes](conceptual-extensions) provide an Azure Resource Manager-based experience to install and manage lifecycles for different Azure capabilities in your cluster. You can [deploy extensions to your clusters](extensions) to support different scenarios and to improve cluster management.
 

@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Overview of Azure Arc-enabled Kubernetes - Azure Arc | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/overview
-breadcrumb_path: ../../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: davidsmatlak
-learn_banner_products:
-- azure
-ms.reviewer: davidsmatlak
-ms.author: ponatara
-ms.service: azure-arc
-ms.subservice: azure-arc-kubernetes
-ms.date: 2026-03-24T00:00:00.0000000Z
-ms.topic: overview
 description: Azure Arc-enabled Kubernetes allows you to attach Kubernetes clusters running anywhere so that you can manage and configure them in Azure.
-locale: en-us
-document_id: ab9877fe-daba-9dd2-26f7-04de1f7a6dce
-document_version_independent_id: 3fb88591-d13d-bd9f-7b3e-f48d11f28fbe
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/overview.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-arc/kubernetes/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-arc/kubernetes/overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/overview
 platformId: d67c96b5-869a-4314-42dd-28b465192dd1
+source_path: articles/azure-arc/kubernetes/overview.md
 ---
 
-# Overview of Azure Arc-enabled Kubernetes - Azure Arc | Microsoft Learn
+# Overview of Azure Arc-enabled Kubernetes - Azure Arc
 
 Azure Arc-enabled Kubernetes lets you attach Kubernetes clusters running anywhere so that you can manage and configure them in Azure. When you manage all your Kubernetes resources in a single control plane, you get a more consistent development and operation experience. This approach helps you run cloud-native apps anywhere and on any Kubernetes platform.
 

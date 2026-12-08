@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Deploy extension for MetalLB for Azure Arc enabled Kubernetes using the Azure portal | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/deploy-load-balancer-portal
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Learn how to deploy extension for MetalLB for Azure Arc enabled Kubernetes using the Azure portal
-ms.topic: how-to
-ms.date: 2026-09-01T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.reviewer: srikantsarwa
-ms.lastreviewed: 2024-04-02T00:00:00.0000000Z
-ms.custom: hyperconverged
-locale: en-us
-document_id: cdfc9dca-d235-0911-b3fe-4706639ce2ed
-document_version_independent_id: cb81a371-13dd-3c1e-3a57-1a23b28f249c
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/local/hyperconverged/deploy-load-balancer-portal.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../../aks/toc.json
-asset_id: aks-hybrid-edge/local/hyperconverged/deploy-load-balancer-portal
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/local/hyperconverged/deploy-load-balancer-portal.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f98c9a19-e481-4f15-8047-76b641e6ed57
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f5685781-a4fd-40f1-8126-59abde4643bf
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/deploy-load-balancer-portal
 platformId: a62fb8db-c2f0-eab7-fed0-b42465ea65ed
+source_path: articles/aks-hybrid-edge/local/hyperconverged/deploy-load-balancer-portal.md
 ---
 
-# Deploy extension for MetalLB for Azure Arc enabled Kubernetes using the Azure portal | Microsoft Learn
+# Deploy extension for MetalLB for Azure Arc enabled Kubernetes using the Azure portal
 
 > 
 > Applies to: AKS on Azure Local

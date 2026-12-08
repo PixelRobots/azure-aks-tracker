@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Create and manage an AKS cluster with disconnected operations | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/disconnected-operations/create-manage-cluster
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Learn how to create and manage an Azure Kubernetes Service (AKS) cluster enabled by Azure Arc for Azure Local with disconnected operations.
-ms.topic: how-to
-author: schaffererin
-ms.author: schaffererin
-ms.date: 2026-10-06T00:00:00.0000000Z
-ms.custom: disconnected-operations
-ai-usage: ai-assisted
-locale: en-us
-document_id: 45203981-a756-09ae-aa38-619a9df23eb8
-document_version_independent_id: bd502551-094a-a45d-b276-e47eaf481b17
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/local/disconnected-operations/create-manage-cluster.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../../aks/toc.json
-asset_id: aks-hybrid-edge/local/disconnected-operations/create-manage-cluster
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/local/disconnected-operations/create-manage-cluster.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/disconnected-operations/create-manage-cluster
 platformId: 46821926-ad09-aa8b-f9ea-f80b5c501a44
+source_path: articles/aks-hybrid-edge/local/disconnected-operations/create-manage-cluster.md
 ---
 
-# Create and manage an AKS cluster with disconnected operations | Microsoft Learn
+# Create and manage an AKS cluster with disconnected operations
 
 This article shows you how to install the required Azure CLI extensions, create logical networks, and create, access, and delete an Azure Kubernetes Service (AKS) cluster enabled by Azure Arc for Azure Local with disconnected operations.
 
@@ -104,6 +64,14 @@ For more information, see [Create logical networks](../hyperconverged/aks-networ
 Note
 
 You can create logical networks only through CLI. The portal isn't supported. For more information, see [Azure Local VM limitations](/en-us/azure/azure-local/manage/disconnected-operations-arc-vm#limitations).
+
+### Verify management-cluster storage path readiness
+
+If your management cluster was deployed with **Create required infrastructure volumes only**, create at least one registered, non-isolated storage path on the management custom location before creating AKS resources.
+
+AKS uses this storage path for internal Kubernetes node image staging, even when customer workloads aren't intended to run on the management cluster. For steps, see [Create storage path for Azure Local virtual machine images](/en-us/azure/azure-local/manage/create-storage-path).
+
+The management cluster is dedicated to control-plane operations. Create workload clusters on workload custom locations, not on the management cluster.
 
 ### Create the cluster
 

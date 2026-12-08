@@ -1,58 +1,12 @@
 ---
-layout: Conceptual
 title: Deploy WebLogic Server on Azure Kubernetes Service using the Azure portal - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/howto-deploy-java-wls-app
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Shows how to quickly stand up WebLogic Server on Azure Kubernetes Service.
-author: allyford
-ms.author: allyford
-ms.reviewer: edburns
-ms.topic: how-to
-ms.date: 2026-03-26T00:00:00.0000000Z
-ms.subservice: aks-developer
-ms.custom: devx-track-java, devx-track-javaee, devx-track-javaee-wls, devx-track-javaee-wls-aks, devx-track-extended-java
-locale: en-us
-document_id: 49c3acc3-a461-f2a0-ca65-b4296c16717b
-document_version_independent_id: 3232e2e9-5c40-733d-a257-589637e48600
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/howto-deploy-java-wls-app.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/howto-deploy-java-wls-app
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/howto-deploy-java-wls-app.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab7faaf-d791-4a26-96a2-3b11738538e7
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/302e28b0-1f09-4811-9a9b-2a72e0770581
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/howto-deploy-java-wls-app
 platformId: eeba5e93-6858-cd3a-601c-ef4de687052c
+source_path: articles/aks/howto-deploy-java-wls-app.md
 ---
 
-# Deploy WebLogic Server on Azure Kubernetes Service using the Azure portal - Azure Kubernetes Service | Microsoft Learn
+# Deploy WebLogic Server on Azure Kubernetes Service using the Azure portal - Azure Kubernetes Service
 
 This article demonstrates how to:
 
@@ -372,28 +326,28 @@ weblogic-cafe
 └── src
     └── main
         ├── java
-        │   └── cafe
-        │       ├── model
-        │       │   ├── CafeRepository.java
-        │       │   └── entity
-        │       │       └── Coffee.java
-        │       └── web
-        │           ├── rest
-        │           │   └── CafeResource.java
-        │           └── view
-        │               └── Cafe.java
+        │   └── cafe
+        │       ├── model
+        │       │   ├── CafeRepository.java
+        │       │   └── entity
+        │       │       └── Coffee.java
+        │       └── web
+        │           ├── rest
+        │           │   └── CafeResource.java
+        │           └── view
+        │               └── Cafe.java
         ├── resources
-        │   ├── META-INF
-        │   │   └── persistence.xml
-        │   └── cafe
-        │       └── web
-        │           ├── messages.properties
-        │           └── messages_es.properties
+        │   ├── META-INF
+        │   │   └── persistence.xml
+        │   └── cafe
+        │       └── web
+        │           ├── messages.properties
+        │           └── messages_es.properties
         └── webapp
             ├── WEB-INF
-            │   ├── beans.xml
-            │   ├── faces-config.xml
-            │   └── web.xml
+            │   ├── beans.xml
+            │   ├── faces-config.xml
+            │   └── web.xml
             ├── index.xhtml
             └── resources
                 └── components

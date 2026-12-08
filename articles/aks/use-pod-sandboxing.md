@@ -1,64 +1,22 @@
 ---
-layout: Conceptual
 title: Pod sandboxing with Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-pod-sandboxing
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to deploy Pod sandboxing on an Azure Kubernetes Service (AKS) cluster to isolate workloads in lightweight pod virtual machines (VMs) for stronger compute isolation.
-ms.topic: how-to
-ms.subservice: aks-security
-ms.custom: devx-track-azurecli, build-2023
-zone_pivot_groups: pod-sandboxing-runtime-class
-ms.date: 2026-11-18T00:00:00.0000000Z
-author: allyford
-ms.author: allyford
-ai-usage: ai-assisted
-locale: en-us
-document_id: 4d02652c-0561-5da7-df0b-e4bea13a97b8
-document_version_independent_id: 8a559b86-f35b-13be-16f9-31c9ab01c451
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/use-pod-sandboxing.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/use-pod-sandboxing
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/use-pod-sandboxing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/use-pod-sandboxing
 platformId: 0cd1644d-bf1b-47b0-0fb6-9f7dee133a4e
+source_path: articles/aks/use-pod-sandboxing.md
 ---
 
-# Pod sandboxing with Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Pod sandboxing with Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 Pod sandboxing on AKS uses Kata Containers to run each sandboxed pod in a lightweight virtual machine (VM) with its own guest kernel. This compute boundary isolates the workload from the host kernel and workloads in other pod VMs. To learn about the architecture, benefits, and use cases, see [Overview of Pod sandboxing in Azure Kubernetes Service (AKS)](concepts-pod-sandboxing).
 
 In this article, you deploy Pod sandboxing on a new or existing Azure Linux AKS cluster, deploy an application with the Kata runtime, and optionally verify kernel isolation.
 
-For clusters that use node auto-provisioning (NAP), follow Use Pod sandboxing with node auto-provisioning instead of the Azure CLI node pool creation steps.
+::: zone pivot="kata-vm-isolation"
+
+For clusters that use node auto-provisioning (NAP), follow [Use Pod sandboxing with node auto-provisioning](use-pod-sandboxing?tabs=nap-mode&amp;pivots=kata-vm-isolation#enable-pod-sandboxing-on-an-existing-cluster) instead of the Azure CLI node pool creation steps.
+
+::: zone-end
 
 Deploying Pod sandboxing by using Kata Containers is similar to the standard `runc` workflow to deploy containers. Clusters with Pod sandboxing enabled come with a specific runtime class that you can reference in a pod manifest, [`runtimeClassName: kata-vm-isolation` (GA)](/en-us/azure/aks/use-pod-sandboxing?pivots=kata-vm-isolation#deploy-an-application-with-the-kata-runtime) or [`runtimeClassName: kata-vm-isolation-v2` (preview)](/en-us/azure/aks/use-pod-sandboxing?pivots=kata-vm-isolation-v2-preview#use-kata-vm-isolation-v2-preview). For more information about runtime class defaults and customization, see [Considerations for Pod sandboxing](considerations-pod-sandboxing).
 
@@ -208,6 +166,8 @@ Perform the following steps to deploy an Azure Linux AKS cluster using the Azure
     ```
 
 ## Enable Pod sandboxing on an existing cluster
+
+::: zone pivot="kata-vm-isolation"
 
 # [standard node pool](#tab/standard-node-pool)
 To use this feature with an existing AKS cluster, the following requirements must be met:
@@ -375,6 +335,60 @@ Deploy a pod that requests the Kata runtime to trigger provisioning.
 
 For field defaults, compatibility constraints, and the effect of changing the runtime on existing nodes, see [Workload runtime and Pod sandboxing](node-auto-provisioning-aksnodeclass#workload-runtime-and-pod-sandboxing).
 
+---
+
+::: zone-end
+
+::: zone pivot="kata-vm-isolation-v2-preview"
+
+Node auto-provisioning (NAP) isn't supported with `kata-vm-isolation-v2`. Use a standard node pool, and make sure that the `KataVMIsolationV2Preview` feature shows *Registered* before you add the node pool.
+
+To use this feature with an existing AKS cluster, the following requirements must be met:
+
+- The cluster runs Kubernetes version 1.34.0 or higher.
+
+To enable Pod sandboxing, create a node pool to host it:
+
+1. Add a node pool to your AKS cluster by using the [`az aks nodepool add`](/en-us/cli/azure/aks/nodepool#az-aks-nodepool-add) command with the following parameters:
+
+    | Parameter | Required value | Notes |
+    | --- | --- | --- |
+    | `--resource-group` | The resource group that contains the existing AKS cluster | For example, use `myResourceGroup`. |
+    | `--cluster-name` | The name of the existing AKS cluster | For example, use `myAKSCluster`. |
+    | `--name` | A unique node pool name | For example, use `nodepool2`. |
+    | `--workload-runtime` | `KataVmIsolation` | Enables Pod sandboxing on the node pool. |
+    | `--os-sku` | `AzureLinux` | Pod sandboxing supports only the Azure Linux OS SKU. |
+    | `--node-vm-size` | A generation 2 VM size that supports nested virtualization | For example, use `Standard_D4ads_v6`. |
+    | `--node-count` | `1` | Creates one node for this example. Adjust the value for your workload. |
+
+    The following example adds a node pool to *myAKSCluster* with one node in *nodepool2* in the *myResourceGroup*:
+
+    ```azurecli
+    az aks nodepool add --cluster-name myAKSCluster --resource-group myResourceGroup --name nodepool2 --os-sku AzureLinux --workload-runtime KataVmIsolation --node-vm-size Standard_D4ads_v6 --node-count 1
+    ```
+2. Verify that the node pool was added successfully and that the Pod sandboxing node pool uses the expected workload runtime, OS SKU, and VM size.
+
+    ```azurecli
+    az aks show \
+        --name myAKSCluster \
+        --resource-group myResourceGroup \
+        --query provisioningState \
+        --output tsv
+    ```
+
+    ```azurecli
+    az aks nodepool show \
+        --cluster-name myAKSCluster \
+        --resource-group myResourceGroup \
+        --name nodepool2 \
+        --query "{workloadRuntime:workloadRuntime, osSku:osSku, vmSize:vmSize}" \
+        --output table
+    ```
+
+    The cluster provisioning state should be `Succeeded`. The node pool output should show `KataVmIsolation`, `AzureLinux`, and the VM size you selected.
+
+::: zone-end
+
 ::: zone pivot="kata-vm-isolation"
 
 ## Deploy applications using Pod sandboxing
@@ -460,7 +474,7 @@ Use the following steps to run a new workload with `runtimeClassName: kata-vm-is
 
 Important
 
-If you created a new cluster with a node pool that supports `--workload-runtime KataVmIsolation` , the runtimeclass should appear automatically. However, if you added a new node pool to an existing cluster, the reconciler might take a couple of minutes to update the cluster and add the `kata-vm-isolation-v2` runtimeclass.
+If you created a new cluster with a node pool that supports `--workload-runtime KataVmIsolation`, the runtime class should appear automatically. However, if you added a new node pool to an existing cluster, the reconciler might take a couple of minutes to update the cluster and add the `kata-vm-isolation-v2` runtime class.
 
 ### Create sandboxed pods from a paused, preinitialized template VM (`kata-vm-isolation-v2` preview)
 
@@ -631,7 +645,17 @@ az aks update --name myAKSCluster --resource-group myResourceGroup
 
 ### Verify kernel isolation (optional)
 
+::: zone pivot="kata-vm-isolation"
+
 This section uses the `isolated-pod` Kata pod ([`runtimeClassName: kata-vm-isolation`](/en-us/azure/aks/use-pod-sandboxing?pivots=kata-vm-isolation#deploy-an-application-with-the-kata-runtime)) that you created in Deploy an application with the Kata runtime. If you didn't deploy that pod, deploy it now.
+
+::: zone-end
+
+::: zone pivot="kata-vm-isolation-v2-preview"
+
+This section uses the `isolated-pod-v2` Kata pod (`runtimeClassName: kata-vm-isolation-v2`) that you created in Deploy an application with the Kata runtime (`kata-vm-isolation-v2`). If you didn't deploy that pod, deploy it now. In the following commands, replace `isolated-pod` with `isolated-pod-v2`.
+
+::: zone-end
 
 1. To compare the kernels of Kata and non-Kata pods, create a file named *normal-app.yaml*. The following manifest defines a standard pod without the Kata runtime:
 
@@ -703,14 +727,7 @@ This section uses the `isolated-pod` Kata pod ([`runtimeClassName: kata-vm-isola
     kubectl get pods
     kubectl delete pod <kata-pod-name>
     ```
-3. If you followed the NAP walkthrough, remove its workload and NAP resources. Deleting the Karpenter `NodePool` also terminates its nodes, so first ensure that no workloads you want to retain are running on them.
-
-    ```bash
-    kubectl delete -f kata-nap-app.yaml
-    kubectl delete nodepool kata
-    kubectl delete aksnodeclass kata
-    ```
-4. To remove an Azure CLI-managed Pod sandboxing node pool, use the [`az aks nodepool delete`](/en-us/cli/azure/aks/nodepool#az-aks-nodepool-delete) command. Before deleting the node pool, ensure no workloads that you want to retain are running on it.
+3. To remove an Azure CLI-managed Pod sandboxing node pool, use the [`az aks nodepool delete`](/en-us/cli/azure/aks/nodepool#az-aks-nodepool-delete) command. Before deleting the node pool, ensure no workloads that you want to retain are running on it.
 
     ```azurecli
     az aks nodepool delete \
@@ -719,4 +736,14 @@ This section uses the `isolated-pod` Kata pod ([`runtimeClassName: kata-vm-isola
       --name nodepool2
     ```
 
----
+::: zone pivot="kata-vm-isolation"
+
+1. If you followed the NAP walkthrough, remove its workload and NAP resources. Deleting the Karpenter `NodePool` also terminates its nodes, so first ensure that no workloads you want to retain are running on them.
+
+    ```bash
+    kubectl delete -f kata-nap-app.yaml
+    kubectl delete nodepool kata
+    kubectl delete aksnodeclass kata
+    ```
+
+::: zone-end

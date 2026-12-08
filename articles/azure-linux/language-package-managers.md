@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Secure language package managers on Azure Linux | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/language-package-managers
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-manager: kumud
 description: Understand the default sources and settings for pip, npm, Go, and Cargo on Azure Linux, and configure them to reduce supply-chain risk.
-author: pallakatos
-ms.author: schaffererin
-ms.service: microsoft-linux
-ms.custom: linux-related-content
-ms.topic: how-to
-ai-usage: ai-assisted
-ms.date: 2026-10-30T00:00:00.0000000Z
-locale: en-us
-document_id: 66aaa6d8-e8cf-0d4f-6eb9-5734dcb2b065
-document_version_independent_id: 585b14cd-83e4-8b38-10bd-547ca9ad06a6
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-linux/language-package-managers.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-linux/language-package-managers
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-linux/language-package-managers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/language-package-managers
 platformId: 844bac40-8ae7-81b9-ff6c-4e2ab83b4d41
+source_path: articles/azure-linux/language-package-managers.md
 ---
 
-# Secure language package managers on Azure Linux | Microsoft Learn
+# Secure language package managers on Azure Linux
 
 Azure Linux 4 packages are signed and installed with DNF. Language package managers, such as pip, npm, Go modules, and Cargo, download code from public registries instead. That code doesn't pass through Azure Linux package signing, so its integrity depends on how you configure each tool.
 

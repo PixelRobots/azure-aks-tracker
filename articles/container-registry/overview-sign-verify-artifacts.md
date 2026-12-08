@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Overview of Signing and Verifying OCI Artifacts - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/overview-sign-verify-artifacts
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: yizha1
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: yizha1
-ms.service: azure-container-registry
 description: Learn how to sign and verify container images and other OCI artifacts to help ensure integrity and authenticity across the software supply chain.
-ms.topic: overview
-ms.date: 2025-09-05T00:00:00.0000000Z
-locale: en-us
-document_id: a96554ed-6df4-3461-8ea0-9b85475065c5
-document_version_independent_id: a7c98b34-18e4-dbb9-85de-bb3cc6961650
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/overview-sign-verify-artifacts.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/overview-sign-verify-artifacts
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/overview-sign-verify-artifacts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d56bfe0c-ecd5-4d90-854f-35482bbb1314
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/64b65f6c-101f-411a-9b83-9f577fab52d0
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02e99b71-5808-477b-9387-4c6efa24e46b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1a667fd1-8145-4b11-af0f-9f5de205a6e5
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/overview-sign-verify-artifacts
 platformId: 9e100e42-c0ec-6ddc-7065-2ddd36935b83
+source_path: articles/container-registry/overview-sign-verify-artifacts.md
 ---
 
-# Overview of Signing and Verifying OCI Artifacts - Azure Container Registry | Microsoft Learn
+# Overview of Signing and Verifying OCI Artifacts - Azure Container Registry
 
 Container images and other Open Container Initiative (OCI) artifacts are key components of modern cloud-native applications. These artifacts can include software bills of materials (SBOMs), Helm charts, configuration bundles, and AI models. They flow through the software supply chain from creation to deployment. They're built by publishers, stored in registries, and consumed in continuous integration and continuous delivery (CI/CD) pipelines or production environments.
 

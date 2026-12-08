@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Scaling and Zone-redundant Application Gateway for Containers | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/scaling-zone-resiliency
-breadcrumb_path: /azure/bread/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/148/azure-application-gateway/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/8ae9bf04-8326-ec11-b6e6-000d3a4f0789?c=8d429912-8326-ec11-b6e6-000d3a4f0789
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: mbender
 description: This article defines Application Gateway for Containers Autoscaling and Zone-redundant features.
-services: application-gateway
-author: mbender-ms
-ms.custom: references_regions
-ms.service: azure-application-gateway-containers
-ms.topic: concept-article
-ms.date: 2026-03-12T00:00:00.0000000Z
-ms.author: mbender
-locale: en-us
-document_id: cde43239-d30a-d598-2b77-c122204981de
-document_version_independent_id: 5a0075b1-0f86-e4a4-db43-07be1b64a999
-original_content_git_url: https://github.com/MicrosoftDocs/azure-docs-pr/blob/live/articles/application-gateway/for-containers/scaling-zone-resiliency.md
-site_name: Docs
-depot_name: Azure.azure-documents
-page_type: conceptual
-toc_rel: toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/Azure.azure-documents/{branchName}{pdfName}
-asset_id: application-gateway/for-containers/scaling-zone-resiliency
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/application-gateway/for-containers/scaling-zone-resiliency.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d4cf20b3-3e54-4ed9-8b09-370a52eee81b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9ecc2643-be13-4271-a1f4-87114737d63a
+canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/scaling-zone-resiliency
 platformId: 4fc49272-877b-4f88-54a2-6d40ca8cc563
+source_path: articles/application-gateway/for-containers/scaling-zone-resiliency.md
 ---
 
-# Scaling and Zone-redundant Application Gateway for Containers | Microsoft Learn
+# Scaling and Zone-redundant Application Gateway for Containers
 
 Application Gateway for Containers is configured with autoscaling in a high availability configuration in all cases. The gateway scales in or out based on application traffic. This offers better elasticity to your application and eliminates the need to guess capacity or manually manage instance counts. Autoscaling also maximizes cost savings by not requiring the gateway to constantly run at peak-provisioned capacity for the expected maximum traffic load.
 

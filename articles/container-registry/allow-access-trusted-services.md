@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Access Network-Restricted Registry By Trusted Azure Service - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/allow-access-trusted-services
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Enable a trusted Azure service instance to securely access a network-restricted container registry to pull or push images
-ms.topic: how-to
-ms.date: 2025-02-28T00:00:00.0000000Z
-locale: en-us
-document_id: e9a7797a-6eb0-4321-c99a-2b0088d69407
-document_version_independent_id: 779bb545-f07f-661c-e2d9-7797d744e6f7
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/allow-access-trusted-services.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/allow-access-trusted-services
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/allow-access-trusted-services.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/allow-access-trusted-services
 platformId: 229b24b4-8343-4a77-14b3-238963635592
+source_path: articles/container-registry/allow-access-trusted-services.md
 ---
 
-# Access Network-Restricted Registry By Trusted Azure Service - Azure Container Registry | Microsoft Learn
+# Access Network-Restricted Registry By Trusted Azure Service - Azure Container Registry
 
 With Azure Container Registry, you can allow select trusted Azure services to access a registry that's configured with network access rules. When you allow trusted services, a trusted service instance can securely bypass the registry's network rules and perform operations such as pulling or pushing images. This article explains how to enable and use trusted services with a network-restricted Azure container registry.
 

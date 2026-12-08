@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Concepts - Storage in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/concepts-storage
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn about storage options in Azure Kubernetes Service (AKS), including volumes, persistent volumes, storage classes, claims, and distributed caching.
-ms.topic: concept-article
-ms.date: 2026-11-08T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.subservice: aks-storage
-locale: en-us
-document_id: 2996be04-d539-a2a0-2381-9fceaca9291a
-document_version_independent_id: 8fe6f5b0-4123-ed84-6e53-40befc3a07c7
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/concepts-storage.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/concepts-storage
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/concepts-storage.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/concepts-storage
 platformId: 69dfa67f-7362-c3fc-29e8-7b882114a64a
+source_path: articles/aks/concepts-storage.md
 ---
 
-# Concepts - Storage in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Concepts - Storage in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 Applications running in Azure Kubernetes Service (AKS) might need to store and retrieve data. While some application workloads can use local, fast storage on unneeded, emptied nodes, others require storage that persists on more regular data volumes within the Azure platform.
 

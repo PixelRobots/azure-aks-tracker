@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Create a connected registry for your Azure Container Registry - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/quickstart-create-connected-registry
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Use Azure CLI commands or Azure portal to create a connected Azure container registry resource that can synchronize images and other artifacts with the cloud registry.
-ms.topic: how-to
-ms.date: 2026-01-23T00:00:00.0000000Z
-ms.custom: mode-api, devx-track-azurecli
-ms.devlang: azurecli
-locale: en-us
-document_id: 3f714de4-f50c-6151-d851-1d515443f069
-document_version_independent_id: d4643786-60fe-85de-00be-0ad588af79e0
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/quickstart-create-connected-registry.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/quickstart-create-connected-registry
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/quickstart-create-connected-registry.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/970f20f1-2f12-4aa9-9c95-c00fe1f5e722
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
-- https://authoring-docs-microsoft.poolparty.biz/devrel/432c4950-b799-4ed5-93d5-b9b2934edf7d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/quickstart-create-connected-registry
 platformId: 57b6effe-40e4-f4da-3740-8439bec4593e
+source_path: articles/container-registry/quickstart-create-connected-registry.md
 ---
 
-# Create a connected registry for your Azure Container Registry - Azure Container Registry | Microsoft Learn
+# Create a connected registry for your Azure Container Registry - Azure Container Registry
 
 This article shows how to use the Azure CLI or Azure portal to create a [connected registry](intro-connected-registry) resource in Azure. The [connected registry feature of Azure Container Registry](intro-connected-registry) allows you to deploy a registry remotely or on your premises and synchronize images and other artifacts with a cloud-based Azure container registry.
 

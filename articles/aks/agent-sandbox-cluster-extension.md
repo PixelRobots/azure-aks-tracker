@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Agent Sandbox cluster extension (preview) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/agent-sandbox-cluster-extension
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to run isolated AI agent workloads on Azure Kubernetes Service (AKS) with the Agent Sandbox cluster extension.
-author: wangyira
-ms.author: wangamanda
-ms.date: 2026-11-18T00:00:00.0000000Z
-ms.topic: how-to
-ms.custom: references_regions
-zone_pivot_groups: aks-agent-sandbox-runtime
-ai-usage: ai-assisted
-locale: en-us
-document_id: 2673f43f-83e2-3d52-f45e-dc36436fed70
-document_version_independent_id: 38efd4a4-c3b9-63f8-d7ba-d8760b95c53f
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/agent-sandbox-cluster-extension.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/agent-sandbox-cluster-extension
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/agent-sandbox-cluster-extension.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/agent-sandbox-cluster-extension
 platformId: 1bafda38-36c2-7ede-dc9b-f545c37c39de
+source_path: articles/aks/agent-sandbox-cluster-extension.md
 ---
 
-# Agent Sandbox cluster extension (preview) - Azure Kubernetes Service | Microsoft Learn
+# Agent Sandbox cluster extension (preview) - Azure Kubernetes Service
 
 ::: zone pivot="sandbox-kata"
 

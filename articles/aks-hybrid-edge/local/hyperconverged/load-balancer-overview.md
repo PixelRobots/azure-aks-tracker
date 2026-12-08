@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Overview of MetalLB for Kubernetes clusters | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/load-balancer-overview
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Learn the basic concepts of MetalLB load balancing for AKS Hybrid and Edge Kubernetes clusters.
-ms.topic: concept-article
-ms.date: 2026-09-01T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.reviewer: xinyuhe
-ms.lastreviewed: 2024-04-02T00:00:00.0000000Z
-ms.custom: hyperconverged
-locale: en-us
-document_id: db384560-0271-4a3a-4a44-03e41bf5e5d9
-document_version_independent_id: 649de327-6250-13e8-16ed-f0eb4c2464b5
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/local/hyperconverged/load-balancer-overview.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../../aks/toc.json
-asset_id: aks-hybrid-edge/local/hyperconverged/load-balancer-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/local/hyperconverged/load-balancer-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/load-balancer-overview
 platformId: 603f709b-6fbc-2777-3590-70b961380630
+source_path: articles/aks-hybrid-edge/local/hyperconverged/load-balancer-overview.md
 ---
 
-# Overview of MetalLB for Kubernetes clusters | Microsoft Learn
+# Overview of MetalLB for Kubernetes clusters
 
 > 
 > Applies to: AKS on Azure Local

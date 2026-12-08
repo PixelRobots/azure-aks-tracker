@@ -1,58 +1,12 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Implement CI/CD with GitOps (Flux v2) - Azure Arc | Microsoft Learn'
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/tutorial-gitops-flux2-ci-cd
-breadcrumb_path: ../../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: eedorenko
-learn_banner_products:
-- azure
-ms.reviewer: davidsmatlak
-ms.author: iefedore
-ms.service: azure-arc
-ms.subservice: azure-arc-kubernetes
 description: This tutorial walks through setting up a CI/CD solution using GitOps (Flux v2) in Azure Arc-enabled Kubernetes or Azure Kubernetes Service clusters.
-ms.topic: tutorial
-ms.date: 2025-08-25T00:00:00.0000000Z
-ms.custom:
-- template-tutorial
-- devx-track-azurecli
-- sfi-ropc-nochange
-locale: en-us
-document_id: 72579f7e-b040-d514-cf8f-422a66ceb0b0
-document_version_independent_id: 22d40926-4a12-7387-61b5-04805b1d5c83
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/tutorial-gitops-flux2-ci-cd.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-arc/kubernetes/tutorial-gitops-flux2-ci-cd
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-arc/kubernetes/tutorial-gitops-flux2-ci-cd.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5bd2b3fa-c186-4b92-a3c8-09f22a249d37
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7eba7926-b7b2-4a7a-bf89-e6ac53b3e7f6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/tutorial-gitops-flux2-ci-cd
 platformId: 861402ca-08ed-c85f-7205-67aaf8debc26
+source_path: articles/azure-arc/kubernetes/tutorial-gitops-flux2-ci-cd.md
 ---
 
-# Tutorial: Implement CI/CD with GitOps (Flux v2) - Azure Arc | Microsoft Learn
+# Tutorial: Implement CI/CD with GitOps (Flux v2) - Azure Arc
 
 In this tutorial, you set up a CI/CD solution using [GitOps with Flux v2](conceptual-gitops-flux2) and Azure Arc-enabled Kubernetes or Azure Kubernetes Service (AKS) clusters. Using the sample Azure Vote app, you can:
 

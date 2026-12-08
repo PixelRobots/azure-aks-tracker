@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Cluster authentication concepts in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/concepts-cluster-authentication
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how Azure Kubernetes Service (AKS) authenticates Kubernetes API requests using Microsoft Entra ID, and how to disable local cluster admin accounts in production.
-ms.topic: concept-article
-ms.subservice: aks-security
-ms.date: 2026-04-19T00:00:00.0000000Z
-author: shashankbarsin
-ms.author: shasb
-ai-usage: ai-assisted
-locale: en-us
-document_id: 1d6c2638-a0c5-f34d-a0d9-3c7e42f8d934
-document_version_independent_id: 66e123b1-5a86-7bed-0d5a-b27fb73a40d7
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/concepts-cluster-authentication.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/concepts-cluster-authentication
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/concepts-cluster-authentication.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/concepts-cluster-authentication
 platformId: 4832d75a-dc62-5174-baba-2c5c08a0a0ff
+source_path: articles/aks/concepts-cluster-authentication.md
 ---
 
-# Cluster authentication concepts in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Cluster authentication concepts in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 This article describes how Azure Kubernetes Service (AKS) authenticates callers to the Kubernetes API — that is, who can connect to the control plane. It covers the recommended Microsoft Entra ID-based authentication path and how to lock down break-glass access.
 

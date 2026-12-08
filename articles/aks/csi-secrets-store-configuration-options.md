@@ -1,57 +1,12 @@
 ---
-layout: Conceptual
 title: Azure Key Vault Provider for Secrets Store CSI Driver for Azure Kubernetes Service (AKS) Configuration Options - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/csi-secrets-store-configuration-options
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn about configuration and troubleshooting options for the Azure Key Vault provider for Secrets Store CSI Driver in AKS.
-author: schaffererin
-ms.author: schaffererin
-ms.subservice: aks-security
-ms.topic: how-to
-ms.date: 2025-01-03T00:00:00.0000000Z
-ms.custom: template-how-to, devx-track-azurecli
-locale: en-us
-document_id: a05c7fc4-1aa1-5f35-92d7-c88fe3e48de1
-document_version_independent_id: 8fcba2e1-80bd-ce9d-30d6-64fe5643b0a2
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/csi-secrets-store-configuration-options.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/csi-secrets-store-configuration-options
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/csi-secrets-store-configuration-options.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/csi-secrets-store-configuration-options
 platformId: 938cd000-cfd9-f61d-0cc6-e1ffad887aa7
+source_path: articles/aks/csi-secrets-store-configuration-options.md
 ---
 
-# Azure Key Vault Provider for Secrets Store CSI Driver for Azure Kubernetes Service (AKS) Configuration Options - Azure Kubernetes Service | Microsoft Learn
+# Azure Key Vault Provider for Secrets Store CSI Driver for Azure Kubernetes Service (AKS) Configuration Options - Azure Kubernetes Service
 
 This article describes configuration options for the Azure Key Vault provider for Secrets Store CSI Driver in Azure Kubernetes Service (AKS), including how to enable and customize autorotation of secrets, sync mounted content with a Kubernetes secret, and access metrics.
 

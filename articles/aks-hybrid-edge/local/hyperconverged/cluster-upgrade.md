@@ -1,50 +1,12 @@
 ---
-layout: Conceptual
 title: Upgrade an Azure Kubernetes Service (AKS) cluster | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/cluster-upgrade
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service-hybrid
 description: Learn how to upgrade an Azure Kubernetes Service (AKS) cluster.
-ms.topic: overview
-ms.date: 2026-09-01T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ms.lastreviewed: 2024-02-27T00:00:00.0000000Z
-ms.custom: hyperconverged
-locale: en-us
-document_id: 09347fc3-bdb7-48ac-f326-5a52cc452c32
-document_version_independent_id: a213d221-f717-4daf-9631-d5a29e841d9b
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks-hybrid-edge/local/hyperconverged/cluster-upgrade.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: ../../../aks/toc.json
-asset_id: aks-hybrid-edge/local/hyperconverged/cluster-upgrade
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks-hybrid-edge/local/hyperconverged/cluster-upgrade.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks-hybrid-edge/local/hyperconverged/cluster-upgrade
 platformId: 2aacefff-65e7-d130-a016-fbb347289d03
+source_path: articles/aks-hybrid-edge/local/hyperconverged/cluster-upgrade.md
 ---
 
-# Upgrade an Azure Kubernetes Service (AKS) cluster | Microsoft Learn
+# Upgrade an Azure Kubernetes Service (AKS) cluster
 
 > 
 > Applies to: AKS on Azure Local
@@ -69,29 +31,29 @@ The following example output shows the current version as **1.24.11** and lists 
 
 ```output
 {  
-  "agentPoolProfiles": [  
-    {  
-      "kubernetesVersion": "1.24.11",  
-      "upgrades": [  
-        {  
-          "kubernetesVersion": "1.25.7"  
-        }  
-      ]  
-    }  
-  ],  
-  "controlPlaneProfile": {  
-    "kubernetesVersion": "1.24.11",  
-    "name": "aksarc-testupgrade",  
-    "osType": "Linux",  
-    "upgrades": [  
-      {  
-        "kubernetesVersion": "1.25.7"  
-      }  
-    ]  
-  },  
-  ...  
-  "provisioningState": "Succeeded",  
-  ...  
+  "agentPoolProfiles": [  
+    {  
+      "kubernetesVersion": "1.24.11",  
+      "upgrades": [  
+        {  
+          "kubernetesVersion": "1.25.7"  
+        }  
+      ]  
+    }  
+  ],  
+  "controlPlaneProfile": {  
+    "kubernetesVersion": "1.24.11",  
+    "name": "aksarc-testupgrade",  
+    "osType": "Linux",  
+    "upgrades": [  
+      {  
+        "kubernetesVersion": "1.25.7"  
+      }  
+    ]  
+  },  
+  ...  
+  "provisioningState": "Succeeded",  
+  ...  
 }
 ```
 
@@ -107,9 +69,9 @@ Use the following command to upgrade your cluster:
 
 ```azurecli
 az aksarc upgrade \
-  --resource-group myResourceGroup \
-  --name myAKSCluster \
-  --kubernetes-version <KUBERNETES_VERSION>
+  --resource-group myResourceGroup \
+  --name myAKSCluster \
+  --kubernetes-version <KUBERNETES_VERSION>
 ```
 
 Use the `show` command to confirm the upgrade was successful:
@@ -123,40 +85,40 @@ The following example output shows that the cluster now runs **1.25.7**:
 ```output
 {  
 "extendedLocation": {  
-  "name":
+  "name":
 "/subscriptions/<subscription>/resourcegroups/<resource group>/providers/microsoft.extendedlocation/customlocations/<custom
 location>",  
-  "type": "CustomLocation"  
+  "type": "CustomLocation"  
 },  
 "id": "/subscriptions/<subscription>/resourceGroups/<resource group>/providers/Microsoft.Kubernetes/connectedClusters/aksarc-testupgrade/providers/Microsoft.HybridContainerService/provisionedClusterInstances/default",  
 "name": "default",  
 "properties": {  
-  "agentPoolProfiles": [  
-    {  
-    }  
-  ],  
-  "controlPlane": {  
-    "availabilityZones": null,  
-    "controlPlaneEndpoint": {  
-      "hostIp": null,  
-      "port": null  
-    },  
-    "count": 1,  
-    "linuxProfile": {  
-      "ssh": {  
-        "publicKeys": null  
-      }  
-    },  
-    "name": null,  
-    "nodeImageVersion": null,  
-    "osSku": "CBLMariner",  
-    "osType": "Linux",  
-    "vmSize": "Standard_A4_v2"  
-  },  
-  "kubernetesVersion": "1.25.7",  
+  "agentPoolProfiles": [  
+    {  
+    }  
+  ],  
+  "controlPlane": {  
+    "availabilityZones": null,  
+    "controlPlaneEndpoint": {  
+      "hostIp": null,  
+      "port": null  
+    },  
+    "count": 1,  
+    "linuxProfile": {  
+      "ssh": {  
+        "publicKeys": null  
+      }  
+    },  
+    "name": null,  
+    "nodeImageVersion": null,  
+    "osSku": "CBLMariner",  
+    "osType": "Linux",  
+    "vmSize": "Standard_A4_v2"  
+  },  
+  "kubernetesVersion": "1.25.7",  
 ...  
-  "provisioningState": "Succeeded",  
-  ...  
+  "provisioningState": "Succeeded",  
+  ...  
 },  
 ....  
 "type": "microsoft.hybridcontainerservice/provisionedclusterinstances"  

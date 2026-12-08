@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Quickstart Generate ConfigMap from Azure App Configuration - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/azure-app-configuration-quickstart
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to configure the workload in Azure Kubernetes Service (AKS) with ConfigMap that is generated from Azure App Configuration.
-author: RichardChen820
-ms.author: junbchen
-ms.topic: quickstart
-ms.custom: devx-track-azurecli
-ms.subservice: aks-developer
-ms.date: 2024-10-10T00:00:00.0000000Z
-locale: en-us
-document_id: 0b6fa3c6-e38c-04d2-9685-1683742ce9f6
-document_version_independent_id: d9785df6-7339-5f11-a268-43673055d874
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/azure-app-configuration-quickstart.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/azure-app-configuration-quickstart
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/azure-app-configuration-quickstart.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/80beb97b-18aa-44f8-9420-8f2a4cd448eb
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8c09e0ef-0fde-4b6d-bf1b-b517e4db7f80
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/azure-app-configuration-quickstart
 platformId: 0fa76eea-24d0-4c64-484b-2a3b7fd7fc1c
+source_path: articles/aks/azure-app-configuration-quickstart.md
 ---
 
-# Quickstart Generate ConfigMap from Azure App Configuration - Azure Kubernetes Service | Microsoft Learn
+# Quickstart Generate ConfigMap from Azure App Configuration - Azure Kubernetes Service
 
 You can externalize the configurations of your Azure Kubernetes Service (AKS) workloads and manage them in [Azure App Configuration](/en-us/azure/azure-app-configuration/overview). The [Azure App Configuration Kubernetes provider](https://mcr.microsoft.com/artifact/mar/azure-app-configuration/kubernetes-provider/about) runs as a container in your cluster. Key benefits include:
 

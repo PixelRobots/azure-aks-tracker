@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Deploy and manage applications from Microsoft Marketplace on Azure Arc-enabled Kubernetes clusters - Azure Arc | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/deploy-marketplace
-breadcrumb_path: ../../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: davidsmatlak
-learn_banner_products:
-- azure
-ms.reviewer: davidsmatlak
-ms.author: ponatara
-ms.service: azure-arc
-ms.subservice: azure-arc-kubernetes
-ms.date: 2026-03-24T00:00:00.0000000Z
-ms.custom: references-regions, devx-track-azurecli
-ms.topic: how-to
 description: Learn how to discover Kubernetes applications in Microsoft Marketplace and deploy them on your Arc-enabled Kubernetes clusters.
-locale: en-us
-document_id: ab5394bf-9519-02cb-75de-64ad24149211
-document_version_independent_id: 8ce2a171-c89b-4c0c-6b8f-c92d5b8a59d8
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/deploy-marketplace.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: azure-arc/kubernetes/deploy-marketplace
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-arc/kubernetes/deploy-marketplace.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/970f20f1-2f12-4aa9-9c95-c00fe1f5e722
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
-- https://authoring-docs-microsoft.poolparty.biz/devrel/432c4950-b799-4ed5-93d5-b9b2934edf7d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/deploy-marketplace
 platformId: 346958b4-4331-4a62-a800-5574940aa163
+source_path: articles/azure-arc/kubernetes/deploy-marketplace.md
 ---
 
-# Deploy and manage applications from Microsoft Marketplace on Azure Arc-enabled Kubernetes clusters - Azure Arc | Microsoft Learn
+# Deploy and manage applications from Microsoft Marketplace on Azure Arc-enabled Kubernetes clusters - Azure Arc
 
 [Microsoft Marketplace](/en-us/marketplace/marketplace-overview) is an online store that contains thousands of IT software applications and services built by industry-leading technology companies. In Microsoft Marketplace, you can find, try, buy, and deploy the software and services you need to build new solutions and manage your cloud infrastructure. The catalog includes solutions for different industries and technical areas, free trials, and consulting services from Microsoft partners.
 

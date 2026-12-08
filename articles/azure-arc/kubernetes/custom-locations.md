@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Create and manage custom locations on Azure Arc-enabled Kubernetes - Azure Arc | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/custom-locations
-breadcrumb_path: ../../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/146/azure-arc/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/5c778dec-0625-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: davidsmatlak
-learn_banner_products:
-- azure
-ms.reviewer: davidsmatlak
-ms.author: ponatara
-ms.service: azure-arc
-ms.subservice: azure-arc-kubernetes
-ms.date: 2025-07-21T00:00:00.0000000Z
-ms.topic: how-to
-ms.custom: references_regions, devx-track-azurecli
 description: Use custom locations to deploy Azure PaaS services on Azure Arc-enabled Kubernetes clusters
-locale: en-us
-document_id: 492acd2f-5d4e-4be2-b1a2-8b2c83a5a2fc
-document_version_independent_id: 8e44670d-d75e-1185-b3c3-b46604713a42
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-arc/kubernetes/custom-locations.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-arc/kubernetes/custom-locations
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-arc/kubernetes/custom-locations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/custom-locations
 platformId: e2713908-337a-67c8-7a46-7b6c09f501a0
+source_path: articles/azure-arc/kubernetes/custom-locations.md
 ---
 
-# Create and manage custom locations on Azure Arc-enabled Kubernetes - Azure Arc | Microsoft Learn
+# Create and manage custom locations on Azure Arc-enabled Kubernetes - Azure Arc
 
 The *custom locations* feature provides a way to configure your Azure Arc-enabled Kubernetes clusters as target locations for deploying instances of Azure offerings. Examples of Azure offerings that can be deployed on top of custom locations include databases, such as SQL Managed Instance enabled by Azure Arc, or application instances, such as Container Apps, Logic Apps, Event Grid, Logic Apps, and API Management.
 

@@ -1,57 +1,12 @@
 ---
-layout: Conceptual
 title: API Server Authorized IP Ranges in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/api-server-authorized-ip-ranges
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-zone_pivot_group_filename: zone-pivots/azure-aks/zone-pivot-groups.json
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to secure access to the API server in Azure Kubernetes Service (AKS) using authorized IP address ranges to limit access to specific IP addresses and CIDRs.
-ms.topic: how-to
-ms.custom: devx-track-azurecli, devx-track-azurepowershell, copilot-scenario-highlight
-ms.date: 2026-08-03T00:00:00.0000000Z
-ms.author: schaffererin
-author: schaffererin
-ms.subservice: aks-security
-zone_pivot_groups: api-server-authorized-ip-ranges
-locale: en-us
-document_id: 2c779000-968d-e1c6-f402-5b367a9b09ab
-document_version_independent_id: b3124556-4672-d2aa-aab1-64d2cd3ac354
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/api-server-authorized-ip-ranges.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli,azurepowershell
-toc_rel: toc.json
-asset_id: aks/api-server-authorized-ip-ranges
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/api-server-authorized-ip-ranges.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/api-server-authorized-ip-ranges
 platformId: 3d064f14-73fe-30db-0f94-839851ea794d
+source_path: articles/aks/api-server-authorized-ip-ranges.md
 ---
 
-# API Server Authorized IP Ranges in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# API Server Authorized IP Ranges in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 This article shows you how to use API server authorized IP address ranges to limit which IP addresses and CIDRs can access control plane endpoints for your Azure Kubernetes Service (AKS) workloads.
 

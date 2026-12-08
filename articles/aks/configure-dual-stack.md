@@ -1,58 +1,12 @@
 ---
-layout: Conceptual
 title: Configure dual-stack networking in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/configure-dual-stack
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Configure dual-stack networking in Azure Kubernetes Service (AKS) to enable both IPv4 and IPv6 support for your applications.
-author: schaffererin
-ms.author: schaffererin
-ms.subservice: aks-networking
-ms.topic: how-to
-ms.date: 2026-09-10T00:00:00.0000000Z
-ms.custom: devx-track-azurecli, build-2023
-ai-usage: ai-assisted
-locale: en-us
-document_id: b3806186-51da-095d-8290-820b3667c196
-document_version_independent_id: aae15ac1-5af8-7a6f-be74-16035fe4f4ae
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/configure-dual-stack.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/configure-dual-stack
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/configure-dual-stack.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/configure-dual-stack
 platformId: c0893a13-f03b-432e-0dac-4f47f41bc9a2
+source_path: articles/aks/configure-dual-stack.md
 ---
 
-# Configure dual-stack networking in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Configure dual-stack networking in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 You can deploy your AKS clusters in a dual-stack mode when using a dual-stack Azure virtual network. In this configuration, nodes receive both an IPv4 and IPv6 address from the Azure virtual network subnet. Pods receive both an IPv4 and IPv6 address from a logically different address space to the Azure virtual network subnet of the nodes. Network address translation (NAT) is then configured so that the pods can reach resources on the Azure virtual network. The source IP address of the traffic is NAT'd to the node's primary IP address of the same family (IPv4 to IPv4 and IPv6 to IPv6).
 

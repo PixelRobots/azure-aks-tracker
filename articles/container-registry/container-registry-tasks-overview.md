@@ -1,50 +1,12 @@
 ---
-layout: Conceptual
 title: Automate Container Builds with Azure Container Registry Tasks - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-overview
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: KumudD
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: kumud
-ms.service: azure-container-registry
 description: Discover Azure Container Registry tasks to automate the building, management, and patching of container images in the cloud with ease.
-ms.topic: overview
-ms.date: 2024-01-24T00:00:00.0000000Z
-locale: en-us
-document_id: e7069001-77b2-b9a3-e485-47e9b88371ee
-document_version_independent_id: 19af6503-86ad-2229-5f3b-41e7dcec0967
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-tasks-overview.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/container-registry-tasks-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/container-registry-tasks-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-overview
 platformId: 58b95ead-82e2-1c6b-4e7d-7f15625cf641
+source_path: articles/container-registry/container-registry-tasks-overview.md
 ---
 
-# Automate Container Builds with Azure Container Registry Tasks - Azure Container Registry | Microsoft Learn
+# Automate Container Builds with Azure Container Registry Tasks - Azure Container Registry
 
 Containers provide new levels of virtualization by isolating application and developer dependencies from infrastructure and operational requirements. What remains is the need to address how this application virtualization is managed and patched over the container lifecycle.
 
@@ -173,6 +135,12 @@ When you're using a Git repo as a context for a task that's triggered by a sourc
 ## Task execution and isolation
 
 Build steps can run with elevated privileges in an isolated sandbox environment. The sandbox is the isolation boundary for all containers and steps in a task run.
+
+Warning
+
+Changes to a task's source context can affect what the task builds and publishes to the registry. Use only source locations you trust. Restrict who can modify the source or any secrets referenced by the task definition.
+
+By default, tasks authenticate to the registry with full permissions unless [Azure ABAC repository permissions](container-registry-rbac-abac-repository-permissions#effects-of-enabling-abac-on-acr-tasks-quick-tasks-quick-builds-and-quick-runs) are enabled. If a task doesn't need registry access, disable default login by passing `--auth-mode None` with [az acr task](/en-us/cli/azure/acr/task), [az acr build](/en-us/cli/azure/acr#az-acr-build), or [az acr run](/en-us/cli/azure/acr#az-acr-run), or by setting `credentials.sourceRegistry.loginMode` to `None`. To limit a task to specific repositories, enable Azure ABAC repository permissions and authenticate with a scoped identity.
 
 You're responsible for keeping secrets out of your images. Use a [`.dockerignore` file](https://docs.docker.com/build/concepts/context/#dockerignore-files) at the root of the Docker build context to exclude sensitive files such as private keys. `az acr build` applies ignore rules before uploading a local directory. For Git sources, Docker applies the rules during the image build.
 

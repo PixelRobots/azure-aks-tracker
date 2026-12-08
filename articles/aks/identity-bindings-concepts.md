@@ -1,53 +1,12 @@
 ---
-layout: Conceptual
 title: Identity bindings for Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/identity-bindings-concepts
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn about identity bindings on AKS and how they extend Microsoft Entra workload identity for large scale scenarios that exceed federated identity credential limits.
-ms.topic: concept-article
-ms.subservice: aks-security
-ms.date: 2026-10-27T00:00:00.0000000Z
-ai-usage: ai-assisted
-author: shashankbarsin
-ms.author: shasb
-ms.reviewer: schaffererin
-locale: en-us
-document_id: a4730756-a87a-ce23-b88e-5fc069df2874
-document_version_independent_id: 0f41fd06-fa1e-c762-2ae2-8535c6964203
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/identity-bindings-concepts.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/identity-bindings-concepts
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/identity-bindings-concepts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/identity-bindings-concepts
 platformId: 2e4fc901-489b-6b93-9f88-a3064fabe4a2
+source_path: articles/aks/identity-bindings-concepts.md
 ---
 
-# Identity bindings for Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Identity bindings for Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 Identity binding is a feature for Azure Kubernetes Service (AKS) that extends the existing [workload identity feature](workload-identity-overview) to address scale limitations around federated identity credentials (FICs) on user-assigned managed identities (UAMIs). With [workload identity for AKS](workload-identity-overview), a single UAMI can't have more than **20 FICs**. Large Kubernetes platform deployments might span more than 20 clusters (each cluster has a unique issuer) or have many `<namespace, service-account>` combinations that require mapping to the same UAMI, exhausting the FIC quota.
 

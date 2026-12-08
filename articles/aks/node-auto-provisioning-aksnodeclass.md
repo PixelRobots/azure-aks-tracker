@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Configure AKSNodeClass Resources for Node Auto-Provisioning (NAP) in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/node-auto-provisioning-aksnodeclass
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to configure Azure-specific settings for AKS node auto-provisioning using AKSNodeClass resources.
-ai-usage: ai-assisted
-ms.topic: how-to
-ms.custom: devx-track-azurecli, aks-scaling
-ms.date: 2026-11-11T00:00:00.0000000Z
-ms.author: schaffererin
-author: schaffererin
-locale: en-us
-document_id: 19fb826e-d7ad-d6cc-c113-ebfbb67986d9
-document_version_independent_id: d317240d-908e-8f7e-379b-96bcbdf2d660
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/node-auto-provisioning-aksnodeclass.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/node-auto-provisioning-aksnodeclass
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/node-auto-provisioning-aksnodeclass.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d774b87-7dcb-40bf-a0b9-5a7a9efff0d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/89dc5f37-0e4e-4b05-ad87-5fcd2b941a8a
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/node-auto-provisioning-aksnodeclass
 platformId: 1aaa216b-9f0e-644b-b6cc-b67cdb3db6a3
+source_path: articles/aks/node-auto-provisioning-aksnodeclass.md
 ---
 
-# Configure AKSNodeClass Resources for Node Auto-Provisioning (NAP) in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Configure AKSNodeClass Resources for Node Auto-Provisioning (NAP) in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 This article explains how to configure `AKSNodeClass` resources to define Azure-specific settings for node auto-provisioning (NAP) in Azure Kubernetes Service (AKS) using Karpenter. `AKSNodeClass` allows you to customize various aspects of the nodes that Karpenter provisions, such as the virtual machine (VM) image, operating system (OS) disk size, maximum pods per node, and kubelet configurations.
 
@@ -221,7 +177,7 @@ spec:
   workloadRuntime: KataVmIsolation
 ```
 
-Reference this `AKSNodeClass` from a Karpenter `NodePool` through `spec.template.spec.nodeClassRef`. For a complete walkthrough, including node pool configuration and workload deployment, see [Use Pod sandboxing with node auto-provisioning](use-pod-sandboxing#enable-pod-sandboxing-on-an-existing-cluster).
+Reference this `AKSNodeClass` from a Karpenter `NodePool` through `spec.template.spec.nodeClassRef`. For a complete walkthrough, including node pool configuration and workload deployment, see [Use Pod sandboxing with node auto-provisioning](use-pod-sandboxing?tabs=nap-mode&amp;pivots=kata-vm-isolation#enable-pod-sandboxing-on-an-existing-cluster).
 
 Important
 

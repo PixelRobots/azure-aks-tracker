@@ -1,54 +1,12 @@
 ---
-layout: Conceptual
 title: Sign Container Images in GitHub Workflows with Notation and Artifact Signing - Azure Container Registry | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tutorial-github-sign-notation-artifact-signing
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/62/azure-container-registry/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/180a533d-0d25-ec11-b6e6-000d3a4f0858
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-author: yizha1
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: kumud
-ms.author: yizha1
-ms.service: security
 description: Learn how to use GitHub Actions with Notation and Artifact Signing to build, push, and sign container images in Azure Container Registry.
-ms.topic: how-to
-ms.date: 2025-09-07T00:00:00.0000000Z
-locale: en-us
-document_id: 20f3e77e-d9bf-4e89-0f13-3badb81717d9
-document_version_independent_id: 59e901d5-b93d-0b46-6bb2-83d5114c7ba7
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/container-registry/container-registry-tutorial-github-sign-notation-artifact-signing.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: container-registry/container-registry-tutorial-github-sign-notation-artifact-signing
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/container-registry/container-registry-tutorial-github-sign-notation-artifact-signing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/43ed1c2e-9691-4a3c-b165-ac4bf26ee8d4
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8a92bf23-293a-4fa9-b96c-200e5c8aaf1c
+canonicalUrl: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tutorial-github-sign-notation-artifact-signing
 platformId: d031e6c9-20c5-b262-adba-86858102aea1
+source_path: articles/container-registry/container-registry-tutorial-github-sign-notation-artifact-signing.md
 ---
 
-# Sign Container Images in GitHub Workflows with Notation and Artifact Signing - Azure Container Registry | Microsoft Learn
+# Sign Container Images in GitHub Workflows with Notation and Artifact Signing - Azure Container Registry
 
 This article is part of a series on ensuring the integrity and authenticity of container images and other Open Container Initiative (OCI) artifacts. For the complete picture, start with the [overview](overview-sign-verify-artifacts), which explains why signing matters and outlines the various scenarios.
 

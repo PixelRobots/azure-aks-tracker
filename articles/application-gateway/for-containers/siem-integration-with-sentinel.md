@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Configure Application Gateway for Containers for SIEM integration with Microsoft Sentinel and Microsoft Defender | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/siem-integration-with-sentinel
-breadcrumb_path: /azure/bread/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/148/azure-application-gateway/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/8ae9bf04-8326-ec11-b6e6-000d3a4f0789?c=8d429912-8326-ec11-b6e6-000d3a4f0789
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-learn_banner_products:
-- azure
-manager: kumud
-ms.reviewer: mbender
 description: Configure Application Gateway for Containers for SIEM integration with Microsoft Sentinel
-services: application-gateway
-author: mbender-ms
-ms.service: azure-application-gateway-containers
-ms.topic: how-to
-ms.date: 2026-02-19T00:00:00.0000000Z
-ms.author: mbender
-ms.custom: sfi-image-nochange
-locale: en-us
-document_id: 3cc74dc5-b064-8ccc-9d49-3fa646a8c81a
-document_version_independent_id: f1174e6e-5aca-b01b-0663-ac35904b3975
-original_content_git_url: https://github.com/MicrosoftDocs/azure-docs-pr/blob/live/articles/application-gateway/for-containers/siem-integration-with-sentinel.md
-site_name: Docs
-depot_name: Azure.azure-documents
-page_type: conceptual
-toc_rel: toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/Azure.azure-documents/{branchName}{pdfName}
-asset_id: application-gateway/for-containers/siem-integration-with-sentinel
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/application-gateway/for-containers/siem-integration-with-sentinel.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d4cf20b3-3e54-4ed9-8b09-370a52eee81b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9ecc2643-be13-4271-a1f4-87114737d63a
+canonicalUrl: https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/siem-integration-with-sentinel
 platformId: 227a9629-5b3e-f12a-b6df-25a03fa062f4
+source_path: articles/application-gateway/for-containers/siem-integration-with-sentinel.md
 ---
 
-# Configure Application Gateway for Containers for SIEM integration with Microsoft Sentinel and Microsoft Defender | Microsoft Learn
+# Configure Application Gateway for Containers for SIEM integration with Microsoft Sentinel and Microsoft Defender
 
 By integrating Application Gateway for Containers (AGC) with Microsoft Sentinel, you centralize and streamline security data collection across your environment. By using this quickstart guide, you can quickly configure Microsoft Sentinel to ingest AGC access logs, enabling precise monitoring, threat detection, and investigation based on real traffic signals. By adding the solution from the Content Hub and configuring the appropriate data connector, AGC access logs begin flowing into Microsoft Sentinel seamlessly. You can then define analytic rules, validate detections with test alerts, and use built-in visualization tools to gain clear, actionable security insights across your deployment.
 

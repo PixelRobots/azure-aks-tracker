@@ -9,9 +9,15 @@ GitHub releases and CVE data keep their existing sources.
 
 The `Snapshot published Learn documentation` workflow runs every six hours,
 at 02:20, 08:20, 14:20 and 20:20 UTC, and can also be started manually.
-The workflow uses [merill/learn-mirror](https://github.com/merill/learn-mirror),
-pinned to commit `4f6c802dd18d00a99397504b8872ae0841ac5c38` (v1), with Node.js 22.
-No npm packages or Python environment are needed.
+The workflow uses a vendored copy of [merill/learn-mirror](https://github.com/merill/learn-mirror)
+at `.github/scripts/learn-mirror.js`, taken from upstream commit
+`4f6c802dd18d00a99397504b8872ae0841ac5c38` (v1), with Node.js 22.
+No npm packages or Python environment are needed. The local change handles
+Microsoft Learn's December 2026 Markdown format, which no longer includes
+`source_path` or `original_content_git_url` in the front matter: a page keeps
+the source path already recorded for its URL in `state.json`, and a new page is
+mapped through the source routes in `.github/scripts/seed-learn-mirror.cjs`.
+The stored Markdown records the resolved `source_path`.
 
 The workflow creates the `docs-snapshots` orphan branch on its first successful
 run. That branch contains published Markdown at the original `articles/...` and
@@ -52,13 +58,13 @@ Discovery combines English Azure and troubleshooting sitemaps, eight tables of
 contents, the committed seed list and previously known pages. The AKS table of
 contents includes AKS Arc; its standalone `toc.json` currently returns 404.
 URL and source-path filters keep the mirror within the tracked product scopes.
-Source-repository metadata also has to match the configured allowlist.
+When Learn supplies source-repository metadata, it also has to match the configured allowlist.
 Application Network is published under `/azure/application-network/`, not
 `/azure/aks/application-network/`.
 
 ## Fetching and failure behaviour
 
-The upstream tool requests `text/markdown`, revalidates known pages with ETags
+The collector requests `text/markdown`, revalidates known pages with ETags
 and removes volatile publish metadata from stored Markdown. Metadata remains
 available in its state file. A republish without content changes should therefore
 not generate an article diff.
@@ -85,11 +91,11 @@ the warning and collection health. Failed pages remain eligible for the next run
 More failures, any unreached pages, missing coverage or stale health block publishing.
 Legacy version-1 heartbeats still require zero errors.
 
-The request counts and failure details are read from the pinned collector's
+The request counts and failure details are read from the collector's
 Actions summary. Missing, malformed or inconsistent summaries fail closed.
 
 An article disappearing from discovery alone does not remove its snapshot.
-The pinned tool handles 404/410 responses and redirects, and refuses unusually
+The collector handles 404/410 responses and redirects, and refuses unusually
 large deletion sets (more than the greater of 25 files or 10% of mirrored files).
 It also refuses writes when errors exceed the greater of 10 requests or half the
 checked pages. Smaller partial failures are saved; our publication gate applies
@@ -99,8 +105,11 @@ retains removed content.
 
 This observes published states, not every source revision. Edits made and
 reversed between checks may be missed. Learn endpoint, source-path or repository
-changes may require configuration updates. Respect Microsoft Learn's crawling
-policies; reduce the configured request rate if needed.
+changes may require configuration updates. Learn format changes also alter
+article bodies; after refetching every page with the workflow's `full` option,
+set each `product_baselines` scope in `snapshot-preview.config.json` to that
+collection commit so the reformatting is not published as article updates.
+Respect Microsoft Learn's crawling policies; reduce the configured request rate if needed.
 
 ## Seeds and maintenance
 
@@ -121,13 +130,12 @@ The generator uses scoped GitHub trees to avoid truncation in large repositories
 It refuses to overwrite the seed list on API failure, truncated trees or empty
 repository scopes. Seed refresh is manual, not a prerequisite of scheduled runs.
 
-To collect locally, clone/check out the `docs-snapshots` branch separately and
-download the pinned upstream tool into a different directory. From the mirror
-checkout, run the tool with `--config` and `--seed-urls` pointing to the files in
-the tracker source checkout:
+To collect locally, clone/check out the `docs-snapshots` branch separately. From
+the mirror checkout, run the tracker's collector with `--config` and
+`--seed-urls` pointing to the files in the tracker source checkout:
 
 ```powershell
-node C:\tools\learn-mirror\learn-mirror.js --config=C:\src\azure-aks-tracker\learn-mirror.config.json --seed-urls=C:\src\azure-aks-tracker\learn-mirror-seed-urls.txt --max-minutes=25
+node C:\src\azure-aks-tracker\.github\scripts\learn-mirror.js --config=C:\src\azure-aks-tracker\learn-mirror.config.json --seed-urls=C:\src\azure-aks-tracker\learn-mirror-seed-urls.txt --max-minutes=25
 ```
 
 The tool writes to the current working directory; do not run collection in the
@@ -145,7 +153,8 @@ entries have a documentation link only, not a PR/change button.
 
 ## Attribution
 
-The collector is MIT-licensed by [Merill Fernando](https://github.com/merill/learn-mirror).
+The collector is MIT-licensed by [Merill Fernando](https://github.com/merill/learn-mirror);
+see `.github/scripts/learn-mirror.LICENSE`.
 Mirrored Microsoft Learn documentation is copyright Microsoft and respective
 contributors; documentation licensing and any page-specific exceptions apply.
 See [Microsoft Learn licensing](https://learn.microsoft.com/en-us/contribute/content/license)

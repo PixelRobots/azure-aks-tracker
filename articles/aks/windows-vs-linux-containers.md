@@ -1,55 +1,12 @@
 ---
-layout: Conceptual
 title: Windows Container Considerations in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/windows-vs-linux-containers
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: See the Windows container considerations with Azure Kubernetes Service (AKS).
-ms.topic: overview
-ms.custom: linux-related-content, aks-windows
-ms.date: 2025-07-07T00:00:00.0000000Z
-ms.author: schaffererin
-author: schaffererin
-locale: en-us
-document_id: fb3894df-ca95-0134-d47a-62980f9786b2
-document_version_independent_id: dd6bd8eb-2dbd-6e3d-77ba-29bf1118f0e0
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/windows-vs-linux-containers.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-toc_rel: toc.json
-asset_id: aks/windows-vs-linux-containers
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/windows-vs-linux-containers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/windows-vs-linux-containers
 platformId: 8fed20df-18fb-63fc-dc9e-cfcd9b75c6a9
+source_path: articles/aks/windows-vs-linux-containers.md
 ---
 
-# Windows Container Considerations in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Windows Container Considerations in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 When you create deployments that use Windows Server containers on Azure Kubernetes Service (AKS), there are a few differences relative to Linux deployments you should keep in mind. For a detailed comparison of the differences between Windows and Linux in upstream Kubernetes, see [Windows containers in Kubernetes](https://kubernetes.io/docs/concepts/windows/intro/).
 

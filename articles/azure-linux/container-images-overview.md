@@ -1,51 +1,12 @@
 ---
-layout: Conceptual
 title: Overview of Azure Linux Container Images | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/container-images-overview
-breadcrumb_path: ../breadcrumb/azure-management/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-learn_banner_products:
-- azure
-manager: kumud
 description: This article provides an overview of the Azure Linux container images, including standard and distroless images, their use cases, and tagging policy.
-author: kavyamsft
-ms.author: schaffererin
-ms.service: microsoft-linux
-ms.custom: linux-related-content
-ms.topic: overview
-ms.date: 2026-04-26T00:00:00.0000000Z
-ai-usage: ai-assisted
-locale: en-us
-document_id: e2a51fba-ddaa-330d-3a73-7dcb64cbc98e
-document_version_independent_id: 736d69e2-bf32-7554-c9ac-93309249886b
-original_content_git_url: https://github.com/MicrosoftDocs/azure-management-docs-pr/blob/live/articles/azure-linux/container-images-overview.md
-site_name: Docs
-depot_name: Learn.azure-management
-page_type: conceptual
-toc_rel: toc.json
-asset_id: azure-linux/container-images-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/azure-linux/container-images-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+canonicalUrl: https://learn.microsoft.com/en-us/azure/azure-linux/container-images-overview
 platformId: fb8906ba-52e0-d721-5110-2d2ae259e286
+source_path: articles/azure-linux/container-images-overview.md
 ---
 
-# Overview of Azure Linux Container Images | Microsoft Learn
+# Overview of Azure Linux Container Images
 
 This article provides an overview of the Azure Linux container images, including the standard base images and the distroless images, their intended use cases, and the tagging policy used to manage image versions.
 

@@ -1,47 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot AKS upgrade errors due to version skew, incompatibility, or lack of support - Azure | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/error-codes/aks-upgrade-blocked
-breadcrumb_path: /support/breadcrumb/toc.json
-feedback_system: Standard
-recommendations: true
-uhfHeaderId: Azure
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-manager: dcscontentpm
-audience: itpro
-author: kaushika-msft
-ms.author: kaushika
-ms.topic: troubleshooting
 description: Troubleshoot AKS upgrade errors caused by unsupported Kubernetes versions or node pool version skew. Follow the steps to resolve them and upgrade your cluster.
-ms.date: 2026-11-23T00:00:00.0000000Z
-ms.reviewer: dandshi, kaushika
-ms.service: azure-kubernetes-service
-ms.custom: sap:Create, Upgrade, Scale and Delete operations (cluster or nodepool)
-ai-usage: ai-assisted
-locale: en-us
-document_id: d18bf359-229c-21a8-a7bd-f78c8ca1a57f
-document_version_independent_id: d18bf359-229c-21a8-a7bd-f78c8ca1a57f
-original_content_git_url: https://github.com/MicrosoftDocs/SupportArticles-docs-pr/blob/live/support/azure/azure-kubernetes/error-codes/aks-upgrade-blocked.md
-site_name: Docs
-depot_name: MSDN.support1-docset
-page_type: conceptual
-toc_rel: ../toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.support1-docset/{branchName}{pdfName}
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: azure/azure-kubernetes/error-codes/aks-upgrade-blocked
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: support/azure/azure-kubernetes/error-codes/aks-upgrade-blocked.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/error-codes/aks-upgrade-blocked
 platformId: 334f2471-21b3-4402-1e21-677487b732b2
+source_path: support/azure/azure-kubernetes/error-codes/aks-upgrade-blocked.md
 ---
 
-# Troubleshoot AKS upgrade errors due to version skew, incompatibility, or lack of support - Azure | Microsoft Learn
+# Troubleshoot AKS upgrade errors due to version skew, incompatibility, or lack of support - Azure
 
 ## Summary
 

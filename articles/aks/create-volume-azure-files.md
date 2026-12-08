@@ -1,56 +1,12 @@
 ---
-layout: Conceptual
 title: Create and Manage Persistent Volumes with Azure Files in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/create-volume-azure-files
-breadcrumb_path: /azure/breadcrumb/azure-aks/toc.json
-feedback_help_link_url: https://learn.microsoft.com/answers/tags/200/azure-kubernetes-service/
-feedback_help_link_type: get-help-at-qna
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-feedback_system: Standard
-permissioned-type: public
-recommendations: true
-recommendation_types:
-- Training
-- Certification
-uhfHeaderId: azure
-ms.suite: office
-adobe-target: true
-manager: kumud
-learn_banner_products:
-- azure
-ms.service: azure-kubernetes-service
 description: Learn how to create and manage persistent volumes using Azure Files with the Container Storage Interface (CSI) driver in Azure Kubernetes Service (AKS) to provide scalable and reliable storage for your containerized applications.
-ms.topic: how-to
-ms.subservice: aks-storage
-ms.custom: aeo-round-2
-ms.date: 2026-10-16T00:00:00.0000000Z
-author: schaffererin
-ms.author: schaffererin
-ai-usage: ai-assisted
-locale: en-us
-document_id: cec0311a-dbab-3608-a88d-a52de5d50849
-document_version_independent_id: f3710e22-6271-8c0a-4332-f881a3c9a85b
-original_content_git_url: https://github.com/MicrosoftDocs/azure-aks-docs-pr/blob/live/articles/aks/create-volume-azure-files.md
-site_name: Docs
-depot_name: Learn.azure-aks
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: toc.json
-asset_id: aks/create-volume-azure-files
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: articles/aks/create-volume-azure-files.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/01a89bec-e73f-4ce0-a00a-ae34ad62e5fe
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50038ab9-5431-4515-9dfc-c24291ef4fce
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/azure/aks/create-volume-azure-files
 platformId: 107ef50a-3580-4c95-11f9-0b1a79bb9480
+source_path: articles/aks/create-volume-azure-files.md
 ---
 
-# Create and Manage Persistent Volumes with Azure Files in Azure Kubernetes Service (AKS) - Azure Kubernetes Service | Microsoft Learn
+# Create and Manage Persistent Volumes with Azure Files in Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
 Azure Files enables multiple pods to share persistent storage in AKS using SMB or NFS protocols, surviving pod restarts, node failures, and cluster scaling events. This article shows you how to dynamically and statically create an Azure file share for use by multiple pods in an Azure Kubernetes Service (AKS) cluster.
 

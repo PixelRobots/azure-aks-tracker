@@ -1,52 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot Azure Key Vault Secrets Provider add-on in AKS - Azure | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/extensions/troubleshoot-key-vault-csi-secrets-store-csi-driver
-breadcrumb_path: /support/breadcrumb/toc.json
-feedback_system: Standard
-recommendations: true
-uhfHeaderId: Azure
-feedback_product_url: https://feedback.azure.com/d365community/forum/aabe212a-f724-ec11-b6e6-000d3a4f0da0
-manager: dcscontentpm
-audience: itpro
-author: kaushika-msft
-ms.author: kaushika
-ms.topic: troubleshooting
 description: Troubleshoot Azure Key Vault Secrets Provider add-on issues in Azure Kubernetes Service (AKS), resolve mount errors faster, and follow the fixes in this guide.
-editor: v-jsitser
-ms.service: azure-kubernetes-service
-ms.date: 2026-07-24T00:00:00.0000000Z
-ms.reviewer: nickoman, cssakscic, v-ntjandra, v-leedennis, v-weizhu
-ms.custom: sap:Extensions, Policies and Add-Ons
-locale: en-us
-document_id: 9a60a8b0-3abf-9d04-6ead-d4f1d1cf3306
-document_version_independent_id: 9a60a8b0-3abf-9d04-6ead-d4f1d1cf3306
-original_content_git_url: https://github.com/MicrosoftDocs/SupportArticles-docs-pr/blob/live/support/azure/azure-kubernetes/extensions/troubleshoot-key-vault-csi-secrets-store-csi-driver.md
-site_name: Docs
-depot_name: MSDN.support1-docset
-page_type: conceptual
-interactive_type: azurecli
-toc_rel: ../toc.json
-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.support1-docset/{branchName}{pdfName}
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: azure/azure-kubernetes/extensions/troubleshoot-key-vault-csi-secrets-store-csi-driver
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: support/azure/azure-kubernetes/extensions/troubleshoot-key-vault-csi-secrets-store-csi-driver.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
+canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/extensions/troubleshoot-key-vault-csi-secrets-store-csi-driver
 platformId: ae9c71a1-a4b0-c296-fec4-ee56229eb6f8
+source_path: support/azure/azure-kubernetes/extensions/troubleshoot-key-vault-csi-secrets-store-csi-driver.md
 ---
 
-# Troubleshoot Azure Key Vault Secrets Provider add-on in AKS - Azure | Microsoft Learn
+# Troubleshoot Azure Key Vault Secrets Provider add-on in AKS - Azure
 
 ## Summary
 
