@@ -161,17 +161,18 @@ function buildChanges({ repo, baseline, head = 'HEAD', now = new Date(), demo = 
     .filter(([, text]) => text === null)
     .map(([file]) => [body(git(repo, 'show', `${baseFor(file)}:${file}`)), file]));
   for (const file of files) {
-    let fileBase = baseFor(file);
-    let before = readArticle(repo, fileBase, file);
+    const fileBase = baseFor(file);
+    const before = readArticle(repo, fileBase, file);
     const after = readArticle(repo, headRevision, file);
     if (after === null) {
       suppressed.push({ filename: file, reason: 'Deletion requires confirmation; not announced as a withdrawal.' });
       continue;
     }
+    let segments = [{ base: fileBase, end: headRevision, before, after }];
     let migrated = false;
     if (before !== null && legacyLearnFormat(before) && currentLearnFormat(after)) {
-      // Learn's December 2026 Markdown reformat rewrites whole bodies; compare from the
-      // first snapshot in the new format so only later edits are reported.
+      // Compare on each side of the reformat separately; the transition itself
+      // cannot distinguish formatting from real edits.
       const history = git(repo, 'log', '--format=%H', '--reverse', `${fileBase}..${headRevision}`, '--', file)
         .trim().split('\n').filter(Boolean);
       const switched = history.find(revision => {
@@ -179,14 +180,23 @@ function buildChanges({ repo, baseline, head = 'HEAD', now = new Date(), demo = 
         return text !== null && currentLearnFormat(text);
       });
       if (switched) {
-        fileBase = switched;
-        before = readArticle(repo, switched, file);
+        const preceding = git(repo, 'rev-parse', `${switched}^`).trim();
+        const oldFormat = readArticle(repo, preceding, file);
+        const newFormat = readArticle(repo, switched, file);
+        if (oldFormat === null || newFormat === null) {
+          throw new Error(`Cannot compare format transition for ${file}: missing adjacent snapshot.`);
+        }
+        segments = [
+          { base: fileBase, end: preceding, before, after: oldFormat },
+          { base: switched, end: headRevision, before: newFormat, after }
+        ];
         migrated = true;
       }
     }
-    const oldBody = before === null ? '' : body(before);
     const newBody = body(after);
-    if (oldBody === newBody) {
+    const changedSegments = segments.filter(segment =>
+      (segment.before === null ? '' : body(segment.before)) !== body(segment.after));
+    if (changedSegments.length === 0) {
       if (migrated) suppressed.push({ filename: file, reason: 'Learn Markdown format migration only; not a documentation change.' });
       continue;
     }
@@ -203,17 +213,29 @@ function buildChanges({ repo, baseline, head = 'HEAD', now = new Date(), demo = 
       }
       throw new Error(`Changed article has no canonical URL in snapshot state: ${file}`);
     }
-    const patch = diffBodies(oldBody, newBody);
-    const revisions = git(repo, 'log', '--format=%H', `${fileBase}..${headRevision}`, '--', file).trim().split('\n').filter(Boolean);
+    const segmentPatches = changedSegments.map(segment => diffBodies(
+      segment.before === null ? '' : body(segment.before), body(segment.after)));
+    const patch = migrated
+      ? '--- before.md\n+++ after.md\n' + changedSegments.map((segment, index) =>
+        `@@ ${segment.base === fileBase
+          ? 'Before Learn format transition; current status unverified'
+          : 'After Learn format transition'} @@\n` +
+        segmentPatches[index].split('\n').slice(2).join('\n')).join('')
+      : segmentPatches[0];
     let detectedRevision;
-    for (const revision of revisions) {
-      const parent = git(repo, 'rev-parse', `${revision}^`).trim();
-      const previous = readArticle(repo, parent, file);
-      const current = readArticle(repo, revision, file);
-      if ((previous === null ? '' : body(previous)) !== (current === null ? '' : body(current))) {
-        detectedRevision = revision;
-        break;
+    for (const segment of [...changedSegments].reverse()) {
+      const revisions = git(repo, 'log', '--format=%H', `${segment.base}..${segment.end}`, '--', file)
+        .trim().split('\n').filter(Boolean);
+      for (const revision of revisions) {
+        const parent = git(repo, 'rev-parse', `${revision}^`).trim();
+        const previous = readArticle(repo, parent, file);
+        const current = readArticle(repo, revision, file);
+        if ((previous === null ? '' : body(previous)) !== (current === null ? '' : body(current))) {
+          detectedRevision = revision;
+          break;
+        }
       }
+      if (detectedRevision) break;
     }
     if (!detectedRevision) throw new Error(`Cannot resolve content-change evidence for ${file}`);
     changes.push({
@@ -309,7 +331,7 @@ function main() {
     if (result.production_ready) {
       for (const warning of result.warnings) console.warn(`::warning::${warning}`);
     }
-    console.log(`${result.demo ? 'SYNTHETIC' : 'Live'} preview: ${result.changes.length} content changes; ${result.suppressed.length} deletions held for review.`);
+    console.log(`${result.demo ? 'SYNTHETIC' : 'Live'} preview: ${result.changes.length} content changes; ${result.suppressed.length} suppressed changes.`);
   } finally {
     if (temporary) fs.rmSync(temporary, { recursive: true, force: true });
   }

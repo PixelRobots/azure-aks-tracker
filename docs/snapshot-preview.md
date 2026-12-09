@@ -19,7 +19,7 @@ and weekly docs digest now:
 - Label the timestamp **Detected**, rather than implying a source merge time.
 
 Updated articles also have a collapsed **Show changes** disclosure below the
-documentation button. It shows the same net article-body diff used for the
+documentation button. It shows the same article-body diff used for the
 summary, as escaped source Markdown with surrounding context and line counts.
 Green/red edge markers and `+`/`-` prefixes distinguish additions/removals without
 relying on colour alone. Long diffs have a keyboard-focusable scrolling region;
@@ -70,13 +70,17 @@ seven-day window boundary. This suppresses the initial import without hiding
 later edits, new pages or updates to other products. Synthetic previews ignore
 these live-history baselines.
 
-The adapter aggregates net article-body changes in the last seven days from UTC
+The adapter aggregates article-body changes in the last seven days from UTC
 midnight, ignores metadata-only edits/reversions and holds deletions for review.
 Simple content-preserving moves are not new articles. AI summaries and filtering
 reuse the existing pipeline. Production snapshot summaries have a separate
 `snapshot-docs-summary-cache.json`; legacy summaries cannot satisfy new-source
 requests. Failed configured snapshot AI calls are explicit failures, not a
 metadata-only GitHub Models fallback.
+When an article crosses the Learn Markdown format transition within the window,
+changes before and after the transition are shown separately; changes during
+the transition cannot be reliably recovered. Earlier changes may not reflect
+the current article.
 For removal-only modified snapshots, the published summary describes the
 removal directly instead of relying on the AI's interpretation. A single short
 removed line is quoted; longer or multi-line removals refer readers to the

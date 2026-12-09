@@ -187,6 +187,45 @@ test('Learn format migration is suppressed while later edits remain reportable',
   assert.equal(build({ baseline: migration }).changes.find(item => item.filename === article).sha, edit);
 }));
 
+test('pre-transition edits remain visible alongside later edits without including the reformat', () => fixture(({ repo, build, commit }) => {
+  const file = path.join(repo, article);
+  const legacy = '---\noriginal_content_git_url: https://github.com/example/repo/blob/main/a.md\n---\n# Article\n\nVersion 1.\n';
+  const current = '---\ncanonicalUrl: https://learn.microsoft.com/en-us/azure/aks/what-is-aks\nplatformId: abc\n---\n# Article\n\nReformatted version 2.\n';
+  fs.writeFileSync(file, legacy);
+  const baseline = commit('Legacy baseline');
+  fs.writeFileSync(file, legacy.replace('Version 1.', 'Version 2.'));
+  const early = commit('Real edit before migration');
+  fs.writeFileSync(file, current);
+  commit('Format transition');
+  let change = build({ baseline }).changes.find(item => item.filename === article);
+  assert.ok(change);
+  assert.equal(change.sha, early);
+  assert.match(change.patch, /Before Learn format transition; current status unverified/);
+  assert.match(change.patch, /-Version 1\.\n\+Version 2\./);
+  assert.doesNotMatch(change.patch, /Reformatted version 2/);
+  assert.equal(change.additions, 1);
+  assert.equal(change.deletions, 1);
+
+  fs.writeFileSync(file, current.replace('Reformatted version 2.', 'Reformatted version 3.'));
+  const later = commit('Real edit after migration');
+  change = build({ baseline }).changes.find(item => item.filename === article);
+  assert.equal(change.sha, later);
+  assert.match(change.patch, /Before Learn format transition/);
+  assert.match(change.patch, /After Learn format transition/);
+  assert.match(change.patch, /-Version 1\.\n\+Version 2\./);
+  assert.match(change.patch, /-Reformatted version 2\.\n\+Reformatted version 3\./);
+  assert.equal(change.additions, 2);
+  assert.equal(change.deletions, 2);
+
+  fs.writeFileSync(file, current);
+  commit('Revert post-transition edit');
+  change = build({ baseline }).changes.find(item => item.filename === article);
+  assert.equal(change.sha, early);
+  assert.doesNotMatch(change.patch, /After Learn format transition/);
+  assert.equal(change.additions, 1);
+  assert.equal(change.deletions, 1);
+}));
+
 test('missing legacy metadata alone does not classify an article as a Learn format migration', () => fixture(({ repo, build, commit }) => {
   const file = path.join(repo, article);
   fs.writeFileSync(file, '---\noriginal_content_git_url: https://github.com/example/repo/blob/main/a.md\n---\n# Article\nOld content.\n');
@@ -532,7 +571,7 @@ test('production change disclosure escapes Markdown, keeps the complete diff and
   const result = spawnSync('pwsh', ['-NoProfile', '-Command', `
     $ErrorActionPreference='Stop'
     $ast=[System.Management.Automation.Language.Parser]::ParseFile('${script}',[ref]$null,[ref]$null)
-    $ast.FindAll({param($node) $node -is [System.Management.Automation.Language.FunctionDefinitionAst] -and $node.Name -in @('Escape-Html','Get-SnapshotChangesHtml','Get-WeeklyDigestChange')},$true) |
+    $ast.FindAll({param($node) $node -is [System.Management.Automation.Language.FunctionDefinitionAst] -and $node.Name -in @('Escape-Html','Get-SnapshotChangesHtml','Get-WeeklyDigestChange','Get-GroupPatchSample')},$true) |
       ForEach-Object { Invoke-Expression $_.Extent.Text }
     $item=[pscustomobject]@{
       status='modified'; filename='test.md'; pr_title='Test "article" <script>'
@@ -541,13 +580,17 @@ test('production change disclosure escapes Markdown, keeps the complete diff and
     }
     $modified=Get-SnapshotChangesHtml $item
     $weeklyModified=Get-WeeklyDigestChange $item
+    $item.patch="--- before.md\`n+++ after.md\`n@@ Before Learn format transition; current status unverified @@\`n@@ -1 +1 @@\`n-old\`n+new\`n@@ After Learn format transition @@\`n@@ -1 +1 @@\`n-then\`n+now"
+    $SnapshotMode=$true
+    $historical=Get-SnapshotChangesHtml $item
+    $sample=Get-GroupPatchSample @($item)
     $item.status='added'
     $added=Get-SnapshotChangesHtml $item
     $weeklyAdded=Get-WeeklyDigestChange $item
     $item.status='modified'; $item.patch=''
     $failed=$false
     try { Get-SnapshotChangesHtml $item } catch { $failed=$_.Exception.Message.Contains('without a patch') }
-    @{modified=$modified;added=$added;weeklyModified=$weeklyModified;weeklyAdded=$weeklyAdded;failed=$failed} | ConvertTo-Json -Depth 4 -Compress
+    @{modified=$modified;historical=$historical;sample=$sample;added=$added;weeklyModified=$weeklyModified;weeklyAdded=$weeklyAdded;failed=$failed} | ConvertTo-Json -Depth 4 -Compress
   `], { encoding: 'utf8', timeout: 30000 });
   assert.equal(result.status, 0, result.stdout + result.stderr);
   const data = JSON.parse(result.stdout);
@@ -561,6 +604,10 @@ test('production change disclosure escapes Markdown, keeps the complete diff and
   assert.match(data.modified, /class="aks-diff-added">\+line 1000<\/span>/);
   assert.match(data.modified, /class="aks-diff-removed">-Old text<\/span>/);
   assert.doesNotMatch(data.modified, /--- before\.md|\+\+\+ after\.md|<script>/);
+  assert.match(data.historical, /historical and may not reflect the current article/);
+  assert.match(data.sample, /@@ Before Learn format transition; current status unverified @@/);
+  assert.match(data.sample, /@@ After Learn format transition @@/);
+  assert.match(data.sample, /-old\n\+new/);
   assert.match(data.added, /New article: no earlier snapshot to compare/);
   assert.doesNotMatch(data.added, /<details|<pre|<script>/);
   assert.equal(data.failed, true);

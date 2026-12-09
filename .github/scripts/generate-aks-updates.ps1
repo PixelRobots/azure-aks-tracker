@@ -277,7 +277,11 @@ function Get-GroupPatchSample($items) {
   $lines = @()
   foreach ($it in $items) {
     if ($it.patch) {
-      $lines += (($it.patch -split "`n") | Where-Object { $_ -match '^[\+\-]' })
+      if ($SnapshotMode -and $it.patch -match '(?m)^@@ Before Learn format transition; current status unverified @@$') {
+        $lines += (($it.patch -split "`n") | Select-Object -Skip 2 | Where-Object { $_ -match '^[\+\-]|^@@ (Before|After) Learn format transition' })
+      } else {
+        $lines += (($it.patch -split "`n") | Where-Object { $_ -match '^[\+\-]' })
+      }
     }
   }
   return (($lines | Select-Object -First 1200) -join "`n")
@@ -1141,10 +1145,13 @@ function Get-SnapshotChangesHtml($item) {
       else { 'aks-diff-context' }
     $lines.Add("<span class=""$class"">$(Escape-Html $line)</span>")
   }
+  $transitionNote = if ($item.patch -match '(?m)^@@ Before Learn format transition; current status unverified @@$') {
+    ' Changes before the format transition are historical and may not reflect the current article; changes during the transition could not be separated from formatting.'
+  } else { '' }
   return @"
 <details class="aks-doc-changes">
   <summary><span class="aks-diff-show">Show changes</span><span class="aks-diff-hide">Hide changes</span> <span class="aks-diff-count">($($item.additions) added, $($item.deletions) removed lines)</span><button type="button" class="aks-diff-expand" aria-label="Expand changes" title="Expand changes" data-article-title="$(Escape-Html $item.pr_title)" hidden><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3m13-5h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3m8 0h3a2 2 0 0 0 2-2v-3"/></svg></button></summary>
-  <p class="aks-diff-help">Net changes between saved snapshots in this tracking window, shown as source Markdown. Publication metadata is excluded. + marks additions; - marks removals. Surrounding lines provide context.</p>
+  <p class="aks-diff-help">Changes between saved snapshots in this tracking window, shown as source Markdown. Publication metadata is excluded. + marks additions; - marks removals. Surrounding lines provide context.$transitionNote</p>
   <div class="aks-diff-scroll" role="region" aria-label="Article changes: $(Escape-Html $item.pr_title)" tabindex="0"><pre><code>$($lines -join '')</code></pre></div>
 </details>
 "@
@@ -1916,10 +1923,11 @@ function Get-PerFileSummariesViaOpenAIResponses {
 You are filtering Azure AKS documentation updates. Your job is to be INCLUSIVE and keep most changes.
 
 **PATCH DIRECTION IS CRITICAL:**
-- Lines beginning with `-` exist in the previous snapshot and were removed.
-- Lines beginning with `+` are present in the current snapshot and were added.
+- Lines beginning with `-` exist in the earlier snapshot of their section and were removed.
+- Lines beginning with `+` appear in the later snapshot of their section and were added.
 - Never describe a removed line as if it were newly introduced, and never describe an added line as if it were removed.
 - If the patch removes a limitation or warning, summarize it as removal of that limitation or warning, not as a new statement that the limitation is true.
+- A section marked "Before Learn format transition; current status unverified" is a historical change, not proof of the current article. Describe it as a previously detected change, without claiming it still applies. Changes during the format transition cannot be distinguished from formatting. A later "After Learn format transition" section describes subsequent changes.
 
 **CRITICAL: Be very permissive. When in doubt, KEEP IT.**
 
@@ -3734,6 +3742,19 @@ if ($SnapshotMode) {
 # Apply final filtering to remove trivial changes and duplicates
 Log "Starting final filtering and cache update..."
 $finalResults = Apply-FinalTrivialFiltering -aiVerdicts $aiVerdicts -filteredGroups $filteredGroups
+
+if ($SnapshotMode) {
+  $transitionWarning = 'Changes detected before the Learn format transition may no longer reflect the current article.'
+  foreach ($item in @($finalResults.ordered)) {
+    $file = [string]$item.file
+    if (@($filteredGroups[$file] | Where-Object { $_.patch -match '(?m)^@@ Before Learn format transition; current status unverified @@$' }).Count -gt 0) {
+      if (-not ([string]$item.summary).EndsWith($transitionWarning)) {
+        $item.summary = "$($item.summary) $transitionWarning"
+      }
+      $finalResults.byFile[$file].summary = $item.summary
+    }
+  }
+}
 
 foreach ($item in @($finalResults.ordered)) {
   $file = [string]$item.file
