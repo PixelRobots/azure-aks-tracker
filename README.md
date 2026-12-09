@@ -106,10 +106,11 @@ retains removed content.
 This observes published states, not every source revision. Edits made and
 reversed between checks may be missed. Learn endpoint, source-path or repository
 changes may require configuration updates. For pages changing from legacy Learn
-metadata to the newer Markdown format, the tracker treats the first new-format
-snapshot as that page's baseline to avoid publishing formatting changes as
-documentation updates. Edits made before or during this transition may therefore
-not be reported; subsequent changes remain eligible.
+metadata to the newer Markdown format, the tracker compares snapshots separately
+before and after the transition, omitting the transition itself to avoid reporting
+formatting changes. Pre-transition changes are historical and may no longer apply
+to the current article. Edits made during the transition cannot be distinguished
+reliably from formatting and may not be reported.
 Respect Microsoft Learn's crawling policies; reduce the configured request rate if needed.
 
 ## Seeds and maintenance

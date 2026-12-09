@@ -43,8 +43,10 @@ Node OS update availability:
 | Update | Version | Availability |
 | --- | --- | --- |
 | Azure Linux 3.0 node image (VHD) | `202610.23.0` | Includes the fix. Available in all regions listed in the [Azure Linux release tracker](https://releases.aks.azure.com/AzureLinux). |
-| Ubuntu 22.04/24.04 node image (VHD) | `202610.30.0` (planned) | Not yet available. Monitor the [Ubuntu node image release tracker](https://releases.aks.azure.com/Ubuntu) for regional availability. |
-| Ubuntu [`SecurityPatch` channel](../auto-upgrade-node-os-image#available-node-os-upgrade-channels) | `20261028T000000Z` | Rolling out. AKS expects availability in all regions by November 12, 2026. Track the [Ubuntu security patch rollout](https://releases.aks.azure.com/UbuntuSecurityPatch). |
+| Ubuntu 22.04/24.04 node image (VHD) | `202610.30.1` | Includes the fix. Check the [Ubuntu node image release tracker](https://releases.aks.azure.com/Ubuntu) for regional availability. |
+| Ubuntu [`SecurityPatch` channel](../auto-upgrade-node-os-image#available-node-os-upgrade-channels) | `20261028T000000Z` | Check the [Ubuntu security patch rollout](https://releases.aks.azure.com/UbuntuSecurityPatch) for regional availability. |
+
+The Ubuntu [22.04 image packages](https://github.com/Azure/AgentBaker/blob/main/vhdbuilder/release-notes/AKSUbuntu/gen1/2204containerd/202610.30.1.txt) include `libbrotli1` version `1.0.9-2ubuntu0.1`. The [24.04 image packages](https://github.com/Azure/AgentBaker/blob/main/vhdbuilder/release-notes/AKSUbuntu/gen2/2404containerd/202610.30.1.txt) include version `1.1.0-2ubuntu0.1`. Canonical lists both package versions as fixed.
 
 Enable the [`SecurityPatch` node OS upgrade channel](../auto-upgrade-node-os-image#set-the-node-os-autoupgrade-channel-on-an-existing-cluster) to receive Ubuntu security patches. Use `NodeImage` or [upgrade node images manually](../upgrade-node-image) to apply a VHD when available in your region.
 
@@ -69,6 +71,7 @@ CVE-2026-99999 lets a local attacker or untrusted guest virtual machine send pac
 
 - [CVE-2026-99999](https://ubuntu.com/security/CVE-2026-99999).
 - [CVE-2026-98432](https://ubuntu.com/security/CVE-2026-98432).
+- [AKS confirmation of patched Ubuntu image `202610.30.1`](https://github.com/Azure/AKS/issues/6057#issuecomment-6683788404).
 
 ### Affected components
 
@@ -77,17 +80,30 @@ This advisory applies to AKS node images.
 **Affected versions**
 
 - Azure Linux: node images earlier than VHD `202610.23.0`.
-- Ubuntu: all currently supported Ubuntu node images.
+- Ubuntu 22.04 and 24.04 with the standard Azure kernel: node images earlier than VHD `202610.30.1`.
+- Ubuntu FIPS, NVIDIA ARM64, and Kata Gen2 guest kernels need separate verification. The standard-kernel image minimum doesn't establish their patch status.
 
 **Resolutions**
 
 - **Azure Linux:** The fix is in kernel `6.6.159.1-1`, which ships in VHD `202610.23.0`. This image is available in all regions listed in the [Azure Linux release tracker](https://releases.aks.azure.com/AzureLinux). [Upgrade your node images](../upgrade-node-image) to apply the fix. Consider the [`SecurityPatch` node OS upgrade channel](../auto-upgrade-node-os-image#available-node-os-upgrade-channels) to receive security fixes faster.
-- **Ubuntu:** AKS is waiting for a fix from upstream Ubuntu. A VHD release containing the official fix is tentatively expected after November 15, 2026. This bulletin will be updated when it's available.
+- **Ubuntu:** VHD `202610.30.1` includes patched standard Azure kernels for Ubuntu 22.04 and 24.04. Canonical now lists the following packages as fixed for both CVEs:
 
-    - An interim fix using Ubuntu's `proposed` repository rolls out in this week's VHD release. This bulletin will be updated as soon as the VHD rollout begins.
-    - **Exceptions:**The interim fix doesn't cover the following:
-        - **Ubuntu FIPS node images:** FIPS kernels won't be available early. They'll be included only after Canonical releases the official kernels.
-        - **Kata Gen2:** The guest (UVM) kernel remains on version `.52` and doesn't include the fix until the official release is available.
+    | OS and kernel family | Fixed kernel package in VHD`202610.30.1` | Image package list |
+    | --- | --- | --- |
+    | Ubuntu 22.04, standard Azure kernel | `5.15.0-1126.135` | [Ubuntu 22.04 packages](https://github.com/Azure/AgentBaker/blob/main/vhdbuilder/release-notes/AKSUbuntu/gen1/2204containerd/202610.30.1.txt) |
+    | Ubuntu 24.04, standard Azure kernel | `6.8.0-1073.82` | [Ubuntu 24.04 packages](https://github.com/Azure/AgentBaker/blob/main/vhdbuilder/release-notes/AKSUbuntu/gen2/2404containerd/202610.30.1.txt) |
+
+    [Upgrade your node images](../upgrade-node-image) to a current supported image. Use at least the listed minimum within the same OS and kernel family. Check the [Ubuntu node image release tracker](https://releases.aks.azure.com/Ubuntu) for regional availability. Publishing a patched image doesn't update existing nodes.
+
+    Verify the running kernel on every node with `kubectl get nodes -o wide`. Installing a fixed kernel package without booting that kernel doesn't complete remediation.
+
+    **Exceptions and separate kernel families:**
+
+    - **NVIDIA ARM64:** Ubuntu 24.04 ARM64 images can contain both standard Azure and NVIDIA kernels. The [ARM64 package list](https://github.com/Azure/AgentBaker/blob/main/vhdbuilder/release-notes/AKSUbuntu/gen2/2404arm64containerd/202610.30.1.txt) includes `6.8.0-1073.82` and `6.14.0-1007.7`. Don't infer a fix for `6.14.0-1007-azure-nvidia` from the image version. Canonical lists `linux-azure-nvidia-6.14` as ignored because it reached end of life, not as fixed. Check Canonical's status for the running kernel family.
+    - **Ubuntu FIPS:** The interim release didn't cover FIPS kernels. Canonical now lists fixed FIPS packages, but the standard-kernel image minimum above doesn't confirm their inclusion in a particular AKS FIPS image. Verify the FIPS image's package list against Canonical's advisory.
+    - **Kata Gen2:** Verify the separate guest (UVM) kernel. A patched host kernel doesn't establish that the guest kernel contains the fix.
+
+    Contact Azure support if you can't confirm a fixed kernel for your configuration.
 
 ## AKS-2026-0006 OpenSSL end-of-life scanner findings in AKS-managed add-on images
 
@@ -282,11 +298,13 @@ This bulletin provides an update on a local privilege escalation (LPE) vulnerabi
 # [AKS Node Image](#tab/aks-node-image)
 **Affected Versions**
 
-- All current AKS Linux nodes are exploitable
+- Nodes running vulnerable kernels without effective mitigation are affected. Fixed images are available as described under **Resolutions**.
 - Although `algif_aead` is **not loaded by default** on AKS nodes, the Linux kernel's module auto-loading mechanism (`request_module`) will **automatically load it on demand** when any process — **including unprivileged containers** — creates an AF\_ALG socket with AEAD type. This means:
-- **An attacker with code execution in any pod (even non-root) can escalate to root on the node**
+- **An attacker with code execution in a pod (even non-root) can escalate to root on a node running an unmitigated vulnerable kernel.**
 - No special pod privileges, capabilities, or host access are required
 - The exploit has been [confirmed working on AKS nodes](https://github.com/Azure/AKS/issues/5753#issuecomment-435955016) from a non-root pod (UID 1000)
+
+The following historical kernels show affected configurations without mitigation. This table doesn't describe current patched images.
 
 | OS | Kernel | Module auto-loads? | Exploitable? |
 | --- | --- | --- | --- |
@@ -299,17 +317,26 @@ This bulletin provides an update on a local privilege escalation (LPE) vulnerabi
 
 **Resolutions**
 
-The AKS team is deploying a mitigation that **blocks the module from auto-loading** via `modprobe` configuration (`install algif_aead /bin/false`). This prevents the kernel from loading the vulnerable module even when triggered by an application.
+Fixed kernels are available in the following node images, as documented in the [updated AKS advisory](https://github.com/Azure/AKS/issues/5753).
 
-This mitigation is being applied to:
+| OS and kernel family | Minimum fixed VHD | Kernel package in that VHD |
+| --- | --- | --- |
+| Ubuntu 22.04, standard Azure kernel | `202606.08.1` | `5.15.0-1114.123` |
+| Ubuntu 22.04 FIPS | `202606.08.1` | `5.15.0-1114.123+fips1` |
+| Ubuntu 24.04, standard Azure kernel | `202606.08.1` | `6.8.0-1059.65` |
+| Ubuntu 20.04 FIPS | `202606.08.1` | `5.4.0-1164.170+fips1` |
+| Ubuntu 24.04 confidential VM, Azure FDE kernel | `202606.08.1` | `6.8.0-1058.65` |
+| Azure Linux 3.0, standard host kernel | `202605.27.0` | `6.6.139.1-1.azl3` |
 
-- ✅ **New VHDs** (baked into VHD image builds for `v20260413` and `v20260424`)
-- ✅ **New nodes** created from patched VHDs will be protected automatically
+[Upgrade existing node pools](../upgrade-node-image) to a current supported image. Use at least the applicable minimum in the table. These historical minimums don't extend OS support. Verify the running kernel on every node after the upgrade.
 
-Monitor the hotfix rollout status in [AKS Advisory](https://github.com/Azure/AKS/issues/5753)
+The minimum applies only within the listed OS and kernel family. It doesn't establish remediation for NVIDIA ARM64 kernels, Azure Linux OSGuard (`kernel-ipe`), Kata guest kernels, or unlisted confidential VM kernels.
 
-> 
-> ![IMPORTANT] Existing nodes created **before** the hotfix VHD is available are **NOT protected** and remain exploitable. We strongly recommend applying the self-service mitigation described in [AKS Advisory](https://github.com/Azure/AKS/issues/5753).
+Temporary mitigation blocks `algif_aead` from loading through `modprobe` configuration (`install algif_aead /bin/false`). A rule that blocks future loads doesn't protect a node where the vulnerable module is already loaded.
+
+Important
+
+Keep applicable mitigation until every node it protects runs a confirmed fixed kernel. Kernel fixes and removal of temporary module restrictions are separate milestones. Follow the [AKS advisory](https://github.com/Azure/AKS/issues/5753) for configuration-specific mitigation and cleanup guidance.
 
 ---
 
