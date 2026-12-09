@@ -28,6 +28,10 @@ If you're looking to view or access existing Managed Fleet Namespaces you have a
 - Ensure the user performing the steps has the [Role Based Access Control Administrator](/en-us/azure/role-based-access-control/built-in-roles/privileged#role-based-access-control-administrator) role assigned for the Fleet Manager.
 - Understand the Managed Fleet Namespace concept by [reading the overview](concepts-fleet-managed-namespace).
 
+Warning
+
+By design, granting `Microsoft.ContainerService/fleets/managedNamespaces/write` on a Managed Fleet Namespace lets the user change its placement, adoption policy, and default network policies without separate permissions on the member AKS resources. With **Always** adoption, these changes can affect an independently created namespace with the same name on a selected member cluster. Grant this permission only to trusted namespace administrators. See [management permissions and delegated authority](concepts-fleet-managed-namespace#management-permissions-and-delegated-authority).
+
 ::: zone pivot="terraform"
 
 - [Install and configure Terraform](/en-us/azure/developer/terraform/quickstart-configure).

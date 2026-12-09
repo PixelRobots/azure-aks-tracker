@@ -23,6 +23,18 @@ When creating a Fleet Managed Namespace, you can also control:
 - Adoption Policy: Defines how conflicts are resolved when a Managed Fleet Namespace is placed on a member cluster where an unmanaged namespace or Managed Kubernetes Namespace exists with the same name.
 - Delete Policy: Defines whether Kubernetes resources are deleted upon Managed Fleet Namespace Azure resource deletion.
 
+## Management permissions and delegated authority
+
+By design, Fleet Manager authorizes Managed Fleet Namespace configuration changes through Azure Resource Manager permissions on the Managed Fleet Namespace resource. A user with the `Microsoft.ContainerService/fleets/managedNamespaces/write` action can change its placement, adoption policy, resource quotas, and default network policies. Fleet Manager applies these changes to the selected member clusters without requiring the user to have separate Azure Resource Manager permissions on each member AKS resource or Kubernetes permissions on its namespace.
+
+Scoping this permission to one Managed Fleet Namespace limits which Fleet resource the user can configure. It doesn't restrict that resource to its current placement or prevent the user from changing its adoption policy. For example, the user can select another member cluster and set the adoption policy to **Always** to adopt an existing namespace with the same name, including a namespace created independently of Fleet Manager. The configured quotas and default network policies then apply to that namespace.
+
+Warning
+
+Grant Managed Fleet Namespace write permission only to users trusted to manage the same-named namespace on the fleet members they can select, including existing namespaces that can be adopted. An initial empty placement or an adoption policy of **Never** isn't an authorization restriction: a user with write permission can change both settings. For application users who only need Kubernetes resource access, assign the appropriate Kubernetes data plane roles instead of Managed Fleet Namespace management permissions.
+
+Management permissions and [Kubernetes data plane roles](concepts-rbac#kubernetes-data-plane) authorize different operations. Permission to update the Managed Fleet Namespace configuration doesn't itself grant direct Kubernetes API access.
+
 ## Setting resource quotas
 
 Platform administrators can use [resource quotas](../aks/concepts-managed-namespaces#resource-quotas) to cap CPU and memory consumption at the namespace level. If omitted, no resource quota is applied to the namespace.
@@ -47,6 +59,8 @@ Network policies are applied to each cluster individually and don't control cros
 Note
 
 Managed Fleet Namespaces set default network policies, but namespace users with sufficient permissions can add extra policies that relax the overall network policy for the namespace. This behavior matches the standard additive behavior of Kubernetes network policies.
+
+When Fleet Manager adopts an existing namespace, its default network policy also combines with existing Kubernetes network policies. Setting ingress to **Allow all** permits ingress even if a separate Kubernetes network policy selects the same pods and has no ingress rules. You don't need to remove or modify the separate policy for the additional allow rule to take effect. Don't treat a Kubernetes deny-all network policy as protection against a user authorized to configure an allowing policy through Fleet Manager.
 
 ## Labels and annotations
 
