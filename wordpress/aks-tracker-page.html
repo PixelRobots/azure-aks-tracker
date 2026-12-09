@@ -168,7 +168,7 @@ dialog.aks-diff-dialog[open] { display: flex; flex-direction: column; gap: 16px;
       <p>Latest 5 AKS and App Net release notes with AI-generated summaries, breaking changes, and Good to Know information.</p>
       <div class="aks-rel-header">
           <div class="aks-rel-title-row">
-              <span class="aks-pill aks-pill-updated">updated: 09/12/2026, 00:18:25</span>
+              <span class="aks-pill aks-pill-updated">updated: 09/12/2026, 06:16:08</span>
           </div>
       </div>
         <div class="aks-rel-card">
@@ -954,49 +954,19 @@ Follow the detailed steps in our documentation to transition to Windows Server 2
       <h2>Documentation Updates</h2>
       <div class="aks-docs-desc">Meaningful updates to AKS, AKS Automatic, AKS Support, App Net, Arc K8s, AKS Arc, Azure Linux, ACR, AGC, and Fleet docs from the last 7 days.</div>
       <div class="aks-docs-updated-main">
-        <span class="aks-pill aks-pill-updated">updated: 09/12/2026, 00:18:25</span>
+        <span class="aks-pill aks-pill-updated">updated: 09/12/2026, 06:16:08</span>
         <span class="aks-pill aks-pill-count">9 updates</span>
       </div>
       <div class="aks-docs-list">
         <div class="aks-doc-update"
      data-category="Security"
-     data-kind="Update"
-     data-product="ACR"
-     data-updated="2026-12-09T00:16:19.0000000+00:00"
-     data-title="Artifact Cache Overview">
-  <h2 class="aks-doc-title" style="display: flex; align-items: center; gap: 0.5rem;">
-    <img class="aks-doc-icon" src="https://learn.microsoft.com/en-gb/azure/media/index/container-registry.svg" alt="Azure Container Registry" loading="lazy" style="height: 1em; width: auto; flex-shrink: 0;" />
-    <a href="https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-overview" target="_blank" rel="noopener">ACR - Artifact Cache Overview</a>
-  </h2>
-  <div class="aks-doc-header" style="flex-wrap:wrap;">
-    <span class="aks-doc-category" style="display:inline-block;padding:4px 10px;margin-right:6px;border-radius:999px;font-size:12px;font-weight:700;background:#fee2e2;color:#b91c1c;border:1px solid #fca5a5;">Security</span>
-    <span class="aks-pill-kind aks-pill-update">✨ Update</span>
-    <span class="aks-doc-updated-pill" style="display:inline-block;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700;background:#fff7ed;color:#c2410c;border:1px solid #fdba74;">Detected: 2026-12-09 00:16 UTC</span>
-  </div>
-  <div class="aks-doc-summary">
-    <strong>Summary</strong>
-    <p>The article now includes updated authentication methods for Google Artifact Registry, allowing users to authenticate without a service account key if their registry is enabled for managed identity federation. It also retains the previous method for those not using the federation preview.</p>
-  </div>
-  <ul></ul>
-  <div class="aks-doc-buttons">
-    <a class="aks-doc-link" href="https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-overview" target="_blank" rel="noopener">View Documentation</a>
-    
-  </div>
-  <details class="aks-doc-changes">
-  <summary><span class="aks-diff-show">Show changes</span><span class="aks-diff-hide">Hide changes</span> <span class="aks-diff-count">(3 added, 1 removed lines)</span><button type="button" class="aks-diff-expand" aria-label="Expand changes" title="Expand changes" data-article-title="Optimize image pulls with artifact cache in Azure Container Registry - Azure Container Registry" hidden><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3m13-5h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3m8 0h3a2 2 0 0 0 2-2v-3"/></svg></button></summary>
-  <p class="aks-diff-help">Net changes between saved snapshots in this tracking window, shown as source Markdown. Publication metadata is excluded. + marks additions; - marks removals. Surrounding lines provide context.</p>
-  <div class="aks-diff-scroll" role="region" aria-label="Article changes: Optimize image pulls with artifact cache in Azure Container Registry - Azure Container Registry" tabindex="0"><pre><code><span class="aks-diff-hunk">@@ -61,7 +61,9 @@ Some public Docker Hub images are mapped to the publicly accessed namespace `lib</span><span class="aks-diff-context"> </span><span class="aks-diff-context"> ### Authentication method for Google Artifact Registry</span><span class="aks-diff-context"> </span><span class="aks-diff-removed">-To set up Artifact Cache from your private Google Artifact Registry (GAR), we recommend using a Service Account Key (created in Google Cloud's Console) to authenticate with GAR. You can define a custom expiry date for the Service Account key (for example, 3 months) and persist the key in Azure Key Vault.</span><span class="aks-diff-added">+For registries enabled for the managed identity federation preview, you can authenticate to private Google Artifact Registry (GAR) repositories without a service account key. Configure a user-assigned managed identity and Google Cloud Workload Identity Federation as described in [Cache private Google Artifact Registry images in Azure Container Registry (preview)](artifact-cache-acr-to-gar). This method doesn't use an ACR credential set.</span><span class="aks-diff-added">+</span><span class="aks-diff-added">+If your registry isn't enabled for the federation preview, use the existing credential-set method with a Service Account Key (created in Google Cloud's Console) to authenticate with GAR. You can define a custom expiry date for the Service Account key (for example, 3 months) and persist the key in Azure Key Vault.</span><span class="aks-diff-context"> </span><span class="aks-diff-context"> Although you could use an access token (generated from gcloud CLI) to authenticate, it is not recommended for use with Artifact Cache, because the access token expires after 1 hour.</span><span class="aks-diff-context"> </span><span class="aks-diff-context"></span></code></pre></div>
-</details>
-</div>
-<div class="aks-doc-update"
-     data-category="Security"
      data-kind="New"
      data-product="ACR"
      data-updated="2026-12-09T00:16:19.0000000+00:00"
-     data-title="Artifact Cache Cross Tenant">
+     data-title="Artifact Cache Acr to Gar">
   <h2 class="aks-doc-title" style="display: flex; align-items: center; gap: 0.5rem;">
     <img class="aks-doc-icon" src="https://learn.microsoft.com/en-gb/azure/media/index/container-registry.svg" alt="Azure Container Registry" loading="lazy" style="height: 1em; width: auto; flex-shrink: 0;" />
-    <a href="https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-cross-tenant" target="_blank" rel="noopener">ACR - Artifact Cache Cross Tenant</a>
+    <a href="https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-acr-to-gar" target="_blank" rel="noopener">ACR - Artifact Cache Acr to Gar</a>
   </h2>
   <div class="aks-doc-header" style="flex-wrap:wrap;">
     <span class="aks-doc-category" style="display:inline-block;padding:4px 10px;margin-right:6px;border-radius:999px;font-size:12px;font-weight:700;background:#fee2e2;color:#b91c1c;border:1px solid #fca5a5;">Security</span>
@@ -1005,11 +975,11 @@ Follow the detailed steps in our documentation to transition to Windows Server 2
   </div>
   <div class="aks-doc-summary">
     <strong>Summary</strong>
-    <p>This new article provides comprehensive guidance on caching images from an Azure container registry in another tenant using workload identity federation. It includes prerequisites, configuration steps, and troubleshooting tips, along with a detailed explanation of how authentication works.</p>
+    <p>This article introduces the ability to cache private Google Artifact Registry images in Azure Container Registry using managed identity federation, which is currently in preview. It details the prerequisites, configuration steps, and troubleshooting tips for setting up the cache rule, including the use of Azure CLI and Google Cloud CLI commands.</p>
   </div>
   <ul></ul>
   <div class="aks-doc-buttons">
-    <a class="aks-doc-link" href="https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-cross-tenant" target="_blank" rel="noopener">View Documentation</a>
+    <a class="aks-doc-link" href="https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-acr-to-gar" target="_blank" rel="noopener">View Documentation</a>
     
   </div>
   <p class="aks-doc-new-notice">New article: no earlier snapshot to compare. Read the full article using View Documentation.</p>
@@ -1039,6 +1009,36 @@ Follow the detailed steps in our documentation to transition to Windows Server 2
     
   </div>
   <p class="aks-doc-new-notice">New article: no earlier snapshot to compare. Read the full article using View Documentation.</p>
+</div>
+<div class="aks-doc-update"
+     data-category="Networking"
+     data-kind="Update"
+     data-product="AKS"
+     data-updated="2026-12-09T00:16:19.0000000+00:00"
+     data-title="Istio Gateway API">
+  <h2 class="aks-doc-title" style="display: flex; align-items: center; gap: 0.5rem;">
+    <img class="aks-doc-icon" src="https://learn.microsoft.com/en-gb/azure/media/index/kubernetes-services.svg" alt="Azure Kubernetes Service" loading="lazy" style="height: 1em; width: auto; flex-shrink: 0;" />
+    <a href="https://learn.microsoft.com/en-us/azure/aks/istio-gateway-api" target="_blank" rel="noopener">AKS - Istio Gateway API</a>
+  </h2>
+  <div class="aks-doc-header" style="flex-wrap:wrap;">
+    <span class="aks-doc-category" style="display:inline-block;padding:4px 10px;margin-right:6px;border-radius:999px;font-size:12px;font-weight:700;background:#dbeafe;color:#1d4ed8;border:1px solid #93c5fd;">Networking</span>
+    <span class="aks-pill-kind aks-pill-update">✨ Update</span>
+    <span class="aks-doc-updated-pill" style="display:inline-block;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700;background:#fff7ed;color:#c2410c;border:1px solid #fdba74;">Detected: 2026-12-09 00:16 UTC</span>
+  </div>
+  <div class="aks-doc-summary">
+    <strong>Summary</strong>
+    <p>This document outlines the integration of the Kubernetes Gateway API with the Istio Service Mesh in Azure Kubernetes Service (AKS). It includes updates to the security context specifications, enhancing the security configurations available for users deploying Istio on AKS.</p>
+  </div>
+  <ul></ul>
+  <div class="aks-doc-buttons">
+    <a class="aks-doc-link" href="https://learn.microsoft.com/en-us/azure/aks/istio-gateway-api" target="_blank" rel="noopener">View Documentation</a>
+    
+  </div>
+  <details class="aks-doc-changes">
+  <summary><span class="aks-diff-show">Show changes</span><span class="aks-diff-hide">Hide changes</span> <span class="aks-diff-count">(3 added, 0 removed lines)</span><button type="button" class="aks-diff-expand" aria-label="Expand changes" title="Expand changes" data-article-title="Kubernetes Gateway API Ingress for Istio Service Mesh Add-on for Azure Kubernetes Service (AKS) - Azure Kubernetes Service" hidden><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3m13-5h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3m8 0h3a2 2 0 0 0 2-2v-3"/></svg></button></summary>
+  <p class="aks-diff-help">Net changes between saved snapshots in this tracking window, shown as source Markdown. Publication metadata is excluded. + marks additions; - marks removals. Surrounding lines provide context.</p>
+  <div class="aks-diff-scroll" role="region" aria-label="Article changes: Kubernetes Gateway API Ingress for Istio Service Mesh Add-on for Azure Kubernetes Service (AKS) - Azure Kubernetes Service" tabindex="0"><pre><code><span class="aks-diff-hunk">@@ -459,6 +459,8 @@ You can modify these settings for all Istio `Gateways` at a `GatewayClass` level</span><span class="aks-diff-context"> | `spec.template.spec.containers.stdinOnce` | Container debugging |</span><span class="aks-diff-context"> | `spec.template.spec.nodeSelector` | Pod scheduling |</span><span class="aks-diff-context"> | `spec.template.spec.nodeName` | Pod scheduling |</span><span class="aks-diff-added">+| `spec.template.spec.securityContext.seccompProfile.localhostProfile` | Security context |</span><span class="aks-diff-added">+| `spec.template.spec.securityContext.seccompProfile.type` | Security context |</span><span class="aks-diff-context"> | `spec.template.spec.tolerations` | Pod scheduling |</span><span class="aks-diff-context"> | `spec.template.spec.topologySpreadConstraints` | Pod scheduling |</span><span class="aks-diff-context"> | `spec.template.spec.terminationGracePeriodSeconds` | Pod lifecycle |</span><span class="aks-diff-hunk">@@ -475,6 +477,7 @@ You can modify these settings for all Istio `Gateways` at a `GatewayClass` level</span><span class="aks-diff-context"> | `spec.externalTrafficPolicy` | Service traffic policy |</span><span class="aks-diff-context"> | `spec.internalTrafficPolicy` | Service traffic policy |</span><span class="aks-diff-context"> | `spec.healthCheckNodePort` | Service health probe settings |</span><span class="aks-diff-added">+| `spec.ports` | Service ports |</span><span class="aks-diff-context"> </span><span class="aks-diff-context"> Note</span><span class="aks-diff-context"> </span><span class="aks-diff-context"></span></code></pre></div>
+</details>
 </div>
 <div class="aks-doc-update"
      data-category="Networking"
@@ -1093,60 +1093,60 @@ Follow the detailed steps in our documentation to transition to Windows Server 2
   <p class="aks-doc-new-notice">New article: no earlier snapshot to compare. Read the full article using View Documentation.</p>
 </div>
 <div class="aks-doc-update"
-     data-category="Networking"
-     data-kind="Update"
-     data-product="AKS"
-     data-updated="2026-12-09T00:16:19.0000000+00:00"
-     data-title="Istio Gateway API">
-  <h2 class="aks-doc-title" style="display: flex; align-items: center; gap: 0.5rem;">
-    <img class="aks-doc-icon" src="https://learn.microsoft.com/en-gb/azure/media/index/kubernetes-services.svg" alt="Azure Kubernetes Service" loading="lazy" style="height: 1em; width: auto; flex-shrink: 0;" />
-    <a href="https://learn.microsoft.com/en-us/azure/aks/istio-gateway-api" target="_blank" rel="noopener">AKS - Istio Gateway API</a>
-  </h2>
-  <div class="aks-doc-header" style="flex-wrap:wrap;">
-    <span class="aks-doc-category" style="display:inline-block;padding:4px 10px;margin-right:6px;border-radius:999px;font-size:12px;font-weight:700;background:#dbeafe;color:#1d4ed8;border:1px solid #93c5fd;">Networking</span>
-    <span class="aks-pill-kind aks-pill-update">✨ Update</span>
-    <span class="aks-doc-updated-pill" style="display:inline-block;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700;background:#fff7ed;color:#c2410c;border:1px solid #fdba74;">Detected: 2026-12-09 00:16 UTC</span>
-  </div>
-  <div class="aks-doc-summary">
-    <strong>Summary</strong>
-    <p>This document outlines the integration of the Kubernetes Gateway API with the Istio Service Mesh in Azure Kubernetes Service (AKS). It includes updates to the security context specifications, enhancing the security configurations available for users deploying Istio on AKS.</p>
-  </div>
-  <ul></ul>
-  <div class="aks-doc-buttons">
-    <a class="aks-doc-link" href="https://learn.microsoft.com/en-us/azure/aks/istio-gateway-api" target="_blank" rel="noopener">View Documentation</a>
-    
-  </div>
-  <details class="aks-doc-changes">
-  <summary><span class="aks-diff-show">Show changes</span><span class="aks-diff-hide">Hide changes</span> <span class="aks-diff-count">(3 added, 0 removed lines)</span><button type="button" class="aks-diff-expand" aria-label="Expand changes" title="Expand changes" data-article-title="Kubernetes Gateway API Ingress for Istio Service Mesh Add-on for Azure Kubernetes Service (AKS) - Azure Kubernetes Service" hidden><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3m13-5h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3m8 0h3a2 2 0 0 0 2-2v-3"/></svg></button></summary>
-  <p class="aks-diff-help">Net changes between saved snapshots in this tracking window, shown as source Markdown. Publication metadata is excluded. + marks additions; - marks removals. Surrounding lines provide context.</p>
-  <div class="aks-diff-scroll" role="region" aria-label="Article changes: Kubernetes Gateway API Ingress for Istio Service Mesh Add-on for Azure Kubernetes Service (AKS) - Azure Kubernetes Service" tabindex="0"><pre><code><span class="aks-diff-hunk">@@ -459,6 +459,8 @@ You can modify these settings for all Istio `Gateways` at a `GatewayClass` level</span><span class="aks-diff-context"> | `spec.template.spec.containers.stdinOnce` | Container debugging |</span><span class="aks-diff-context"> | `spec.template.spec.nodeSelector` | Pod scheduling |</span><span class="aks-diff-context"> | `spec.template.spec.nodeName` | Pod scheduling |</span><span class="aks-diff-added">+| `spec.template.spec.securityContext.seccompProfile.localhostProfile` | Security context |</span><span class="aks-diff-added">+| `spec.template.spec.securityContext.seccompProfile.type` | Security context |</span><span class="aks-diff-context"> | `spec.template.spec.tolerations` | Pod scheduling |</span><span class="aks-diff-context"> | `spec.template.spec.topologySpreadConstraints` | Pod scheduling |</span><span class="aks-diff-context"> | `spec.template.spec.terminationGracePeriodSeconds` | Pod lifecycle |</span><span class="aks-diff-hunk">@@ -475,6 +477,7 @@ You can modify these settings for all Istio `Gateways` at a `GatewayClass` level</span><span class="aks-diff-context"> | `spec.externalTrafficPolicy` | Service traffic policy |</span><span class="aks-diff-context"> | `spec.internalTrafficPolicy` | Service traffic policy |</span><span class="aks-diff-context"> | `spec.healthCheckNodePort` | Service health probe settings |</span><span class="aks-diff-added">+| `spec.ports` | Service ports |</span><span class="aks-diff-context"> </span><span class="aks-diff-context"> Note</span><span class="aks-diff-context"> </span><span class="aks-diff-context"></span></code></pre></div>
-</details>
-</div>
-<div class="aks-doc-update"
-     data-category="Networking"
+     data-category="Security"
      data-kind="New"
-     data-product="AGC"
+     data-product="ACR"
      data-updated="2026-12-09T00:16:19.0000000+00:00"
-     data-title="Migrate From Agic to Application Gateway for Containers">
+     data-title="Artifact Cache Cross Tenant">
   <h2 class="aks-doc-title" style="display: flex; align-items: center; gap: 0.5rem;">
-    <img class="aks-doc-icon" src="https://courscape.com/wp-content/uploads/2024/01/agc-logo-1-1024x1024.png" alt="Application Gateway for Containers" loading="lazy" style="height: 1em; width: auto; flex-shrink: 0;" />
-    <a href="https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/migrate-from-agic-to-application-gateway-for-containers" target="_blank" rel="noopener">AGC - Migrate From Agic to Application Gateway for Containers</a>
+    <img class="aks-doc-icon" src="https://learn.microsoft.com/en-gb/azure/media/index/container-registry.svg" alt="Azure Container Registry" loading="lazy" style="height: 1em; width: auto; flex-shrink: 0;" />
+    <a href="https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-cross-tenant" target="_blank" rel="noopener">ACR - Artifact Cache Cross Tenant</a>
   </h2>
   <div class="aks-doc-header" style="flex-wrap:wrap;">
-    <span class="aks-doc-category" style="display:inline-block;padding:4px 10px;margin-right:6px;border-radius:999px;font-size:12px;font-weight:700;background:#dbeafe;color:#1d4ed8;border:1px solid #93c5fd;">Networking</span>
+    <span class="aks-doc-category" style="display:inline-block;padding:4px 10px;margin-right:6px;border-radius:999px;font-size:12px;font-weight:700;background:#fee2e2;color:#b91c1c;border:1px solid #fca5a5;">Security</span>
     <span class="aks-pill-kind aks-pill-new">🆕 New</span>
     <span class="aks-doc-updated-pill" style="display:inline-block;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700;background:#fff7ed;color:#c2410c;border:1px solid #fdba74;">Detected: 2026-12-09 00:16 UTC</span>
   </div>
   <div class="aks-doc-summary">
     <strong>Summary</strong>
-    <p>This article provides a comprehensive guide on migrating from Application Gateway Ingress Controller (AGIC) to Application Gateway for Containers. It details the migration approach, prerequisites, and step-by-step instructions for assessing AGIC deployments, deploying ALB Controller, creating Application Gateway resources, and translating Ingress resources to Gateway API. Additionally, it covers TLS certificate configuration and validation before DNS cutover.</p>
+    <p>This new article provides comprehensive guidance on caching images from an Azure container registry in another tenant using workload identity federation. It includes prerequisites, configuration steps, and troubleshooting tips, along with a detailed explanation of how authentication works.</p>
   </div>
   <ul></ul>
   <div class="aks-doc-buttons">
-    <a class="aks-doc-link" href="https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/migrate-from-agic-to-application-gateway-for-containers" target="_blank" rel="noopener">View Documentation</a>
+    <a class="aks-doc-link" href="https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-cross-tenant" target="_blank" rel="noopener">View Documentation</a>
     
   </div>
   <p class="aks-doc-new-notice">New article: no earlier snapshot to compare. Read the full article using View Documentation.</p>
+</div>
+<div class="aks-doc-update"
+     data-category="Security"
+     data-kind="Update"
+     data-product="ACR"
+     data-updated="2026-12-09T00:16:19.0000000+00:00"
+     data-title="Artifact Cache Overview">
+  <h2 class="aks-doc-title" style="display: flex; align-items: center; gap: 0.5rem;">
+    <img class="aks-doc-icon" src="https://learn.microsoft.com/en-gb/azure/media/index/container-registry.svg" alt="Azure Container Registry" loading="lazy" style="height: 1em; width: auto; flex-shrink: 0;" />
+    <a href="https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-overview" target="_blank" rel="noopener">ACR - Artifact Cache Overview</a>
+  </h2>
+  <div class="aks-doc-header" style="flex-wrap:wrap;">
+    <span class="aks-doc-category" style="display:inline-block;padding:4px 10px;margin-right:6px;border-radius:999px;font-size:12px;font-weight:700;background:#fee2e2;color:#b91c1c;border:1px solid #fca5a5;">Security</span>
+    <span class="aks-pill-kind aks-pill-update">✨ Update</span>
+    <span class="aks-doc-updated-pill" style="display:inline-block;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700;background:#fff7ed;color:#c2410c;border:1px solid #fdba74;">Detected: 2026-12-09 00:16 UTC</span>
+  </div>
+  <div class="aks-doc-summary">
+    <strong>Summary</strong>
+    <p>The article now includes updated authentication methods for Google Artifact Registry, allowing users to authenticate without a service account key if their registry is enabled for managed identity federation. It also retains the previous method for those not using the federation preview.</p>
+  </div>
+  <ul></ul>
+  <div class="aks-doc-buttons">
+    <a class="aks-doc-link" href="https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-overview" target="_blank" rel="noopener">View Documentation</a>
+    
+  </div>
+  <details class="aks-doc-changes">
+  <summary><span class="aks-diff-show">Show changes</span><span class="aks-diff-hide">Hide changes</span> <span class="aks-diff-count">(3 added, 1 removed lines)</span><button type="button" class="aks-diff-expand" aria-label="Expand changes" title="Expand changes" data-article-title="Optimize image pulls with artifact cache in Azure Container Registry - Azure Container Registry" hidden><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3m13-5h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3m8 0h3a2 2 0 0 0 2-2v-3"/></svg></button></summary>
+  <p class="aks-diff-help">Net changes between saved snapshots in this tracking window, shown as source Markdown. Publication metadata is excluded. + marks additions; - marks removals. Surrounding lines provide context.</p>
+  <div class="aks-diff-scroll" role="region" aria-label="Article changes: Optimize image pulls with artifact cache in Azure Container Registry - Azure Container Registry" tabindex="0"><pre><code><span class="aks-diff-hunk">@@ -61,7 +61,9 @@ Some public Docker Hub images are mapped to the publicly accessed namespace `lib</span><span class="aks-diff-context"> </span><span class="aks-diff-context"> ### Authentication method for Google Artifact Registry</span><span class="aks-diff-context"> </span><span class="aks-diff-removed">-To set up Artifact Cache from your private Google Artifact Registry (GAR), we recommend using a Service Account Key (created in Google Cloud's Console) to authenticate with GAR. You can define a custom expiry date for the Service Account key (for example, 3 months) and persist the key in Azure Key Vault.</span><span class="aks-diff-added">+For registries enabled for the managed identity federation preview, you can authenticate to private Google Artifact Registry (GAR) repositories without a service account key. Configure a user-assigned managed identity and Google Cloud Workload Identity Federation as described in [Cache private Google Artifact Registry images in Azure Container Registry (preview)](artifact-cache-acr-to-gar). This method doesn't use an ACR credential set.</span><span class="aks-diff-added">+</span><span class="aks-diff-added">+If your registry isn't enabled for the federation preview, use the existing credential-set method with a Service Account Key (created in Google Cloud's Console) to authenticate with GAR. You can define a custom expiry date for the Service Account key (for example, 3 months) and persist the key in Azure Key Vault.</span><span class="aks-diff-context"> </span><span class="aks-diff-context"> Although you could use an access token (generated from gcloud CLI) to authenticate, it is not recommended for use with Artifact Cache, because the access token expires after 1 hour.</span><span class="aks-diff-context"> </span><span class="aks-diff-context"></span></code></pre></div>
+</details>
 </div>
 <div class="aks-doc-update"
      data-category="Networking"
@@ -1179,27 +1179,27 @@ Follow the detailed steps in our documentation to transition to Windows Server 2
 </details>
 </div>
 <div class="aks-doc-update"
-     data-category="Security"
+     data-category="Networking"
      data-kind="New"
-     data-product="ACR"
+     data-product="AGC"
      data-updated="2026-12-09T00:16:19.0000000+00:00"
-     data-title="Artifact Cache Acr to Gar">
+     data-title="Migrate From Agic to Application Gateway for Containers">
   <h2 class="aks-doc-title" style="display: flex; align-items: center; gap: 0.5rem;">
-    <img class="aks-doc-icon" src="https://learn.microsoft.com/en-gb/azure/media/index/container-registry.svg" alt="Azure Container Registry" loading="lazy" style="height: 1em; width: auto; flex-shrink: 0;" />
-    <a href="https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-acr-to-gar" target="_blank" rel="noopener">ACR - Artifact Cache Acr to Gar</a>
+    <img class="aks-doc-icon" src="https://courscape.com/wp-content/uploads/2024/01/agc-logo-1-1024x1024.png" alt="Application Gateway for Containers" loading="lazy" style="height: 1em; width: auto; flex-shrink: 0;" />
+    <a href="https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/migrate-from-agic-to-application-gateway-for-containers" target="_blank" rel="noopener">AGC - Migrate From Agic to Application Gateway for Containers</a>
   </h2>
   <div class="aks-doc-header" style="flex-wrap:wrap;">
-    <span class="aks-doc-category" style="display:inline-block;padding:4px 10px;margin-right:6px;border-radius:999px;font-size:12px;font-weight:700;background:#fee2e2;color:#b91c1c;border:1px solid #fca5a5;">Security</span>
+    <span class="aks-doc-category" style="display:inline-block;padding:4px 10px;margin-right:6px;border-radius:999px;font-size:12px;font-weight:700;background:#dbeafe;color:#1d4ed8;border:1px solid #93c5fd;">Networking</span>
     <span class="aks-pill-kind aks-pill-new">🆕 New</span>
     <span class="aks-doc-updated-pill" style="display:inline-block;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700;background:#fff7ed;color:#c2410c;border:1px solid #fdba74;">Detected: 2026-12-09 00:16 UTC</span>
   </div>
   <div class="aks-doc-summary">
     <strong>Summary</strong>
-    <p>This article introduces the ability to cache private Google Artifact Registry images in Azure Container Registry using managed identity federation, which is currently in preview. It details the prerequisites, configuration steps, and troubleshooting tips for setting up the cache rule, including the use of Azure CLI and Google Cloud CLI commands.</p>
+    <p>This article provides a comprehensive guide on migrating from Application Gateway Ingress Controller (AGIC) to Application Gateway for Containers. It details the migration approach, prerequisites, and step-by-step instructions for assessing AGIC deployments, deploying ALB Controller, creating Application Gateway resources, and translating Ingress resources to Gateway API. Additionally, it covers TLS certificate configuration and validation before DNS cutover.</p>
   </div>
   <ul></ul>
   <div class="aks-doc-buttons">
-    <a class="aks-doc-link" href="https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-acr-to-gar" target="_blank" rel="noopener">View Documentation</a>
+    <a class="aks-doc-link" href="https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/migrate-from-agic-to-application-gateway-for-containers" target="_blank" rel="noopener">View Documentation</a>
     
   </div>
   <p class="aks-doc-new-notice">New article: no earlier snapshot to compare. Read the full article using View Documentation.</p>
