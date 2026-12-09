@@ -169,8 +169,11 @@ Install ALB Controller in the same cluster as your current ingress controller. A
 
 Follow one of these articles:
 
-- [Deploy ALB Controller with Helm](quickstart-deploy-application-gateway-for-containers-alb-controller-helm) (recommended). Install version 1.13.0, which needs Kubernetes 1.32 or later. This version implements Gateway API v1.6.2 and includes CORS, HTTPRoute timeouts, request mirroring, private frontends, and JWT validation.
-- [Deploy ALB Controller with the ALB Controller add-on](quickstart-deploy-application-gateway-for-containers-alb-controller-addon). The ALB Controller add-on is in preview and works with AKS Standard and AKS Automatic clusters. If you use AKS Automatic, you must use the ALB Controller add-on.
+- [Deploy ALB Controller with Helm](quickstart-deploy-application-gateway-for-containers-alb-controller-helm).
+- [Deploy ALB Controller with the ALB Controller add-on](quickstart-deploy-application-gateway-for-containers-alb-controller-addon).
+
+> 
+> [NOTE] The ALB Controller add-on is in preview and works with AKS Standard and AKS Automatic clusters. If you use AKS Automatic, you must use the ALB Controller add-on.
 
 If you install with Helm on a cluster that already has Gateway API CRDs, such as from the [AKS managed Gateway API installation](/en-us/azure/aks/managed-gateway-api), set `albController.installGatewayApiCRDs=false`. The ALB Controller add-on uses the managed Gateway API installation, so it needs no extra setting.
 

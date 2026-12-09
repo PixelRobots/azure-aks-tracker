@@ -139,18 +139,6 @@ kubectl get ingress -A -o json | jq -r --arg re "$CLASS_REGEX" "$JQ_AGIC"'
   | group_by(.) | map([length, .[0]]) | sort_by(-.[0])[] | @tsv'
 ```
 
-Get totals so you can size your deployment, and check them against the [known limits](migrate-to-application-gateway-for-containers#known-limits-and-differences). Each Ingress path on a host becomes one routing rule, so the host and path rules total is a close estimate of the routing rules you need. Add one rule for each hostname that gets an HTTP to HTTPS redirect.
-
-```bash
-kubectl get ingress -A -o json | jq -r --arg re "$CLASS_REGEX" "$JQ_AGIC"'
-  [.items[] | agic($re)] as $ing
-  | "Ingress resources: \($ing | length)",
-    "Hostnames: \([$ing[] | .spec.rules[]? | .host // "*"] | unique | length)",
-    "Host and path rules: \([$ing[] | .spec.rules[]?.http.paths[]?] | length)",
-    "Backend services: \([$ing[] | .metadata.namespace as $ns
-        | .spec.rules[]?.http.paths[]?.backend.service.name // empty | "\($ns)/\(.)"] | unique | length)"'
-```
-
 ### Record upstream dependencies
 
 List anything outside the cluster that points at the Application Gateway IP addresses: DNS records and their TTL values, Azure Front Door origins, Traffic Manager endpoints, firewall allow lists, and partner allow lists. Application Gateway for Containers frontends are FQDNs, so you need to change each of these during cutover.
@@ -161,8 +149,11 @@ Install ALB Controller in the same cluster as your current ingress controller. A
 
 Follow one of these articles:
 
-- [Deploy ALB Controller with Helm](quickstart-deploy-application-gateway-for-containers-alb-controller-helm) (recommended). Install version 1.13.0, which needs Kubernetes 1.32 or later. This version implements Gateway API v1.6.2 and includes CORS, HTTPRoute timeouts, request mirroring, private frontends, and JWT validation.
-- [Deploy ALB Controller with the ALB Controller add-on](quickstart-deploy-application-gateway-for-containers-alb-controller-addon). The ALB Controller add-on is in preview and works with AKS Standard and AKS Automatic clusters. If you use AKS Automatic, you must use the ALB Controller add-on.
+- [Deploy ALB Controller with Helm](quickstart-deploy-application-gateway-for-containers-alb-controller-helm).
+- [Deploy ALB Controller with the ALB Controller add-on](quickstart-deploy-application-gateway-for-containers-alb-controller-addon).
+
+> 
+> [NOTE] The ALB Controller add-on is in preview and works with AKS Standard and AKS Automatic clusters. If you use AKS Automatic, you must use the ALB Controller add-on.
 
 If you install with Helm on a cluster that already has Gateway API CRDs, such as from the [AKS managed Gateway API installation](/en-us/azure/aks/managed-gateway-api), set `albController.installGatewayApiCRDs=false`. The ALB Controller add-on uses the managed Gateway API installation, so it needs no extra setting.
 
