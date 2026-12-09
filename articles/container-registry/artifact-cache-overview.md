@@ -69,7 +69,9 @@ Some public Docker Hub images are mapped to the publicly accessed namespace `lib
 
 ### Authentication method for Google Artifact Registry
 
-To set up Artifact Cache from your private Google Artifact Registry (GAR), we recommend using a Service Account Key (created in Google Cloud's Console) to authenticate with GAR. You can define a custom expiry date for the Service Account key (for example, 3 months) and persist the key in Azure Key Vault.
+For registries enabled for the managed identity federation preview, you can authenticate to private Google Artifact Registry (GAR) repositories without a service account key. Configure a user-assigned managed identity and Google Cloud Workload Identity Federation as described in [Cache private Google Artifact Registry images in Azure Container Registry (preview)](artifact-cache-acr-to-gar). This method doesn't use an ACR credential set.
+
+If your registry isn't enabled for the federation preview, use the existing credential-set method with a Service Account Key (created in Google Cloud's Console) to authenticate with GAR. You can define a custom expiry date for the Service Account key (for example, 3 months) and persist the key in Azure Key Vault.
 
 Although you could use an access token (generated from gcloud CLI) to authenticate, it is not recommended for use with Artifact Cache, because the access token expires after 1 hour.
 

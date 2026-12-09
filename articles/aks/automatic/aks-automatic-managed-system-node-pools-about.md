@@ -57,6 +57,7 @@ The following table outlines the components managed by AKS in managed system nod
 | [Konnectivity](https://kubernetes.io/docs/tasks/extend-kubernetes/setup-konnectivity/) | `kube-system` | `konnectivity-agent`, `konnectivity-agent-autoscaler` |
 | [Metrics Server](https://kubernetes-sigs.github.io/metrics-server/) | `kube-system` | `metrics-server` |
 | [Vertical Pod Autoscaling (VPA)](../vertical-pod-autoscaler) | `kube-system` | `vpa-admission-controller`, `vpa-recommender`, `vpa-updater` |
+| [Application Routing Gateway API Implementation](../app-routing-gateway-api) Istio control plane | `aks-istio-system` | `istiod` |
 
 Other add-ons and extensions run on an `aks-system-surge` node, with scaling handled by [node auto-provisioning (NAP)](../node-auto-provisioning). `DaemonSets` run on both managed system node pools and nodes in your subscription, including the `aks-system-surge` nodes.
 

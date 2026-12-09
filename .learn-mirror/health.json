@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-08T20:31:27.108Z",
+  "checked_at": "2026-12-09T00:16:19.459Z",
   "complete": true,
   "errors": 0,
   "unreached": 0,
-  "article_count": 1510,
+  "article_count": 1515,
   "products": [
     "ACR",
     "AGC",
@@ -18,8 +18,8 @@
     "Azure Linux",
     "Fleet"
   ],
-  "run_url": "https://github.com/PixelRobots/azure-aks-tracker/actions/runs/48153394707",
-  "attempted": 1551,
+  "run_url": "https://github.com/PixelRobots/azure-aks-tracker/actions/runs/48193381202",
+  "attempted": 1557,
   "failed_pages": [],
   "publishable": true
 }

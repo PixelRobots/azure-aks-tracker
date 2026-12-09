@@ -467,6 +467,8 @@ You can modify these settings for all Istio `Gateways` at a `GatewayClass` level
 | `spec.template.spec.containers.stdinOnce` | Container debugging |
 | `spec.template.spec.nodeSelector` | Pod scheduling |
 | `spec.template.spec.nodeName` | Pod scheduling |
+| `spec.template.spec.securityContext.seccompProfile.localhostProfile` | Security context |
+| `spec.template.spec.securityContext.seccompProfile.type` | Security context |
 | `spec.template.spec.tolerations` | Pod scheduling |
 | `spec.template.spec.topologySpreadConstraints` | Pod scheduling |
 | `spec.template.spec.terminationGracePeriodSeconds` | Pod lifecycle |
@@ -483,6 +485,7 @@ You can modify these settings for all Istio `Gateways` at a `GatewayClass` level
 | `spec.externalTrafficPolicy` | Service traffic policy |
 | `spec.internalTrafficPolicy` | Service traffic policy |
 | `spec.healthCheckNodePort` | Service health probe settings |
+| `spec.ports` | Service ports |
 
 Note
 
