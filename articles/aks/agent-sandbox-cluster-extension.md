@@ -595,7 +595,6 @@ Use Workload Manager to provision an AKS cluster for orchestration and the Serve
 - The **Contributor**, **Azure Deployment Stack Owner**, and **Storage Blob Data Contributor** roles assigned to the **Compute Sandbox Groups** service principal on your subscription, so that the service can provision the managed resource group and snapshot storage account in your subscription. To assign the roles, you need permission to create role assignments on the subscription, such as the **Owner** or **User Access Administrator** role. For instructions, see Authorize the Compute Sandbox Groups application.
 - The **Contributor** role, or another role with `Microsoft.ContainerInstance/AIAgentsGroups/*` permissions, assigned to the account running the commands on the resource group of the AI agents group.
 - Workload Manager provisions the AKS cluster in this procedure, so you don't need an existing cluster. The managed cluster must run Kubernetes version 1.35 or later.
-- You must create the resource group for the workload space in West Central US (`westcentralus`).
 - Ensure that your subscription has sufficient AKS, ACI, and networking quota for the selected region.
 - Ensure that you have permission to create resources and register resource providers and preview features. A subscription administrator with directory read access must approve and assign the application roles described in this procedure.
 - To capture and restore workload state, also meet the requirements for the optional [Pod snapshot cluster extension (preview)](pod-snapshot-cluster-extension).
@@ -640,25 +639,14 @@ The following steps create billable Azure resources. Use a dedicated resource gr
     $AKS_BINDING_ID = "$WORKLOAD_SPACE_ID/runtimeBindings/$AKS_BINDING_NAME"
     $ACI_BINDING_ID = "$WORKLOAD_SPACE_ID/runtimeBindings/$ACI_BINDING_NAME"
     ```
-3. Register and select a regional ARM cloud profile. This profile routes ARM requests to `https://westcentralus.management.azure.com/`. Azure CLI discovers the other endpoints automatically. If the profile is already registered, skip the registration command and select it.
-
-    ```powershell
-    az cloud register `
-      --name WorkloadRP-WestCentralUS `
-      --endpoint-resource-manager "https://westcentralus.management.azure.com/"
-    ```
-
-    ```powershell
-    az cloud set --name WorkloadRP-WestCentralUS
-    ```
-4. Sign in to the selected cloud and set your subscription before registering features, assigning roles, or creating resources. Sign in again after changing cloud profiles; an existing AzureCloud session doesn't replace this step.
+3. Sign in to Azure and set your subscription before registering features, assigning roles, or creating resources.
 
     The `--subscription` option for `az login` requires Azure CLI 2.85.0 or later, as specified in the prerequisites.
 
     ```powershell
     az login --subscription "$SUBSCRIPTION_ID"
     ```
-5. Register the preview feature if it isn't already registered, and check its registration status.
+4. Register the preview feature if it isn't already registered, and check its registration status.
 
     ```powershell
     az feature register --namespace Microsoft.Compute --name WorkloadManagerPreview
@@ -670,12 +658,12 @@ The following steps create billable Azure resources. Use a dedicated resource gr
     ```
 
     Repeat the `show` command until it returns `Registered`. Don't continue until registration is complete.
-6. Create the resource group for the workload space and its managed resources.
+5. Create the resource group for the workload space and its managed resources.
 
     ```powershell
-    az group create --name "$RESOURCE_GROUP" --location westcentralus
+    az group create --name "$RESOURCE_GROUP" --location "$LOCATION"
     ```
-7. Register the required resource providers.
+6. Register the required resource providers.
 
     ```powershell
     az provider register --namespace Microsoft.Compute --wait
@@ -1380,12 +1368,7 @@ If you used both articles, perform their workload and snapshot cleanup before un
     ```
 
     Wait for deletion to finish. Verify that the workload space no longer exists and that its owned AKS and ACI resources no longer appear in their resource groups. Investigate any remaining managed resources before considering infrastructure cleanup complete.
-6. Switch back to the standard Azure cloud profile when you finish using the regional endpoint. This step doesn't delete any resources.
-
-    ```powershell
-    az cloud set --name AzureCloud
-    ```
-7. Optionally, delete the resource group only if you created it solely for this walkthrough and it contains no resources you need to keep.
+6. Optionally, delete the resource group only if you created it solely for this walkthrough and it contains no resources you need to keep.
 
     Complete workload and snapshot cleanup first. Keep the prerequisite application grants until infrastructure deletion finishes, including when resource-group deletion is used to recover a failed workload-space deletion.
 
@@ -1413,7 +1396,7 @@ If you used both articles, perform their workload and snapshot cleanup before un
       --subscription "$SUBSCRIPTION_ID" `
       --name "$NODE_RESOURCE_GROUP"
     ```
-8. After infrastructure cleanup, have your subscription administrator review the application role assignments created for this walkthrough. Remove an assignment only if it still exists, you created it during this walkthrough, and no other workload space or service needs it. Don't remove preexisting or shared assignments.
+7. After infrastructure cleanup, have your subscription administrator review the application role assignments created for this walkthrough. Remove an assignment only if it still exists, you created it during this walkthrough, and no other workload space or service needs it. Don't remove preexisting or shared assignments.
 
     Subscription-scoped grants can be shared across teams' resource groups. Deleting your workload space or resource group doesn't mean those grants are unused.
 
