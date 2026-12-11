@@ -33,15 +33,15 @@ The cluster autoscaler is a Kubernetes component. Not all AKS node pools use Vir
 
     ```azurecli
     az aks create \
-    --resource-group myResourceGroup \
-    --name myAKSCluster \
-    --node-count 1 \
-    --vm-set-type VirtualMachineScaleSets \
-    --load-balancer-sku standard \
-    --enable-cluster-autoscaler \
-    --min-count 1 \
-    --max-count 3 \
-    --generate-ssh-keys
+        --resource-group myResourceGroup \
+        --name myAKSCluster \
+        --node-count 1 \
+        --vm-set-type VirtualMachineScaleSets \
+        --load-balancer-sku standard \
+        --enable-cluster-autoscaler \
+        --min-count 1 \
+        --max-count 3 \
+        --generate-ssh-keys
     ```
 
     It takes a few minutes to create the cluster and configure the cluster autoscaler settings.
@@ -109,12 +109,12 @@ The `--update-cluster-autoscaler` parameter on `az aks nodepool update` is suppo
 For node pools that use `--vm-set-type VirtualMachines`, use the `az aks nodepool auto-scale` command to change a node pool from `manual` mode to `auto`.
 
 ```azurecli
- az aks nodepool auto-scale update \
-     --resource-group myResourceGroup \
-     --cluster-name myAKSCluster \
-     --name nodepool1 \
-     --min-count 1 \
-     --max-count 5
+az aks nodepool auto-scale update \
+    --resource-group myResourceGroup \
+    --cluster-name myAKSCluster \
+    --name nodepool1 \
+    --min-count 1 \
+    --max-count 5
 ```
 
 ### Disable the cluster autoscaler on a node pool
@@ -128,6 +128,10 @@ az aks nodepool update \
     --name nodepool1 \
     --disable-cluster-autoscaler
 ```
+
+Note
+
+If the node pool uses [Scale-down Mode](scale-down-mode)`Deallocate`, nodes that are deallocated when you disable the cluster autoscaler remain registered and count as unready nodes for the cluster autoscaler. For more information, see Use the cluster autoscaler with Scale-down Mode Deallocate.
 
 ### Re-enable the cluster autoscaler on a node pool
 
@@ -187,9 +191,9 @@ The following table lists the available settings for the cluster autoscaler prof
 | `skip-nodes-with-system-pods` | If `true`, cluster autoscaler doesn't delete nodes with pods from kube-system (except for DaemonSet or mirror pods). | `true` |
 | `max-empty-bulk-delete` | Maximum number of empty nodes that can be deleted at the same time. | 10 nodes |
 | `new-pod-scale-up-delay` | For scenarios such as burst/batch scale where you don't want CA to act before the Kubernetes scheduler could schedule all the pods, you can tell CA to ignore unscheduled pods before they reach a certain age. | 0 seconds |
-| `max-total-unready-percentage` | Maximum percentage of unready nodes in the cluster. After this percentage is exceeded, CA halts operations. | 45% |
+| `max-total-unready-percentage` | Maximum percentage of unready nodes in the cluster. After this percentage is exceeded, CA halts operations. Deallocated nodes in node pools without the cluster autoscaler count as unready. For more information, see Use the cluster autoscaler with Scale-down Mode Deallocate. | 45% |
 | `max-node-provision-time` | Maximum time the autoscaler waits for a node to be provisioned. | 15 minutes |
-| `ok-total-unready-count` | Number of allowed unready nodes, irrespective of max-total-unready-percentage. | Three nodes |
+| `ok-total-unready-count` | Number of allowed unready nodes, irrespective of max-total-unready-percentage. Deallocated nodes in node pools without the cluster autoscaler count as unready. For more information, see Use the cluster autoscaler with Scale-down Mode Deallocate. | Three nodes |
 
 Note
 
@@ -259,6 +263,29 @@ az aks update \
     --cluster-autoscaler-profile ""
 ```
 
+## Use the cluster autoscaler with Scale-down Mode Deallocate
+
+When a node pool uses [Scale-down Mode](scale-down-mode)`Deallocate`, deallocated nodes remain registered in the cluster and appear as `NotReady`. The cluster autoscaler pauses scale-up and scale-down across the cluster when the number of unready nodes is greater than both `ok-total-unready-count` and `max-total-unready-percentage` multiplied by the number of registered nodes. How deallocated nodes are counted depends on whether the cluster autoscaler manages their node pool:
+
+- **Node pools with the cluster autoscaler enabled:** Deallocated nodes don't count against the cluster-wide unready threshold. When the node pool needs to scale up, the cluster autoscaler starts deallocated nodes before provisioning new ones.
+- **Node pools without the cluster autoscaler** (manually scaled node pools, or node pools where the cluster autoscaler was disabled while deallocated nodes existed): Deallocated nodes count as unready nodes.
+
+Registered deallocated nodes from all node pools are included in the total number of nodes used to calculate the percentage.
+
+Important
+
+If a node pool without the cluster autoscaler has enough deallocated nodes to exceed the unready thresholds, the cluster autoscaler pauses scale-up and scale-down for **all** node pools in the cluster, including node pools that it manages. Pending pods aren't scheduled, and idle nodes aren't scaled down. Scaling resumes automatically after the number of unready nodes drops below the thresholds.
+
+For example, a cluster has an autoscaled node pool with nine running nodes and a manually scaled node pool with 10 nodes that's scaled down to one node. The nine deallocated nodes represent 47% of the 19 registered nodes, which exceeds both the default `ok-total-unready-count` (three nodes) and `max-total-unready-percentage` (45%). The cluster autoscaler pauses scale-up and scale-down for the cluster.
+
+To identify this condition, check the `cluster-autoscaler-status` ConfigMap in the `kube-system` namespace. The `clusterWide.health.status` field shows `Unhealthy` and the `ClusterUnhealthy` warning event is repeatedly reported, while the status of individual node groups can still show `Healthy`. For more information, see Retrieve cluster autoscaler logs and status.
+
+To avoid or resolve this condition:
+
+- Use Scale-down Mode `Delete` for node pools that don't use the cluster autoscaler, or scale up or delete node pools that have deallocated nodes.
+- Enable the cluster autoscaler on node pools that use Scale-down Mode `Deallocate`.
+- Adjust `ok-total-unready-count` and `max-total-unready-percentage` in the cluster autoscaler profile. Higher values also reduce the protection the cluster autoscaler provides when nodes become unready for other reasons.
+
 ## Use ProvisioningRequest with the cluster autoscaler
 
 `ProvisioningRequest` is a custom resource that you can use to request resources for a group of related pods. The cluster autoscaler treats these pods as a single unit. Based on the provisioning class you specify, the cluster autoscaler can either reserve existing resources for the pods or scale up the cluster.
@@ -310,6 +337,10 @@ You can retrieve logs and status updates from the cluster autoscaler to help dia
     ```bash
     kubectl get configmap -n kube-system cluster-autoscaler-status -o yaml
     ```
+
+Tip
+
+If the cluster autoscaler doesn't scale up or scale down and `clusterWide.health.status` in the `cluster-autoscaler-status` ConfigMap shows `Unhealthy`, check for `NotReady` nodes in the cluster, including deallocated nodes in node pools that don't use the cluster autoscaler. For more information, see Use the cluster autoscaler with Scale-down Mode Deallocate.
 
 # [Azure portal](#tab/azure-portal)
 1. In the [Azure portal](https://portal.azure.com/), navigate to your AKS cluster.
