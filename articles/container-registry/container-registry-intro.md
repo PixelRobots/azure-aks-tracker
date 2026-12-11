@@ -22,7 +22,7 @@ Take advantage of local, network-close storage of your container images by creat
 
 Pull images from an Azure container registry to various deployment targets:
 
-- *Scalable orchestration systems* that manage containerized applications across clusters of hosts, including [Kubernetes](https://kubernetes.io/docs/), [DC/OS](https://dcos.io/), and [Docker Swarm](https://docs.docker.com/guides/swarm-deploy/).
+- *Scalable orchestration systems* that manage containerized applications across clusters of hosts, including [Kubernetes](https://kubernetes.io/docs/), [DC/OS](https://dcos.io/), and [Docker Swarm](https://docs.docker.com/engine/swarm/stack-deploy/).
 - *Azure services* that support building and running applications at scale, such as [Azure Kubernetes Service (AKS)](/en-us/azure/aks/what-is-aks), [App Service](/en-us/azure/app-service/overview), [Batch](/en-us/azure/batch/batch-technical-overview), and [Service Fabric](/en-us/azure/service-fabric/service-fabric-overview).
 
 Developers can also push to a container registry as part of a container development workflow. For example, you can target a container registry from a continuous integration and continuous delivery (CI/CD) tool such as [Azure Pipelines](/en-us/azure/devops/pipelines/ecosystems/containers/acr-template) or [Jenkins](https://jenkins.io/).

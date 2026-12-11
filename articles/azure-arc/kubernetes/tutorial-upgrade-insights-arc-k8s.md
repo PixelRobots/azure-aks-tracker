@@ -63,7 +63,7 @@ Upgrade Insights doesn't replace your Kubernetes distribution's upgrade document
 
 Before you begin, ensure that you have:
 
-- An existing Kubernetes cluster connected to Azure Arc. To connect a cluster, see [Quickstart: Connect an existing Kubernetes cluster to Azure Arc](/en-us/azure/azure-arc/kubernetes/quickstart-connect-cluster?tabs=azure-cli).
+- An existing Kubernetes cluster connected to Azure Arc. To connect a cluster, see [Quickstart: Connect an existing Kubernetes cluster to Azure Arc](quickstart-connect-cluster?tabs=azure-cli).
 - Access to Azure Public Cloud.
 - Azure RBAC permissions to install cluster extension on the target cluster and view assessment results.
 - Azure CLI, if you plan to use the command-line steps.

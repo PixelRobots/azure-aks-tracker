@@ -39,7 +39,7 @@ Azure RBAC doesn't currently support Kubernetes clusters operating on Arm64 arch
 
 For Azure Kubernetes Service (AKS) clusters, this [feature is available natively](/en-us/azure/aks/manage-azure-rbac) and doesn't require the AKS cluster to be connected to Azure Arc.
 
-For Azure Kubernetes Service (AKS) clusters enabled by Azure Arc on Azure Local, version 23H2, Azure RBAC is currently supported only if enabled when the clusters are created. To create an AKS cluster enabled by Azure Arc with Azure RBAC enabled, see [Use Azure RBAC for Kubernetes authorization](/en-us/azure/aks/hybrid/azure-rbac-23h2). Azure RBAC isn't supported for Azure Local, version 22H2.
+For Azure Kubernetes Service (AKS) clusters enabled by Azure Arc on Azure Local, version 23H2, Azure RBAC is currently supported only if enabled when the clusters are created. To create an AKS cluster enabled by Azure Arc with Azure RBAC enabled, see [Use Azure RBAC for Kubernetes authorization](/en-us/azure/aks-hybrid-edge/local/hyperconverged/azure-rbac-local). Azure RBAC isn't supported for Azure Local, version 22H2.
 
 ## Enable Azure RBAC on the cluster
 
