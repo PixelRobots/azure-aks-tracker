@@ -1,20 +1,20 @@
 ---
-title: Troubleshoot ServiceCidrOverlapExistingSubnetsCidr Error Code - Azure | Microsoft Learn
-description: Learn how to resolve the ServiceCidrOverlapExistingSubnetsCidr error that occurs when you try to upgrade an Azure Kubernetes Service (AKS) cluster.
+title: Troubleshoot ServiceCidrOverlapExistingSubnetsCidr error code during an AKS cluster upgrade - Azure | Microsoft Learn
+description: Learn how to resolve the ServiceCidrOverlapExistingSubnetsCidr error when upgrading an AKS cluster. Follow these steps to fix the CIDR overlap.
 canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/error-codes/servicecidroverlapexistingsubnetscidr-error
 platformId: d89443f0-a966-68f0-b420-c908fd2c366c
 source_path: support/azure/azure-kubernetes/error-codes/servicecidroverlapexistingsubnetscidr-error.md
 ---
 
-# Troubleshoot ServiceCidrOverlapExistingSubnetsCidr Error Code - Azure
+# Troubleshoot ServiceCidrOverlapExistingSubnetsCidr error code during an AKS cluster upgrade - Azure
 
 ## Summary
 
-This article discusses how to identify and resolve the "ServiceCidrOverlapExistingSubnetsCidr" error that might occur when you try to [upgrade a Microsoft Azure Kubernetes Service (AKS) cluster](/en-us/azure/aks/upgrade-aks-cluster). Use these solutions to fix the service CIDR and subnet overlap so that your cluster upgrade can finish.
+This article explains how to resolve the "ServiceCidrOverlapExistingSubnetsCidr" error that can occur when you [upgrade an Azure Kubernetes Service (AKS) cluster](/en-us/azure/aks/upgrade-aks-cluster). Use these solutions to fix the service Classless Inter-Domain Routing (CIDR) and subnet overlap so that your upgrade can finish.
 
 ## Symptoms
 
-An AKS cluster upgrade operation fails and displays the following error message:
+An AKS cluster upgrade operation fails and displays the following error message.
 
 > 
 > (ServiceCidrOverlapExistingSubnetsCidr) The specified service CIDR &lt;service-cidr-1&gt; is conflicted with an existing subnet CIDR &lt;subnet-cidr-2&gt; Code: ServiceCidrOverlapExistingSubnetsCidr Message: The specified service CIDR &lt;service-cidr-1&gt; is conflicted with an existing subnet CIDR &lt;subnet-cidr-2&gt; Target: networkProfile.serviceCIDR

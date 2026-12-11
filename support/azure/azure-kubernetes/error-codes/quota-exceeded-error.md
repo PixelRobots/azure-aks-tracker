@@ -14,11 +14,11 @@ This article explains how to identify and resolve the `QuotaExceeded` error that
 
 During an AKS upgrade, the process might temporarily require extra compute resources. If your subscription doesn't have enough quota for these resources, the upgrade fails and returns a `QuotaExceeded` error.
 
+For more information about the AKS upgrade process, see [Upgrade an Azure Kubernetes Service (AKS) cluster](/en-us/azure/aks/upgrade-cluster).
+
 ## Prerequisites
 
-This article requires Azure CLI version 2.0.65 or later. To find the version number, run `az --version`. To install or upgrade Azure CLI, see [How to install the Azure CLI](/en-us/cli/azure/install-azure-cli).
-
-For more information about the AKS upgrade process, see [Upgrade an Azure Kubernetes Service (AKS) cluster](/en-us/azure/aks/upgrade-cluster).
+Ensure you have Azure CLI version 2.0.65 or later installed and configured. To find the version number, run `az --version`. To install or upgrade Azure CLI, see [How to install the Azure CLI](/en-us/cli/azure/install-azure-cli).
 
 ## Symptoms
 
@@ -33,9 +33,9 @@ The error message indicates that the AKS operation requires extra compute resour
 
 During a node pool upgrade, AKS can temporarily create extra surge nodes to keep cluster capacity while upgrading existing nodes. The number of surge nodes depends on the [`maxSurge`](/en-us/azure/aks/upgrade-aks-node-pools-rolling#overview-of-rolling-upgrade-behavior) setting. These extra nodes need compute resources in the same subscription and region as the node pool.
 
-Azure enforces vCPU quotas at the following two levels for each subscription and region:
+Azure enforces virtual CPU (vCPU) quotas at the following two levels for each subscription and region:
 
-- **Total Regional vCPUs** - The total number of virtual CPUs (vCPUs) that you can deploy across all virtual machine (VM) families in a region.
+- **Total Regional vCPUs** - The total number of vCPUs that you can deploy across all virtual machine (VM) families in a region.
 - **VM-family vCPUs** - The number of vCPUs you can deploy for a specific VM family in a region.
 
 If the AKS operation needs more vCPUs than are available under either applicable quota, the operation can fail with a `QuotaExceeded` error.
@@ -43,6 +43,8 @@ If the AKS operation needs more vCPUs than are available under either applicable
 For more information about surge nodes and the AKS upgrade process, see [Upgrade an Azure Kubernetes Service (AKS) cluster](/en-us/azure/aks/upgrade-cluster).
 
 ## Solution
+
+Follow these steps to resolve the `QuotaExceeded` error by requesting a quota increase.
 
 ### Step 1: Identify the exceeded quota
 

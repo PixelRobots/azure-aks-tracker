@@ -10,7 +10,7 @@ source_path: support/azure/azure-kubernetes/error-codes/networksecuritygroupinus
 
 ## Summary
 
-This article discusses how to identify and resolve the `LoadBalancerInUseByVirtualMachineScaleSet` or `NetworkSecurityGroupInUseByVirtualMachineScaleSet` error that occurs when you try to delete an Azure Kubernetes Service (AKS) cluster.
+This article explains how to identify and resolve the `LoadBalancerInUseByVirtualMachineScaleSet` or `NetworkSecurityGroupInUseByVirtualMachineScaleSet` error that occurs when you try to delete an Azure Kubernetes Service (AKS) cluster.
 
 ## Symptoms
 
@@ -49,4 +49,4 @@ You tried to delete an AKS cluster while the virtual machine scale set was still
 To fix this issue, use one of the following methods:
 
 - Remove all public IP addresses that are associated with Azure Load Balancer. For more information, see [View, modify settings for, or delete a public IP address](/en-us/azure/virtual-network/ip-services/virtual-network-public-ip-address#view-modify-settings-for-or-delete-a-public-ip-address).
-- Dissociate the NSG that's used by the subnet. For more information, see [Associate or dissociate a network security group](/en-us/azure/virtual-network/virtual-network-network-interface#associate-or-dissociate-a-network-security-group).
+- Dissociate the NSG that the subnet uses. For more information, see [Associate or dissociate a network security group](/en-us/azure/virtual-network/virtual-network-network-interface#associate-or-dissociate-a-network-security-group).
