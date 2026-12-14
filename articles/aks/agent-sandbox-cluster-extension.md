@@ -198,7 +198,7 @@ Use an existing compatible cluster or create one by using the optional commands 
 
 The commands in this section use the `RESOURCE_GROUP` and `CLUSTER_NAME` environment variables. If you started a new shell session, set them again as described in Prepare your AKS cluster.
 
-Use Agent Sandbox extension version `1.0.7` or later. The create command doesn't pin a version and uses the service-offered version with automatic upgrades enabled by default.
+Use Agent Sandbox extension version `1.0.8` or later. The create command doesn't pin a version and uses the service-offered version with automatic upgrades enabled by default.
 
 The extension adds the following resource types:
 
@@ -230,7 +230,7 @@ The extension adds the following resource types:
       --query '{type:extensionType,state:provisioningState,version:currentVersion}'
     ```
 
-    Continue only after `state` is `Succeeded` and `version` is `1.0.7` or later. A successful installation of an older version doesn't meet this requirement.
+    Continue only after `state` is `Succeeded` and `version` is `1.0.8` or later. A successful installation of an older version doesn't meet this requirement.
 3. Wait for the controller and check that the Sandbox API is installed.
 
     ```bash
@@ -949,7 +949,7 @@ The Workload Manager CLI extension version `1.0.0b1` doesn't expose a separate r
 
 ## Enable Agent Sandbox through the cluster extension
 
-Install the extension directly on the AKS cluster. Use Agent Sandbox extension version `1.0.7` or later. The create command doesn't pin a version and uses the service-offered version with automatic upgrades enabled by default.
+Install the extension directly on the AKS cluster. Use Agent Sandbox extension version `1.0.8` or later. The create command doesn't pin a version and uses the service-offered version with automatic upgrades enabled by default.
 
 1. Install or update the cluster extension CLI.
 
@@ -977,7 +977,7 @@ Install the extension directly on the AKS cluster. Use Agent Sandbox extension v
       --query '{type:extensionType,state:provisioningState,version:currentVersion}'
     ```
 
-    Continue only after `state` is `Succeeded` and `version` is `1.0.7` or later. A successful installation of an older version doesn't meet this requirement.
+    Continue only after `state` is `Succeeded` and `version` is `1.0.8` or later. A successful installation of an older version doesn't meet this requirement.
 
 ## Connect to the managed AKS cluster
 
