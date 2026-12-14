@@ -94,3 +94,4 @@ For AKS Standard or advanced NAP customization scenarios, use these resources:
 - [Configure node pools for node auto-provisioning on AKS](node-auto-provisioning-node-pools)
 - [Configure disruption policies for node auto-provisioning on AKS](node-auto-provisioning-disruption)
 - [Upgrade node images for node auto-provisioning on AKS](node-auto-provisioning-upgrade-image)
+- [Centrally manage Karpenter configuration using Azure Kubernetes Fleet Manager](../kubernetes-fleet/howto-roll-out-node-auto-provisioning-change)

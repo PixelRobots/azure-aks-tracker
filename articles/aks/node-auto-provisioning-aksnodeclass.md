@@ -411,7 +411,7 @@ spec:
 
 ## LocalDNS configuration
 
-LocalDNS deploys a node level DNS proxy that resolves DNS queries closer to workloads, reducing query latency and improving resiliency during transient DNS disruptions. For more information, see the [LocalDNS documentation](localdns-custom). By default, LocalDNS is set to Disabled and can be configured to the following options:
+LocalDNS deploys a node-level DNS proxy that resolves DNS queries closer to workloads, reducing query latency and improving resilience during transient DNS disruptions. For more information, see the [LocalDNS documentation](localdns-custom). By default, LocalDNS is set to Disabled and can be configured to the following options:
 
 - `Disabled` (default) - Disables the LocalDNS feature. DNS queries aren't resolved locally on the node.
 - `Preferred` - AKS manages LocalDNS enablement based on the Kubernetes version of the node pool. The configuration is always validated and included, but LocalDNS isn't enabled unless the correct Kubernetes version is used.
@@ -731,12 +731,12 @@ spec:
 
 For more information about host-based encryption, see [Encryption at Host documentation](enable-host-encryption).
 
-### Custom-managed keys and disk encryption sets
+### Customer-managed keys and disk encryption sets
 
 NAP supports clusters that use customer-managed keys and disk encryption sets. Enable these options at the cluster level. They don't have `AKSNodeClass` fields that you need to set. Ensure that your cluster identity has the proper [role-based access control (RBAC)](aks-desktop-permissions):
 
 - The cluster identity has `Reader` access to the Disk Encryption Set.
-- The Disk Encryption set resource has `Key Vault Crypto Service Encryption User` access to the Azure Key Vault.
+- The Disk Encryption Set resource has `Key Vault Crypto Service Encryption User` access to the Azure Key Vault.
 
 For information on customer-managed keys and disk encryption sets enabled during cluster creation, see [Customer-Managed Keys documentation](azure-disk-customer-managed-keys).
 

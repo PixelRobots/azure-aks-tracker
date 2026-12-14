@@ -44,6 +44,10 @@ By scaling the node pool and changing the node count to 5, we'll deallocate 15 n
 az aks nodepool scale --node-count 5 --name nodepool2 --cluster-name myAKSCluster --resource-group myResourceGroup
 ```
 
+Note
+
+Deallocated nodes stay registered in the API server and appear as `NotReady`. If other node pools in the cluster use the cluster autoscaler, deallocated nodes in node pools that don't use the cluster autoscaler count against the cluster-wide unready threshold. If that threshold is exceeded, the cluster autoscaler pauses scale-up and scale-down for the entire cluster. For more information, see [Use the cluster autoscaler with Scale-down Mode Deallocate](cluster-autoscaler#use-the-cluster-autoscaler-with-scale-down-mode-deallocate).
+
 To deallocate Windows nodes during scale-down, run the following command. The default behavior is consistent with Linux nodes, where nodes are deleted during scale-down.
 
 ```azurecli

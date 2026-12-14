@@ -102,9 +102,9 @@ This article shows you how to create an Azure Kubernetes Service (AKS) cluster w
 
 ## Enable NAP and connect to the cluster
 
-Use the managed identity, VNet, and node subnet that you created in the previous sections. The cluster must use a Standard Load Balancer, as described in Limitations.
+Use the managed identity, virtual network, and node subnet that you created in the previous sections. The cluster must use a Standard Load Balancer, as described in Limitations.
 
-1. Create an AKS cluster with NAP enabled in your custom VNet using the [`az aks create`](/en-us/cli/azure/aks#az-aks-create) command. The following table describes the NAP and networking parameters used in the command:
+1. Create an AKS cluster with NAP enabled in your custom virtual network using the [`az aks create`](/en-us/cli/azure/aks#az-aks-create) command. The following table describes the NAP and networking parameters used in the command:
 
     | Parameter | Value | Description |
     | --- | --- | --- |
