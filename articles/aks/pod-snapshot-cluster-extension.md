@@ -1857,7 +1857,7 @@ ACI supports only explicit restore. Specify the name of a Ready snapshot in the 
 
 ## Restore an Agent Sandbox workload
 
-This section is optional. To install Agent Sandbox version `1.0.7` or later, follow the serverless runtime instructions in the [Agent Sandbox cluster extension](agent-sandbox-cluster-extension) article, and wait for its controller to become Ready. Reuse this workload space and its deployment values. Don't create another workload space, new bindings, or a new runtime link.
+This section is optional. To install Agent Sandbox version `1.0.8` or later, follow the serverless runtime instructions in the [Agent Sandbox cluster extension](agent-sandbox-cluster-extension) article, and wait for its controller to become Ready. Reuse this workload space and its deployment values. Don't create another workload space, new bindings, or a new runtime link.
 
 You can install Agent Sandbox before or after installing Pod snapshot without restarting the Pod snapshot manager. This example reuses the Ready snapshot and the `aci-snapshot-restorer` Role created earlier. ACI supports only explicit snapshot selection for Pods and Sandbox workloads.
 
