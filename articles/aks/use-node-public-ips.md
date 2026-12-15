@@ -65,6 +65,8 @@ az aks create \
     --generate-ssh-keys
 ```
 
+To add or replace prefixes on an existing node pool, use the plural `--node-public-ip-prefix-ids` parameter. For requirements and examples, see Update public IP prefixes on an existing node pool.
+
 ## Use a dual-stack public IP prefix (preview)
 
 You can assign both IPv4 and IPv6 public IP addresses to each node in a node pool by using public IP prefixes on a dual-stack cluster. This feature is useful for workloads that require direct inbound or outbound connectivity over both IPv4 and IPv6, or for applications that operate in environments that require IPv6 compliance.
@@ -121,7 +123,7 @@ After the feature flags are registered, refresh the resource provider to ensure 
 az provider register --namespace Microsoft.ContainerService
 ```
 
-Once the registration is complete, you can create or update a cluster to use dual-stack public IP prefixes for node public IPs.
+Once the registration is complete, you can create a cluster, add a node pool, or update prefixes on an existing node pool that already has node public IPs enabled.
 
 ### Create public IP prefixes
 
@@ -219,16 +221,65 @@ az aks nodepool add \
 
 Because Azure assigns the IPv4 address automatically, the IPv4 address of each node isn't predictable and you can't add it to an allow list in advance. As a result, you can't use an IPv6-only public IP prefix on a cluster that uses [API server authorized IP ranges](api-server-authorized-ip-ranges). Use [API Server VNet Integration](api-server-vnet-integration) or a [private cluster](private-clusters) instead, or include an IPv4 prefix in the list.
 
+### Update public IP prefixes on an existing node pool
+
+You can add or replace public IP prefixes on an existing node pool by using [az aks nodepool update](/en-us/cli/azure/aks/nodepool#az-aks-nodepool-update) with `--node-public-ip-prefix-ids`. This process includes node pools originally created with the singular `--node-public-ip-prefix-id` parameter. Prefix updates require version `22.0.0b11` or later of the `aks-preview` extension and the preview registration.
+
+Important
+
+A prefix change keeps the node pool but recreates its nodes to apply the new configuration. Plan for workload disruption and interrupted connections to node public IPs. Individual public IP addresses can change even if you keep one of the prefixes unchanged.
+
+Before you update the prefixes:
+
+- Use a cluster in the Azure public cloud. Updating node public IP prefixes isn't supported in sovereign clouds.
+- Confirm that node public IPs are already enabled on the node pool. You can't enable or disable node public IPs on an existing pool.
+- To add an IPv6 prefix, use an existing dual-stack cluster that meets the requirements. Updating prefixes doesn't convert an IPv4-only cluster to dual-stack networking.
+- Use a non-Spot node pool. For a nonempty node pool using rolling updates, `maxSurge` must allow at least one additional node. For configuration guidance, see [Customize node surge](upgrade-aks-node-pools-rolling#customize-node-surge).
+- Ensure that the cluster identity can access every new prefix, each prefix has enough available addresses, and you have compute and IP quota for surge nodes. Review workload replicas and pod disruption budgets before starting the update.
+- Update any firewall or external service allow lists to permit the new prefixes before replacing nodes. Keep the old prefixes allowed until the update finishes and no nodes depend on them. If you use [API server authorized IP ranges](api-server-authorized-ip-ranges), ensure both the old and new IPv4 prefix ranges are allowed during the transition.
+
+Pass the **complete desired prefix list**, including any prefix that you want to keep. You can add a missing IP family or replace an existing prefix with another prefix of the same family. You can't remove a configured IP family or clear the prefix list. Sending the same prefixes, including in a different order, doesn't trigger node recreation.
+
+#### Add an IPv6 prefix
+
+For a node pool that already uses an IPv4 public IP prefix, keep that prefix in the list and add the IPv6 prefix:
+
+```azurecli
+az aks nodepool update \
+  --resource-group <resourceGroup> \
+  --cluster-name <aksClusterName> \
+  --name <nodePoolName> \
+  --node-public-ip-prefix-ids "<existingIpv4PrefixResourceId>,<ipv6PrefixResourceId>"
+```
+
+For a node pool that uses an IPv6 prefix with automatically assigned IPv4 addresses, you can similarly add an IPv4 prefix while keeping the IPv6 prefix in the list.
+
+#### Replace public IP prefixes
+
+To replace both prefixes on a dual-stack node pool, specify the new IPv4 and IPv6 prefix resource IDs:
+
+```azurecli
+az aks nodepool update \
+  --resource-group <resourceGroup> \
+  --cluster-name <aksClusterName> \
+  --name <nodePoolName> \
+  --node-public-ip-prefix-ids "<newIpv4PrefixResourceId>,<newIpv6PrefixResourceId>"
+```
+
+To replace only one prefix, keep the other prefix's resource ID unchanged in the list. If the pool uses only an IPv4 prefix, pass only the new IPv4 prefix resource ID. You can also replace a prefix and add a missing IP family in the same update.
+
+After the update finishes, verify the provisioning state, configured prefixes, and assigned node public IP addresses as described in the following section.
+
 ### Verify the node public IP prefix configuration
 
-Confirm which prefixes a node pool uses with the [az aks nodepool show](/en-us/cli/azure/aks/nodepool#az-aks-nodepool-show) command:
+Check the provisioning state and configured prefixes by using the [az aks nodepool show](/en-us/cli/azure/aks/nodepool#az-aks-nodepool-show) command. When an update finishes, the provisioning state should be `Succeeded` and the prefix list should match your requested configuration.
 
 ```azurecli
 az aks nodepool show \
   --resource-group <resourceGroup> \
   --cluster-name <aksClusterName> \
   --name <nodePoolName> \
-  --query "networkProfile.nodePublicIPPrefixIDs"
+  --query "{provisioningState:provisioningState,prefixes:networkProfile.nodePublicIPPrefixIDs}"
 ```
 
 List the public IP addresses that the nodes received with the [az vmss list-instance-public-ips](/en-us/cli/azure/vmss#az-vmss-list-instance-public-ips) command. Use the [node resource group](faq):
@@ -241,7 +292,7 @@ az vmss list-instance-public-ips \
   --output table
 ```
 
-For an IPv6-only prefix, each node has one IPv6 address from your prefix and one IPv4 address from the Azure-managed address pool.
+After a prefix update, confirm that the node public IP addresses belong to the requested prefixes. For an IPv6-only prefix, each node has one IPv6 address from your prefix and one IPv4 address from the Azure-managed address pool.
 
 ### Limitations
 
@@ -252,7 +303,8 @@ The following limitations apply to public IP prefixes for node public IPs.
 - The prefix list can contain at most one IPv4 prefix and one IPv6 prefix. Two prefixes of the same IP version are rejected.
 - You must enable node public IPs on the node pool when you specify prefixes.
 - You can't use the `--node-public-ip-prefix-ids` and `--node-public-ip-prefix-id` parameters in the same command.
-- Node public IP configuration is immutable. To change the public IP prefixes, you must create a new node pool and migrate workloads.
+- You can't enable or disable node public IPs on an existing node pool. To change this setting, create a new node pool and migrate workloads.
+- You can add or replace public IP prefixes, but you can't remove a configured IP family or clear the prefix list. Use the plural `--node-public-ip-prefix-ids` parameter for updates, not the singular `--node-public-ip-prefix-id` parameter.
 
 **Prefix resources:**
 
