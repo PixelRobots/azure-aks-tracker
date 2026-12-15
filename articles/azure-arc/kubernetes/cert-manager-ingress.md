@@ -33,7 +33,7 @@ Follow these steps to configure Certificate Management for Azure Arc extension t
     ```
 
     For more information, see [Getting started - Kubernetes Gateway API](https://gateway-api.sigs.k8s.io/guides/#installing-gateway-api).
-2. Configure cert-manager to enable Gateway API support by adding `--config cert-manager.config.enableGatewayAPI=true` to your `az k8s-extension` command. For example, use this command when installing the extension:
+2. Configure cert-manager to enable Gateway API support by adding `--config cert-manager.config.GatewayAPI.enabled=true` to your `az k8s-extension` command. For example, use this command when installing the extension:
 
     ```azurecli
     az k8s-extension create \
@@ -42,10 +42,10 @@ Follow these steps to configure Certificate Management for Azure Arc extension t
       --cluster-type connectedClusters \
       --name "azure-cert-management" \
       --extension-type "microsoft.certmanagement" \
-      --config cert-manager.config.enableGatewayAPI=true
+      --config cert-manager.config.GatewayAPI.enabled=true
     ```
 
-    You can also include `--config cert-manager.config.enableGatewayAPI=true` with `az k8s-extension update` to enable Gateway API support on an existing cert-manager extension installation.
+    You can also include `--config cert-manager.config.GatewayAPI.enabled=true` with `az k8s-extension update` to enable Gateway API support on an existing cert-manager extension installation.
 3. Create an Issuer or ClusterIssuer resource that cert-manager will use to issue certificates for the Gateway API resources. For example, create a self-signed ClusterIssuer:
 
     ```yaml
