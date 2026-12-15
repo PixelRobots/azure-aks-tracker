@@ -263,7 +263,7 @@ Tip
 
 **You can optionally use a short-lived DNS cache for pushes to the global endpoint.** A short-lived DNS pin scoped to the duration of a single push helps ensure push consistency by keeping all layers and the manifest going to the same geo-replica. This also avoids DNS bouncing, which can cause manifest errors — see Troubleshooting.
 
-## Regional endpoints of a geo-replicated registry (Preview)
+## Regional endpoints of a geo-replicated registry
 
 Regional endpoints give you dedicated URLs for each replica, letting you specify exactly which regional geo-replica handles your push, pull, or delete request:
 
@@ -317,20 +317,6 @@ Images and tags pushed to a geo-replica via the regional endpoint will still be 
 - **Premium SKU** — Regional endpoints are available exclusively on [Premium](container-registry-skus) tier registries.
 - **Azure CLI** — Version 2.86.0 or later. All regional endpoints commands (`--regional-endpoints`, `az acr show-endpoints`, `az acr login --endpoint`) are available natively in Azure CLI 2.86.0+.
 
-Important
-
-**If you previously installed the private preview CLI extension:** If you participated in the regional endpoints private preview and installed the `acrregionalendpoint` CLI extension, uninstall it to prevent conflicts with the built-in CLI commands:
-
-```azurecli
-az extension remove --name acrregionalendpoint
-```
-
-You can verify the extension is no longer installed with:
-
-```azurecli
-az extension list --query "[?name=='acrregionalendpoint']" -o table
-```
-
 Note
 
 Regional endpoints can be enabled on any Premium SKU registry, even without geo-replication. A registry without geo-replication has a single geo-replica in the home region, which gets one regional endpoint URL. However, the feature is most useful when your registry has at least two geo-replicas.
@@ -341,7 +327,9 @@ You can enable regional endpoints when creating a new registry or update an exis
 
 Important
 
-For registries with private endpoints, enabling or disabling regional endpoints is asynchronous and requires coordination of private endpoint IP configuration and DNS updates with Azure Networking. These updates can take extra time. Wait for the registry and private endpoint provisioning operations to complete successfully before submitting another change. Avoid repeatedly toggling regional endpoints or updating the private endpoint while an operation is in progress. For static-IP private endpoints, review the required member-to-IP mappings.
+For registries with private endpoints, verify that every connected private endpoint's subnet has enough available IP addresses before enabling regional endpoints. Each private endpoint requires one additional IP address per registry region, including the home region. Insufficient capacity can cause the update to fail and leave the registry in a failed provisioning state. For sizing guidance, see Private endpoints.
+
+Enabling or disabling regional endpoints on these registries is asynchronous and updates private endpoint IP configurations and DNS records. Wait for both registry and private endpoint provisioning to complete successfully before making another registry or private endpoint change. For static-IP private endpoints, also review the required member-to-IP mappings before enabling regional endpoints.
 
 **Create a new registry with regional endpoints enabled:**
 
@@ -491,7 +479,7 @@ Each endpoint surface consumes one private IP address from the virtual network s
 
 **Example**: A registry with 3 geo-replicas and regional endpoints enabled requires 1 (global) + 3 (data) + 3 (regional) = **7 private IP addresses** per private endpoint resource. Without regional endpoints, the same registry requires 1 + 3 = **4 private IP addresses**.
 
-With many geo-replicas, private endpoint creation can fail if the subnet runs out of available IPs. For more information, see [Connect privately to a registry from a virtual network using private endpoints](container-registry-private-endpoints).
+Before creating a private endpoint, adding a geo-replica, or enabling regional endpoints, check capacity in every subnet that hosts a private endpoint connected to the registry. If multiple private endpoints share a subnet, account for their combined extra IP requirements. When you enable regional endpoints, each new geo-replica requires two extra IP addresses per private endpoint: one for its data endpoint and one for its regional endpoint. For more information, see [subnet sizing guidance](container-registry-private-endpoints#plan-subnet-ip-capacity-for-private-endpoints).
 
 #### Dedicated data endpoints
 
@@ -535,7 +523,7 @@ This issue usually arises when the identity creating a geo-replica for a private
 - Afterwards, ensure the identity has the permission `Microsoft.Network/privateEndpoints/privateLinkServiceProxies/write` before creating a geo-replica.
 - Also verify that every private endpoint subnet connected to the registry has free IP capacity. If **any** subnet across any connected virtual network doesn't have enough free IPs, the replication provisioning fails and rolls back. The replica appears briefly in a `Creating` state and then is removed. The resulting error doesn't identify which subnet or virtual network is exhausted. For subnet sizing guidance, see [Connect privately to a registry using private endpoints](container-registry-private-endpoints).
 
-### Geo-replica creation fails on registries with a static-IP private endpoint
+### Geo-replica creation or regional endpoint enablement fails with a static IP private endpoint
 
 Adding a geo-replica or enabling regional endpoints can fail if the registry's **static IP** private endpoint is missing required member-to-IP mappings.
 

@@ -45,7 +45,11 @@ The following limitations apply to API Server VNet Integration, whether it's pre
 
 ## Availability
 
-- API Server VNet Integration is available in all GA public cloud regions except qatarcentral.
+API Server VNet Integration is generally available in the following regions:
+
+- **Azure public cloud:** All generally available regions except Qatar Central (`qatarcentral`).
+- **Azure Government:** US Gov Arizona (`usgovarizona`), US Gov Texas (`usgovtexas`), and US Gov Virginia (`usgovvirginia`).
+- **Azure China:** China East 3 (`chinaeast3`) and China North 3 (`chinanorth3`).
 
 ## Create a cluster with API Server VNet Integration
 

@@ -183,7 +183,7 @@ Each ACR private endpoint network interface consumes private IP addresses from i
 | --- | --- |
 | Initial private endpoint (registry endpoint + home region regional dedicated data endpoint) | 2 |
 | Each geo-replication region added | +1 (regional dedicated data endpoint) |
-| [Regional endpoints](container-registry-geo-replication#regional-endpoints-of-a-geo-replicated-registry-preview) enabled | +1 per geo-replica |
+| [Regional endpoints](container-registry-geo-replication#regional-endpoints-of-a-geo-replicated-registry) enabled | +1 per geo-replica |
 
 **Example:** A registry with 3 geo-replicas (1 home + 2 added regions) and regional endpoints enabled consumes **7 private IPs** per VNet that has a private endpoint to the registry: 2 initial + 2 regional dedicated data endpoints + 3 regional endpoints. Without regional endpoints, the same registry requires **4 private IPs**: 2 initial + 2 regional dedicated data endpoints.
 
@@ -212,7 +212,7 @@ az network vnet subnet show \
 
 ### Regional endpoints and IP consumption
 
-If you enable [regional endpoints](container-registry-geo-replication#regional-endpoints-of-a-geo-replicated-registry-preview), each geo-replica gets a dedicated login server URL (`myregistry.<region>.geo.azurecr.io`). For registries with private endpoints, this allocates one additional private IP per geo-replica in every associated VNet. Evaluate your subnet capacity before enabling this feature on registries with multiple replicas and many associated VNets.
+If you enable [regional endpoints](container-registry-geo-replication#regional-endpoints-of-a-geo-replicated-registry), each geo-replica gets a dedicated login server URL (`myregistry.<region>.geo.azurecr.io`). For registries with private endpoints, this allocates one additional private IP per geo-replica for each private endpoint. Evaluate your subnet capacity before enabling this feature on registries with multiple replicas and many associated virtual networks.
 
 First, run [az network private-endpoint show](/en-us/cli/azure/network/private-endpoint#az-network-private-endpoint-show) to query the private endpoint for the network interface ID:
 
@@ -252,7 +252,7 @@ DATA_ENDPOINT_FQDN=$(az network nic show \
 
 #### Additional endpoints for geo-replicas
 
-If your registry is [geo-replicated](container-registry-geo-replication), query for the additional data endpoint for each registry replica. If you also enabled [regional endpoints](container-registry-geo-replication#regional-endpoints-of-a-geo-replicated-registry-preview), query for the regional endpoint private IP as well.
+If your registry is [geo-replicated](container-registry-geo-replication), query for the extra data endpoint for each registry replica. If you also enabled [regional endpoints](container-registry-geo-replication#regional-endpoints-of-a-geo-replicated-registry), query for the regional endpoint private IP as well.
 
 For example, querying the data endpoint in the *eastus* region:
 
@@ -269,7 +269,7 @@ GEO_REPLICA_DATA_ENDPOINT_FQDN=$(az network nic show \
   --output tsv)
 ```
 
-If [regional endpoints](container-registry-geo-replication#regional-endpoints-of-a-geo-replicated-registry-preview) are enabled, also query the regional endpoint for each replica:
+If [regional endpoints](container-registry-geo-replication#regional-endpoints-of-a-geo-replicated-registry) are enabled, also query the regional endpoint for each replica:
 
 ```azurecli
 GEO_REPLICA_REGIONAL_ENDPOINT_PRIVATE_IP=$(az network nic show \
@@ -478,7 +478,7 @@ If you create private endpoints in several regions to enable high availability, 
 
 ### Manually configure DNS records
 
-For some scenarios, you might need to manually configure DNS records in a private zone instead of using the Azure-provided private zone. Be sure to create records for the registry endpoint, the registry's data endpoint, and the data endpoint for any additional regional replica. If [regional endpoints](container-registry-geo-replication#regional-endpoints-of-a-geo-replicated-registry-preview) are enabled, also create records for each regional endpoint (`<registry-name>.<region>.geo.azurecr.io`). If you don't configure all records, the registry might be unreachable.
+For some scenarios, you might need to manually configure DNS records in a private zone instead of using the Azure-provided private zone. Be sure to create records for the registry endpoint, the registry's data endpoint, and the data endpoint for any additional regional replica. If [regional endpoints](container-registry-geo-replication#regional-endpoints-of-a-geo-replicated-registry) are enabled, also create records for each regional endpoint (`<registry-name>.<region>.geo.azurecr.io`). If you don't configure all records, the registry might be unreachable.
 
 Important
 
