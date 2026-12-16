@@ -39,7 +39,6 @@ Before you configure a mixed MIG node pool, make sure you have the following pre
 ## Limitations
 
 - Node pools with `AzureContainerLinux` and `Windows` OS SKUs aren't currently supported with this feature.
-- This feature doesn't currently support autoscaling of MIG nodes with mixed strategy by using [AKS cluster autoscaler](cluster-autoscaler-overview).
 - A mixed strategy configuration must satisfy the GPU's partitioning capacity and placement constraints.
 - You can't change the profile configuration after MIG node pool creation. Create a replacement pool to change the layout or stop using MIG. Don't try to disable MIG by updating the strategy to `None`.
 
