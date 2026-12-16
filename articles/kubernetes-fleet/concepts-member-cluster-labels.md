@@ -50,18 +50,19 @@ A member cluster can have multiple labels, so you can select it in different way
 
 A label selector matches clusters by their label keys and values. For example, a selector for `environment=production` selects members with that label. Adding a requirement for `team=payments` narrows the selection to production clusters owned by the payments team.
 
-Use labels for the following management tasks:
+Use labels to select multiple clusters for the following management tasks:
 
-- **Update orchestration:** Select clusters for stages and groups in an update strategy. For more information, see [Group clusters using member labels](concepts-update-orchestration#group-clusters-by-using-member-labels).
-- **Cross-cluster network membership:** Set member labels to control whether a cluster is a member of a cross-cluster network. For more information, see [Configure and use cross-cluster networking](howto-configure-use-cross-cluster-networking).
-- **Resource placement:** Select the member clusters that receive Kubernetes resources. For more information, see [Resource placement](concepts-resource-placement).
-- **Staged resource rollouts:** Select clusters for each rollout stage for a resource placement. For more information, see [Resource placement rollout strategies](concepts-rollout-strategy).
+- **Update orchestration:** determine the stage and group in an update strategy where a cluster is placed. For more information, see [Group clusters using member labels](concepts-update-orchestration#group-clusters-by-using-member-labels).
+- **Cross-cluster network membership:** control when a cluster is a member of a cross-cluster network. For more information, see [Configure and use cross-cluster networking](howto-configure-use-cross-cluster-networking).
+- **Resource placement:** use labels in placement policies to determine which clusters receive Kubernetes resources. For more information, see [Resource placement](concepts-resource-placement).
+- **Staged resource rollouts:** determine the stage in an staged resource rollout run where a cluster is placed. For more information, see [Resource placement rollout strategies](concepts-rollout-strategy).
+- **Identity binding management:** define the clusters on which an Identity Binding will be created. For more information, see [Identity binding management with Fleet Manager](concepts-fleet-identity-binding).
 
 For rollouts and strategies, labels don't define an execution order by themselves. Configure the order in your update or rollout strategy, and use labels to identify the clusters in each stage. For example, place clusters labeled `update-ring=canary` in an earlier stage and clusters labeled `update-ring=production` in a later stage.
 
 ## Label synchronization with the hub cluster
 
-For fleets with a hub cluster, custom member labels are synchronized between the Azure member resource and the corresponding `MemberCluster` custom resource. Labels you apply through the Azure CLI, portal, or ARM templates are replicated to the `MemberCluster` resource on the hub. You can't manage labels on the `MemberCluster` resource on the hub cluster directly.
+For Fleet Manager with a hub cluster, custom member labels are synchronized between the Azure member resource and the corresponding `MemberCluster` custom resource. Labels you apply through the Azure CLI, portal, or ARM templates are replicated to the `MemberCluster` resource on the hub. You can't manage labels on the `MemberCluster` resource on the hub cluster directly.
 
 ## Managing member cluster labels
 

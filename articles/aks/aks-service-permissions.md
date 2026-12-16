@@ -23,8 +23,74 @@ The following permissions are needed by the identity creating and operating the 
 | `Microsoft.Network/applicationGateways/read``Microsoft.Network/applicationGateways/write``Microsoft.Network/virtualNetworks/subnets/join/action` | Required to configure application gateways and join the subnet. |
 | `Microsoft.Network/virtualNetworks/subnets/join/action` | Required to configure the Network Security Group for the subnet when using a custom VNET. |
 | `Microsoft.Network/publicIPAddresses/join/action``Microsoft.Network/publicIPPrefixes/join/action` | Required to configure the outbound public IPs on the Standard Load Balancer. |
-| `Microsoft.OperationalInsights/workspaces/sharedkeys/read``Microsoft.OperationalInsights/workspaces/read``Microsoft.OperationsManagement/solutions/write``Microsoft.OperationsManagement/solutions/read``Microsoft.ManagedIdentity/userAssignedIdentities/assign/action` | Required to create and update Log Analytics workspaces and Azure monitoring for containers. |
+| `Microsoft.OperationalInsights/workspaces/sharedKeys/action``Microsoft.OperationalInsights/workspaces/read``Microsoft.OperationsManagement/solutions/write``Microsoft.OperationsManagement/solutions/read``Microsoft.ManagedIdentity/userAssignedIdentities/assign/action` | Required to create and update Log Analytics workspaces and Azure monitoring for containers. See Linked workspace permissions. |
 | `Microsoft.Network/virtualNetworks/joinLoadBalancer/action` | Required to configure the IP-based Load Balancer Backend Pools. |
+
+### Linked workspace permissions
+
+Azure Resource Manager (ARM) checks for `Microsoft.OperationalInsights/workspaces/sharedKeys/action` when an AKS managed-cluster create or update request includes a Log Analytics workspace reference in one of these profiles:
+
+- Container Insights: the `addonProfiles.omsagent` add-on profile.
+- Defender for Containers: the `securityProfile.defender` security profile.
+- Legacy Defender configuration: the `securityProfile.azureDefender` security profile.
+
+This requirement also applies to Kubernetes-version upgrades submitted as managed-cluster create-or-update requests that include these workspace references, even when the workspace reference is unchanged. These requests are authorized through `Microsoft.ContainerService/managedClusters/write`.
+
+Assign an appropriate role containing `Microsoft.OperationalInsights/workspaces/sharedKeys/action` to the user, service principal, or managed identity submitting the request. Use the specific linked Log Analytics workspace as the recommended least-privilege scope. An applicable role assignment inherited from a parent scope can also satisfy the check. Permissions granted only on the AKS cluster don't grant access to the linked workspace.
+
+`Microsoft.OperationalInsights/workspaces/sharedKeys/read` alone isn't sufficient. This requirement applies to the identity submitting the request, not the cluster or kubelet identity. The other permissions in the preceding table still apply as relevant to your configuration.
+
+If the linked-workspace authorization check fails, ARM can return `403 LinkedAuthorizationFailed` before AKS begins processing the operation.
+
+#### Example: grant access at workspace scope
+
+The following Bash example creates a custom role containing only `Microsoft.OperationalInsights/workspaces/sharedKeys/action` and assigns it at the linked workspace's resource scope. It supplements the caller's existing AKS and workspace permissions; it isn't a complete AKS operator role.
+
+Ask your identity or security administrator to approve the grant and run the example if you don't have the required Azure RBAC permissions. Creating this custom role requires `Microsoft.Authorization/roleDefinitions/write` on the workspace's resource group, and assigning it requires `Microsoft.Authorization/roleAssignments/write` on the workspace or an inherited parent scope. Kubernetes cluster-admin access alone doesn't grant these permissions. For more information, see [Create custom roles using Azure CLI](/en-us/azure/role-based-access-control/custom-roles-cli) and [Assign Azure roles using Azure CLI](/en-us/azure/role-based-access-control/role-assignments-cli).
+
+Before running the commands, sign in to Azure CLI in the workspace's tenant and replace the placeholders:
+
+- Use the workspace identified in the `LinkedAuthorizationFailed` error or the cluster's monitoring configuration. Its subscription and resource group can differ from those of the AKS cluster.
+- Set `callerObjectId` to the Microsoft Entra object ID of the identity submitting the AKS create, update, or upgrade request, not the administrator making this role assignment. For a service principal, use its object ID, not its application (client) ID. For a managed identity, use its principal ID.
+- Set `callerPrincipalType` to `User` for a user or `ServicePrincipal` for a service principal or managed identity.
+- Choose a custom role name that is unique in your tenant. If an approved role already contains this action and is available for assignment to the workspace, set `roleId` to its ID and skip `az role definition create`.
+
+```azurecli
+set -e
+
+workspaceSubscriptionId="<workspace-subscription-id>"
+workspaceResourceGroup="<workspace-resource-group>"
+workspaceName="<workspace-name>"
+callerObjectId="<aks-request-caller-object-id>"
+callerPrincipalType="User"
+roleName="AKS Linked Workspace Shared Key Access"
+
+workspaceId="/subscriptions/$workspaceSubscriptionId/resourceGroups/$workspaceResourceGroup/providers/Microsoft.OperationalInsights/workspaces/$workspaceName"
+
+roleId=$(az role definition create \
+  --subscription "$workspaceSubscriptionId" \
+  --role-definition "{
+    \"Name\": \"$roleName\",
+    \"Description\": \"Access shared keys for an AKS-linked Log Analytics workspace.\",
+    \"Actions\": [\"Microsoft.OperationalInsights/workspaces/sharedKeys/action\"],
+    \"NotActions\": [],
+    \"AssignableScopes\": [\"/subscriptions/$workspaceSubscriptionId/resourceGroups/$workspaceResourceGroup\"]
+  }" \
+  --query name --output tsv)
+
+az role assignment create \
+  --subscription "$workspaceSubscriptionId" \
+  --assignee-object-id "$callerObjectId" \
+  --assignee-principal-type "$callerPrincipalType" \
+  --role "$roleId" \
+  --scope "$workspaceId" \
+  --query "{principalId:principalId, roleDefinitionId:roleDefinitionId, scope:scope}" \
+  --output json
+```
+
+`AssignableScopes` makes the role available within the workspace's resource group; it doesn't grant access to that resource group. The role assignment's `--scope "$workspaceId"` limits this grant to the single workspace. Check that the returned `principalId` and `scope` match the intended AKS caller and workspace.
+
+This permission allows access to workspace keys, so grant it only to an approved identity. Role definitions and assignments can take time to propagate. If the new role isn't immediately available, retry the assignment after propagation, then retry the AKS operation.
 
 ## AKS cluster identity permissions
 
