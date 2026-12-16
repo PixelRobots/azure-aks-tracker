@@ -23,6 +23,22 @@ az account show
 
 If you see an error such as `cli.azext_connectedk8s.custom: Failed to download and install kubectl`, run `az aks install-cli --install-location ~/.azure/kubectl-client/kubectl` before trying to run `az connectedk8s connect` again. This command installs the kubectl client, which is required for the command to work.
 
+## Inspect an existing Arc connection
+
+Verify that you can read the intended Azure resource:
+
+```azurecli
+az connectedk8s show --resource-group "<resource-group>" --name "<cluster-name>" --query "{id:id,provisioningState:provisioningState,connectivityStatus:connectivityStatus}" --output yaml
+```
+
+Record unexpected provisioning or connectivity states. To inspect Arc agent pods, including container readiness, restarts, and image-pull failures, continue to Azure Arc agents.
+
+To run diagnostic checks and collect troubleshooting logs, follow [Diagnose connection issues](diagnose-connection-issues):
+
+```azurecli
+az connectedk8s troubleshoot --resource-group "<resource-group>" --name "<cluster-name>"
+```
+
 ## Azure Arc agents
 
 All [agents for Azure Arc-enabled Kubernetes](conceptual-agent-overview) are deployed as pods in the `azure-arc` namespace. All pods should be running and passing their health checks.

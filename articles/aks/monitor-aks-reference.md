@@ -289,12 +289,14 @@ The following table lists the metrics available for the Microsoft.Compute/virtua
 | **Data Disk Max Burst IOPS**Maximum IOPS Data Disk can achieve with bursting | `Data Disk Max Burst IOPS` | No | Count | Average | `LUN` | PT1M | Yes |
 | **Data Disk Queue Depth**Data Disk Queue Depth(or Queue Length) | `Data Disk Queue Depth` | No | Count | Average | `LUN` | PT1M | Yes |
 | **Data Disk Read Bytes/Sec**Bytes/Sec read from a single disk during monitoring period | `Data Disk Read Bytes/sec` | No | BytesPerSecond | Average | `LUN` | PT1M | Yes |
+| **Data Disk Read Latency**Average time to complete each read IO during monitoring period for Data Disk. Values are in milliseconds. | `Data Disk Read Latency` | No | Milliseconds | Average | `LUN` | PT1M | Yes |
 | **Data Disk Read Operations/Sec**Read IOPS from a single disk during monitoring period | `Data Disk Read Operations/Sec` | No | CountPerSecond | Average | `LUN` | PT1M | Yes |
 | **Data Disk Target Bandwidth**Baseline bytes per second throughput Data Disk can achieve without bursting | `Data Disk Target Bandwidth` | No | Count | Average | `LUN` | PT1M | Yes |
 | **Data Disk Target IOPS**Baseline IOPS Data Disk can achieve without bursting | `Data Disk Target IOPS` | No | Count | Average | `LUN` | PT1M | Yes |
 | **Data Disk Used Burst BPS Credits Percentage**Percentage of Data Disk burst bandwidth credits used so far | `Data Disk Used Burst BPS Credits Percentage` | No | Percent | Average | `LUN` | PT1M | Yes |
 | **Data Disk Used Burst IO Credits Percentage**Percentage of Data Disk burst I/O credits used so far | `Data Disk Used Burst IO Credits Percentage` | No | Percent | Average | `LUN` | PT1M | Yes |
 | **Data Disk Write Bytes/Sec**Bytes/Sec written to a single disk during monitoring period | `Data Disk Write Bytes/sec` | No | BytesPerSecond | Average | `LUN` | PT1M | Yes |
+| **Data Disk Write Latency**Average time to complete each write IO during monitoring period for Data Disk. Values are in milliseconds. | `Data Disk Write Latency` | No | Milliseconds | Average | `LUN` | PT1M | Yes |
 | **Data Disk Write Operations/Sec**Write IOPS from a single disk during monitoring period | `Data Disk Write Operations/Sec` | No | CountPerSecond | Average | `LUN` | PT1M | Yes |
 | **Disk Read Bytes**Bytes read from disk during monitoring period | `Disk Read Bytes` | No | Bytes | Total (Sum) | &lt;none&gt; | PT1M | Yes |
 | **Disk Read Operations/Sec**Disk Read IOPS | `Disk Read Operations/Sec` | No | CountPerSecond | Average | &lt;none&gt; | PT1M | Yes |
@@ -313,12 +315,14 @@ The following table lists the metrics available for the Microsoft.Compute/virtua
 | **OS Disk Max Burst IOPS**Maximum IOPS OS Disk can achieve with bursting | `OS Disk Max Burst IOPS` | No | Count | Average | `LUN` | PT1M | Yes |
 | **OS Disk Queue Depth**OS Disk Queue Depth(or Queue Length) | `OS Disk Queue Depth` | No | Count | Average | &lt;none&gt; | PT1M | Yes |
 | **OS Disk Read Bytes/Sec**Bytes/Sec read from a single disk during monitoring period for OS disk | `OS Disk Read Bytes/sec` | No | BytesPerSecond | Average | &lt;none&gt; | PT1M | Yes |
+| **OS Disk Read Latency**Average time to complete each read IO during monitoring period for OS Disk. Values are in milliseconds. | `OS Disk Read Latency` | No | Milliseconds | Average | &lt;none&gt; | PT1M | Yes |
 | **OS Disk Read Operations/Sec**Read IOPS from a single disk during monitoring period for OS disk | `OS Disk Read Operations/Sec` | No | CountPerSecond | Average | &lt;none&gt; | PT1M | Yes |
 | **OS Disk Target Bandwidth**Baseline bytes per second throughput OS Disk can achieve without bursting | `OS Disk Target Bandwidth` | No | Count | Average | `LUN` | PT1M | Yes |
 | **OS Disk Target IOPS**Baseline IOPS OS Disk can achieve without bursting | `OS Disk Target IOPS` | No | Count | Average | `LUN` | PT1M | Yes |
 | **OS Disk Used Burst BPS Credits Percentage**Percentage of OS Disk burst bandwidth credits used so far | `OS Disk Used Burst BPS Credits Percentage` | No | Percent | Average | `LUN` | PT1M | Yes |
 | **OS Disk Used Burst IO Credits Percentage**Percentage of OS Disk burst I/O credits used so far | `OS Disk Used Burst IO Credits Percentage` | No | Percent | Average | `LUN` | PT1M | Yes |
 | **OS Disk Write Bytes/Sec**Bytes/Sec written to a single disk during monitoring period for OS disk | `OS Disk Write Bytes/sec` | No | BytesPerSecond | Average | &lt;none&gt; | PT1M | Yes |
+| **OS Disk Write Latency**Average time to complete each write IO during monitoring period for OS Disk. Values are in milliseconds. | `OS Disk Write Latency` | No | Milliseconds | Average | &lt;none&gt; | PT1M | Yes |
 | **OS Disk Write Operations/Sec**Write IOPS from a single disk during monitoring period for OS disk | `OS Disk Write Operations/Sec` | No | CountPerSecond | Average | &lt;none&gt; | PT1M | Yes |
 | **Outbound Flows**Outbound Flows are number of current flows in the outbound direction (traffic going out of the VM) | `Outbound Flows` | No | Count | Average | &lt;none&gt; | PT1M | Yes |
 | **Outbound Flows Maximum Creation Rate**The maximum creation rate of outbound flows (traffic going out of the VM) | `Outbound Flows Maximum Creation Rate` | No | CountPerSecond | Average | &lt;none&gt; | PT1M | Yes |
@@ -327,7 +331,7 @@ The following table lists the metrics available for the Microsoft.Compute/virtua
 | **Premium Data Disk Cache Read Miss**Premium Data Disk Cache Read Miss | `Premium Data Disk Cache Read Miss` | No | Percent | Average | `LUN` | PT1M | Yes |
 | **Premium OS Disk Cache Read Hit**Premium OS Disk Cache Read Hit | `Premium OS Disk Cache Read Hit` | No | Percent | Average | &lt;none&gt; | PT1M | Yes |
 | **Premium OS Disk Cache Read Miss**Premium OS Disk Cache Read Miss | `Premium OS Disk Cache Read Miss` | No | Percent | Average | &lt;none&gt; | PT1M | Yes |
-| **Temp Disk Latency (Preview)**Average time to complete each IO during monitoring period for Temp Disk. Values are in milliseconds. | `Temp Disk Latency` | No | Milliseconds | Average | &lt;none&gt; | PT1M | Yes |
+| **Temp Disk Latency**Average time to complete each IO during monitoring period for Temp Disk. Values are in milliseconds. | `Temp Disk Latency` | No | Milliseconds | Average | &lt;none&gt; | PT1M | Yes |
 | **Temp Disk Queue Depth**Temp Disk Queue Depth(or Queue Length). | `Temp Disk Queue Depth` | No | Count | Average | &lt;none&gt; | PT1M | Yes |
 | **Temp Disk Read Bytes/Sec**Bytes/Sec read from a single disk during monitoring period for Temp Disk. | `Temp Disk Read Bytes/sec` | No | BytesPerSecond | Average | &lt;none&gt; | PT1M | Yes |
 | **Temp Disk Read Operations/Sec**Read IOPS from a single disk during monitoring period for Temp Disk. | `Temp Disk Read Operations/Sec` | No | CountPerSecond | Average | &lt;none&gt; | PT1M | Yes |
@@ -374,12 +378,14 @@ The following table lists the metrics available for the Microsoft.Compute/virtua
 | **Data Disk Max Burst IOPS**Maximum IOPS Data Disk can achieve with bursting | `Data Disk Max Burst IOPS` | No | Count | Average | `LUN`, `VMName` | PT1M | Yes |
 | **Data Disk Queue Depth**Data Disk Queue Depth(or Queue Length) | `Data Disk Queue Depth` | No | Count | Average | `LUN`, `VMName` | PT1M | Yes |
 | **Data Disk Read Bytes/Sec**Bytes/Sec read from a single disk during monitoring period | `Data Disk Read Bytes/sec` | No | BytesPerSecond | Average | `LUN`, `VMName` | PT1M | Yes |
+| **Data Disk Read Latency**Average time to complete each read IO during monitoring period for Data Disk. Values are in milliseconds. | `Data Disk Read Latency` | No | Milliseconds | Average | `LUN`, `VMName` | PT1M | Yes |
 | **Data Disk Read Operations/Sec**Read IOPS from a single disk during monitoring period | `Data Disk Read Operations/Sec` | No | CountPerSecond | Average | `LUN`, `VMName` | PT1M | Yes |
 | **Data Disk Target Bandwidth**Baseline bytes per second throughput Data Disk can achieve without bursting | `Data Disk Target Bandwidth` | No | Count | Average | `LUN`, `VMName` | PT1M | Yes |
 | **Data Disk Target IOPS**Baseline IOPS Data Disk can achieve without bursting | `Data Disk Target IOPS` | No | Count | Average | `LUN`, `VMName` | PT1M | Yes |
 | **Data Disk Used Burst BPS Credits Percentage**Percentage of Data Disk burst bandwidth credits used so far | `Data Disk Used Burst BPS Credits Percentage` | No | Percent | Average | `LUN`, `VMName` | PT1M | Yes |
 | **Data Disk Used Burst IO Credits Percentage**Percentage of Data Disk burst I/O credits used so far | `Data Disk Used Burst IO Credits Percentage` | No | Percent | Average | `LUN`, `VMName` | PT1M | Yes |
 | **Data Disk Write Bytes/Sec**Bytes/Sec written to a single disk during monitoring period | `Data Disk Write Bytes/sec` | No | BytesPerSecond | Average | `LUN`, `VMName` | PT1M | Yes |
+| **Data Disk Write Latency**Average time to complete each write IO during monitoring period for Data Disk. Values are in milliseconds. | `Data Disk Write Latency` | No | Milliseconds | Average | `LUN`, `VMName` | PT1M | Yes |
 | **Data Disk Write Operations/Sec**Write IOPS from a single disk during monitoring period | `Data Disk Write Operations/Sec` | No | CountPerSecond | Average | `LUN`, `VMName` | PT1M | Yes |
 | **Disk Read Bytes**Bytes read from disk during monitoring period | `Disk Read Bytes` | No | Bytes | Total (Sum) | `VMName` | PT1M | Yes |
 | **Disk Read Operations/Sec**Disk Read IOPS | `Disk Read Operations/Sec` | No | CountPerSecond | Average | `VMName` | PT1M | Yes |
@@ -398,12 +404,14 @@ The following table lists the metrics available for the Microsoft.Compute/virtua
 | **OS Disk Max Burst IOPS**Maximum IOPS OS Disk can achieve with bursting | `OS Disk Max Burst IOPS` | No | Count | Average | `LUN`, `VMName` | PT1M | Yes |
 | **OS Disk Queue Depth**OS Disk Queue Depth(or Queue Length) | `OS Disk Queue Depth` | No | Count | Average | `VMName` | PT1M | Yes |
 | **OS Disk Read Bytes/Sec**Bytes/Sec read from a single disk during monitoring period for OS disk | `OS Disk Read Bytes/sec` | No | BytesPerSecond | Average | `VMName` | PT1M | Yes |
+| **OS Disk Read Latency**Average time to complete each read IO during monitoring period for OS Disk. Values are in milliseconds. | `OS Disk Read Latency` | No | Milliseconds | Average | `VMName` | PT1M | Yes |
 | **OS Disk Read Operations/Sec**Read IOPS from a single disk during monitoring period for OS disk | `OS Disk Read Operations/Sec` | No | CountPerSecond | Average | `VMName` | PT1M | Yes |
 | **OS Disk Target Bandwidth**Baseline bytes per second throughput OS Disk can achieve without bursting | `OS Disk Target Bandwidth` | No | Count | Average | `LUN`, `VMName` | PT1M | Yes |
 | **OS Disk Target IOPS**Baseline IOPS OS Disk can achieve without bursting | `OS Disk Target IOPS` | No | Count | Average | `LUN`, `VMName` | PT1M | Yes |
 | **OS Disk Used Burst BPS Credits Percentage**Percentage of OS Disk burst bandwidth credits used so far | `OS Disk Used Burst BPS Credits Percentage` | No | Percent | Average | `LUN`, `VMName` | PT1M | Yes |
 | **OS Disk Used Burst IO Credits Percentage**Percentage of OS Disk burst I/O credits used so far | `OS Disk Used Burst IO Credits Percentage` | No | Percent | Average | `LUN`, `VMName` | PT1M | Yes |
 | **OS Disk Write Bytes/Sec**Bytes/Sec written to a single disk during monitoring period for OS disk | `OS Disk Write Bytes/sec` | No | BytesPerSecond | Average | `VMName` | PT1M | Yes |
+| **OS Disk Write Latency**Average time to complete each write IO during monitoring period for OS Disk. Values are in milliseconds. | `OS Disk Write Latency` | No | Milliseconds | Average | `VMName` | PT1M | Yes |
 | **OS Disk Write Operations/Sec**Write IOPS from a single disk during monitoring period for OS disk | `OS Disk Write Operations/Sec` | No | CountPerSecond | Average | `VMName` | PT1M | Yes |
 | **Outbound Flows**Outbound Flows are number of current flows in the outbound direction (traffic going out of the VM) | `Outbound Flows` | No | Count | Average | `VMName` | PT1M | Yes |
 | **Outbound Flows Maximum Creation Rate**The maximum creation rate of outbound flows (traffic going out of the VM) | `Outbound Flows Maximum Creation Rate` | No | CountPerSecond | Average | `VMName` | PT1M | Yes |
@@ -412,7 +420,7 @@ The following table lists the metrics available for the Microsoft.Compute/virtua
 | **Premium Data Disk Cache Read Miss**Premium Data Disk Cache Read Miss | `Premium Data Disk Cache Read Miss` | No | Percent | Average | `LUN`, `VMName` | PT1M | Yes |
 | **Premium OS Disk Cache Read Hit**Premium OS Disk Cache Read Hit | `Premium OS Disk Cache Read Hit` | No | Percent | Average | `VMName` | PT1M | Yes |
 | **Premium OS Disk Cache Read Miss**Premium OS Disk Cache Read Miss | `Premium OS Disk Cache Read Miss` | No | Percent | Average | `VMName` | PT1M | Yes |
-| **Temp Disk Latency (Preview)**Average time to complete each IO during monitoring period for Temp Disk. Values are in milliseconds. | `Temp Disk Latency` | No | Milliseconds | Average | `VMName` | PT1M | Yes |
+| **Temp Disk Latency**Average time to complete each IO during monitoring period for Temp Disk. Values are in milliseconds. | `Temp Disk Latency` | No | Milliseconds | Average | `VMName` | PT1M | Yes |
 | **Temp Disk Queue Depth**Temp Disk Queue Depth(or Queue Length). | `Temp Disk Queue Depth` | No | Count | Average | `VMName` | PT1M | Yes |
 | **Temp Disk Read Bytes/Sec**Bytes/Sec read from a single disk during monitoring period for Temp Disk. | `Temp Disk Read Bytes/sec` | No | BytesPerSecond | Average | `VMName` | PT1M | Yes |
 | **Temp Disk Read Operations/Sec**Read IOPS from a single disk during monitoring period for Temp Disk. | `Temp Disk Read Operations/Sec` | No | CountPerSecond | Average | `VMName` | PT1M | Yes |
@@ -459,12 +467,14 @@ The following table lists the metrics available for the Microsoft.Compute/virtua
 | **Data Disk Max Burst IOPS**Maximum IOPS Data Disk can achieve with bursting | `Data Disk Max Burst IOPS` | No | Count | Average | `LUN` | PT1M | Yes |
 | **Data Disk Queue Depth**Data Disk Queue Depth(or Queue Length) | `Data Disk Queue Depth` | No | Count | Average | `LUN` | PT1M | Yes |
 | **Data Disk Read Bytes/Sec**Bytes/Sec read from a single disk during monitoring period | `Data Disk Read Bytes/sec` | No | BytesPerSecond | Average | `LUN` | PT1M | Yes |
+| **Data Disk Read Latency**Average time to complete each read IO during monitoring period for Data Disk. Values are in milliseconds. | `Data Disk Read Latency` | No | Milliseconds | Average | `LUN` | PT1M | Yes |
 | **Data Disk Read Operations/Sec**Read IOPS from a single disk during monitoring period | `Data Disk Read Operations/Sec` | No | CountPerSecond | Average | `LUN` | PT1M | Yes |
 | **Data Disk Target Bandwidth**Baseline bytes per second throughput Data Disk can achieve without bursting | `Data Disk Target Bandwidth` | No | Count | Average | `LUN` | PT1M | Yes |
 | **Data Disk Target IOPS**Baseline IOPS Data Disk can achieve without bursting | `Data Disk Target IOPS` | No | Count | Average | `LUN` | PT1M | Yes |
 | **Data Disk Used Burst BPS Credits Percentage**Percentage of Data Disk burst bandwidth credits used so far | `Data Disk Used Burst BPS Credits Percentage` | No | Percent | Average | `LUN` | PT1M | Yes |
 | **Data Disk Used Burst IO Credits Percentage**Percentage of Data Disk burst I/O credits used so far | `Data Disk Used Burst IO Credits Percentage` | No | Percent | Average | `LUN` | PT1M | Yes |
 | **Data Disk Write Bytes/Sec**Bytes/Sec written to a single disk during monitoring period | `Data Disk Write Bytes/sec` | No | BytesPerSecond | Average | `LUN` | PT1M | Yes |
+| **Data Disk Write Latency**Average time to complete each write IO during monitoring period for Data Disk. Values are in milliseconds. | `Data Disk Write Latency` | No | Milliseconds | Average | `LUN` | PT1M | Yes |
 | **Data Disk Write Operations/Sec**Write IOPS from a single disk during monitoring period | `Data Disk Write Operations/Sec` | No | CountPerSecond | Average | `LUN` | PT1M | Yes |
 | **Disk Read Bytes**Bytes read from disk during monitoring period | `Disk Read Bytes` | No | Bytes | Total (Sum) | &lt;none&gt; | PT1M | Yes |
 | **Disk Read Operations/Sec**Disk Read IOPS | `Disk Read Operations/Sec` | No | CountPerSecond | Average | &lt;none&gt; | PT1M | Yes |
@@ -483,12 +493,14 @@ The following table lists the metrics available for the Microsoft.Compute/virtua
 | **OS Disk Max Burst IOPS**Maximum IOPS OS Disk can achieve with bursting | `OS Disk Max Burst IOPS` | No | Count | Average | `LUN` | PT1M | Yes |
 | **OS Disk Queue Depth**OS Disk Queue Depth(or Queue Length) | `OS Disk Queue Depth` | No | Count | Average | &lt;none&gt; | PT1M | Yes |
 | **OS Disk Read Bytes/Sec**Bytes/Sec read from a single disk during monitoring period for OS disk | `OS Disk Read Bytes/sec` | No | BytesPerSecond | Average | &lt;none&gt; | PT1M | Yes |
+| **OS Disk Read Latency**Average time to complete each read IO during monitoring period for OS Disk. Values are in milliseconds. | `OS Disk Read Latency` | No | Milliseconds | Average | &lt;none&gt; | PT1M | Yes |
 | **OS Disk Read Operations/Sec**Read IOPS from a single disk during monitoring period for OS disk | `OS Disk Read Operations/Sec` | No | CountPerSecond | Average | &lt;none&gt; | PT1M | Yes |
 | **OS Disk Target Bandwidth**Baseline bytes per second throughput OS Disk can achieve without bursting | `OS Disk Target Bandwidth` | No | Count | Average | `LUN` | PT1M | Yes |
 | **OS Disk Target IOPS**Baseline IOPS OS Disk can achieve without bursting | `OS Disk Target IOPS` | No | Count | Average | `LUN` | PT1M | Yes |
 | **OS Disk Used Burst BPS Credits Percentage**Percentage of OS Disk burst bandwidth credits used so far | `OS Disk Used Burst BPS Credits Percentage` | No | Percent | Average | `LUN` | PT1M | Yes |
 | **OS Disk Used Burst IO Credits Percentage**Percentage of OS Disk burst I/O credits used so far | `OS Disk Used Burst IO Credits Percentage` | No | Percent | Average | `LUN` | PT1M | Yes |
 | **OS Disk Write Bytes/Sec**Bytes/Sec written to a single disk during monitoring period for OS disk | `OS Disk Write Bytes/sec` | No | BytesPerSecond | Average | &lt;none&gt; | PT1M | Yes |
+| **OS Disk Write Latency**Average time to complete each write IO during monitoring period for OS Disk. Values are in milliseconds. | `OS Disk Write Latency` | No | Milliseconds | Average | &lt;none&gt; | PT1M | Yes |
 | **OS Disk Write Operations/Sec**Write IOPS from a single disk during monitoring period for OS disk | `OS Disk Write Operations/Sec` | No | CountPerSecond | Average | &lt;none&gt; | PT1M | Yes |
 | **Outbound Flows**Outbound Flows are number of current flows in the outbound direction (traffic going out of the VM) | `Outbound Flows` | No | Count | Average | &lt;none&gt; | PT1M | Yes |
 | **Outbound Flows Maximum Creation Rate**The maximum creation rate of outbound flows (traffic going out of the VM) | `Outbound Flows Maximum Creation Rate` | No | CountPerSecond | Average | &lt;none&gt; | PT1M | Yes |
@@ -497,7 +509,7 @@ The following table lists the metrics available for the Microsoft.Compute/virtua
 | **Premium Data Disk Cache Read Miss**Premium Data Disk Cache Read Miss | `Premium Data Disk Cache Read Miss` | No | Percent | Average | `LUN` | PT1M | Yes |
 | **Premium OS Disk Cache Read Hit**Premium OS Disk Cache Read Hit | `Premium OS Disk Cache Read Hit` | No | Percent | Average | &lt;none&gt; | PT1M | Yes |
 | **Premium OS Disk Cache Read Miss**Premium OS Disk Cache Read Miss | `Premium OS Disk Cache Read Miss` | No | Percent | Average | &lt;none&gt; | PT1M | Yes |
-| **Temp Disk Latency (Preview)**Average time to complete each IO during monitoring period for Temp Disk. Values are in milliseconds. | `Temp Disk Latency` | No | Milliseconds | Average | &lt;none&gt; | PT1M | Yes |
+| **Temp Disk Latency**Average time to complete each IO during monitoring period for Temp Disk. Values are in milliseconds. | `Temp Disk Latency` | No | Milliseconds | Average | &lt;none&gt; | PT1M | Yes |
 | **Temp Disk Queue Depth**Temp Disk Queue Depth(or Queue Length). | `Temp Disk Queue Depth` | No | Count | Average | &lt;none&gt; | PT1M | Yes |
 | **Temp Disk Read Bytes/Sec**Bytes/Sec read from a single disk during monitoring period for Temp Disk. | `Temp Disk Read Bytes/sec` | No | BytesPerSecond | Average | &lt;none&gt; | PT1M | Yes |
 | **Temp Disk Read Operations/Sec**Read IOPS from a single disk during monitoring period for Temp Disk. | `Temp Disk Read Operations/Sec` | No | CountPerSecond | Average | &lt;none&gt; | PT1M | Yes |

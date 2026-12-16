@@ -327,7 +327,7 @@ Create a dedicated storage account and identity for this example. The broker use
 
 ## Install the Pod snapshot cluster extension
 
-Use Pod snapshot extension version `0.1.1` or later. The create command doesn't pin a version and uses the service-offered version with automatic upgrades enabled by default.
+Use Pod snapshot extension version `0.1.2-4` or later. The create command doesn't pin a version and uses the service-offered version with automatic upgrades enabled by default.
 
 You can install the Pod snapshot cluster extension and the Agent Sandbox cluster extension in either order. The Pod snapshot manager detects the Sandbox API when it becomes available, including after the manager starts, without requiring a restart. The Agent Sandbox cluster extension isn't required to capture and restore raw Pods.
 
@@ -359,7 +359,7 @@ You can install the Pod snapshot cluster extension and the Agent Sandbox cluster
       --query '{type:extensionType,state:provisioningState,version:currentVersion}'
     ```
 
-    Continue only after `state` is `Succeeded` and `version` is `0.1.1` or later. A successful installation of an older version doesn't meet this requirement.
+    Continue only after `state` is `Succeeded` and `version` is `0.1.2-4` or later. A successful installation of an older version doesn't meet this requirement.
 3. Wait for the manager, broker, and node workers.
 
     ```bash
@@ -1481,7 +1481,7 @@ The Workload Manager CLI extension version `1.0.0b1` doesn't expose a separate r
 
 Install the extension directly on the managed AKS cluster by using `az k8s-extension` with the cluster name and resource group resolved from the AKS runtime binding. Run these commands in the same PowerShell session as the setup steps.
 
-Use Pod snapshot extension version `0.1.1` or later. The create command doesn't pin a version and uses the service-offered version with automatic upgrades enabled by default.
+Use Pod snapshot extension version `0.1.2-4` or later. The create command doesn't pin a version and uses the service-offered version with automatic upgrades enabled by default.
 
 You can install Pod snapshot and Agent Sandbox in either order. The Pod snapshot manager detects the Sandbox API when it becomes available, including after the manager starts, without requiring a restart. Agent Sandbox isn't required to capture and restore raw Pods.
 
@@ -1518,7 +1518,7 @@ You can install Pod snapshot and Agent Sandbox in either order. The Pod snapshot
       --query '{type:extensionType,state:provisioningState,version:currentVersion}'
     ```
 
-    Continue only after `state` is `Succeeded` and `version` is `0.1.1` or later. A successful installation of an older version doesn't meet this requirement.
+    Continue only after `state` is `Succeeded` and `version` is `0.1.2-4` or later. A successful installation of an older version doesn't meet this requirement.
 4. Check the workload space again after you provision its bindings and runtime link and install Pod snapshot.
 
     ```powershell
