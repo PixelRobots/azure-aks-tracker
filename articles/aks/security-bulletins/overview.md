@@ -20,6 +20,62 @@ These updates cover security information related to the following AKS components
 - Azure Kubernetes Service Node Image (AKS Node Image)
 - Azure Kubernetes Service add-ons (AKS add-ons)
 
+## AKS-2026-0009 Kubernetes control plane vulnerabilities: kube-apiserver remote code execution and garbage collector token disclosure
+
+**Published date:** December 9, 2026
+
+### Description
+
+This security bulletin provides an update on two recently disclosed Kubernetes vulnerabilities that affect control plane components.
+
+**CVE-2026-124275: kube-apiserver remote code execution via data race (High, CVSS 8.0)**
+
+An authenticated user who can create or update a CustomResourceDefinition (CRD), and read its custom resources, might be able to run arbitrary code as the kube-apiserver process. The vulnerable code path is reached only through a CRD whose `additionalPrinterColumns[].jsonPath` uses the JSONPath `range` keyword. On any build, the same issue can also crash kube-apiserver and cause a denial of service.
+
+**CVE-2026-126533: Crafted owner references can disclose the garbage collector's service account token (High, CVSS 8.8)**
+
+An authenticated user who can create resources, and who controls Services, Pods, or Nodes, might be able to get the service account token used by the kube-controller-manager garbage collector. A crafted owner reference can redirect the garbage collector's owner lookup to a pods, services, or nodes proxy subresource. The garbage collector can read and change any resource in the cluster, including Secrets in every namespace.
+
+### References
+
+- [CVE-2026-124275](https://github.com/kubernetes/kubernetes/issues/144789)
+- [CVE-2026-126533](https://github.com/kubernetes/kubernetes/issues/144790)
+
+### Affected components
+
+# [AKS Cluster](#tab/aks-cluster)
+**Affected versions**
+
+All supported AKS Kubernetes versions
+
+### Resolutions
+
+A security patch for both CVEs is available as a hotfix for the v20260925 and v20261025 releases. The patch rollout finishes by December 10, 2026. It covers all supported AKS versions, including the following LTS versions:
+
+- AKS v1.31-akslts
+- AKS v1.32-akslts
+- AKS v1.33-akslts
+- AKS v1.34
+- AKS v1.35
+- AKS v1.36
+- AKS v1.37
+
+**No action is required.** The patch is automatically applied to your cluster during your configured or default maintenance window. Customers who need the fix immediately, outside their configured maintenance window, can trigger a cluster reconciliation by running:
+
+```bash
+az aks update \
+  --resource-group <resource-group> \
+  --name <cluster-name>
+```
+
+This command triggers an AKS cluster reconciliation without waiting for the next scheduled maintenance window, allowing the cluster to pick up the patched components once the fixes are available in its region.
+
+Note
+
+Reconciliation doesn't bypass regional rollout availability.
+
+---
+
 ## AKS-2026-0008 AKS advisory for CVE-2026-111497
 
 **Published date**: November 3, 2026
