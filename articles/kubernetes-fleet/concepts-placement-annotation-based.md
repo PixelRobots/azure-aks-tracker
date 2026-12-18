@@ -14,6 +14,10 @@ With annotation-based placement, you can specify where a Kubernetes resource sho
 
 This capability is part of the KubeFleet placement policy API design. It's described as an alpha-level feature in the [KubeFleet placement policy enhancement](https://github.com/kubefleet-dev/enhancements/blob/main/enhancements/0001-placement-policy/README.md). Check that your Fleet Manager distribution supports and enables the feature before using it.
 
+Important
+
+Azure Kubernetes Fleet Manager preview features are available on a self-service, opt-in basis. Previews are provided "as is" and "as available," and they're excluded from the service-level agreements and limited warranty. Azure Kubernetes Fleet Manager previews are partially covered by customer support on a best-effort basis. As such, these features aren't meant for production use.
+
 ## How annotation-based placement works
 
 Add the reserved `kubefleet.dev/cluster-selectors` annotation to a resource on the hub cluster. The annotation contains one or more cluster selection requirements. Fleet Manager creates a placement policy for the resource and records the policy reference on the resource for tracking.
