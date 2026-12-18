@@ -20,6 +20,89 @@ These updates cover security information related to the following AKS components
 - Azure Kubernetes Service Node Image (AKS Node Image)
 - Azure Kubernetes Service add-ons (AKS add-ons)
 
+## AKS-2026-0010 AKS advisory and mitigation guide for CVE-2026-145930 (Dirty Wrap)
+
+**Published date**: December 17, 2026
+
+### Description
+
+This security bulletin provides an update on a Linux kernel local privilege escalation (LPE) vulnerability in kernel TLS (kTLS), publicly disclosed on December 16, 2026. The vulnerability is tracked as **CVE-2026-145930** and is referred to as **"Dirty Wrap"**.
+
+A local, unprivileged process can use the kernel `tls` module to overwrite the in-memory page cache of a file that it can only read. A public exploit uses this vulnerability to gain root. Because the change exists only in memory, integrity checks of files on disk don't detect it.
+
+- **Severity**: High (Ubuntu priority High; Red Hat preliminary CVSS 7.8)
+- **Attack vector**: Local. An attacker must already be able to run code on the node, for example in a compromised or untrusted pod.
+- **Affected component**: `tls` kernel module (kernel TLS)
+- **Upstream fix**: Linux kernel commit `80a141905909`, included in stable kernels 6.1.195, 6.6.165, 6.12.122, 6.18.68, and 7.3.9
+
+### References
+
+- [CVE-2026-145930](https://www.cve.org/CVERecord?id=CVE-2026-145930)
+- [Ubuntu CVE-2026-145930](https://ubuntu.com/security/CVE-2026-145930)
+- [Upstream fix](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=80a141905909ae1f46938180e7fb8c7291363c9a)
+- [AKS Advisory](https://github.com/Azure/AKS/issues/6171)
+
+### Affected components
+
+# [AKS node image](#tab/aks-node-image)
+**Affected versions**
+
+- All Linux nodes are vulnerable: no node image has the kernel fix yet, including 202612.10.0 and earlier.
+- AKS tested node image `202612.02.0`. A non-root pod with all capabilities dropped and `allowPrivilegeEscalation: false` was used to check whether the vulnerable kTLS code path can be reached. Findings are as follows:
+
+| OS | Kernel | `tls`loaded in normal operation? | Reachable from an unprivileged pod? |
+| --- | --- | --- | --- |
+| Ubuntu 22.04, including FIPS | 5.15.0-1127-azure, 5.15.0-1127-azure-fips | Yes | **Yes** |
+| Ubuntu 24.04, x86\_64 and ARM64 | 6.8.0-1074-azure | Yes | **Yes** |
+| Azure Linux 3.0, ARM64 | 6.6.162.1-1.azl3 | Yes, on nodes with a Mellanox network adapter | **Yes** |
+| Azure Linux 3.0, x86\_64 | 6.6.162.1-1.azl3 | No | No, unless another component on the node loads `tls` |
+
+- On Ubuntu, `tls` is loaded even if no workload uses kernel TLS. On nodes with a Mellanox network adapter, the Mellanox driver loads it at boot. On other nodes, a node health check that AKS runs loads it within 30 minutes after boot. A node that doesn't have `tls` loaded shortly after boot is still exposed.
+- AKS didn't test the following node images. Based on their kernel version and configuration, and on vendor status, they're affected as follows:
+    - Ubuntu 24.04 confidential VM, Ubuntu 26.04 (preview), and Ubuntu 20.04 FIPS and confidential VM run kernels that are vulnerable according to Canonical.
+    - On VM sizes with NVIDIA Grace CPUs, Ubuntu 24.04 ARM64 nodes run the `6.14.0-*-azure-nvidia` kernel and are exposed like other Ubuntu nodes. Canonical lists this kernel as end of life. AKS is evaluating how to deliver a fixed kernel for these nodes.
+    - On VM sizes with NVIDIA Grace CPUs, Azure Linux 3.0 ARM64 nodes run the 6.18 `kernel-hwe` kernel and are exposed like other Azure Linux 3.0 ARM64 nodes.
+    - Azure Container Linux uses the same kernel package as Azure Linux 3.0 and is affected in the same way on the same architecture.
+    - On Pod Sandboxing node pools, the host kernel is affected like Azure Linux 3.0 x86\_64. Pods that run in Pod Sandboxing use a guest kernel that's built without kernel TLS, so they aren't affected.
+- The default `RuntimeDefault` seccomp profile, dropping capabilities, and running as non-root don't block this code path.
+- **Windows** nodes aren't affected.
+
+**Resolutions**
+
+Canonical and Azure Linux are aware of this vulnerability and are working on patched kernels. Once a patched kernel is published, AKS will release fixed node images and list the minimum fixed version for each OS and kernel family in this bulletin and in the [AKS advisory](https://github.com/Azure/AKS/issues/6171).
+
+When the fixed node image is available in your region:
+
+1. [Upgrade the node image](../upgrade-node-image) of every Linux node pool, or let the `NodeImage` or `SecurityPatch`[node OS auto-upgrade channel](../auto-upgrade-node-os-image#available-node-os-upgrade-channels) upgrade it.
+2. Verify that every node runs a fixed kernel.
+
+Until then, prioritize safeguarding node pools that run untrusted code, such as CI runners that build external pull requests, customer-supplied code, or mutually untrusted tenants by:
+
+- Moving those workloads to [Pod Sandboxing](../use-pod-sandboxing).
+- Or running them with the seccomp profile from the [AKS advisory](https://github.com/Azure/AKS/issues/6171). The profile denies attaching kernel TLS to a socket (`setsockopt` with `TCP_ULP`) and `io_uring`. It doesn't change kernel modules and has no networking impact. Seccomp profiles don't apply to privileged containers. Workloads that run with the profile can't use kernel TLS: OpenSSL-based servers with kTLS enabled, such as NGINX, fall back to user-space TLS, which uses more CPU.
+
+AKS components, Azure Files NFS encryption in transit, and TLS in user-space libraries don't depend on kernel TLS.
+
+If you find evidence that an attacker ran code on a node, start incident response. Reimage the node, and rotate the credentials that were reachable from it. A node image upgrade doesn't revoke credentials that an attacker already took.
+
+Caution
+
+AKS doesn't recommend blocking the `tls` kernel module on nodes for this vulnerability. If you can use neither Pod Sandboxing nor the seccomp profile, the [AKS advisory](https://github.com/Azure/AKS/issues/6171) provides a DaemonSet that blocks the module as an interim, last-resort mitigation. It isn't a fix, and it has significant side effects. Before you deploy it, assess the operational trade-offs for each node pool, and test it on a nonproduction node pool first. Remove it after you upgrade to a fixed node image.
+
+On Ubuntu nodes, and on Azure Linux ARM64 nodes, that have a Mellanox network adapter, the Mellanox driver (`mlx5_core`) depends on `tls`:
+
+- `tls` can't be unloaded while `mlx5_core` is loaded, so a block doesn't protect the node until it's rebooted. Reimaging, node image upgrades, and scale-out create nodes that load `tls` at boot, so each new node needs its own reboot.
+- After the reboot, `mlx5_core` can't load, and the node loses Accelerated Networking (higher latency and CPU usage, lower packet rate), and InfiniBand/RDMA on HPC and GPU VM sizes. The node stays ready, so monitoring based on node readiness doesn't detect the loss.
+- Privileged containers that load kernel modules themselves, such as network driver containers, aren't bound by the block and can load `tls` again.
+
+A block also disables kernel TLS for every workload on the node, and NFS mounts with `xprtsec=tls` fail. The same side effects apply to the `modprobe.d` rule that Canonical suggests for this vulnerability. A `modprobe.d` deny-list entry alone isn't sufficient, because it doesn't stop other modules from loading `tls` as a dependency.
+
+Note
+
+The Copy Fail mitigation in AKS-2026-0003, and the DirtyFrag and Fragnesia mitigations in the [AKS advisory for those vulnerabilities](https://github.com/Azure/AKS/issues/5753), block different modules and don't mitigate this vulnerability.
+
+---
+
 ## AKS-2026-0009 Kubernetes control plane vulnerabilities: kube-apiserver remote code execution and garbage collector token disclosure
 
 **Published date:** December 9, 2026
