@@ -8,7 +8,7 @@ source_path: articles/aks/manage-ssh-node-access.md
 
 # Manage SSH access on Azure Kubernetes Service cluster nodes - Azure Kubernetes Service
 
-This article describes how to configure SSH access (preview) on your AKS clusters or node pools, during initial deployment or at a later time.
+This article describes how to configure SSH access on your AKS clusters or node pools, during initial deployment or at a later time.
 
 AKS supports the following configuration options to manage SSH access on cluster nodes:
 
@@ -20,17 +20,6 @@ AKS supports the following configuration options to manage SSH access on cluster
     - **Audit and compliance**: Centralized logging of access events through Entra ID logs
     - **Just-in-time access**: Combine with Azure RBAC for granular access control
 - **Local User SSH**: Traditional SSH key-based authentication for node access
-
-::: zone pivot="disabled-ssh"
-
-Important
-
-AKS preview features are available on a self-service, opt-in basis. Previews are provided "as is" and "as available," and they're excluded from the service-level agreements and limited warranty. AKS previews are partially covered by customer support on a best-effort basis. As such, these features aren't meant for production use. For more information, see the following support articles:
-
-- [AKS support policies](/en-us/azure/aks/support-policies)
-- [Azure support FAQ](/en-us/azure/aks/faq)
-
-::: zone-end
 
 ::: zone pivot="entraid-ssh"
 
@@ -56,36 +45,7 @@ AKS preview features are available on a self-service, opt-in basis. Previews are
     - When you're prompted, install the Azure CLI extension on first use. For more information about extensions, see [Use and manage extensions with the Azure CLI](/en-us/cli/azure/azure-cli-extensions-overview).
     - Run [az version](/en-us/cli/azure/reference-index?#az-version) to find the version and dependent libraries that are installed. To upgrade to the latest version, run [az upgrade](/en-us/cli/azure/reference-index?#az-upgrade).
 
-- This article requires version 2.61.0 or later of the Azure CLI. If you're using Azure Cloud Shell, the latest version is already installed there.
-- You need `aks-preview` version 9.0.0b1 or later.
-
-    - If you don't already have the `aks-preview` extension, install it using the [`az extension add`](/en-us/cli/azure/extension#az-extension-add) command: 
-
-        ```azurecli
-        az extension add --name aks-preview
-        ```
-    - If you already have the `aks-preview` extension, update it to make sure you have the latest version using the [`az extension update`](/en-us/cli/azure/extension#az-extension-update) command: 
-
-        ```azurecli
-        az extension update --name aks-preview
-        ```
-- Register the `DisableSSHPreview` feature flag using the [`az feature register`](/en-us/cli/azure/feature#az-feature-register) command.
-
-    ```azurecli
-    az feature register --namespace "Microsoft.ContainerService" --name "DisableSSHPreview"
-    ```
-
-    It takes a few minutes for the status to show *Registered*.
-- Verify the registration status using the [`az feature show`](/en-us/cli/azure/feature#az-feature-show) command.
-
-    ```azurecli
-    az feature show --namespace "Microsoft.ContainerService" --name "DisableSSHPreview"
-    ```
-- When the status reflects *Registered*, refresh the registration of the *Microsoft.ContainerService* resource provider using the [`az provider register`](/en-us/cli/azure/provider#az-provider-register) command.
-
-    ```azurecli
-    az provider register --namespace Microsoft.ContainerService
-    ```
+- This article requires version 2.92.0 or later of the Azure CLI. If you're using Azure Cloud Shell, the latest version is already installed there.
 
 ::: zone-end
 
@@ -192,6 +152,8 @@ export LOCATION="<your-azure-region>"
 
 To improve security and support your corporate security requirements or strategy, AKS supports disabling SSH both on the cluster and at the node pool level. Disable SSH introduces a simplified approach compared to configuring [network security group rules](concepts-security#azure-network-security-groups) on the AKS subnet/node network interface card (NIC). Disable SSH only supports Virtual Machine Scale Sets node pools.
 
+You can disable SSH on standalone AKS clusters, and it's the default SSH setting for the system node pool on [AKS Automatic](intro-aks-automatic) clusters.
+
 When you disable SSH at cluster creation time, it takes effect after the cluster is created. However, when you disable SSH on an existing cluster or node pool, AKS doesn't automatically disable SSH. At any time, you can choose to perform a nodepool upgrade operation. The disable/enable SSH operation takes effect after the node image update is complete.
 
 Note
@@ -214,7 +176,7 @@ az group create --name $RESOURCE_GROUP --location $LOCATION
 
 By default, the SSH service on AKS cluster nodes is open to all users and pods running on the cluster. You can prevent direct SSH access from any network to cluster nodes to help limit the attack vector if a container in a pod becomes compromised.
 
-Use the [`az aks create`](/en-us/cli/azure/aks#az-aks-create) command to create a new cluster, and include the `--ssh-access disabled` argument to disable SSH (preview) on all the node pools during cluster creation.
+Use the [`az aks create`](/en-us/cli/azure/aks#az-aks-create) command to create a new cluster, and include the `--ssh-access disabled` argument to disable SSH on all the node pools during cluster creation.
 
 Important
 
@@ -258,14 +220,7 @@ After a few minutes, the command completes and returns JSON-formatted informatio
 
 ### Disable SSH for an existing node pool
 
-Important
-
-AKS preview features are available on a self-service, opt-in basis. Previews are provided "as is" and "as available," and they're excluded from the service-level agreements and limited warranty. AKS previews are partially covered by customer support on a best-effort basis. As such, these features aren't meant for production use. For more information, see the following support articles:
-
-- [AKS support policies](/en-us/azure/aks/support-policies)
-- [Azure support FAQ](/en-us/azure/aks/faq)
-
-Use the [`az aks nodepool update`](/en-us/cli/azure/aks/nodepool#az-aks-nodepool-update) command with the `--ssh-access disabled` argument to disable SSH (preview) on an existing node pool.
+Use the [`az aks nodepool update`](/en-us/cli/azure/aks/nodepool#az-aks-nodepool-update) command with the `--ssh-access disabled` argument to disable SSH on an existing node pool.
 
 ```azurecli
 az aks nodepool update \

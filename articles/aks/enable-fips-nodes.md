@@ -988,6 +988,10 @@ Note
 
 When updating an existing Linux node pool to enable or disable FIPS, the node pool update moves between the FIPS and non-FIPS image. This node pool update triggers a reimage to complete the update. This can cause the node pool update to take a few minutes to complete.
 
+Note
+
+Windows Server 2022 node pools already run with FIPS enabled in the OS, even if `enableFips` shows `False`. To set the property to `True`, for example before you [enable FIPS at the cluster level](enable-fips-cluster), run `az aks nodepool update --enable-fips-image` on the node pool. This update doesn't change the node image. You can't disable FIPS on Windows Server 2022 or Windows Server 2025 node pools.
+
 ::: zone pivot="azure-cli"
 
 ### Prerequisites for updating an existing node pool
