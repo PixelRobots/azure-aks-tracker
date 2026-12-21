@@ -695,6 +695,33 @@ test('production generator preserves layout, releases and CVEs and removes PR bu
     assert.ok(!data.digest_docs_html.includes(change.patch));
   }
   assert.equal((data.digest_docs_html.match(/Detected:/g) || []).length, 11);
+  assert.ok(data.html.includes('class="aks-tracker-overview"'));
+  assert.ok(data.html.includes('id="weekly-digest"'));
+  assert.equal((data.html.match(/\[email-subscribers-form id="2"\]/g) || []).length, 1);
+  assert.ok(data.html.includes('Always check the linked Microsoft sources'));
+  assert.equal(data.digest_docs_html.includes('aks-tracker-overview'), false);
+  const trackerLinks = [...data.html.matchAll(/<a class="aks-tab-link(?: active)?" href="([^"]+)"/g)].map(match => match[1]);
+  assert.deepEqual(trackerLinks, ['#aks-tab-docs', '#aks-tab-releases', '#aks-tab-retirements', '#aks-tab-cve']);
+  const digestAnchorScript = [...data.html.matchAll(/<script>([\s\S]*?)<\/script>/g)]
+    .map(match => match[1]).find(script => script.includes('function restoreDigestTab()'));
+  assert.ok(digestAnchorScript);
+  // Simulate the existing WordPress hash handler hiding every panel on #weekly-digest.
+  const elements = trackerLinks.map(href => ({ id: href.slice(1), href, active: false, style: { display: 'none' } }));
+  const links = elements.map(element => ({ getAttribute: () => element.href,
+    classList: { toggle: (_, active) => { element.linkActive = active; } } }));
+  const panels = elements.map(element => ({ id: element.id, style: element.style,
+    classList: { toggle: (_, active) => { element.active = active; } } }));
+  const location = { hash: '#weekly-digest' };
+  require('node:vm').runInNewContext(digestAnchorScript, {
+    window: { location, addEventListener: () => {} },
+    document: { readyState: 'complete', querySelector: () => ({
+      querySelectorAll: selector => selector.includes('link') ? links : panels
+    }) }
+  });
+  assert.equal(elements[0].style.display, 'block');
+  assert.equal(elements[0].linkActive, true);
+  assert.ok(elements.slice(1).every(element => element.style.display === 'none' && !element.active));
+  assert.equal(location.hash, '#weekly-digest');
   assert.ok(data.html.includes('class="aks-tabs"'));
   assert.ok(data.html.includes('id="aks-tab-releases"'));
   assert.ok(data.html.includes('id="aks-tab-cve"'));

@@ -4914,34 +4914,124 @@ $html = @"
 $snapshotDiffStyles
 <div class="aks-updates" data-since="$SINCE_ISO">
 
-  <div class="aks-intro">
-    <h1>Azure Cloud-Native Platform Updates</h1>
-    <p>Follow meaningful documentation updates across Microsoft's Azure cloud-native platform, spanning container orchestration and fleet management (AKS, AKS Automatic, Application Network, AKS Support, AKS Arc, Azure Arc-enabled Kubernetes, and Kubernetes Fleet Manager), container registry (Azure Container Registry), application networking (Application Gateway for Containers), and Azure Linux. The tracker also summarizes the latest five AKS and Application Network releases.</p>
-    <p>It automatically scans for changes, then uses AI to summarize and highlight updates that are most likely to matter — such as new features, deprecations, and significant content revisions.</p>
-    <p>Minor edits (like typos, formatting tweaks, and other low-impact changes) are usually filtered out. Because the process is automated, some updates may be missed or summaries may not capture every nuance.</p>
-    <p>For complete accuracy, you can always follow the provided links to the original Microsoft documentation.</p>
+  <style>
+    .aks-updates .aks-tracker-overview {
+      display: grid;
+      gap: 16px;
+      margin: 0 0 24px;
+    }
+    .aks-updates .aks-tracker-overview > .aks-intro,
+    .aks-updates .aks-digest-signup {
+      min-width: 0;
+      margin: 0;
+      padding: clamp(18px, 3vw, 28px);
+      border: 1px solid var(--pr-border, #45404d);
+      border-radius: 12px;
+      background: var(--pr-card, #18181b);
+      color: var(--pr-text, #e5e5e5);
+      box-shadow: none;
+    }
+    .aks-updates .aks-tracker-overview h2 {
+      margin: 0 0 12px;
+      padding: 0;
+      font-size: clamp(1.25rem, 2.4vw, 1.65rem);
+      line-height: 1.3;
+      color: var(--pr-accent, #ffea00);
+    }
+    .aks-updates .aks-tracker-overview p {
+      margin: 0 0 12px;
+      line-height: 1.6;
+    }
+    .aks-updates .aks-tracker-overview p:last-child { margin-bottom: 0; }
+    .aks-updates .aks-tracker-overview .aks-tracker-disclaimer {
+      font-size: .875rem;
+      color: var(--pr-text-muted, #a1a1aa);
+    }
+    .aks-updates .aks-digest-signup {
+      border-color: var(--pr-purple, #9f62eb);
+      scroll-margin-top: 150px;
+    }
+    .aks-updates .aks-digest-signup .es-form-field-container { gap: 8px; }
+    .aks-updates .aks-digest-signup .es-form-field-container .gjs-row {
+      margin-left: 0;
+      min-width: 0;
+    }
+    .aks-updates .aks-tabs > .aks-tabs-nav {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      border: 0;
+      margin: 0 0 24px;
+    }
+    .aks-updates .aks-tabs-nav > .aks-tab-link {
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 6px;
+      min-width: 0;
+      min-height: 88px;
+      padding: 14px 16px;
+      border: 1px solid var(--pr-border, #45404d);
+      border-radius: 10px;
+      background: var(--pr-card, #18181b);
+      color: var(--pr-text, #e5e5e5);
+      text-decoration: none;
+      line-height: 1.35;
+    }
+    .aks-updates .aks-tabs-nav > .aks-tab-link small {
+      font-size: .8rem;
+      font-weight: 400;
+      line-height: 1.4;
+      color: var(--pr-text-muted, #a1a1aa);
+    }
+    .aks-updates .aks-tabs-nav > .aks-tab-link:hover {
+      border-color: var(--pr-purple, #9f62eb);
+      color: var(--pr-accent, #ffea00);
+    }
+    .aks-updates .aks-tabs-nav > .aks-tab-link.active {
+      border-color: var(--pr-accent, #ffea00);
+      background: var(--pr-card-dark, #0f1115);
+      color: var(--pr-accent, #ffea00);
+      box-shadow: inset 0 -3px 0 var(--pr-accent, #ffea00);
+    }
+    .aks-updates .aks-tabs-nav > .aks-tab-link:focus-visible {
+      outline: 2px solid var(--pr-purple-light, #d8b4fe);
+      outline-offset: 3px;
+    }
+    @media (min-width: 1000px) {
+      .aks-updates .aks-tracker-overview { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+    }
+    @media (max-width: 480px) {
+      .aks-updates .aks-tabs > .aks-tabs-nav { grid-template-columns: 1fr; gap: 8px; }
+      .aks-updates .aks-tabs-nav > .aks-tab-link { min-height: 64px; }
+    }
+    @media print {
+      .aks-updates .aks-digest-signup, .aks-updates .aks-tabs > .aks-tabs-nav { display: none !important; }
+    }
+  </style>
 
-    <p><strong>With this tracker, you can:</strong></p>
-    <ul>
-      <li>Quickly scan meaningful AKS, AKS Automatic, AKS Support, App Net, Arc K8s, AKS Arc, Azure Linux, ACR, AGC, and Fleet documentation changes from the past 7 days</li>
-      <li>Stay up to date with the latest AKS and App Net release notes without digging through every doc page</li>
-      <li>Search and browse CVE security data across AKS releases and VHD node images, powered by the <strong>AKS Vulnerability Data API</strong> (Public Preview)</li>
-    </ul>
+  <div class="aks-tracker-overview">
+    <section class="aks-intro" aria-labelledby="aks-tracker-intro-title">
+      <h2 id="aks-tracker-intro-title">Stay ahead of Azure cloud-native changes.</h2>
+      <p>Track meaningful Microsoft Learn documentation updates, AKS and Application Network releases, product retirements and AKS security vulnerabilities across the Azure cloud-native ecosystem.</p>
+      <p class="aks-tracker-disclaimer">Updates are automatically collected and summarised using AI, where applicable. Some changes may be missed or summaries may lose context. Always check the linked Microsoft sources for the authoritative details.</p>
+    </section>
 
-    </br>
-    <p><strong>Get the Latest AKS Docs - Every Week, in Your Inbox</strong></p>
-    <!-- Inline signup form -->
-    <div style="margin-top:1rem;">
+    <section class="aks-digest-signup" id="weekly-digest" aria-labelledby="aks-digest-title">
+      <h2 id="aks-digest-title">AKS Weekly Digest</h2>
+      <p>Get the latest documentation updates delivered straight to your inbox every week.</p>
       $formShortcode
-    </div>
+    </section>
   </div>
 
   <div class="aks-tabs">
-    <nav class="aks-tabs-nav">
-      <a class="aks-tab-link active" href="#aks-tab-docs">Documentation Updates</a>
-      <a class="aks-tab-link" href="#aks-tab-releases">AKS Releases</a>
-      <a class="aks-tab-link" href="#aks-tab-retirements">Retirements</a>
-      <a class="aks-tab-link" href="#aks-tab-cve">🛡️ CVE Security</a>
+    <nav class="aks-tabs-nav" aria-label="Tracker sections">
+      <a class="aks-tab-link active" href="#aks-tab-docs"><span>Documentation Updates</span><small>Meaningful changes from the last 7 days</small></a>
+      <a class="aks-tab-link" href="#aks-tab-releases"><span>AKS Releases</span><small>Latest AKS and App Net release notes</small></a>
+      <a class="aks-tab-link" href="#aks-tab-retirements"><span>Retirements</span><small>Upcoming deadlines and recent retirements</small></a>
+      <a class="aks-tab-link" href="#aks-tab-cve"><span>CVE Security</span><small>AKS release and node image vulnerabilities</small></a>
     </nav>
 
     $cvePlaceholderSectionHtml
@@ -4978,11 +5068,32 @@ $snapshotDiffStyles
         $($sections -join "`n")
       </div>
     </div>
-    </br>
-    </br>
   </div>
 
 </div>
+<script>
+(() => {
+  // The existing WordPress tab handler treats any fragment as a tab ID.
+  // A direct weekly-digest link must still leave the default docs tab visible.
+  function restoreDigestTab() {
+    if (window.location.hash !== '#weekly-digest') return;
+    const root = document.querySelector('.aks-updates');
+    if (!root) return;
+    const links = root.querySelectorAll('.aks-tabs-nav .aks-tab-link');
+    const panels = root.querySelectorAll('.aks-tab-panel');
+    links.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#aks-tab-docs'));
+    panels.forEach(panel => {
+      const active = panel.id === 'aks-tab-docs';
+      panel.classList.toggle('active', active);
+      panel.style.display = active ? 'block' : 'none';
+      panel.style.opacity = active ? '1' : '0';
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', restoreDigestTab, { once: true });
+  else restoreDigestTab();
+  window.addEventListener('load', restoreDigestTab, { once: true });
+})();
+</script>
 "@.Trim()
 
 # ===== Weekly digest (compact HTML without tabs/filters) =====
