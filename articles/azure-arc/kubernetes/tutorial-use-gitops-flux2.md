@@ -416,7 +416,7 @@ Follow these steps to apply a sample Flux configuration to a cluster. As part of
 4. In the **Basics** section:
 
     1. Enter a name for the configuration.
-    2. Enter the namespace within which to install the Flux custom resources. You can use an existing namespace, or specify a new one to be created when the configuration is deployed.
+    2. Set the namespace to `cluster-config`.
     3. Under **Scope**, select **Cluster** so that the Flux operator has access to apply the configuration to all namespaces in the cluster. To use `namespace` scope with this tutorial, [see the changes needed](conceptual-gitops-flux2#multi-tenancy).
     4. Select **Next** to continue to the **Source** section.
 
