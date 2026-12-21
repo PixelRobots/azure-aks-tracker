@@ -4917,6 +4917,7 @@ $snapshotDiffStyles
   <style>
     .aks-updates .aks-tracker-overview {
       display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 370px), 1fr));
       gap: 16px;
       margin: 0 0 24px;
     }
@@ -4932,29 +4933,85 @@ $snapshotDiffStyles
       box-shadow: none;
     }
     .aks-updates .aks-tracker-overview h2 {
-      margin: 0 0 12px;
+      margin: 0 0 12px !important;
       padding: 0;
-      font-size: clamp(1.25rem, 2.4vw, 1.65rem);
+      font-size: clamp(22px, 2.4vw, 27px);
       line-height: 1.3;
       color: var(--pr-accent, #ffea00);
     }
     .aks-updates .aks-tracker-overview p {
-      margin: 0 0 12px;
+      margin: 0 0 12px !important;
+      font-size: 16px;
       line-height: 1.6;
     }
-    .aks-updates .aks-tracker-overview p:last-child { margin-bottom: 0; }
+    .aks-updates .aks-tracker-overview p:last-child { margin-bottom: 0 !important; }
     .aks-updates .aks-tracker-overview .aks-tracker-disclaimer {
-      font-size: .875rem;
+      font-size: 14px;
+      line-height: 1.55;
       color: var(--pr-text-muted, #a1a1aa);
     }
     .aks-updates .aks-digest-signup {
       border-color: var(--pr-purple, #9f62eb);
       scroll-margin-top: 150px;
     }
-    .aks-updates .aks-digest-signup .es-form-field-container { gap: 8px; }
-    .aks-updates .aks-digest-signup .es-form-field-container .gjs-row {
-      margin-left: 0;
+    .aks-updates .aks-digest-signup form[data-form-id="2"] {
+      margin: 0;
+      padding: 0;
+    }
+    .aks-updates .aks-digest-signup form[data-form-id="2"] .es-form-field-container {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      align-items: stretch !important;
+    }
+    .aks-updates .aks-digest-signup form[data-form-id="2"] .es-form-field-container .gjs-row {
+      margin: 0 !important;
       min-width: 0;
+    }
+    .aks-updates .aks-digest-signup form[data-form-id="2"] .es-form-field-container .gjs-row:last-child {
+      grid-column: 1 / -1;
+    }
+    .aks-updates .aks-digest-signup form[data-form-id="2"] .gjs-cell.form-group {
+      margin: 0;
+      padding: 0;
+    }
+    .aks-updates .aks-digest-signup form[data-form-id="2"] .es-form-field-container input:not([type="submit"]) {
+      box-sizing: border-box;
+      height: 44px;
+      margin: 0;
+      padding: 10px 12px;
+      border: 1px solid var(--pr-border, #625a6a) !important;
+      border-radius: 6px !important;
+      background: var(--pr-card-dark, #0f1115) !important;
+      color: var(--pr-text, #e5e5e5);
+      font-size: 15px;
+    }
+    .aks-updates .aks-digest-signup form[data-form-id="2"] .es-form-field-container input[type="submit"] {
+      min-height: 44px;
+      height: auto;
+      margin: 0;
+      padding: 10px 18px;
+      font-size: 15px;
+      font-weight: 700;
+    }
+    .aks-updates .aks-digest-signup form[data-form-id="2"] input:focus-visible {
+      outline: 2px solid var(--pr-purple-light, #d8b4fe);
+      outline-offset: 2px;
+    }
+    .aks-updates .aks-digest-signup .es-list label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 12px 0 0;
+      font-size: 14px;
+      line-height: 1.4;
+    }
+    .aks-updates .aks-digest-signup .es-list input[type="checkbox"] {
+      margin: 0;
+      accent-color: var(--pr-accent, #ffea00);
+    }
+    .aks-updates .aks-weekly-digest-archive {
+      margin: 0 0 24px !important;
     }
     .aks-updates .aks-tabs > .aks-tabs-nav {
       display: grid;
@@ -4971,19 +5028,21 @@ $snapshotDiffStyles
       justify-content: center;
       gap: 6px;
       min-width: 0;
-      min-height: 88px;
-      padding: 14px 16px;
+      min-height: 100px;
+      padding: 18px 20px;
       border: 1px solid var(--pr-border, #45404d);
       border-radius: 10px;
       background: var(--pr-card, #18181b);
       color: var(--pr-text, #e5e5e5);
+      font-size: 18px;
       text-decoration: none;
       line-height: 1.35;
     }
     .aks-updates .aks-tabs-nav > .aks-tab-link small {
-      font-size: .8rem;
+      margin: 0;
+      font-size: 14px;
       font-weight: 400;
-      line-height: 1.4;
+      line-height: 1.45;
       color: var(--pr-text-muted, #a1a1aa);
     }
     .aks-updates .aks-tabs-nav > .aks-tab-link:hover {
@@ -5000,8 +5059,8 @@ $snapshotDiffStyles
       outline: 2px solid var(--pr-purple-light, #d8b4fe);
       outline-offset: 3px;
     }
-    @media (min-width: 1000px) {
-      .aks-updates .aks-tracker-overview { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+    @media (max-width: 600px) {
+      .aks-updates .aks-digest-signup form[data-form-id="2"] .es-form-field-container { grid-template-columns: 1fr; }
     }
     @media (max-width: 480px) {
       .aks-updates .aks-tabs > .aks-tabs-nav { grid-template-columns: 1fr; gap: 8px; }
