@@ -8,9 +8,9 @@ source_path: articles/aks/use-confidential-gpus.md
 
 # Use Confidential GPUs on Azure Kubernetes Service (AKS) - Azure Kubernetes Service
 
-Confidential GPUs provide hardware-based security and isolation for workloads running on Azure Kubernetes Service (AKS). They help protect sensitive data and computations from unauthorized access, even from privileged users. To create a node pool with Confidential GPUs, you need to skip the automatic GPU driver installation and install the NVIDIA GPU Operator to provide the signed drivers.
+Confidential GPUs provide hardware-based security and isolation for workloads running on Azure Kubernetes Service (AKS). They help protect sensitive data and computations from unauthorized access, even from privileged cloud host administrators. To create a node pool with Confidential GPUs, you need to skip the automatic GPU driver installation and install the NVIDIA GPU Operator to provide the signed drivers.
 
-This article shows you how to create an AKS node pool with a [NCCads_H100_v5 sizes series](/en-us/azure/virtual-machines/sizes/gpu-accelerated/nccadsh100v5-series) VM size.
+This article shows you how to create an AKS node pool with a [NCCads_H100_v5 sizes series](/en-us/azure/virtual-machines/sizes/gpu-accelerated/nccadsh100v5-series) VM size. A node pool that uses this VM size series with the NVIDIA GPU Operator is currently the only supported option for confidential inferencing on AKS. For more information, see [Confidential inferencing on AKS](confidential-inferencing-overview).
 
 By enabling confidential computing on GPUs, you have more options and flexibility to run your workloads securely and efficiently on the cloud. These virtual machines (VMs) are ideal for inferencing, fine-tuning, or training small-to-medium sized models. You can also use them for applied AI workloads, such as:
 
@@ -22,13 +22,15 @@ By enabling confidential computing on GPUs, you have more options and flexibilit
 
 ## Limitations
 
-- Confidential GPUs aren't supported for Windows nodes.
+- Use Ubuntu 24.04 (`Ubuntu2404`) for confidential GPU nodes. AKS doesn't support Ubuntu 22.04 or Windows for these nodes.
 - You can't use Confidential GPUs with [node auto-provisioning (NAP)](use-node-auto-provisioning).
 
 ## Prerequisites
 
 - This article assumes you have an existing AKS cluster. If you don't have a cluster, create one using the [Azure CLI](learn/quick-kubernetes-deploy-cli), [Azure PowerShell](learn/quick-kubernetes-deploy-powershell), or the [Azure portal](learn/quick-kubernetes-deploy-portal).
-- You need the Azure CLI version 2.72.2 or later installed to set the `--gpu-driver` field. Run `az --version` to find the version. If you need to install or upgrade, see [Install Azure CLI](/en-us/cli/azure/install-azure-cli).
+- Use a Kubernetes version that [supports Ubuntu 24.04 for confidential VMs](use-cvm#supported-os-versions).
+- Install the latest [Azure CLI](/en-us/cli/azure/install-azure-cli). The `--gpu-driver` option requires version 2.72.2 or later. You don't need the `aks-preview` extension or the `Ubuntu2404Preview` feature flag for Ubuntu 24.04.
+- Install [Helm](https://helm.sh/docs/intro/install/) and `kubectl` to run the following examples in Bash.
 
 Note
 
@@ -58,7 +60,7 @@ Microsoft takes responsibility for building the open-source packages that we dep
 
 The following example shows how to create an AKS node pool with Confidential GPUs by using the [Azure NCCads_H100_v5](/en-us/azure/virtual-machines/sizes/gpu-accelerated/nccadsh100v5-series?tabs=sizebasic#sizes-in-series) VM size.
 
-1. Skip automatic GPU driver installation by creating an NVIDIA GPU-enabled node pool by using the [`az aks nodepool add`](/en-us/cli/azure/aks#az-aks-nodepool-add) command and setting the API field `--gpu-driver` to the value `none`. Setting this API field to `none` during node pool creation skips the default GPU driver installation. For an example, see [Skip GPU driver installation](use-nvidia-gpu#skip-gpu-driver-installation). This setting doesn't change any existing nodes. You can scale the node pool to zero and then back up to make the change take effect.
+1. Create a node pool with the [`az aks nodepool add`](/en-us/cli/azure/aks#az-aks-nodepool-add) command. Set `--os-sku Ubuntu2404` to use Ubuntu 24.04 and `--gpu-driver none` to [skip automatic GPU driver installation](use-nvidia-gpu#skip-gpu-driver-installation). The NVIDIA GPU Operator installs the signed driver instead.
 
     ```azurecli
     az aks nodepool add \
@@ -67,27 +69,36 @@ The following example shows how to create an AKS node pool with Confidential GPU
     --name gpunp \
     --node-count 1 \
     --node-vm-size Standard_NCC40ads_H100_v5 \
+    --os-sku Ubuntu2404 \
     --node-taints sku=gpu:NoSchedule \
     --gpu-driver none
     ```
-2. Install the NVIDIA GPU Operator. The GPU Operator might rely on autodetection of the confidential GPU SKU, but you can enforce signed NVIDIA GPU driver installation by explicitly pinning the `-signed` tag. For example:
-
-    Note
-
-    NVIDIA publishes a compatible signed driver image with your Ubuntu version, so you should verify this image when installing the GPU Operator.
+2. Get the node name and kernel version for the single node in the `gpunp` pool:
 
     ```bash
+    GPU_NODE=$(kubectl get nodes -l agentpool=gpunp -o jsonpath='{.items[0].metadata.name}')
+    KERNEL_VERSION=$(kubectl get node "$GPU_NODE" -o jsonpath='{.status.nodeInfo.kernelVersion}')
+    echo "$KERNEL_VERSION"
+    ```
+3. In the [NVIDIA GPU Driver catalog](https://catalog.ngc.nvidia.com/orgs/nvidia/containers/driver/tags), find the precompiled, signed driver images for Ubuntu 24.04 that match the full kernel version, including the `-azure-fde` suffix. Choose the highest available driver branch with a matching image.
+4. Install the NVIDIA GPU Operator version `v25.3.1`. This example uses driver branch `595`. If you selected a different branch, set `DRIVER_BRANCH` to that number. The command combines the branch with the node's kernel version.
+
+    ```bash
+    DRIVER_BRANCH=595
+    helm repo add nvidia https://helm.ngc.nvidia.com/nvidia
+    helm repo update nvidia
     helm install gpu-operator nvidia/gpu-operator \
+      --version=v25.3.1 \
       -n gpu-operator --create-namespace \
       --set driver.enabled=true \
       --set driver.repository=nvcr.io/nvidia \
-      --set driver.version=550.90.07-signed-ubuntu22.04 \
+      --set-string driver.version="${DRIVER_BRANCH}-${KERNEL_VERSION}" \
       --set toolkit.enabled=true \
       --wait
     ```
 
     The output should show a `STATUS: deployed` message.
-3. Verify that the NVIDIA GPU Operator is running by checking the status of the pods in the `gpu-operator` namespace:
+5. Verify that the NVIDIA GPU Operator is running by checking the status of the pods in the `gpu-operator` namespace:
 
     ```bash
     kubectl get pods -n gpu-operator
@@ -105,16 +116,16 @@ The following example shows how to create an AKS node pool with Confidential GPU
     nvidia-operator-validator-xxxxx                      1/1     Running     0          2m
     gpu-feature-discovery-xxxxx                          1/1     Running     0          2m
     ```
-4. Verify that the NVIDIA GPU driver is loaded and the module is signed:
+6. Verify that the NVIDIA GPU driver is loaded and the module is signed:
 
     ```bash
-    DRIVER_POD=$(kubectl get pod -n gpu-operator -l app=nvidia-driver-daemonset -o jsonpath='{.items[0].metadata.name}')
+    DRIVER_POD=$(kubectl get pod -n gpu-operator -l app=nvidia-driver-daemonset --field-selector "spec.nodeName=$GPU_NODE" -o jsonpath='{.items[0].metadata.name}')
     
     kubectl exec -n gpu-operator -it $DRIVER_POD -c nvidia-driver-ctr -- nvidia-smi
     kubectl exec -n gpu-operator -it $DRIVER_POD -c nvidia-driver-ctr -- modinfo nvidia | grep -i sig
     ```
 
-    In the output, `nvidia-smi` should show the H100 GPU and a driver version of 550.90.07. `modinfo` should show signer fields. For example:
+    In the `nvidia-smi` output, confirm that the GPU is an H100 and the driver version starts with the branch you selected. `modinfo` should show signer fields. For example:
 
     ```output
     signer:         NVIDIA CERTIFICATE
@@ -123,10 +134,33 @@ The following example shows how to create an AKS node pool with Confidential GPU
     ```
 
     Missing signer fields indicate that the module isn't signed despite the image tag.
-5. Confirm that the GPU is schedulable:
+7. Set the GPU ready state so that confidential GPU workloads can run, and then confirm the confidential computing settings:
 
     ```bash
-    kubectl get node <node-name> -o jsonpath='{.status.capacity.nvidia\.com/gpu}'
+    kubectl exec -n gpu-operator $DRIVER_POD -c nvidia-driver-ctr -- nvidia-smi conf-compute -srs 1
+    kubectl exec -n gpu-operator $DRIVER_POD -c nvidia-driver-ctr -- nvidia-smi conf-compute -q
+    ```
+
+    In the output from `nvidia-smi conf-compute -q`, confirm that `CC State` is `ON` and `CC GPUs Ready State` is `Ready`. For example:
+
+    ```output
+    ==============NVSMI CONF-COMPUTE LOG==============
+    
+        CC State                   : ON
+        Multi-GPU Mode             : None
+        CPU CC Capabilities        : AMD SEV-SNP(vTOM Mode)
+        GPU CC Capabilities        : CC Capable
+        TDISP Mode                 : Disabled
+        CC GPUs Ready State        : Ready
+    ```
+
+    Important
+
+    Set the GPU ready state once when you bring up the node, and don't unset it. If you unset the ready state, the GPU becomes unusable until you restart the underlying VM. Don't toggle the ready state as a per-workload attestation gate.
+8. Confirm that the GPU is schedulable:
+
+    ```bash
+    kubectl get node "$GPU_NODE" -o jsonpath='{.status.capacity.nvidia\.com/gpu}'
     ```
 
     The output should show the number of GPUs available on the node. For this example, it should show `1` for a single GPU.

@@ -35,7 +35,9 @@ There are two types of data plane roles: RBAC roles for Fleet Manager and RBAC r
 
 When a cluster joins a fleet as a member cluster, users gain any permissions on the cluster that have already been granted at the parent Fleet scope. When a member cluster leaves a fleet, the user loses those permissions for that cluster. For example, a user assigned the `Azure Kubernetes Fleet Manager RBAC Cluster Admin for Member Clusters` role at the fleet scope can create namespaces on all member clusters only while those clusters remain in the fleet.
 
-If a role is applied at a managed namespace scope and that managed namespace is deleted, the role assignment is also deleted. If the managed namespace is recreated, the role assignment isn't automatically recreated and must be manually recreated.
+When you delete a Managed Fleet Namespace, Azure cleans up role assignments made directly at that namespace's scope. Cleanup can take time.
+
+If you plan to reuse the namespace name, [remove the role assignments](/en-us/azure/role-based-access-control/role-assignments-remove) at the namespace scope before deleting the namespace. Before recreating the namespace, verify that the removals take effect. After you recreate it, create new role assignments for the identities that need access. Role assignments inherited from the parent fleet or a higher scope are unaffected.
 
 Note
 
