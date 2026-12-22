@@ -4831,7 +4831,7 @@ function Get-AksRetirementsHtml {
   --cp-retirement-notice-bg: #27272a; --cp-retirement-notice-text: #d8b4fe; --cp-retirement-notice-border: #9f62eb;
 }
 #aks-tab-retirements .aks-retirement-filters { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px; margin: 20px 0 12px; }
-#aks-tab-retirements .aks-retirement-filters label { display: flex; flex: 1 1 240px; flex-direction: column; gap: 6px; min-width: 0; font-size: 14px; font-weight: 600; }
+#aks-tab-retirements .aks-retirement-filters label { display: flex; flex: 1 1 240px; flex-direction: column; gap: 6px; min-width: 0; margin: 0; padding: 0; background: none; font-size: 14px; font-weight: 600; }
 #aks-tab-retirements .aks-retirement-filters select, #aks-tab-retirements .aks-retirement-filters input { box-sizing: border-box; width: 100%; min-width: 0; min-height: 44px; margin: 0; padding: 0 .85rem; border: 1px solid #2f3540; border-radius: 10px; background: #0f1115; color: #e5e7eb; color-scheme: dark; font: inherit; transition: border-color .2s, box-shadow .2s, background-color .2s; }
 #aks-tab-retirements .aks-retirement-filters select { -webkit-appearance: none; appearance: none; padding-right: 2.2rem; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%23e5e7eb' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right .6rem center; }
 #aks-tab-retirements .aks-retirement-filters input::placeholder { color: #a1a1aa; opacity: 1; }
@@ -4940,6 +4940,9 @@ $snapshotDiffStyles
       color: var(--pr-text, #e5e5e5);
       box-shadow: none;
     }
+    .aks-updates .aks-tracker-overview > .aks-intro {
+      align-self: start;
+    }
     .aks-updates .aks-tracker-overview h2 {
       margin: 0 0 12px !important;
       padding: 0;
@@ -4982,11 +4985,14 @@ $snapshotDiffStyles
     .aks-updates .aks-digest-signup form[data-form-id="2"] .es-form-field-container .gjs-row:has(.es-list) {
       grid-column: 1 / -1;
     }
+    .aks-updates .aks-digest-signup form[data-form-id="2"] .es-form-field-container:not(:has(.es-name)) .gjs-row:has(.es-email) {
+      grid-column: 1 / -1;
+    }
     .aks-updates .aks-digest-signup form[data-form-id="2"] .gjs-cell.form-group {
       margin: 0;
       padding: 0;
     }
-    .aks-updates .aks-digest-signup form[data-form-id="2"] .es-form-field-container input:not([type="submit"]) {
+    .aks-updates .aks-digest-signup form[data-form-id="2"] .es-form-field-container input:is([type="text"], [type="email"]) {
       box-sizing: border-box;
       height: 44px;
       margin: 0;
@@ -5019,6 +5025,9 @@ $snapshotDiffStyles
     }
     .aks-updates .aks-digest-signup .es-list input[type="checkbox"] {
       margin: 0;
+      width: auto !important;
+      height: auto !important;
+      padding: 0 !important;
       accent-color: var(--pr-accent, #ffea00);
     }
     .aks-updates .aks-digest-signup .aks-weekly-digest-archive {
