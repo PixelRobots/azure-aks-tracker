@@ -191,7 +191,7 @@ Next, manually update Dapr to the latest stable version.
 
 Note
 
-Dapr is supported with a rolling window, including only the current and previous versions. It is your operational responsibility to remain up to date with these supported versions. If you have an older version of Dapr, you might need to do intermediate upgrades to get to a supported version.
+Only the latest version of Dapr is supported. It's your operational responsibility to remain up to date with the supported version. If you have an older version of Dapr, you might need to do intermediate upgrades to get to a supported version.
 
 The same command-line argument is used for installing a specific version of Dapr or rolling back to a previous version. Set `--auto-upgrade-minor-version` to `false` and `--version` to the version of Dapr you wish to install. If the `version` parameter is omitted, the extension installs the latest version of Dapr. The following example command installs Dapr version `1.14.4-msft.10` on your AKS cluster:
 
@@ -324,7 +324,7 @@ properties {
 
 Note
 
-Dapr is supported with a rolling window, including only the current and previous versions. It is your operational responsibility to remain up to date with these supported versions. If you have an older version of Dapr, you might need to do intermediate upgrades to get to a supported version.
+Only the latest version of Dapr is supported. It's your operational responsibility to stay up to date with the supported version. If you have an older version of Dapr, you might need to do intermediate upgrades to get to a supported version.
 
 Set `autoUpgradeMinorVersion` to `false` and `version` to the version of Dapr you wish to install. If the `autoUpgradeMinorVersion` parameter is set to `true`, and `version` parameter is omitted, the extension installs the latest version of Dapr.
 
