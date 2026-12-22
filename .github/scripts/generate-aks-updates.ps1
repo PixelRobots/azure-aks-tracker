@@ -4680,6 +4680,65 @@ dialog.aks-diff-dialog[open] { display: flex; flex-direction: column; gap: 16px;
 '@
 } else { '' }
 
+function ConvertTo-RetirementDescriptionHtml {
+  param([string]$SourceHtml, [string]$PlainText)
+
+  if ([string]::IsNullOrWhiteSpace($SourceHtml)) {
+    $html = Escape-Html $PlainText
+    $html = [regex]::Replace($html, '(?im)^(required action|recommended action|help and support|more information)[ \t]*:?[ \t]*$', '<strong class="aks-retirement-heading">$1</strong>')
+    $html = [regex]::Replace($html, '(?m)^(?:[-*] [^\n]+(?:\n|$))+', {
+      param($match)
+      $lines = @($match.Value.TrimEnd() -split "`n" | ForEach-Object { '<li>{0}</li>' -f $_.Substring(2) })
+      '<ul>{0}</ul>' -f ($lines -join '')
+    })
+    return $html
+  }
+
+  $result = [System.Text.StringBuilder]::new()
+  $inPre = $false
+  $anchorOpen = $false
+  foreach ($token in [regex]::Matches($SourceHtml, '(?s)<[^>]*>|[^<]+|<')) {
+    $part = $token.Value
+    if (-not $part.StartsWith('<') -or $part -eq '<') {
+      $text = [System.Net.WebUtility]::HtmlDecode($part).Replace([char]0x00a0, ' ')
+      if (-not $inPre) { $text = $text -replace '\s+', ' ' }
+      [void]$result.Append((Escape-Html $text))
+      continue
+    }
+    if ($part -notmatch '^<\s*(/?)\s*([a-zA-Z0-9]+)\b') { continue }
+    $closing = $Matches[1] -eq '/'
+    $tag = $Matches[2].ToLowerInvariant()
+    if ($tag -eq 'a') {
+      if ($closing) {
+        if ($anchorOpen) { [void]$result.Append('</a>'); $anchorOpen = $false }
+      }
+      elseif (-not $anchorOpen) {
+        $hrefMatch = [regex]::Match($part, '(?i)\bhref\s*=\s*(?:"([^"]*)"|''([^'']*)''|([^\s>]+))')
+        if ($hrefMatch.Success) {
+          $href = [System.Net.WebUtility]::HtmlDecode(($hrefMatch.Groups[1..3] | Where-Object { $_.Success } | Select-Object -First 1).Value)
+          $uri = $null
+          if ([uri]::TryCreate($href, [UriKind]::Absolute, [ref]$uri) -and $uri.Scheme -in @('http', 'https') -and -not $uri.UserInfo) {
+            [void]$result.Append(('<a href="{0}" target="_blank" rel="noopener noreferrer">' -f (Escape-Html $uri.AbsoluteUri)))
+            $anchorOpen = $true
+          }
+        }
+      }
+      continue
+    }
+    if ($tag -eq 'br' -and -not $closing) { [void]$result.Append('<br>'); continue }
+    if ($tag -in @('p', 'div', 'ul', 'ol', 'li', 'strong', 'b', 'em', 'i', 'code', 'pre', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6')) {
+      if ($tag -eq 'pre') { $inPre = -not $closing }
+      if ($tag -match '^h[1-6]$') { $tag = 'h3' }
+      $slash = if ($closing) { '/' } else { '' }
+      [void]$result.Append("<$slash$tag>")
+    }
+  }
+  if ($anchorOpen) { [void]$result.Append('</a>') }
+  $html = $result.ToString()
+  $html = [regex]::Replace($html, '(?i)<p>\s*(?:<br>\s*)*</p>', '')
+  return [regex]::Replace($html, '(?i)<p>\s*(required action|recommended action|help and support|more information)\s*:?\s*</p>', '<h3>$1</h3>')
+}
+
 function Get-AksRetirementsHtml {
   param([DateTime]$Now = [DateTime]::UtcNow)
 
@@ -4757,8 +4816,13 @@ function Get-AksRetirementsHtml {
     $descriptionText = $descriptionText -replace '[^\S\n]+', ' '
     $descriptionText = $descriptionText -replace ' *\n *', "`n"
     $descriptionText = $descriptionText -replace '\n{3,}', "`n`n"
+    if (-not $item.descriptionHtml) {
+      $descriptionText = $descriptionText -replace '(?i)(?:^|\n)[ \t]*learn more[.!]?[ \t]*$', ''
+    }
+    $descriptionText = [regex]::Replace($descriptionText, '(?im)^(required action|recommended action|help and support|more information)[ \t]*:?[ \t]*\n(?!\n)', "`$&`n")
     $descriptionText = ($descriptionText -replace '(?<!\n)\n(?!\n|[-*] |\d+[.)] )', ' ').Trim()
-    $description = Escape-Html $descriptionText
+    if (-not $descriptionText) { $descriptionText = 'Refer to the Microsoft Azure Updates notice for details and recommended action.' }
+    $description = ConvertTo-RetirementDescriptionHtml -SourceHtml ([string]$item.descriptionHtml) -PlainText $descriptionText
     $descriptionHtml = '<div class="aks-retirement-description">{0}</div>' -f $description
     if ($descriptionText.Length -gt 700) {
       $excerptEnd = $descriptionText.LastIndexOf(' ', 600)
@@ -4837,7 +4901,7 @@ function Get-AksRetirementsHtml {
 #aks-tab-retirements .aks-retirement-filters input::placeholder { color: #a1a1aa; opacity: 1; }
 #aks-tab-retirements .aks-retirement-filters select:hover, #aks-tab-retirements .aks-retirement-filters input:hover { border-color: #3b3f4a; }
 #aks-tab-retirements .aks-retirement-filters select:focus-visible, #aks-tab-retirements .aks-retirement-filters input:focus-visible { outline: none; border-color: var(--aks-accent, #ffea00); box-shadow: 0 0 0 3px rgba(250, 204, 21, .25); background-color: #121318; }
-#aks-tab-retirements .aks-retirement-card { border: 1px solid currentColor; border-radius: 8px; padding: 24px; margin: 16px 0; min-width: 0; }
+#aks-tab-retirements .aks-retirement-card { border: 1px solid #3b3f4a; border-radius: 12px; padding: 24px; margin: 16px 0; min-width: 0; }
 #aks-tab-retirements .aks-doc-title { margin: 0 0 16px; font-size: 24px; line-height: 1.35; overflow-wrap: anywhere; }
 #aks-tab-retirements .aks-retirement-meta { display: flex; flex-wrap: wrap; justify-content: flex-start; align-items: center; gap: 12px; margin-bottom: 16px; }
 #aks-tab-retirements .aks-retirement-products { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; min-width: 0; }
@@ -4851,13 +4915,21 @@ function Get-AksRetirementsHtml {
 #aks-tab-retirements .aks-retirement-approaching { background: var(--cp-retirement-warning-bg); color: var(--cp-retirement-warning-text); border-color: var(--cp-retirement-warning-border); }
 #aks-tab-retirements .aks-retirement-notice-date, #aks-tab-retirements .aks-retirement-undated { background: var(--cp-retirement-notice-bg); color: var(--cp-retirement-notice-text); border-color: var(--cp-retirement-notice-border); }
 #aks-tab-retirements .aks-retirement-description { white-space: pre-line; overflow-wrap: anywhere; line-height: 1.6; margin-bottom: 20px; }
+#aks-tab-retirements .aks-retirement-description p { margin: 0 0 12px; }
+#aks-tab-retirements .aks-retirement-description h3, #aks-tab-retirements .aks-retirement-heading { display: block; margin: 16px 0 6px; font-size: 1rem; line-height: 1.4; font-weight: 700; }
+#aks-tab-retirements .aks-retirement-description ul, #aks-tab-retirements .aks-retirement-description ol { margin: 8px 0 16px; padding-left: 24px; }
+#aks-tab-retirements .aks-retirement-description li { margin-bottom: 6px; }
+#aks-tab-retirements .aks-retirement-description a { color: var(--cp-retirement-accent); text-decoration: underline; }
+#aks-tab-retirements .aks-retirement-description code { padding: 2px 4px; border-radius: 4px; background: #27272a; font-size: .9em; }
+#aks-tab-retirements .aks-retirement-description pre { overflow-x: auto; padding: 12px; border-radius: 8px; background: #27272a; white-space: pre; }
+#aks-tab-retirements .aks-retirement-description pre code { padding: 0; background: none; }
 #aks-tab-retirements .aks-retirement-details > summary { cursor: pointer; color: var(--cp-retirement-accent); font-weight: 600; margin-bottom: 12px; }
 #aks-tab-retirements .aks-retirement-details .aks-retirement-read-less, #aks-tab-retirements .aks-retirement-details[open] .aks-retirement-read-more { display: none; }
 #aks-tab-retirements .aks-retirement-details[open] .aks-retirement-read-less { display: inline; }
 #aks-tab-retirements .aks-doc-summary:has(> .aks-retirement-details[open]) > .aks-retirement-excerpt { display: none; }
 #aks-tab-retirements .aks-retirement-details > summary:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 #aks-tab-retirements .aks-doc-buttons { display: flex; flex-wrap: wrap; }
-#aks-tab-retirements .aks-doc-link { white-space: normal; overflow-wrap: anywhere; }
+#aks-tab-retirements .aks-doc-link { flex: 0 0 auto; width: auto; white-space: normal; overflow-wrap: anywhere; }
 #aks-tab-retirements [hidden] { display: none !important; }
 @media (max-width: 600px) { #aks-tab-retirements .aks-retirement-card { padding: 16px; } }
 </style>

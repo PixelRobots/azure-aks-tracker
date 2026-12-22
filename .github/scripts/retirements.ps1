@@ -132,6 +132,7 @@ function ConvertTo-AksRetirementRecord {
     retirementDate = $retirementDate
     retirementMonth = $retirementMonth
     description = $description
+    descriptionHtml = [string]$Item.description
     url = 'https://azure.microsoft.com/updates?id={0}' -f [uri]::EscapeDataString([string]$Item.id)
     created = ConvertTo-RetirementIsoTimestamp $Item.created
     modified = ConvertTo-RetirementIsoTimestamp $Item.modified
@@ -203,7 +204,7 @@ function Update-AksRetirementCache {
     if ($records.ContainsKey($id)) {
       try { $storedFilterVersion = [int]$records[$id].filterVersion } catch { }
     }
-    if ($records.ContainsKey($id) -and [string]$records[$id].sourceUpdated -eq $sourceUpdated -and $storedFilterVersion -eq 7) { continue }
+    if ($records.ContainsKey($id) -and [string]$records[$id].sourceUpdated -eq $sourceUpdated -and $storedFilterVersion -eq 8) { continue }
 
     $record = ConvertTo-AksRetirementRecord $item
     if (-not $record) {
@@ -214,7 +215,7 @@ function Update-AksRetirementCache {
       continue
     }
     $record | Add-Member -NotePropertyName sourceUpdated -NotePropertyValue $sourceUpdated -Force
-    $record | Add-Member -NotePropertyName filterVersion -NotePropertyValue 7 -Force
+    $record | Add-Member -NotePropertyName filterVersion -NotePropertyValue 8 -Force
     $records[$id] = $record
     $changed = $true
   }

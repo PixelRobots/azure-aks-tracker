@@ -32,6 +32,9 @@ test('renders source details and product icons within a rolling retirement windo
     description: 'Source description <script>unsafe</script>\n\n \u00a0\n\nRequired action\n- Migrate node pools.\n\nUbuntu\n20.04 node\npools.' + (title === 'future' ? '\nAdditional source details.'.repeat(40) : ''),
     sourceUpdated: '2026-09-11T18:08:28Z',
   }));
+  items.find(item => item.title === 'future').descriptionHtml = '<p>Required action:</p><p>Use <code>kubectl get pods</code> and <a href="https://learn.microsoft.com/guide?a=1&amp;b=2">the guide</a>.</p><ul><li>Move workloads</li></ul><a href="&#x6a;avascript:alert(1)" onclick="alert(1)">unsafe link</a><script>alert(1)</script>';
+  items.find(item => item.title === 'today').description += '\nLearn more.';
+  items.find(item => item.title === 'unknown').description += '\nLearn more about service retirements.';
   fs.writeFileSync(cachePath, JSON.stringify({ items }));
   try {
     const command = `
@@ -39,7 +42,7 @@ test('renders source details and product icons within a rolling retirement windo
       $tokens = $null; $errors = $null
       $ast = [System.Management.Automation.Language.Parser]::ParseFile('${generatorPath}', [ref]$tokens, [ref]$errors)
       if ($errors.Count) { throw ($errors | Out-String) }
-      foreach ($name in @('Escape-Html', 'Get-ProductIconMeta', 'Get-AksRetirementsHtml')) {
+      foreach ($name in @('Escape-Html', 'Get-ProductIconMeta', 'ConvertTo-RetirementDescriptionHtml', 'Get-AksRetirementsHtml')) {
         $definition = $ast.Find({ param($node) $node -is [System.Management.Automation.Language.FunctionDefinitionAst] -and $node.Name -eq $name }, $true)
         Invoke-Expression $definition.Extent.Text
       }
@@ -57,13 +60,21 @@ test('renders source details and product icons within a rolling retirement windo
     assert.match(html, /kubernetes-services\.svg/);
     assert.match(html, /container-registry\.svg/);
     assert.match(html, /Source description &lt;script&gt;unsafe&lt;\/script&gt;/);
-    assert.match(html, /Required action\n- Migrate node pools/);
+    assert.match(html, /class="aks-retirement-heading">Required action<\/strong>[\s\S]*?<ul><li>Migrate node pools\.<\/li><\/ul>/);
     assert.match(html, /Ubuntu 20\.04 node pools\./);
     assert.doesNotMatch(html, /unsafe&lt;\/script&gt;\n{3,}/);
     assert.match(html, /class="aks-retirement-products"><span class="aks-retirement-product"/);
     assert.match(html, /\.aks-retirement-status \{ margin-left: auto; text-align: right;/);
     assert.match(html, /summary \{ cursor: pointer; color: var\(--cp-retirement-accent\)/);
     assert.doesNotMatch(html, /<script>unsafe/);
+    assert.match(html, /<h3>Required action<\/h3>/);
+    assert.match(html, /<code>kubectl get pods<\/code>/);
+    assert.match(html, /<ul><li>Move workloads<\/li><\/ul>/);
+    assert.match(html, /href="https:\/\/learn\.microsoft\.com\/guide\?a=1&amp;b=2"[^>]*>the guide<\/a>/);
+    assert.doesNotMatch(html, /href="javascript:|onclick=|<script>alert/);
+    const todayCard = html.match(/<div class="aks-retirement-card"[^>]*>[\s\S]*?>today<\/a>[\s\S]*?View Microsoft notice<\/a><\/div>\s*<\/div>/)[0];
+    assert.doesNotMatch(todayCard, /Learn more\./);
+    assert.match(html, /Learn more about service retirements\./);
     assert.equal((html.match(/<details class="aks-retirement-details">/g) || []).length, 1);
     assert.match(html, /Read more/);
     assert.match(html, /Read less/);
@@ -148,6 +159,7 @@ test('normalizes full notices and matches AKS products when API metadata is empt
   assert.match(record.description, /Move affected node pools/);
   assert.match(record.description, /Recommended action:\n- Move affected node pools/);
   assert.match(record.description, /March 10, 2027/);
+  assert.match(record.descriptionHtml, /<li>Move affected node pools\.<\/li>/);
   assert.doesNotMatch(record.description, /<[^>]+>/);
   assert.equal(shortMonthDate.retirementDate, '2025-01-10');
   assert.equal(dayFirstDate.retirementDate, '2024-02-29');
@@ -190,9 +202,13 @@ test('refreshes retirement records across every collection page', () => {
     & '${scriptPath}' -UpdateCache -CachePath '${cachePath}' -CollectionUri 'https://api.test/azure' | Out-Null
     $cache = Get-Content -LiteralPath '${cachePath}' -Raw | ConvertFrom-Json
     if ($cache.items.Count -ne 1 -or $cache.items[0].id -ne 'aks-1') { throw 'The full paginated collection was not filtered and archived correctly.' }
-    if ($cache.items[0].filterVersion -ne 7) { throw 'The archive filter version was not updated.' }
+    if ($cache.items[0].filterVersion -ne 8) { throw 'The archive filter version was not updated.' }
   `;
   try {
+    fs.writeFileSync(cachePath, JSON.stringify({
+      schema_version: 2,
+      items: [{ id: 'aks-1', sourceUpdated: '2026-09-11T18:08:28Z', filterVersion: 7, description: 'old cache' }],
+    }));
     const result = spawnSync('pwsh', ['-NoProfile', '-Command', command], { encoding: 'utf8', timeout: 30000 });
     assert.equal(result.status, 0, result.stdout + result.stderr);
   } finally {
