@@ -5064,6 +5064,9 @@ $snapshotDiffStyles
       color: var(--pr-purple-light, #d8b4fe) !important;
       text-decoration: underline !important;
     }
+    .aks-updates #aks-tab-docs {
+      padding-bottom: 16px;
+    }
     .aks-updates #aks-tab-docs .aks-doc-update {
       border: 1px solid var(--pr-border, #45404d);
     }

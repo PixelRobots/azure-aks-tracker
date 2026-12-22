@@ -660,6 +660,7 @@ test('production generator preserves layout, releases and CVEs and removes PR bu
   assert.equal((data.html.match(/>View Documentation<\/a>/g) || []).length, 11);
   assert.equal((data.digest_docs_html.match(/View Documentation<\/a>/g) || []).length, 11);
   assert.match(data.html, /#aks-tab-docs \.aks-docs-list > div \.aks-doc-link\s*\{\s*flex:\s*0 1 auto;\s*align-self:\s*flex-start;/);
+  assert.match(data.html, /\.aks-updates #aks-tab-docs\s*\{\s*padding-bottom:\s*16px;/);
   assert.equal(/View PR|View change|aks-doc-link-pr/.test(data.html + data.digest_docs_html), false);
   assert.equal((data.html.match(/Detected:/g) || []).length, 11);
   assert.equal((data.html.match(/class="aks-doc-header" style="flex-wrap:wrap;"/g) || []).length, 11);
