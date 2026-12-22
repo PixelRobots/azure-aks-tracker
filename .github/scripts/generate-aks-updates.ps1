@@ -4548,7 +4548,7 @@ function Get-AksCveDigestHtml {
 # =========================
 # PAGE HTML (Tabs + Panels) - Same as original
 # =========================
-$lastUpdated = (Get-Date -Format 'dd/MM/yyyy, HH:mm:ss')
+$lastUpdated = [DateTime]::UtcNow.ToString('dd/MM/yyyy, HH:mm:ss') + ' UTC'
 $updateCount = @($finalResults.ordered).Count
 
 $formShortcode = '[email-subscribers-form id="2"]'
@@ -4915,6 +4915,14 @@ $snapshotDiffStyles
 <div class="aks-updates" data-since="$SINCE_ISO">
 
   <style>
+    .container:has(> .section .page-content-wrap > .aks-updates) {
+      width: 100%;
+      max-width: 1090px;
+    }
+    .page-content-wrap:has(> .aks-updates) {
+      width: 100%;
+      margin-left: 0;
+    }
     .aks-updates .aks-tracker-overview {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(min(100%, 370px), 1fr));
@@ -4971,6 +4979,9 @@ $snapshotDiffStyles
     .aks-updates .aks-digest-signup form[data-form-id="2"] .es-form-field-container .gjs-row:last-child {
       grid-column: 1 / -1;
     }
+    .aks-updates .aks-digest-signup form[data-form-id="2"] .es-form-field-container .gjs-row:has(.es-list) {
+      grid-column: 1 / -1;
+    }
     .aks-updates .aks-digest-signup form[data-form-id="2"] .gjs-cell.form-group {
       margin: 0;
       padding: 0;
@@ -5002,7 +5013,7 @@ $snapshotDiffStyles
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      margin: 12px 0 0;
+      margin: 0;
       font-size: 14px;
       line-height: 1.4;
     }
@@ -5010,8 +5021,55 @@ $snapshotDiffStyles
       margin: 0;
       accent-color: var(--pr-accent, #ffea00);
     }
-    .aks-updates .aks-weekly-digest-archive {
-      margin: 0 0 24px !important;
+    .aks-updates .aks-digest-signup .aks-weekly-digest-archive {
+      margin: 16px 0 0 !important;
+      padding-top: 16px;
+      border-top: 1px solid var(--pr-border, #45404d);
+    }
+    .aks-updates .aks-digest-signup .aks-weekly-digest-archive-text {
+      margin: 0 0 4px !important;
+      font-size: 14px !important;
+    }
+    .aks-updates .aks-digest-signup .aks-weekly-digest-link-wrap {
+      margin: 0 !important;
+    }
+    .aks-updates .aks-digest-signup .aks-weekly-digest-link {
+      display: inline !important;
+      min-height: 0 !important;
+      padding: 0 !important;
+      border: 0 !important;
+      background: transparent !important;
+      color: var(--pr-accent, #ffea00) !important;
+      font-size: 15px !important;
+      text-decoration: none !important;
+    }
+    .aks-updates .aks-digest-signup .aks-weekly-digest-link:hover,
+    .aks-updates .aks-digest-signup .aks-weekly-digest-link:focus-visible {
+      color: var(--pr-purple-light, #d8b4fe) !important;
+      text-decoration: underline !important;
+    }
+    .aks-updates #aks-tab-docs .aks-doc-update {
+      border: 1px solid var(--pr-border, #45404d);
+    }
+    .aks-updates #aks-tab-docs .aks-filterbar .form-group {
+      margin: 0;
+      padding: 0;
+      background: none;
+    }
+    .aks-updates #aks-tab-docs .aks-filterbar input.aks-filter-search {
+      box-sizing: border-box;
+      min-height: 40px;
+      margin: 0;
+      padding: 8px 12px;
+      border: 1px solid #2f3540;
+      border-radius: 10px;
+      background: #0f1115;
+      color: var(--pr-text, #e5e5e5);
+      font-size: 15px;
+    }
+    .aks-updates #aks-tab-docs .aks-filterbar input.aks-filter-search:focus-visible {
+      outline: 2px solid var(--pr-purple-light, #d8b4fe);
+      outline-offset: 2px;
     }
     .aks-updates .aks-tabs > .aks-tabs-nav {
       display: grid;
@@ -5059,6 +5117,9 @@ $snapshotDiffStyles
       outline: 2px solid var(--pr-purple-light, #d8b4fe);
       outline-offset: 3px;
     }
+    @media (min-width: 1000px) {
+      .aks-updates .aks-tabs > .aks-tabs-nav { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
     @media (max-width: 600px) {
       .aks-updates .aks-digest-signup form[data-form-id="2"] .es-form-field-container { grid-template-columns: 1fr; }
     }
@@ -5080,8 +5141,12 @@ $snapshotDiffStyles
 
     <section class="aks-digest-signup" id="weekly-digest" aria-labelledby="aks-digest-title">
       <h2 id="aks-digest-title">AKS Weekly Digest</h2>
-      <p>Get the latest documentation updates delivered straight to your inbox every week.</p>
+      <p>Catch up on the latest documentation changes every week, straight to your inbox.</p>
       $formShortcode
+      <div class="aks-weekly-digest-archive">
+        <p class="aks-weekly-digest-archive-text">Prefer to read online?</p>
+        <p class="aks-weekly-digest-link-wrap"><a class="aks-weekly-digest-link" href="https://pixelrobots.co.uk/category/weekly-docs-updates/">Browse the weekly digest archive &rarr;</a></p>
+      </div>
     </section>
   </div>
 
@@ -5132,6 +5197,18 @@ $snapshotDiffStyles
 </div>
 <script>
 (() => {
+  function arrangeDigestForm() {
+    const form = document.querySelector('.aks-digest-signup form[data-form-id="2"]');
+    if (!form) return;
+    const fields = form.querySelector('.es-form-field-container');
+    const list = form.querySelector('.es-list');
+    const submit = fields && fields.querySelector('input[type="submit"]');
+    const listRow = list && list.closest('.gjs-row');
+    const submitRow = submit && submit.closest('.gjs-row');
+    if (fields && listRow && submitRow && submitRow.parentElement === fields) {
+      fields.insertBefore(listRow, submitRow);
+    }
+  }
   // The existing WordPress tab handler treats any fragment as a tab ID.
   // A direct weekly-digest link must still leave the default docs tab visible.
   function restoreDigestTab() {
@@ -5148,8 +5225,13 @@ $snapshotDiffStyles
       panel.style.opacity = active ? '1' : '0';
     });
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', restoreDigestTab, { once: true });
-  else restoreDigestTab();
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', arrangeDigestForm, { once: true });
+    document.addEventListener('DOMContentLoaded', restoreDigestTab, { once: true });
+  } else {
+    arrangeDigestForm();
+    restoreDigestTab();
+  }
   window.addEventListener('load', restoreDigestTab, { once: true });
 })();
 </script>

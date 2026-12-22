@@ -147,6 +147,7 @@ If you are using Icegram Express:
 
 * Create a list and a campaign that sends the latest post from the digest category.
 * Add a signup form to your tracker page so people can subscribe.
+* Configure the form's fields, mailing list and consent in Icegram Express. The tracker preserves those settings and displays the list choice before the subscribe button.
 
 Inline form example on the tracker page:
 

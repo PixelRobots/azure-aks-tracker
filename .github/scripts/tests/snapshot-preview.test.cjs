@@ -698,6 +698,9 @@ test('production generator preserves layout, releases and CVEs and removes PR bu
   assert.ok(data.html.includes('class="aks-tracker-overview"'));
   assert.ok(data.html.includes('id="weekly-digest"'));
   assert.equal((data.html.match(/\[email-subscribers-form id="2"\]/g) || []).length, 1);
+  assert.match(data.html, /<section class="aks-digest-signup"[\s\S]*?\[email-subscribers-form id="2"\][\s\S]*?class="aks-weekly-digest-link"[\s\S]*?<\/section>/);
+  assert.equal((data.html.match(/class="aks-weekly-digest-link"/g) || []).length, 1);
+  assert.match(data.html, /updated: \d{2}\/\d{2}\/\d{4}, \d{2}:\d{2}:\d{2} UTC/);
   assert.ok(data.html.includes('Always check the linked Microsoft sources'));
   assert.equal(data.digest_docs_html.includes('aks-tracker-overview'), false);
   const trackerLinks = [...data.html.matchAll(/<a class="aks-tab-link(?: active)?" href="([^"]+)"/g)].map(match => match[1]);
@@ -712,12 +715,23 @@ test('production generator preserves layout, releases and CVEs and removes PR bu
   const panels = elements.map(element => ({ id: element.id, style: element.style,
     classList: { toggle: (_, active) => { element.active = active; } } }));
   const location = { hash: '#weekly-digest' };
+  const listRow = {};
+  const submitRow = {};
+  const fields = {
+    querySelector: () => ({ closest: () => submitRow }),
+    insertBefore: (list, submit) => { assert.equal(list, listRow); assert.equal(submit, submitRow); moved = true; }
+  };
+  submitRow.parentElement = fields;
+  const form = { querySelector: selector => selector === '.es-form-field-container'
+    ? fields : { closest: () => listRow } };
+  let moved = false;
   require('node:vm').runInNewContext(digestAnchorScript, {
     window: { location, addEventListener: () => {} },
-    document: { readyState: 'complete', querySelector: () => ({
+    document: { readyState: 'complete', querySelector: selector => selector.startsWith('.aks-digest-signup') ? form : ({
       querySelectorAll: selector => selector.includes('link') ? links : panels
     }) }
   });
+  assert.equal(moved, true);
   assert.equal(elements[0].style.display, 'block');
   assert.equal(elements[0].linkActive, true);
   assert.ok(elements.slice(1).every(element => element.style.display === 'none' && !element.active));
