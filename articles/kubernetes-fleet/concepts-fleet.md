@@ -30,7 +30,7 @@ When Fleet Manager is configured with a hub cluster, a `MemberCluster` Kubernete
 
 When Fleet Manager is configured with a hub cluster, Member clusters can have service-defined and user-defined labels associated with them, which are used to select clusters for workload placement. When you apply a [resource placement](concepts-resource-placement), you can use label selectors to target specific member clusters based on their labels. This allows you to deploy workloads only to clusters that match certain criteria, such as region, environment, team, or other custom attributes.
 
-By default, Fleet populates these [service-defined labels](concepts-resource-placement#member-cluster-labels) on each `MemberCluster` resource on the hub cluster.
+By default, Fleet Manager populates these [service-defined labels](concepts-resource-placement#member-cluster-labels) on each `MemberCluster` resource on the hub cluster.
 
 Member labels should be modified using the Azure CLI (`az fleet member update`) or REST API. They may not be modified directly on the `MemberCluster` resource on the hub cluster.
 
@@ -43,3 +43,7 @@ When Fleet Manager is configured with a hub cluster, member clusters support the
 - `effect`: The effect of the taint, such as `NoSchedule`.
 
 Once a `MemberCluster` is tainted with `NoSchedule` it lets the Fleet Manager scheduler know that the cluster shouldn't receive resources as part of [resource placements](concepts-resource-placement) from the hub cluster.
+
+### Tags
+
+Fleet Manager supports tags like all other Azure services. When you configure Fleet Manager with a hub cluster, the [published tag limits for AKS clusters](../aks/use-tags#azure-tags-and-aks-clusters) apply to Fleet Manager.

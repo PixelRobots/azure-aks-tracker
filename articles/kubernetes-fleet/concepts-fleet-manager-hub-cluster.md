@@ -1,22 +1,22 @@
 ---
 title: Azure Kubernetes Fleet Manager hub cluster overview | Microsoft Learn
 description: This article provides an overview on the Azure Kubernetes Fleet Manager hub cluster.
-canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-lifecycle
+canonicalUrl: https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-fleet-manager-hub-cluster
 platformId: a1b01667-090b-5973-c008-600e3c657437
-source_path: articles/kubernetes-fleet/concepts-lifecycle.md
+source_path: articles/kubernetes-fleet/concepts-fleet-manager-hub-cluster.md
 ---
 
 # Azure Kubernetes Fleet Manager hub cluster overview
 
 **Applies to:** ✔️ Fleet Manager with hub cluster
 
-When enabled, the Fleet Manager hub cluster serves as the central management point for Kubernetes resource propagation across member clusters using [resource placement](concepts-resource-placement).
+When enabled, the Fleet Manager hub cluster serves as the central management point for Kubernetes resource distribution across member clusters using [resource placement](concepts-resource-placement).
 
 ## What are Fleet Manager hub clusters?
 
 In Azure Kubernetes Fleet Manager, hub clusters play a crucial role in managing multiple member clusters, but they're optional.
 
-The hub cluster facilitates resource placement and Fleet Managed Namespaces via a managed version of [KubeFleet](https://kubefleet.dev/).
+The hub cluster facilitates resource placement and Fleet Managed Namespaces via a managed version of [KubeFleet](https://kubefleet.dev/), also unlocking [Fleet-scale GitOps](concepts-gitops-fleet-scale).
 
 In this configuration, a fleet consists of the following components:
 
@@ -45,6 +45,7 @@ The hub cluster has the following restrictions that ensure it functions as requi
     - `FLRG-DenyAssignments-{guid}`: Applied on the hub cluster resource group, preventing users from modifying the hub cluster.
     - `kubernetes.azure.com/{guid}` (optional): This deny assignment prevents users from modifying the hub cluster AKS resources (Virtual Machine Scale Sets, networks), as described in [AKS node resource group lockdown](/en-us/azure/aks/node-resource-group-lockdown).
 - **Applied Resources not instantiated:** The hub cluster doesn't schedule applied Kubernetes resources onto the hub cluster node. Some Kubernetes resources must be applied using an envelope object to avoid side effects on the hub cluster. For more information about envelope objects, see the [documentation of Envelope Objects](quickstart-envelope-reserved-resources).
+- **Azure tags:** The hub cluster has the same [published tag limits as AKS clusters](../aks/use-tags#azure-tags-and-aks-clusters).
 
 ### Protected-resource access restrictions
 
