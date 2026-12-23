@@ -286,7 +286,7 @@ az aks nodepool add \
 
 ## Troubleshoot cluster-level FIPS errors
 
-When a request conflicts with cluster-level FIPS, AKS rejects it, usually with a `BadRequest` error that describes the cause. For common error messages and how to resolve them, see [Troubleshoot cluster-level FIPS errors in AKS](/en-us/troubleshoot/azure/azure-kubernetes/security/troubleshoot-cluster-level-fips).
+When a request conflicts with cluster-level FIPS, AKS rejects it, usually with a `BadRequest` error that describes the cause. For common error messages and how to resolve them, see [Troubleshoot cluster-level FIPS errors in AKS](/en-us/troubleshoot/azure/azure-kubernetes/storage/fail-to-mount-azure-file-share#fipsnodepool).
 
 ## Clean up resources
 

@@ -36,8 +36,6 @@ Relativity, transitioned from virtual machines to Windows containers on Azure Ku
 
 This shift enabled faster, more cost-effective deployment of their products and services without rewriting millions of lines of code. The transition to a containerized architecture significantly reduced deployment cycles from six months to a single day, enhancing the speed and flexibility of Relativity’s engineering teams and leading to better performance and security in their application delivery.
 
-For more information, visit [Relativity’s Windows AKS customer story](https://customers.microsoft.com/story/1516554049543037694-windows-containers-helps-relativity-boost-reliability-security).
-
 ### Duck Creek
 
 ![Logo of Duck Creek.](media/windows-aks-customer-stories/duck-creek.png)
