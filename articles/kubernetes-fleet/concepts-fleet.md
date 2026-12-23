@@ -38,11 +38,11 @@ Member labels should be modified using the Azure CLI (`az fleet member update`) 
 
 When Fleet Manager is configured with a hub cluster, member clusters support the specification of taints, which apply to the `MemberCluster` resource on the hub cluster. Each taint object consists of the following fields:
 
-- `key`: The key of the taint.
-- `value`: The value of the taint.
-- `effect`: The effect of the taint, such as `NoSchedule`.
+- `key`: The key of the taint. Required and must be unique.
+- `value`: The value of the taint. Optional.
+- `effect`: The effect of the taint. Required. The only supported option is `NoSchedule`.
 
-Once a `MemberCluster` is tainted with `NoSchedule` it lets the Fleet Manager scheduler know that the cluster shouldn't receive resources as part of [resource placements](concepts-resource-placement) from the hub cluster.
+When you taint a `MemberCluster` with `NoSchedule`, the Fleet Manager scheduler knows the cluster shouldn't receive resources as part of [resource placements](concepts-resource-placement) unless the taint is tolerated. For more information, see [Use taints on member clusters and tolerations on resource placements](use-taints-tolerations).
 
 ### Tags
 

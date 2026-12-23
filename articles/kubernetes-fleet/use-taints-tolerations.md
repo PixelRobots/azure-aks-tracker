@@ -8,61 +8,84 @@ source_path: articles/kubernetes-fleet/use-taints-tolerations.md
 
 # Use Taints on Member Clusters and Tolerations on Resource Placements in Azure Kubernetes Fleet Manager
 
-This article explains how to add or remove taints on `MemberCluster` resources and tolerations on `ClusterResourcePlacement` and `ResourcePlacement` resources in Azure Kubernetes Fleet Manager.
+**Applies to:** ✔️ Fleet Manager with hub cluster
 
-Taints and tolerations work together to ensure that member clusters receive only specified resources during resource propagation. Taints are applied to `MemberCluster` resources to prevent resources from being propagated to the member cluster. Tolerations are applied to `ClusterResourcePlacement` or `ResourcePlacement` resources to allow resources to be propagated to the member cluster, even if the member cluster has a taint.
+This article explains how to add or remove taints on `MemberCluster` resources and use tolerations with resource placements in Azure Kubernetes Fleet Manager.
 
-## Prerequisites
+Taints and tolerations work together to ensure that member clusters receive only specified resources during resource distribution. Apply taints to `MemberCluster` resources to prevent the fleet scheduler from distributing placed resources to the member cluster. Apply tolerations to `ClusterResourcePlacement` or `ResourcePlacement` to allow resources to be distributed to the member cluster, even if the member cluster has a taint.
+
+## Before you begin
 
 - If you don't have an Azure account, create a [free account](https://azure.microsoft.com/pricing/purchase-options/azure-account?cid=msft_learn) before you begin.
 - Read the conceptual overviews for [taints](concepts-fleet#taints) and [tolerations](concepts-resource-placement#using-tolerations).
 - You must have a Fleet Manager with a hub cluster and member clusters. If you don't have this resource, follow [Quickstart: Create an Azure Kubernetes Fleet Manager resource and join member clusters](quickstart-create-fleet-and-members).
-- You must gain access to the Kubernetes API of the hub cluster by following the steps in [Access the Kubernetes API for an Azure Kubernetes Fleet Manager hub cluster](access-fleet-hub-cluster-kubernetes-api).
-
-Note
-
-The examples in this article demonstrate both cluster-scoped (`ClusterResourcePlacement`) and namespace-scoped (`ResourcePlacement`) resource placement. Use `ClusterResourcePlacement` for cluster-wide resources and `ResourcePlacement` for namespace-scoped resources within a specific namespace.
+- You must have access to the Kubernetes API of the Fleet Manager hub cluster by following the steps in [Access the Kubernetes API for an Azure Kubernetes Fleet Manager hub cluster](access-fleet-hub-cluster-kubernetes-api).
 
 ## Add a taint to a member cluster
 
-In this example, you add a taint to a `MemberCluster` resource. Then you try to propagate resources to the member cluster using a resource placement with a `PickAll` placement policy. The resources shouldn't be propagated to the member cluster because of the taint.
+In this example, you add a taint to a `MemberCluster` resource `test-cluster-01`. Then you try to distribute resources to the member cluster by using a resource placement with a `PickAll` placement policy. The resources aren't distributed to the member cluster because of the taint.
 
-# [ClusterResourcePlacement](#tab/clusterresourceplacement)
-1. Create a namespace to propagate to the member cluster by using the `kubectl create ns` command:
+1. After connecting to the Fleet Manager hub cluster, check if the `MemberCluster` has existing taints.
+
+    ```bash
+    kubectl get membercluster test-cluster-01 -o jsonpath='{.spec.taints}'
+    ```
+
+    If the query returns no results, the `MemberCluster` has no existing taints.
+2. Apply a taint to the `MemberCluster`.
+
+    For member clusters with no existing taints, use this one-line `patch` command.
+
+    ```bash
+    kubectl patch membercluster test-cluster-01 --type=merge -p \
+      '{"spec":{"taints":[{"key":"test-key1","value":"test-value1","effect":"NoSchedule"}]}}'
+    ```
+
+    If the member cluster has existing taints you want to keep, append to the taints list. Save the following to a file named `member-taint.json`.
+
+    ```json
+    [
+      {
+        "op": "add",
+        "path": "/spec/taints/-",
+        "value": { "key": "test-key1", "value": "test-value1", "effect": "NoSchedule" }
+      }
+    ]
+    ```
+
+    Apply the patch to the cluster.
+
+    ```bash
+    kubectl patch membercluster test-cluster-01 --type=json --patch-file=member-taint.json
+    ```
+3. Validate the taint was applied to the `MemberCluster`.
+
+    ```bash
+    kubectl get membercluster test-cluster-01 -o jsonpath='{.spec.taints}'
+    ```
+
+    The output includes the taints present on the `MemberCluster`.
+
+    ```output
+    [{"effect":"NoSchedule","key":"test-key1","value":"test-value1"}]
+    ```
+4. Create a namespace on the Fleet Manager hub cluster.
 
     ```bash
     kubectl create ns test-ns
     ```
-2. Create a taint on the `MemberCluster` resource by using the following example code:
 
-    ```yml
-    apiVersion: placement.kubernetes-fleet.io/v1
-    kind: MemberCluster
-    metadata:
-      name: kind-cluster-1
-    spec:
-      identity:
-        name: fleet-member-agent-cluster-1
-        kind: ServiceAccount
-        namespace: fleet-system
-        apiGroup: ""
-      taints:                    # Add a taint to the member cluster
-        - key: test-key1
-          value: test-value1
-          effect: NoSchedule
-    ```
-3. Apply the taint to the `MemberCluster` resource by using the `kubectl apply` command. Be sure to replace the file name with the name of your file.
+### Test resources aren't placed on tainted member cluster
 
-    ```bash
-    kubectl apply -f member-cluster-taint.yml
-    ```
-4. Create a `PickAll` placement policy on the `ClusterResourcePlacement` resource by using the following example code:
+::: zone pivot="cluster-scope"
+
+1. Create a `ClusterResourcePlacement` to place the namespace on all members. Save the following to a file named `test-ns-crp-pick-all.yml`.
 
     ```yml
     apiVersion: placement.kubernetes-fleet.io/v1
     kind: ClusterResourcePlacement
     metadata:
-      name: test-ns
+      name: place-test-ns
     spec:
       resourceSelectors:
         - group: ""
@@ -72,90 +95,45 @@ In this example, you add a taint to a `MemberCluster` resource. Then you try to 
       policy:
         placementType: PickAll
     ```
-5. Apply the `ClusterResourcePlacement` resource by using the `kubectl apply` command. Be sure to replace the file name with the name of your file.
+2. Apply the `ClusterResourcePlacement` by using the `kubectl apply` command.
 
     ```bash
-    kubectl apply -f cluster-resource-placement-pick-all.yml
+    kubectl apply -f test-ns-crp-pick-all.yml
     ```
-6. Verify that the resources weren't propagated to the member cluster by checking the details of the `ClusterResourcePlacement` resource via the `kubectl describe` command:
+3. Verify that the namespace wasn't distributed to the member cluster by checking the scheduling policy.
 
     ```bash
-    kubectl describe clusterresourceplacement test-ns
+    kubectl get crp place-test-ns -o \
+      jsonpath='{.status.placementStatuses[?(@.clusterName=="test-cluster-01")].clusterName}'
     ```
 
-    Your output should look similar to the following example:
+    Your query returns no results, which means the cluster didn't receive the scheduled resource.
 
-    ```output
-    status:
-      conditions:
-      - lastTransitionTime: "2024-04-16T19:03:17Z"
-        message: found all the clusters needed as specified by the scheduling policy
-        observedGeneration: 2
-        reason: SchedulingPolicyFulfilled
-        status: "True"
-        type: ClusterResourcePlacementScheduled
-      - lastTransitionTime: "2024-04-16T19:03:17Z"
-        message: All 0 cluster(s) are synchronized to the latest resources on the hub
-          cluster
-        observedGeneration: 2
-        reason: SynchronizeSucceeded
-        status: "True"
-        type: ClusterResourcePlacementSynchronized
-      - lastTransitionTime: "2024-04-16T19:03:17Z"
-        message: There are no clusters selected to place the resources
-        observedGeneration: 2
-        reason: ApplySucceeded
-        status: "True"
-        type: ClusterResourcePlacementApplied
-      observedResourceIndex: "0"
-      selectedResources:
-      - kind: Namespace
-        name: test-ns
-        version: v1
-    ```
-
-# [ResourcePlacement](#tab/resourceplacement)
-1. To create a namespace on the hub cluster to contain the `ResourcePlacement` resource, run the following command:
+    Use the following command to view the entire placement resource.
 
     ```bash
-    kubectl create ns app-ns
+    kubectl describe clusterresourceplacement place-test-ns
     ```
-2. To create resources in the namespace to propagate to the member cluster, run the following command:
+
+    View the `status.conditions` and `status.placementStatuses` arrays for details about where the resource was distributed.
+
+::: zone-end
+
+::: zone pivot="namespace-scope"
+
+1. Create a ConfigMap in a namespace to distribute to the member cluster.
 
     ```bash
-    kubectl create configmap app-config -n app-ns --from-literal=env=production
+    kubectl create configmap app-config -n test-ns --from-literal=env=production
     ```
-3. Create a taint on the `MemberCluster` resource by using the following example code:
-
-    ```yml
-    apiVersion: placement.kubernetes-fleet.io/v1
-    kind: MemberCluster
-    metadata:
-      name: kind-cluster-1
-    spec:
-      identity:
-        name: fleet-member-agent-cluster-1
-        kind: ServiceAccount
-        namespace: fleet-system
-        apiGroup: ""
-      taints:                    # Add a taint to the member cluster
-        - key: test-key1
-          value: test-value1
-          effect: NoSchedule
-    ```
-4. Apply the taint to the `MemberCluster` resource by using the `kubectl apply` command. Be sure to replace the file name with the name of your file.
-
-    ```bash
-    kubectl apply -f member-cluster-taint.yml
-    ```
-5. Create a `PickAll` placement policy on the `ResourcePlacement` resource by using the following example code:
+2. Create a `ResourcePlacement` to place the ConfigMap `app-config` into the pre-existing `test-ns` namespace on all members. Save the following to a file named `config-map-rp-pick-all.yml`.
 
     ```yml
     apiVersion: placement.kubernetes-fleet.io/v1
     kind: ResourcePlacement
     metadata:
       name: app-config-placement
-      namespace: app-ns
+      namespace: test-ns
     spec:
       resourceSelectors:
         - group: ""
@@ -165,348 +143,168 @@ In this example, you add a taint to a `MemberCluster` resource. Then you try to 
       policy:
         placementType: PickAll
     ```
-6. Apply the `ResourcePlacement` resource by using the `kubectl apply` command. Be sure to replace the file name with the name of your file.
+3. Apply the `ResourcePlacement` by using the `kubectl apply` command.
 
     ```bash
-    kubectl apply -f resource-placement-pick-all.yml
+    kubectl apply -f config-map-rp-pick-all.yml
     ```
-7. Verify that the resources weren't propagated to the member cluster by checking the details of the `ResourcePlacement` resource via the `kubectl describe` command:
+4. Verify that the ConfigMap wasn't distributed to the member cluster by checking the scheduling policy.
 
     ```bash
-    kubectl describe resourceplacement app-config-placement -n app-ns
+    kubectl get rp app-config-placement -o \
+      jsonpath='{.status.placementStatuses[?(@.clusterName=="test-cluster-01")].clusterName}'
     ```
 
-    Your output should look similar to the following example:
+    Your query returns no results, meaning the cluster didn't receive the scheduled resource.
 
-    ```output
-    Status:
-      Conditions:
-        Last Transition Time:   2024-04-16T19:03:17Z
-        Message:                found all the clusters needed as specified by the scheduling policy
-        Observed Generation:    2
-        Reason:                 SchedulingPolicyFulfilled
-        Status:                 True
-        Type:                   ResourcePlacementScheduled
-        Last Transition Time:   2024-04-16T19:03:17Z
-        Message:                All 0 cluster(s) start rolling out the latest resource
-        Observed Generation:    2
-        Reason:                 RolloutStarted
-        Status:                 True
-        Type:                   ResourcePlacementRolloutStarted
-        Last Transition Time:   2024-04-16T19:03:17Z
-        Message:                There are no clusters selected to place the resources
-        Observed Generation:    2
-        Reason:                 ApplySucceeded
-        Status:                 True
-        Type:                   ResourcePlacementApplied
-      Observed Resource Index:  0
-      Selected Resources:
-        Kind:       ConfigMap
-        Name:       app-config
-        Namespace:  app-ns
-        Version:    v1
+    Use the following command to view the entire placement resource.
+
+    ```bash
+    kubectl describe resourceplacement app-config-placement
     ```
 
----
+    View the `status.conditions` and `status.placementStatuses` arrays for details of where the resource was distributed.
+
+::: zone-end
 
 ## Remove a taint from a member cluster
 
-In this example, you remove the taint that you created earlier in this article. This removal should automatically trigger the Fleet Manager scheduler to propagate the resources to the member cluster.
+Next, remove the taint from the member cluster. This action triggers Fleet Manager to distribute the resources to the previously tainted member cluster.
 
-# [ClusterResourcePlacement](#tab/clusterresourceplacement)
-1. Open your `MemberCluster` YAML file and remove the taint section.
-2. Apply the changes to the `MemberCluster` resource by using the `kubectl apply` command. Be sure to replace the file name with the name of your file.
+1. Remove a taint from the `MemberCluster`.
 
-    ```bash
-    kubectl apply -f member-cluster-taint.yml
-    ```
-3. Verify that the resources were propagated to the member cluster by checking the details of the `ClusterResourcePlacement` resource via the `kubectl describe` command:
+    To remove all taints, use this one-line `patch` command.
 
     ```bash
-    kubectl describe clusterresourceplacement test-ns
+    kubectl patch membercluster test-cluster-01 --type=merge -p='{"spec":{"taints":null}}'
     ```
 
-    Your output should look similar to the following example:
-
-    ```output
-    status:
-      conditions:
-      - lastTransitionTime: "2024-04-16T20:00:03Z"
-        message: found all the clusters needed as specified by the scheduling policy
-        observedGeneration: 2
-        reason: SchedulingPolicyFulfilled
-        status: "True"
-        type: ClusterResourcePlacementScheduled
-      - lastTransitionTime: "2024-04-16T20:02:57Z"
-        message: All 1 cluster(s) are synchronized to the latest resources on the hub
-          cluster
-        observedGeneration: 2
-        reason: SynchronizeSucceeded
-        status: "True"
-        type: ClusterResourcePlacementSynchronized
-      - lastTransitionTime: "2024-04-16T20:02:57Z"
-        message: Successfully applied resources to 1 member clusters
-        observedGeneration: 2
-        reason: ApplySucceeded
-        status: "True"
-        type: ClusterResourcePlacementApplied
-      observedResourceIndex: "0"
-      placementStatuses:
-      - clusterName: kind-cluster-1
-        conditions:
-        - lastTransitionTime: "2024-04-16T20:02:52Z"
-          message: 'Successfully scheduled resources for placement in kind-cluster-1 (affinity
-            score: 0, topology spread score: 0): picked by scheduling policy'
-          observedGeneration: 2
-          reason: ScheduleSucceeded
-          status: "True"
-          type: Scheduled
-        - lastTransitionTime: "2024-04-16T20:02:57Z"
-          message: Successfully Synchronized work(s) for placement
-          observedGeneration: 2
-          reason: WorkSynchronizeSucceeded
-          status: "True"
-          type: WorkSynchronized
-        - lastTransitionTime: "2024-04-16T20:02:57Z"
-          message: Successfully applied resources
-          observedGeneration: 2
-          reason: ApplySucceeded
-          status: "True"
-          type: Applied
-      selectedResources:
-      - kind: Namespace
-        name: test-ns
-        version: v1
-    ```
-
-# [ResourcePlacement](#tab/resourceplacement)
-1. Open your `MemberCluster` YAML file and remove the taint section.
-2. Apply the changes to the `MemberCluster` resource by using the `kubectl apply` command. Be sure to replace the file name with the name of your file.
+    If you want to remove only a specific taint from the member cluster, use the following command to determine the index of the taint.
 
     ```bash
-    kubectl apply -f member-cluster-taint.yml
+    kubectl get membercluster test-cluster-01 -o json | jq '.spec.taints | map(.key) | index("test-key1")'
     ```
-3. Verify that the resources were propagated to the member cluster by checking the details of the `ResourcePlacement` resource via the `kubectl describe` command:
+
+    Take the index returned, and create a file similar to the following `member-taint-remove.json`. This format performs a check as a first step, so if the taint isn't in the expected position, it returns an error rather than removing the wrong taint.
+
+    ```json
+    [
+      { "op": "test",   "path": "/spec/taints/0/key", "value": "test-key1" },
+      { "op": "remove", "path": "/spec/taints/0" }
+    ]
+    ```
+
+    Apply the patch to the cluster.
 
     ```bash
-    kubectl describe resourceplacement app-config-placement -n app-ns
+    kubectl patch membercluster test-cluster-01 --type=json --patch-file=member-taint-remove.json
     ```
 
-    Your output should look similar to the following example:
+::: zone pivot="cluster-scope"
 
-    ```output
-    Status:
-      Conditions:
-        Last Transition Time:   2024-04-16T20:00:03Z
-        Message:                found all the clusters needed as specified by the scheduling policy
-        Observed Generation:    2
-        Reason:                 SchedulingPolicyFulfilled
-        Status:                 True
-        Type:                   ResourcePlacementScheduled
-        Last Transition Time:   2024-04-16T20:02:57Z
-        Message:                All 1 cluster(s) start rolling out the latest resource
-        Observed Generation:    2
-        Reason:                 RolloutStarted
-        Status:                 True
-        Type:                   ResourcePlacementRolloutStarted
-        Last Transition Time:   2024-04-16T20:02:57Z
-        Message:                Successfully applied resources to 1 member clusters
-        Observed Generation:    2
-        Reason:                 ApplySucceeded
-        Status:                 True
-        Type:                   ResourcePlacementApplied
-      Observed Resource Index:  0
-      Placement Statuses:
-        Cluster Name:  kind-cluster-1
-        Conditions:
-          Last Transition Time:  2024-04-16T20:02:52Z
-          Message:               Successfully scheduled resources for placement in kind-cluster-1 (affinity score: 0, topology spread score: 0): picked by scheduling policy
-          Observed Generation:   2
-          Reason:                ScheduleSucceeded
-          Status:                True
-          Type:                  Scheduled
-          Last Transition Time:  2024-04-16T20:02:57Z
-          Message:               All of the works are synchronized to the latest
-          Observed Generation:   2
-          Reason:                AllWorkSynced
-          Status:                True
-          Type:                  WorkSynchronized
-          Last Transition Time:  2024-04-16T20:02:57Z
-          Message:               All corresponding work objects are applied
-          Observed Generation:   2
-          Reason:                AllWorkHaveBeenApplied
-          Status:                True
-          Type:                  Applied
-      Selected Resources:
-        Kind:       ConfigMap
-        Name:       app-config
-        Namespace:  app-ns
-        Version:    v1
+1. Verify that the namespace was distributed to the member cluster once the taint was removed by checking the scheduling policy.
+
+    ```bash
+    kubectl get crp place-test-ns -o \
+        jsonpath='{.status.placementStatuses[?(@.clusterName=="test-cluster-01")].clusterName}'
     ```
 
----
+    Your query returns `test-cluster-01`, which means the cluster received the scheduled resource.
+
+    Use the following command to view the entire placement resource:
+
+    ```bash
+    kubectl describe clusterresourceplacement place-test-ns
+    ```
+
+    View the `status.conditions` and `status.placementStatuses` arrays for details about where the resource was distributed.
+
+::: zone-end
+
+::: zone pivot="namespace-scope"
+
+1. Verify that the ConfigMap was distributed to the member cluster once the taint was removed by checking the scheduling policy.
+
+    ```bash
+    kubectl get rp app-config-placement -o \
+      jsonpath='{.status.placementStatuses[?(@.clusterName=="test-cluster-01")].clusterName}'
+    ```
+
+    Your query returns `test-cluster-01`, which means the cluster received the scheduled resource.
+
+    Use the following command to view the entire placement resource.
+
+    ```bash
+    kubectl describe resourceplacement app-config-placement
+    ```
+
+    View the `status.conditions` and `status.placementStatuses` arrays for details of where the resource was distributed.
+
+::: zone-end
 
 ## Add a toleration to a resource placement
 
-In this example, you add a toleration to a resource placement to propagate resources to a member cluster that has a taint. The toleration allows the resources to be propagated to the member cluster.
+In this example, you add a toleration to a resource placement so the placement can distribute resources to a member cluster that has a taint.
 
-# [ClusterResourcePlacement](#tab/clusterresourceplacement)
-1. Create a namespace to propagate to the member cluster by using the `kubectl create ns` command:
+1. Apply a taint on a member cluster as shown in Add a taint to a member cluster.
+2. If necessary, create a new namespace `test-ns-01` on the hub cluster.
 
-    ```bash
-    kubectl create ns test-ns
-    ```
-2. Create a taint on the `MemberCluster` resource by using the following example code:
+::: zone pivot="cluster-scope"
 
-    ```yml
-    apiVersion: placement.kubernetes-fleet.io/v1
-    kind: MemberCluster
-    metadata:
-      name: kind-cluster-1
-    spec:
-      identity:
-        name: fleet-member-agent-cluster-1
-        kind: ServiceAccount
-        namespace: fleet-system
-        apiGroup: ""
-      taints:                    # Add a taint to the member cluster
-        - key: test-key1
-          value: test-value1
-          effect: NoSchedule
-    ```
-3. Apply the taint to the `MemberCluster` resource by using the `kubectl apply` command. Be sure to replace the file name with the name of your file.
-
-    ```bash
-    kubectl apply -f member-cluster-taint.yml
-    ```
-4. Create a toleration on the `ClusterResourcePlacement` resource by using the following example code:
+1. Create a `ClusterResourcePlacement` with a toleration to distribute the namespace on all members. Save the following to a file named `test-ns-crp-pick-all-01.yml`.
 
     ```yml
     apiVersion: placement.kubernetes-fleet.io/v1
     kind: ClusterResourcePlacement
     metadata:
-      name: test-ns
+      name: place-test-ns-01
     spec:
+      resourceSelectors:
+        - group: ""
+          kind: Namespace
+          version: v1          
+          name: test-ns-01
       policy:
         placementType: PickAll
         tolerations:
           - key: test-key1
             operator: Exists
-      resourceSelectors:
-        - group: ""
-          kind: Namespace
-          name: test-ns
-          version: v1
-      revisionHistoryLimit: 10
-      strategy:
-        type: RollingUpdate
     ```
-5. Apply the `ClusterResourcePlacement` resource by using the `kubectl apply` command. Be sure to replace the file name with the name of your file.
+2. Apply the `ClusterResourcePlacement` by using the `kubectl apply` command.
 
     ```bash
-    kubectl apply -f cluster-resource-placement-toleration.yml
+    kubectl apply -f test-ns-crp-pick-all-01.yml
     ```
-6. Verify that the resources were propagated to the member cluster by checking the details of the `ClusterResourcePlacement` resource via the `kubectl describe` command:
+3. Verify that the namespace was distributed to the member cluster by checking the scheduling policy.
 
     ```bash
-    kubectl describe clusterresourceplacement test-ns
+    kubectl get crp place-test-ns-01 -o \
+      jsonpath='{.status.placementStatuses[?(@.clusterName=="test-cluster-01")].clusterName}'
     ```
 
-    Your output should look similar to the following example:
+    Your query returns `test-cluster-01`, which means the cluster received the scheduled resource.
 
-    ```output
-    status:
-      conditions:
-        - lastTransitionTime: "2024-04-16T20:16:10Z"
-          message: found all the clusters needed as specified by the scheduling policy
-          observedGeneration: 3
-          reason: SchedulingPolicyFulfilled
-          status: "True"
-          type: ClusterResourcePlacementScheduled
-        - lastTransitionTime: "2024-04-16T20:16:15Z"
-          message: All 1 cluster(s) are synchronized to the latest resources on the hub
-            cluster
-          observedGeneration: 3
-          reason: SynchronizeSucceeded
-          status: "True"
-          type: ClusterResourcePlacementSynchronized
-        - lastTransitionTime: "2024-04-16T20:16:15Z"
-          message: Successfully applied resources to 1 member clusters
-          observedGeneration: 3
-          reason: ApplySucceeded
-          status: "True"
-          type: ClusterResourcePlacementApplied
-      observedResourceIndex: "0"
-      placementStatuses:
-        - clusterName: kind-cluster-1
-          conditions:
-            - lastTransitionTime: "2024-04-16T20:16:10Z"
-              message: 'Successfully scheduled resources for placement in kind-cluster-1 (affinity
-            score: 0, topology spread score: 0): picked by scheduling policy'
-              observedGeneration: 3
-              reason: ScheduleSucceeded
-              status: "True"
-              type: Scheduled
-            - lastTransitionTime: "2024-04-16T20:16:15Z"
-              message: Successfully Synchronized work(s) for placement
-              observedGeneration: 3
-              reason: WorkSynchronizeSucceeded
-              status: "True"
-              type: WorkSynchronized
-            - lastTransitionTime: "2024-04-16T20:16:15Z"
-              message: Successfully applied resources
-              observedGeneration: 3
-              reason: ApplySucceeded
-              status: "True"
-              type: Applied
-      selectedResources:
-        - kind: Namespace
-          name: test-ns
-          version: v1
-    ```
-
-# [ResourcePlacement](#tab/resourceplacement)
-1. To create a namespace on the hub cluster to contain the `ResourcePlacement` resource, run the following command:
+    Use the following command to view the entire placement resource:
 
     ```bash
-    kubectl create ns app-ns
+    kubectl describe clusterresourceplacement place-test-ns-01
     ```
-2. To create resources in the namespace to propagate to the member cluster, run the following command:
 
-    ```bash
-    kubectl create configmap app-config -n app-ns --from-literal=env=production
-    ```
-3. Create a taint on the `MemberCluster` resource by using the following example code:
+    View the `status.conditions` and `status.placementStatuses` arrays for details about where the resource was distributed.
 
-    ```yml
-    apiVersion: placement.kubernetes-fleet.io/v1
-    kind: MemberCluster
-    metadata:
-      name: kind-cluster-1
-    spec:
-      identity:
-        name: fleet-member-agent-cluster-1
-        kind: ServiceAccount
-        namespace: fleet-system
-        apiGroup: ""
-      taints:                    # Add a taint to the member cluster
-        - key: test-key1
-          value: test-value1
-          effect: NoSchedule
-    ```
-4. Apply the taint to the `MemberCluster` resource by using the `kubectl apply` command. Be sure to replace the file name with the name of your file.
+::: zone-end
 
-    ```bash
-    kubectl apply -f member-cluster-taint.yml
-    ```
-5. Create a toleration on the `ResourcePlacement` resource by using the following example code:
+::: zone pivot="namespace-scope"
+
+1. If necessary, create a new ConfigMap `app-config` in the `test-ns-01` namespace on the hub cluster.
+2. Create a `ResourcePlacement` with a toleration to distribute the ConfigMap on all members. Save the following to a file named `test-ns-crp-pick-all-01.yml`.
 
     ```yml
     apiVersion: placement.kubernetes-fleet.io/v1
     kind: ResourcePlacement
     metadata:
-      name: app-config-placement
-      namespace: app-ns
+      name: app-config-placement-01
+      namespace: test-ns-01
     spec:
       policy:
         placementType: PickAll
@@ -522,67 +320,28 @@ In this example, you add a toleration to a resource placement to propagate resou
       strategy:
         type: RollingUpdate
     ```
-6. Apply the `ResourcePlacement` resource by using the `kubectl apply` command. Be sure to replace the file name with the name of your file.
+3. Apply the `ResourcePlacement` by using the `kubectl apply` command.
 
     ```bash
-    kubectl apply -f resource-placement-toleration.yml
+    kubectl apply -f config-map-rp-pick-all-01.yml
     ```
-7. Verify that the resources were propagated to the member cluster by checking the details of the `ResourcePlacement` resource via the `kubectl describe` command:
+4. Verify that the ConfigMap was distributed to the member cluster by checking the scheduling policy.
 
     ```bash
-    kubectl describe resourceplacement app-config-placement -n app-ns
+    kubectl get rp app-config-placement-01 -o \
+      jsonpath='{.status.placementStatuses[?(@.clusterName=="test-cluster-01")].clusterName}'
     ```
 
-    Your output should look similar to the following example:
+    Your query returns `test-cluster-01`, which means the cluster received the scheduled resource.
 
-    ```output
-    Status:
-      Conditions:
-        Last Transition Time:   2024-04-16T20:16:10Z
-        Message:                found all the clusters needed as specified by the scheduling policy
-        Observed Generation:    3
-        Reason:                 SchedulingPolicyFulfilled
-        Status:                 True
-        Type:                   ResourcePlacementScheduled
-        Last Transition Time:   2024-04-16T20:16:15Z
-        Message:                All 1 cluster(s) start rolling out the latest resource
-        Observed Generation:    3
-        Reason:                 RolloutStarted
-        Status:                 True
-        Type:                   ResourcePlacementRolloutStarted
-        Last Transition Time:   2024-04-16T20:16:15Z
-        Message:                Successfully applied resources to 1 member clusters
-        Observed Generation:    3
-        Reason:                 ApplySucceeded
-        Status:                 True
-        Type:                   ResourcePlacementApplied
-      Observed Resource Index:  0
-      Placement Statuses:
-        Cluster Name:  kind-cluster-1
-        Conditions:
-          Last Transition Time:  2024-04-16T20:16:10Z
-          Message:               Successfully scheduled resources for placement in kind-cluster-1 (affinity score: 0, topology spread score: 0): picked by scheduling policy
-          Observed Generation:   3
-          Reason:                ScheduleSucceeded
-          Status:                True
-          Type:                  Scheduled
-          Last Transition Time:  2024-04-16T20:16:15Z
-          Message:               All of the works are synchronized to the latest
-          Observed Generation:   3
-          Reason:                AllWorkSynced
-          Status:                True
-          Type:                  WorkSynchronized
-          Last Transition Time:  2024-04-16T20:16:15Z
-          Message:               All corresponding work objects are applied
-          Observed Generation:   3
-          Reason:                AllWorkHaveBeenApplied
-          Status:                True
-          Type:                  Applied
-      Selected Resources:
-        Kind:       ConfigMap
-        Name:       app-config
-        Namespace:  app-ns
-        Version:    v1
+    Use the following command to view the entire placement resource.
+
+    ```bash
+    kubectl describe resourceplacement app-config-placement-01
     ```
 
----
+    View the `status.conditions` and `status.placementStatuses` arrays for details of where the resource was distributed.
+
+::: zone-end
+
+This article showed how to add and remove taints on member clusters and how taints affect resource propagation for both cluster-scoped and namespace-scoped placements. It also demonstrated that removing a taint allows scheduled resources to propagate and that adding a matching toleration to a placement allows resources to reach a tainted member cluster.

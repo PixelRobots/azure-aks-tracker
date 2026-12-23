@@ -709,10 +709,12 @@ Resource placements support the use of tolerations where each toleration consist
 
 - `key`: The key of the toleration.
 - `value`: The value of the toleration.
-- `effect`: The effect of the toleration, such as `NoSchedule`.
+- `effect`: The effect of the toleration. Only `NoSchedule` is supported.
 - `operator`: The operator of the toleration, such as `Exists` or `Equal`.
 
 Each toleration is used to tolerate one or more specific taints applied on a `MemberCluster`. Once all taints are tolerated, Fleet Manager can distribute resources to the member cluster.
+
+For more information, see [Use taints on member clusters and tolerations on resource placements](use-taints-tolerations).
 
 ::: zone pivot="cluster-scope"
 
