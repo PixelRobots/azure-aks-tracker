@@ -18,15 +18,17 @@ Note
 
 If you aren't already familiar with Fleet Manager's resource placement concepts, read the [cluster-scoped resource placement overview](concepts-resource-placement) and the [namespace-scoped resource placement overview](concepts-namespace-scoped-resource-propagation) before reading this article.
 
-## Detect differences across a fleet
+## Detect drift at a point in time
 
-This section provides an overview of the `ReportDiff` apply mode, which can be used to evaluate configuration state of placed workload across a fleet at any time.
+This section provides an overview of the `ReportDiff` apply mode, which you can use to evaluate the configuration state of placed workloads across multiple clusters.
 
 Using the `ReportDiff` mode, Fleet Manager checks for configuration differences between the [hub cluster](access-fleet-hub-cluster-kubernetes-api) workload definition and corresponding placed workloads on the member clusters, reporting the results in the resource placement status.
 
-::: zone pivot="cluster-scope"
+Note
 
-### ClusterResourcePlacement example
+When checking for drifts, Fleet Manager ignores tainted clusters unless you add tolerations to the resource placement. For more information, see [use taints on member clusters and tolerations on resource placements](use-taints-tolerations).
+
+::: zone pivot="cluster-scope"
 
 In the following sample, Fleet Manager reports differences for the namespace `web` for any member cluster with the placed namespace.
 
@@ -47,7 +49,8 @@ spec:
     placementType: PickAll
   strategy:
     applyStrategy:
-      type: ReportDiff 
+      type: ReportDiff
+      whenToTakeOver: Never
     type: RollingUpdate
     rollingUpdate:
       maxUnavailable: 100%
@@ -64,9 +67,7 @@ kubectl apply -f crp-reportdiff-sample.yaml
 
 ::: zone pivot="namespace-scope"
 
-### ResourcePlacement example
-
-In the following sample, Fleet Manager reports differences for a deployment in the `web` namespace.
+In the following sample, Fleet Manager reports differences for a deployment in the `web` namespace for any member cluster with the placed resources.
 
 ```yml
 apiVersion: placement.kubernetes-fleet.io/v1
@@ -84,7 +85,8 @@ spec:
     placementType: PickAll
   strategy:
     applyStrategy:
-      type: ReportDiff 
+      type: ReportDiff
+      whenToTakeOver: Never 
     type: RollingUpdate
     rollingUpdate:
       maxUnavailable: 100%
@@ -105,12 +107,10 @@ Using the following commands you can determine which clusters have configuration
 
 ::: zone pivot="cluster-scope"
 
-**For ClusterResourcePlacement:**
-
 Replace `crp-reportdiff-sample` with the name of your `ClusterResourcePlacement`.
 
 ```bash
-kubectl get clusterresourceplacement.v1.placement.kubernetes-fleet.io crp-reportdiff-sample -o jsonpath='{.status.placementStatuses}' \
+kubectl get clusterresourceplacement crp-reportdiff-sample -o jsonpath='{.status.placementStatuses}' \
     | jq '[.[] | select (.diffedPlacements != null)] | map({clusterName, diffedPlacements})'
 ```
 
@@ -118,28 +118,28 @@ kubectl get clusterresourceplacement.v1.placement.kubernetes-fleet.io crp-report
 
 ::: zone pivot="namespace-scope"
 
-**For ResourcePlacement:**
-
 Replace `rp-reportdiff-sample` with the name of your `ResourcePlacement` and `web` with your namespace.
 
 ```bash
-kubectl get resourceplacement.v1.placement.kubernetes-fleet.io rp-reportdiff-sample -n web -o jsonpath='{.status.placementStatuses}' \
+kubectl get resourceplacement rp-reportdiff-sample -n web -o jsonpath='{.status.placementStatuses}' \
     | jq '[.[] | select (.diffedPlacements != null)] | map({clusterName, diffedPlacements})'
 ```
 
 ::: zone-end
 
-The command results in a response containing JSON similar to the following snippet. In this sample, we can see that someone has directly overwritten the owner label on this cluster.
+When the command finds drifted clusters, it returns a response similar to the following snippet.
+
+In this sample, you see that someone directly overwrote the owner label on the `web` namespace on the `member-2` cluster.
 
 ```json
 {
     "clusterName": "member-2",
     "diffedPlacements": [
         {
-            "firstDiffedObservedTime": "2025-03-19T06:49:54Z",
+            "firstDiffedObservedTime": "2026-12-19T06:49:54Z",
             "kind": "Namespace",
             "name": "web",
-            "observationTime": "2025-03-19T06:50:25Z",
+            "observationTime": "2026-12-19T06:50:25Z",
             "observedDiffs": [
                 {
                     "path": "/metadata/labels/owner",
@@ -174,15 +174,15 @@ Important items to note when using `ReportDiff`:
 - Difference reporting is successful and complete as soon as Fleet Manager finishes checking all resources. Whether configuration differences exist or not has no effect on the difference reporting success status.
 - When a resource change is applied on the hub cluster, for resource placements of the `ReportDiff` mode, the change is immediately rolled out to all member clusters (when the rollout strategy is set to RollingUpdate, the default type), as soon as diff reporting is complete.
 
-## Handle drifted clusters during deployments
+## Handle drifted workloads during deployments
 
-Reporting on drifted state across a fleet using ReportDiff is a point-in-time activity so it's always possible that configurations drift between a check and a deployment.
+Reporting on drifted state across clusters by using ReportDiff is a point-in-time activity, so configurations can drift between a check and the next deployment.
 
-In this section, we look at how you use a `whenToApply` property of an `applyStrategy` to explicitly control how Fleet Manager handles drifted workloads when performing placements.
+In this section, you learn how to control how Fleet Manager handles drifted workloads when it performs placements by using the `whenToApply` property of an `applyStrategy`.
 
-The `whenToApply` property features two options:
+The `whenToApply` property supports two options:
 
-- `Always`: Fleet Manager periodically applies the workload definition from the hub cluster to matching member clusters, regardless of their drifted status. This behavior is the default for both `ClusterResourcePlacement` and `ResourcePlacement` without an explicit `whenToApply` setting.
+- `Always`: Fleet Manager periodically applies the workload definition from the hub cluster to matching member clusters, regardless of their drifted status. This behavior is the default for placements without an explicit `whenToApply` setting.
 - `IfNotDrifted`: Fleet Manager checks for drifts periodically. If drifts are found, Fleet Manager stops applying the hub cluster workload definition and reports in the resource placement status.
 
 Note
@@ -191,16 +191,16 @@ The presence of drifts **doesn't stop** Fleet Manager from rolling out newer wor
 
 ### Define which fields are used for comparison
 
-You can use an optional `comparisonOption` property to fine-tune how `whenToApply` determines configuration differences.
+You can fine-tune how `whenToApply` determines configuration differences by using the optional `comparisonOption` property with one of these two options:
 
 - `PartialComparison`: only fields that are present on the hub cluster workload and on the target cluster workload are used for value comparison. Any extra unmanaged fields on the target cluster workload are ignored. This behavior is the default without an explicit `comparisonOption` setting.
-- `FullComparison`: all fields on the workload definition on the Fleet hub cluster must be present on the selected member cluster. If the target cluster has any extra unmanaged fields, then it fails comparison.
+- `FullComparison`: all fields on the workload definition on the hub cluster must be present on the selected member cluster. If the target cluster has any extra unmanaged fields, it fails comparison.
 
-::: zone pivot="cluster-scope"
-
-### ClusterResourcePlacement example
+### Placement with drift handling example
 
 In the following sample, if a change is found in any field (managed or unmanaged), the placement fails.
+
+::: zone pivot="cluster-scope"
 
 ```yml
 apiVersion: placement.kubernetes-fleet.io/v1
@@ -221,6 +221,7 @@ spec:
     applyStrategy:
       comparisonOption: FullComparison    
       whenToApply: IfNotDrifted
+      whenToTakeOver: IfNoDiff
     type: RollingUpdate
     rollingUpdate:
       maxUnavailable: 100%
@@ -230,10 +231,6 @@ spec:
 ::: zone-end
 
 ::: zone pivot="namespace-scope"
-
-### ResourcePlacement example
-
-In the following sample, if a change is found in any field (managed or unmanaged), the placement fails.
 
 ```yml
 apiVersion: placement.kubernetes-fleet.io/v1
@@ -253,6 +250,7 @@ spec:
     applyStrategy:
       comparisonOption: FullComparison    
       whenToApply: IfNotDrifted
+      whenToTakeOver: IfNoDiff
     type: RollingUpdate
     rollingUpdate:
       maxUnavailable: 100%
@@ -268,8 +266,8 @@ The following table summarizes the placement behavior depending on the `whenToAp
 | `whenToApply`setting | `comparisonOption`setting | Field type | Outcome |
 | --- | --- | --- | --- |
 | `IfNotDrifted` | `PartialComparison` | Managed field (hub cluster workload definition) edited on member cluster. | Apply error reported, plus the drift details. |
-| `IfNotDrifted` | `PartialComparison` | Unmanaged field (not present in hub cluster workload definition) is edited/added on member cluster. | Change is ignored and left untouched. |
-| `IfNotDrifted` | `FullComparison` | Any field is edited/added on member cluster. | Apply error reported, plus the drift details. |
+| `IfNotDrifted` | `PartialComparison` | Unmanaged field (not present in hub cluster workload definition) is edited or added on member cluster. | Change is ignored and left untouched. |
+| `IfNotDrifted` | `FullComparison` | Any field is edited or added on member cluster. | Apply error reported, plus the drift details. |
 | `Always` | `PartialComparison` | Managed field (hub cluster workload definition) edited on member cluster. | Change is overwritten. |
-| `Always` | `PartialComparison` | Unmanaged field (not present in hub cluster workload definition) is edited/added on member cluster. | Change is ignored and left untouched. |
-| `Always` | `FullComparison` | Any field is edited/added on member cluster. | Managed fields are overwritten; Drift details reported on unmanaged fields, but not considered as an apply error. |
+| `Always` | `PartialComparison` | Unmanaged field (not present in hub cluster workload definition) is edited or added on member cluster. | Change is ignored and left untouched. |
+| `Always` | `FullComparison` | Any field is edited or added on member cluster. | Managed fields are overwritten; drift details reported on unmanaged fields, but not considered as an apply error. |
