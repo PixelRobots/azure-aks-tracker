@@ -1,16 +1,16 @@
 ---
-title: Troubleshoot the VMExtensionError_K8SAPIServerDNSLookupFail error message - Azure | Microsoft Learn
-description: Fix the VMExtensionError_K8SAPIServerDNSLookupFail error in AKS. Diagnose API server DNS failures during create, start, upgrade, or scale operations. Learn more.
+title: Troubleshoot VMExtensionError_K8SAPIServerDNSLookupFail error message in AKS - Azure | Microsoft Learn
+description: Fix the VMExtensionError_K8SAPIServerDNSLookupFail error in AKS. Diagnose API server DNS failures during cluster create, start, upgrade, or scale. Follow the steps.
 canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/error-codes/vmextensionerror-k8sapiserverdnslookupfail
 platformId: 6f035ae6-8d3e-5b6b-9f07-740096857d2f
 source_path: support/azure/azure-kubernetes/error-codes/vmextensionerror-k8sapiserverdnslookupfail.md
 ---
 
-# Troubleshoot the VMExtensionError_K8SAPIServerDNSLookupFail error message - Azure
+# Troubleshoot VMExtensionError_K8SAPIServerDNSLookupFail error message in AKS - Azure
 
 ## Summary
 
-This article explains how to identify and resolve the `VMExtensionError_K8SAPIServerDNSLookupFail` error (also known as error code `ERR_K8S_API_SERVER_DNS_LOOKUP_FAIL`) in Azure Kubernetes Service (AKS). This error occurs when cluster nodes can't resolve the Kubernetes API server name during cluster create, start, upgrade, or scale operations.
+This article explains how to resolve the `VMExtensionError_K8SAPIServerDNSLookupFail` error (also known as `ERR_K8S_API_SERVER_DNS_LOOKUP_FAIL`) in Azure Kubernetes Service (AKS). The error occurs when cluster nodes can't resolve the Kubernetes API server name during create, start, upgrade, or scale operations. Follow these steps to diagnose the DNS failure and restore your cluster.
 
 ## Prerequisites
 
@@ -133,7 +133,7 @@ If this test succeeds but the DNS resolution fails, your custom DNS server isn't
 
 This error occurs when cluster nodes can't resolve the API server FQDN by using DNS. The root cause depends on your cluster type (public or private) and DNS configuration. Based on the DNS error type from the diagnostic details or your `nslookup` test, use the following guidance as it applies to your scenario.
 
-On your DNS servers and firewall, make sure that nothing blocks the resolution to your cluster's FQDN. You might incorrectly configure your custom DNS server if something blocks resolution even after you run the `nslookup` command and apply any necessary fixes. For help with configuring your custom DNS server, see the following resources:
+On your DNS servers and firewall, ensure that nothing blocks the resolution to your cluster's FQDN. You might incorrectly configure your custom DNS server if something blocks resolution even after you run the `nslookup` command and apply any necessary fixes. For help with configuring your custom DNS server, see the following resources:
 
 - [Create a private AKS cluster](/en-us/azure/aks/private-clusters).
 - [Private Azure Kubernetes Service cluster with custom DNS server (Terraform example)](https://github.com/Azure/terraform/tree/00d15e09c54f25fb6387330c36aa4366122c5aaa/quickstart/301-aks-private-cluster).
@@ -200,7 +200,7 @@ az resource update --resource-group <resource-group-name> \
 
 #### Symptoms
 
-The DNS server encountered an internal failure while processing the query. This failure can indicate an unhealthy DNS server or a broken forwarding chain.
+The DNS server encounters an internal failure while processing the query. This failure can indicate an unhealthy DNS server or a broken forwarding chain.
 
 #### Causes
 
@@ -311,11 +311,11 @@ Verify no firewall (like Azure Firewall, Network Virtual Appliance (NVA), or hos
 
 Confirm the DNS service is active and listening on port 53.
 
-### Mixed errors - multiple DNS servers with different failures
+### Mixed errors from multiple DNS servers
 
 #### Symptoms
 
-If you configure your VNet with multiple DNS servers, you might see a combination of errors. For example, you might see **NXDOMAIN** from one server and timeout from another server.
+If you configure your virtual network with multiple DNS servers, you might see a combination of errors. For example, you might see **NXDOMAIN** from one server and timeout from another server.
 
 #### Solution
 

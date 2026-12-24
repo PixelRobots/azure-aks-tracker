@@ -1,22 +1,24 @@
 ---
-title: Troubleshoot the VMExtensionError_OutboundConnFail error code - Azure | Microsoft Learn
+title: Troubleshoot VMExtensionError_OutboundConnFail error code in AKS - Azure | Microsoft Learn
 description: Fix the VMExtensionError_OutboundConnFail error in AKS. Learn to diagnose and resolve outbound connectivity failures when creating or starting an AKS cluster.
 canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/error-codes/vmextensionerror-outboundconnfail
 platformId: dfb36244-dbde-d075-b04f-f490a5740447
 source_path: support/azure/azure-kubernetes/error-codes/vmextensionerror-outboundconnfail.md
 ---
 
-# Troubleshoot the VMExtensionError_OutboundConnFail error code - Azure
+# Troubleshoot VMExtensionError_OutboundConnFail error code in AKS - Azure
 
 ## Summary
 
-This article describes how to identify and resolve the `VMExtensionError_OutboundConnFail` error (also known as the `ERR_OUTBOUND_CONN_FAIL` message, error number 50) that might occur if you try to start or create and deploy a Microsoft Azure Kubernetes Service (AKS) cluster.
+This article describes how to identify and resolve the `VMExtensionError_OutboundConnFail` error code (also known as the `ERR_OUTBOUND_CONN_FAIL` message, error number 50) that might occur if you try to start or create and deploy an Azure Kubernetes Service (AKS) cluster.
 
 ## Prerequisites
 
-- The [Netcat](https://linuxcommandlibrary.com/man/netcat) (nc) command-line tool
-- The [dig](https://linux.die.net/man/1/dig) command-line tool
-- The Client URL ([cURL](https://curl.se/download.html)) tool
+Ensure the following prerequisites are installed before troubleshooting:
+
+- The [Netcat](https://linuxcommandlibrary.com/man/netcat) (nc) command-line tool.
+- The [dig](https://linux.die.net/man/1/dig) command-line tool.
+- The Client URL ([curl](https://curl.se/download.html)) tool.
 
 ## Symptoms
 
@@ -37,7 +39,7 @@ The custom script extension that downloads the necessary components to provision
 
 There are many reasons why the traffic might be blocked. In any of these situations, the best way to test connectivity is to use the Secure Shell protocol (SSH) to connect to the node. To make the connection, follow the instructions in [Connect to Azure Kubernetes Service (AKS) cluster nodes for maintenance or troubleshooting](/en-us/azure/aks/node-access). Then, test the connectivity on the cluster by following these steps:
 
-1. After you connect to the node, run the `nc` and `dig` commands:
+1. After you connect to the node, run the `nc` and `dig` commands.
 
     ```bash
     nc -vz mcr.microsoft.com 443 
@@ -46,7 +48,7 @@ There are many reasons why the traffic might be blocked. In any of these situati
 
     Note
 
-    If you can't access the node through SSH, you can test the outbound connectivity by running the [az vmss run-command invoke](/en-us/cli/azure/vmss/run-command#az-vmss-run-command-invoke) command against the Virtual Machine Scale Set instance:
+    If you can't access the node through SSH, you can test the outbound connectivity by running the [az vmss run-command invoke](/en-us/cli/azure/vmss/run-command#az-vmss-run-command-invoke) command against the Virtual Machine Scale Set instance.
 
     ```azurecli
     # Get the VMSS instance IDs.
@@ -62,7 +64,7 @@ There are many reasons why the traffic might be blocked. In any of these situati
         --output json \
         --scripts "nc -vz mcr.microsoft.com 443"
     ```
-2. If you try to create an AKS cluster by using an HTTP proxy, run the `nc`, `curl`, and `dig` commands after you connect to the node:
+2. If you try to create an AKS cluster by using an HTTP proxy, run the `nc`, `curl`, and `dig` commands after you connect to the node.
 
     ```bash
     # Test connectivity to the HTTP proxy server from the AKS node.
@@ -80,7 +82,7 @@ There are many reasons why the traffic might be blocked. In any of these situati
 
     Note
 
-    If you can't access the node through SSH, you can test the outbound connectivity by running the `az vmss run-command invoke` command against the Virtual Machine Scale Set instance:
+    If you can't access the node through SSH, you can test the outbound connectivity by running the `az vmss run-command invoke` command against the Virtual Machine Scale Set instance.
 
     ```azurecli
     # Get the VMSS instance IDs.
@@ -115,15 +117,15 @@ There are many reasons why the traffic might be blocked. In any of these situati
 
 ## Solution
 
-The following table lists specific reasons why traffic might be blocked, and the corresponding solution for each reason:
+The following table lists specific reasons why traffic might be blocked and the corresponding solution for each reason.
 
 | Issue | Solution |
 | --- | --- |
-| Traffic is blocked by firewall rules, a proxy server or Network Security Group (NSG) | This issue occurs when the AKS required ports or Fully Qualified Domain Names (FQDNs) are blocked by a firewall, proxy server, or NSG. Ensure these ports and FQDNs are allowed. To determine what's blocked, check the connectivity provided in the preceding Cause section. For more information about AKS required ports and FQDNs, see [Outbound network and FQDN rules for Azure Kubernetes Service (AKS) clusters](/en-us/azure/aks/outbound-rules-control-egress). |
-| The AAAA (IPv6) record is blocked on the firewall | On your firewall, verify that nothing exists that would block the endpoint from resolving in Azure DNS. |
-| Private cluster can't resolve internal Azure resources | In private clusters, the Azure DNS IP address (`168.63.129.16`) must be added as an upstream DNS server if custom DNS is used. Verify that the address is set on your DNS servers. For more information, see [Create a private AKS cluster](/en-us/azure/aks/private-clusters) and [What is IP address 168.63.129.16?](/en-us/azure/virtual-network/what-is-ip-address-168-63-129-16) |
+| Traffic is blocked by firewall rules, a proxy server, or network security group (NSG). | This issue occurs when the AKS required ports or fully qualified domain names (FQDNs) are blocked by a firewall, proxy server, or NSG. Ensure these ports and FQDNs are allowed. To determine what's blocked, check the connectivity provided in the preceding Cause section. For more information about AKS required ports and FQDNs, see [Outbound network and FQDN rules for Azure Kubernetes Service (AKS) clusters](/en-us/azure/aks/outbound-rules-control-egress). |
+| The AAAA (IPv6) record is blocked on the firewall. | On your firewall, verify that nothing exists that would block the endpoint from resolving in Azure DNS. |
+| Private cluster can't resolve internal Azure resources. | In private clusters, you must add the Azure DNS IP address (`168.63.129.16`) as an upstream Domain Name System (DNS) server if you use custom DNS. Verify that the address is set on your DNS servers. For more information, see [Create a private AKS cluster](/en-us/azure/aks/private-clusters) and [What is IP address 168.63.129.16?](/en-us/azure/virtual-network/what-is-ip-address-168-63-129-16) |
 
-## More information
+## References
 
 - [General troubleshooting of AKS cluster creation issues](../create-upgrade-delete/troubleshoot-aks-cluster-creation-issues)
 

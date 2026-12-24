@@ -1,12 +1,12 @@
 ---
-title: Troubleshoot the VMExtensionError_K8SAPIServerConnFail error message - Azure | Microsoft Learn
+title: Troubleshoot VMExtensionError_K8SAPIServerConnFail error message in AKS - Azure | Microsoft Learn
 description: Fix VMExtensionError_K8SAPIServerConnFail in AKS. Resolve API server connectivity failures to successfully create, upgrade, or scale your AKS cluster.
 canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/error-codes/vmextensionerror-k8sapiserverconnfail
 platformId: 0406153d-7b30-d156-a7b8-b93d331a7826
 source_path: support/azure/azure-kubernetes/error-codes/vmextensionerror-k8sapiserverconnfail.md
 ---
 
-# Troubleshoot the VMExtensionError_K8SAPIServerConnFail error message - Azure
+# Troubleshoot VMExtensionError_K8SAPIServerConnFail error message in AKS - Azure
 
 ## Summary
 
@@ -15,7 +15,7 @@ This article explains how to identify and resolve the `VMExtensionError_K8SAPISe
 ## Prerequisites
 
 - [Azure CLI](/en-us/cli/azure/install-azure-cli), version 2.0.59 or later. If Azure CLI is already installed, run `az --version` to find the version number.
-- The Client URL (`curl`) command-line tool.
+- The curl (`curl`) command-line tool.
 - The Netcat (`nc`) command-line tool.
 - The [nslookup](/en-us/windows-server/administration/windows-commands/nslookup) DNS lookup tool or the `dig` tool.
 - The OpenSSL (`openssl`) command-line tool.
@@ -138,7 +138,7 @@ Common causes of connection timeout errors include:
 
 #### Step 1: Check API server authorized IP ranges (skip if authorized IP ranges not enabled)
 
-If the cluster has authorized IP ranges enabled, the node subnet must be included. Otherwise, the API server silently drops connections from the node.
+If the cluster has authorized IP ranges enabled, include the node subnet. Otherwise, the API server silently drops connections from the node.
 
 Run the following command to check if authorized IP ranges are configured:
 
@@ -186,7 +186,7 @@ az aks update --resource-group <resource-group> \
 
 Note
 
-If authorized IP ranges are configured and the firewall or NAT gateway outbound IP isn't included, all node traffic to the API server is silently dropped. This condition is the most common cause of timeout errors for clusters that have authorized IP ranges enabled. For more information, see [Secure access to the API server using authorized IP address ranges in AKS](/en-us/azure/aks/api-server-authorized-ip-ranges).
+If you configure authorized IP ranges and don't include the firewall or NAT gateway outbound IP, the API server silently drops all node traffic. This condition is the most common cause of timeout errors for clusters that have authorized IP ranges enabled. For more information, see [Secure access to the API server using authorized IP address ranges in AKS](/en-us/azure/aks/api-server-authorized-ip-ranges).
 
 #### Step 2: Verify NSG outbound rules
 
@@ -441,9 +441,9 @@ If the error includes `TLS handshake failed`, the TCP connection to the API serv
 
 Common causes of TLS handshake failures include:
 
-- **HTTPS-inspecting proxy or firewall**: A proxy or firewall (like Zscaler, Palo Alto, or Fortinet) is intercepting the TLS connection to the API server.
+- **HTTPS-inspecting proxy or firewall**: A proxy or firewall (like Zscaler, Palo Alto, or Fortinet) intercepts the TLS connection to the API server.
 - **SSL bypass not configured**: The API server FQDN isn't in the proxy's SSL bypass or allow list.
-- **SSL decryption enabled**: A firewall is performing SSL decryption on port 443.
+- **SSL decryption enabled**: A firewall performs SSL decryption on port 443.
 
 #### Troubleshooting steps
 
@@ -462,7 +462,7 @@ az vmss run-command invoke --resource-group <mc-resource-group> \
   --scripts "openssl s_client -connect <api-server-fqdn>:443 -servername <api-server-fqdn> </dev/null 2>&1 | grep -E 'issuer|subject|verify'"
 ```
 
-If the certificate issuer shows a corporate certificate authority (CA) or proxy vendor (like Zscaler, Palo Alto, or Fortinet), TLS inspection is intercepting the connection.
+If the certificate issuer shows a corporate certificate authority (CA) or proxy vendor (like Zscaler, Palo Alto, or Fortinet), TLS inspection intercepts the connection.
 
 #### Step 2: Add AKS API server FQDNs to the SSL inspection bypass list
 
@@ -488,7 +488,7 @@ az vmss run-command invoke --resource-group <mc-resource-group> \
   --scripts "curl -Iv --cacert /etc/kubernetes/certs/ca.crt --connect-timeout 10 https://<api-server-fqdn>:443/healthz"
 ```
 
-The output should show a successful TLS handshake with `SSL certificate verify ok`. If the issuer still shows your corporate CA or proxy, the bypass rule hasn't taken effect. If the TLS failure persists, check proxy and firewall logs for `deny` or `inspection-failed` events for the API server FQDN on port 443.
+The output should show a successful TLS handshake with `SSL certificate verify ok`. If the issuer still shows your corporate CA or proxy, the bypass rule didn't take effect. If the TLS failure persists, check proxy and firewall logs for `deny` or `inspection-failed` events for the API server FQDN on port 443.
 
 #### Step 3: If TLS inspection can't be bypassed
 
@@ -499,7 +499,7 @@ If TLS inspection can't be bypassed, the node must trust the certificate chain t
 
 Important
 
-The CA certificate must be installed before node provisioning. Installing the CA certificate after the node is ready (likie using a DaemonSet or a post-provisioning script) can't fix this error because the connectivity check runs during provisioning.
+You must install the CA certificate before node provisioning. Installing the CA certificate after the node is ready (like using a DaemonSet or a post-provisioning script) can't fix this error because the connectivity check runs during provisioning.
 
 ### Resolve certificate problem
 
@@ -595,7 +595,7 @@ The command should show that the connection to port 443 succeeded or is open. If
     curl -k --proxy http://<http-proxy-address>:<port>/ --head https://<api-server-fqdn>:443/healthz
     ```
 
-    If the proxy returns `403`, `407`, a timeout, or a connection reset, update the proxy allowlist and verify that `CONNECT <api-server-fqdn>:443` is permitted.
+    If the proxy returns `403`, `407`, a timeout, or a connection reset, update the proxy allow list and verify that `CONNECT <api-server-fqdn>:443` is permitted.
 3. **Check API server authorized IP ranges**
 
     Run the following command to check if authorized IP ranges are configured for the cluster:

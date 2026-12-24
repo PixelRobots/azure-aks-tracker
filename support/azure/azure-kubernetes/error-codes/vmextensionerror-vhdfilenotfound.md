@@ -1,20 +1,20 @@
 ---
-title: VMExtensionError_VHDFileNotFound when creating AKS clusters - Azure | Microsoft Learn
+title: Troubleshoot VMExtensionError_VHDFileNotFound error when deploying AKS clusters - Azure | Microsoft Learn
 description: Troubleshoot VMExtensionError_VHDFileNotFound in AKS clusters. Learn the causes and step-by-step solutions to fix this error and deploy successfully.
 canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/error-codes/vmextensionerror-vhdfilenotfound
 platformId: 348e639a-8ba1-2c0d-3cb8-e8197848c8b4
 source_path: support/azure/azure-kubernetes/error-codes/vmextensionerror-vhdfilenotfound.md
 ---
 
-# VMExtensionError_VHDFileNotFound when creating AKS clusters - Azure
+# Troubleshoot VMExtensionError_VHDFileNotFound error when deploying AKS clusters - Azure
 
 ## Summary
 
-This article explains how to identify and resolve the `VMExtensionError_VHDFileNotFound` error in Azure Kubernetes Service (AKS) when you try to create and deploy a cluster, helping you restore connectivity and complete deployment successfully.
+This article explains how to troubleshoot the `VMExtensionError_VHDFileNotFound` error in Azure Kubernetes Service (AKS) when you try to create and deploy a cluster. It helps you restore connectivity and complete deployment successfully.
 
 ## Symptoms
 
-When you try to create an AKS cluster, you receive the following error message:
+When you try to create an AKS cluster, you receive the following error message.
 
 > 
 > VMExtensionProvisioningError: VM has reported a failure when processing extension 'vmssCSE'.
@@ -25,7 +25,7 @@ When you try to create an AKS cluster, you receive the following error message:
 
 ## Cause
 
-Under rare circumstances, the 65 exit code for the Azure Virtual Machine Scale Set custom script extension (`vmssCSE`) might happen instead of the following error codes:
+Under rare circumstances, the 65 exit code for the Azure Virtual Machine Scale Set custom script extension (`vmssCSE`) might happen instead of the following error codes.
 
 | Error code name | Error code number |
 | --- | --- |
@@ -37,9 +37,9 @@ This error occurs if a connectivity issue exists between your AKS cluster and th
 
 ## Solution
 
-Review [outbound network and FQDN rules for Azure Kubernetes Service (AKS) clusters](/en-us/azure/aks/outbound-rules-control-egress) and make sure that all API services FQDN are allowed.
+Review [outbound network and FQDN rules for Azure Kubernetes Service (AKS) clusters](/en-us/azure/aks/outbound-rules-control-egress) and ensure that you allow all API services fully qualified domain names (FQDN).
 
-For detailed troubleshooting steps, refer to the troubleshooting guides in the following articles:
+For detailed troubleshooting steps, refer to the following articles:
 
 - [Troubleshoot the VMExtensionError_OutboundConnFail message](vmextensionerror-outboundconnfail)
 - [Troubleshoot the VMExtensionError_K8SAPIServerConnFail message](vmextensionerror-k8sapiserverconnfail)

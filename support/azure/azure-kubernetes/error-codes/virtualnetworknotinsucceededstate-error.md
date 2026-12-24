@@ -1,18 +1,20 @@
 ---
-title: Troubleshoot the VirtualNetworkNotInSucceededState error code - Azure | Microsoft Learn
-description: Troubleshoot the VirtualNetworkNotInSucceededState error in AKS. Learn why your cluster or node pool deployment fails and how to fix it quickly.
+title: Troubleshoot VirtualNetworkNotInSucceededState error code in AKS - Azure | Microsoft Learn
+description: Troubleshoot the VirtualNetworkNotInSucceededState error in AKS. Learn why cluster or node pool deployments fail and follow steps to fix it now.
 canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/error-codes/virtualnetworknotinsucceededstate-error
 platformId: 072b82f1-e053-03c9-6eb9-a2271d3adb5e
 source_path: support/azure/azure-kubernetes/error-codes/virtualnetworknotinsucceededstate-error.md
 ---
 
-# Troubleshoot the VirtualNetworkNotInSucceededState error code - Azure
+# Troubleshoot VirtualNetworkNotInSucceededState error code in AKS - Azure
 
 ## Summary
 
+This article helps you troubleshoot the "VirtualNetworkNotInSucceededState" error in Azure Kubernetes Service (AKS). Learn why your cluster or node pool create, upgrade, or scale operation fails, and follow the steps to resolve it so you can complete your deployment.
+
 ## Symptoms
 
-When you create, upgrade, or scale an Azure Kubernetes Service (AKS) cluster or node pool, the deployment fails and returns an error message that resembles the following message:
+When you create, upgrade, or scale an Azure Kubernetes Service (AKS) cluster or node pool, the deployment fails and returns an error message that resembles the following message.
 
 *Status=400 Code="VirtualNetworkNotInSucceededState"*
 
@@ -20,7 +22,7 @@ When you create, upgrade, or scale an Azure Kubernetes Service (AKS) cluster or 
 
 ## Cause
 
-AKS can set ownership on a virtual network only if the `provisioningState` of the VNet is **Succeeded**. The request fails if the VNet is in the **Updating**, **Deleting**, or **Failed** state. Common causes for this condition include:
+AKS can set ownership on a virtual network (VNet) only if the `provisioningState` of the VNet is **Succeeded**. The request fails if the VNet is in the **Updating**, **Deleting**, or **Failed** state. Common causes for this condition include:
 
 - Another create, update, or delete operation is still running on the VNet.
 - A previous network operation failed and left the VNet in the **Failed** state.
@@ -28,7 +30,7 @@ AKS can set ownership on a virtual network only if the `provisioningState` of th
 
 ## Resolution
 
-Check the current provisioning state of the VNet:
+Check the current provisioning state of the VNet. Run the following command.
 
 ```dotnetcli
 az network vnet show -g \<resource-group\> -n \<vnet-name\> \--query \"provisioningState\" -o tsv

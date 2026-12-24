@@ -33,8 +33,20 @@ Before you begin, ensure you have:
     - a namespace called `test-infra`
     - two services called `backend-v1` and `backend-v2` in the `test-infra` namespace
     - two deployments called `backend-v1` and `backend-v2` in the `test-infra` namespace
-4. A Microsoft Entra tenant in which you have permission to create app registrations and grant admin consent. This walkthrough uses Microsoft Entra ID to create a test API and client. You can instead use another OAuth 2.0 or OpenID Connect identity provider that issues JWT access tokens and exposes an HTTPS JWKS endpoint, however additional identity provider configurations are outside the scope of this article.
-5. A Bash environment with `curl` and `jq`.
+4. Create a self-signed certificate for `api.contoso.com` and store it in a Kubernetes TLS secret:
+
+    ```bash
+    openssl req -x509 -newkey rsa:2048 -nodes -days 30 \
+      -keyout api.key -out api.crt \
+      -subj "/CN=api.contoso.com" \
+      -addext "subjectAltName=DNS:api.contoso.com"
+    
+    kubectl create secret tls listener-tls-secret \
+      -n test-infra --cert=api.crt --key=api.key
+    ```
+
+    This certificate is for testing only. Keep the private key secure, and use a certificate from a trusted certificate authority for production.
+5. A Microsoft Entra tenant in which you have permission to create app registrations and grant admin consent. This walkthrough uses Microsoft Entra ID to create a test API and client. You can instead use another OAuth 2.0 or OpenID Connect identity provider that issues JWT access tokens and exposes an HTTPS JWKS endpoint, however additional identity provider configurations are outside the scope of this article.
 
 ## Deploy the required Gateway API resources
 
@@ -54,12 +66,18 @@ metadata:
 spec:
   gatewayClassName: azure-alb-external
   listeners:
-  - name: http-listener
-    port: 80
-    protocol: HTTP
+  - name: https-listener
+    port: 443
+    protocol: HTTPS
     allowedRoutes:
       namespaces:
         from: Same
+    tls:
+      mode: Terminate
+      certificateRefs:
+      - kind: Secret
+        group: ""
+        name: listener-tls-secret
 EOF
 ```
 
@@ -94,12 +112,18 @@ metadata:
 spec:
   gatewayClassName: azure-alb-external
   listeners:
-  - name: http-listener
-    port: 80
-    protocol: HTTP
+  - name: https-listener
+    port: 443
+    protocol: HTTPS
     allowedRoutes:
       namespaces:
         from: Same
+    tls:
+      mode: Terminate
+      certificateRefs:
+      - kind: Secret
+        group: ""
+        name: listener-tls-secret
   addresses:
   - type: alb.networking.azure.io/alb-frontend
     value: $FRONTEND_NAME
@@ -231,11 +255,12 @@ GATEWAY_ADDRESS=$(kubectl get gateway gateway-01 \
   -n test-infra \
   -o jsonpath='{.status.addresses[0].value}')
 
-curl --connect-to "api.contoso.com:443:${GATEWAY_ADDRESS}:443" \
+curl --cacert api.crt \
+  --connect-to "api.contoso.com:443:${GATEWAY_ADDRESS}:443" \
   https://api.contoso.com/
 ```
 
-The `--connect-to` option preserves `api.contoso.com` as the TLS server name and HTTP host while connecting to the Gateway address. You can omit it after your DNS record points `api.contoso.com` to the Gateway.
+The `--cacert` option makes curl trust the test certificate while still validating the server name. The `--connect-to` option preserves `api.contoso.com` as the TLS server name and HTTP host while connecting to the Gateway address. You can omit `--connect-to` after your DNS record points `api.contoso.com` to the Gateway.
 
 ## Configure Microsoft Entra ID
 
@@ -357,6 +382,7 @@ Send a request without a token:
 
 ```bash
 curl -i \
+  --cacert api.crt \
   --connect-to "api.contoso.com:443:${GATEWAY_ADDRESS}:443" \
   https://api.contoso.com/
 ```
@@ -387,6 +413,7 @@ Send the token in the authorization header:
 
 ```bash
 curl -i \
+  --cacert api.crt \
   --connect-to "api.contoso.com:443:${GATEWAY_ADDRESS}:443" \
   -H "Authorization: Bearer ${ACCESS_TOKEN}" \
   https://api.contoso.com/
@@ -497,6 +524,7 @@ Retrieve the generated metadata document without a token:
 
 ```bash
 curl -i \
+  --cacert api.crt \
   --connect-to "api.contoso.com:443:${GATEWAY_ADDRESS}:443" \
   https://api.contoso.com/.well-known/oauth-protected-resource
 ```
@@ -527,6 +555,7 @@ Congratulations, you configured Application Gateway for Containers to validate J
 
 | Symptom | Cause | Resolution |
 | --- | --- | --- |
+| `AuthPolicy` custom resource doesn't exist | Ensure you're using ALB Controller v1.13 or greater |  |
 | `AuthPolicy` remains `Accepted=False` | The target doesn't exist, is in another namespace, or uses an unsupported kind | Correct `spec.targetRef` and keep the policy in the target's namespace |
 | `Accepted=False` mentions `jwt` | The JWT block has an issuer without JWKS, or JWKS without an issuer | Configure both `issuer` and `jwks`, or use `jwt: {}` for an intentional opt-out |
 | `Accepted=False` mentions the JWKS URI | The URI isn't an absolute HTTPS URL with a valid host and port | Correct `spec.jwt.jwks.remote.uri` |

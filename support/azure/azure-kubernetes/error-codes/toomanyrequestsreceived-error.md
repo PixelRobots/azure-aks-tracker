@@ -1,12 +1,12 @@
 ---
-title: Troubleshoot TooManyRequestsReceived, SubscriptionRequestsThrottled, or Throttled error codes (HTTP 429) - Azure | Microsoft Learn
-description: Learn how to identify and resolve HTTP 429 throttling errors in AKS. Troubleshoot ARM, Microsoft.Network, and AKS resource provider throttling issues.
+title: Troubleshoot TooManyRequestsReceived, SubscriptionRequestsThrottled, or Throttled error codes (HTTP 429) in AKS - Azure | Microsoft Learn
+description: Learn how to troubleshoot HTTP 429 throttling errors in AKS. Identify ARM, Microsoft.Network, and AKS resource provider throttling and apply fixes.
 canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/error-codes/toomanyrequestsreceived-error
 platformId: 8a42b193-87a1-8102-7cc7-dfab2c4a0ea6
 source_path: support/azure/azure-kubernetes/error-codes/toomanyrequestsreceived-error.md
 ---
 
-# Troubleshoot TooManyRequestsReceived, SubscriptionRequestsThrottled, or Throttled error codes (HTTP 429) - Azure
+# Troubleshoot TooManyRequestsReceived, SubscriptionRequestsThrottled, or Throttled error codes (HTTP 429) in AKS - Azure
 
 ## Summary
 
@@ -87,7 +87,7 @@ A read-throttling variant that can appear when you delete a cluster:
 
 ### Scenario 3: AKS resource provider throttling
 
-This error occurs when too many requests are made against AKS resources themselves. For example, repeated create or modify operations, or automated scripts running frequent LIST operations. The `code` is `Throttled` and the message references the AKS handler request limit:
+This error occurs when you make too many requests against AKS resources. For example, repeated create or modify operations, or automated scripts running frequent LIST operations. The `code` is `Throttled` and the message references the AKS handler request limit:
 
 > 
 > Category: ClientError;
@@ -104,7 +104,7 @@ Request throttling can occur on various Azure components, so the exact message c
 
 ## Cause
 
-Every subscription-level and tenant-level operation is subject to throttling limits. Each resource provider, such as ARM, `Microsoft.Network`, and the AKS resource provider, enforces its own limits. When the request rate or read-data volume exceeds the applicable limit, the layer returns HTTP status code 429 ("Too many requests"). Common triggers include:
+Throttling limits apply to every subscription-level and tenant-level operation. Each resource provider, such as ARM, `Microsoft.Network`, and the AKS resource provider, enforces its own limits. When the request rate or read-data volume exceeds the applicable limit, the layer returns HTTP status code 429 ("Too many requests"). Common triggers include:
 
 - A high volume of network resource reads or writes during cluster or node pool create, update, scale, and delete operations (Scenario 1).
 - Frequent scale operations or an active cluster autoscaler generating many ARM calls (Scenario 2).
@@ -118,7 +118,7 @@ The HTTP 429 response includes a `Retry-After` value that specifies how many sec
 
 ### Reduce the request volume (all scenarios)
 
-- Make sure your clients and automation use **exponential backoff** when calling Azure APIs.
+- Ensure your clients and automation use **exponential backoff** when calling Azure APIs.
 - Reduce the frequency of automated LIST or GET operations against AKS and Azure resources.
 - Space out create, update, and delete operations. For a given cluster, ensure one operation completes successfully before starting another.
 

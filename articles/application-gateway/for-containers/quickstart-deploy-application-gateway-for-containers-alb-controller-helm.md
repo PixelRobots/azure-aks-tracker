@@ -250,7 +250,7 @@ Assignment of the managed identity immediately after creation may result in an e
     az aks get-credentials --resource-group $RESOURCE_GROUP --name $AKS_NAME
     helm install alb-controller oci://mcr.microsoft.com/application-lb/charts/alb-controller \
          --namespace $HELM_NAMESPACE \
-         --version 1.13.1 \
+         --version 1.13.2 \
          --set albController.namespace=$CONTROLLER_NAMESPACE \
          --set albController.podIdentity.clientID=$(az identity show -g $RESOURCE_GROUP -n $IDENTITY_RESOURCE_NAME --query clientId -o tsv)
     ```
@@ -270,7 +270,7 @@ Assignment of the managed identity immediately after creation may result in an e
     # Install Helm chart
     helm install alb-controller oci://mcr.microsoft.com/application-lb/charts/alb-controller `
         --namespace $HELM_NAMESPACE `
-        --version 1.13.1 `
+        --version 1.13.2 `
         --set albController.namespace=$CONTROLLER_NAMESPACE `
         --set albController.podIdentity.clientID=$clientId
     ```
@@ -292,7 +292,7 @@ Assignment of the managed identity immediately after creation may result in an e
     az aks get-credentials --resource-group $RESOURCE_GROUP --name $AKS_NAME
     helm upgrade alb-controller oci://mcr.microsoft.com/application-lb/charts/alb-controller \
         --namespace $HELM_NAMESPACE \
-        --version 1.13.1 \
+        --version 1.13.2 \
         --set albController.namespace=$CONTROLLER_NAMESPACE \
         --set albController.podIdentity.clientID=$(az identity show -g $RESOURCE_GROUP -n $IDENTITY_RESOURCE_NAME --query clientId -o tsv)
     ```
@@ -312,7 +312,7 @@ Assignment of the managed identity immediately after creation may result in an e
     # Upgrade Helm chart
     helm upgrade alb-controller oci://mcr.microsoft.com/application-lb/charts/alb-controller `
         --namespace $HELM_NAMESPACE `
-        --version 1.13.1 `
+        --version 1.13.2 `
         --set albController.namespace=$CONTROLLER_NAMESPACE `
         --set albController.podIdentity.clientID=$clientId
     ```

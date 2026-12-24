@@ -67,7 +67,7 @@ An [Azure resource group](/en-us/azure/azure-resource-manager/management/overvie
 In this section, we create an AKS cluster with the following configuration:
 
 - The cluster is configured with two nodes to ensure it operates reliably. A [node](../concepts-clusters-workloads#nodes) is an Azure virtual machine (VM) that runs the Kubernetes node components and container runtime.
-- The `--windows-admin-password` and `--windows-admin-username` parameters set the administrator credentials for any Windows Server nodes on the cluster and must meet [Windows Server password requirements](/en-us/windows/security/threat-protection/security-policy-settings/password-must-meet-complexity-requirements#reference).
+- The `--windows-admin-password` and `--windows-admin-username` parameters set the administrator credentials for any Windows Server nodes on the cluster and must meet [Windows Server password requirements](/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/security-policy-settings/password-must-meet-complexity-requirements#reference).
 - The node pool uses `VirtualMachineScaleSets`.
 
 Use the following steps to create the AKS cluster with Azure CLI:
@@ -77,7 +77,7 @@ Use the following steps to create the AKS cluster with Azure CLI:
     ```bash
     export WINDOWS_USERNAME="winadmin"
     ```
-2. Create a password for the administrator username you created in the previous step. The password must be a minimum of 14 characters and meet the [Windows Server password complexity requirements](/en-us/windows/security/threat-protection/security-policy-settings/password-must-meet-complexity-requirements#reference).
+2. Create a password for the administrator username you created in the previous step. The password must be a minimum of 14 characters and meet the [Windows Server password complexity requirements](/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/security-policy-settings/password-must-meet-complexity-requirements#reference).
 
     ```bash
     export WINDOWS_PASSWORD=$(echo "P@ssw0rd$(openssl rand -base64 10 | tr -dc 'A-Za-z0-9!@#$%^&*()' | cut -c1-6)")

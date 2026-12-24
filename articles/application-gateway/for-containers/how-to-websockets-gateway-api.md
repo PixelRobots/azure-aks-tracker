@@ -18,7 +18,7 @@ WebSocket protocol has no specific implementation with Gateway API for configura
 
 1. If following the BYO deployment strategy, ensure you set up your Application Gateway for Containers resources and ALB Controller ([Add-on](quickstart-deploy-application-gateway-for-containers-alb-controller-addon) or [Helm](quickstart-deploy-application-gateway-for-containers-alb-controller-helm)).
 2. If following the ALB managed deployment strategy, ensure you provision your ALB Controller ([Add-on](quickstart-deploy-application-gateway-for-containers-alb-controller-addon) or [Helm](quickstart-deploy-application-gateway-for-containers-alb-controller-helm)) and provision the Application Gateway for Containers resources via the [ApplicationLoadBalancer custom resource](quickstart-create-application-gateway-for-containers-managed-by-alb-controller).
-3. Deploy sample HTTP and WebSocket application:
+3. Deploy the sample HTTP and WebSocket application:
 
     Apply the following deployment.yaml file on your cluster to create a sample web application to demonstrate WebSocket support.
 
@@ -31,6 +31,8 @@ WebSocket protocol has no specific implementation with Gateway API for configura
     - A namespace called `test-infra`
     - One service called `websocket-backend` in the `test-infra` namespace
     - One deployment called `websocket-backend` in the `test-infra` namespace
+
+    The service exposes port `8082` and forwards traffic to container port `3000`. The `appProtocol: kubernetes.io/ws` setting identifies the backend protocol as WebSocket.
 
 ## Deploy the required Gateway API resources
 
@@ -173,7 +175,7 @@ spec:
   rules:
     - backendRefs:
         - name: websocket-backend
-          port: 8080
+          port: 8082
 EOF
 ```
 
@@ -215,7 +217,7 @@ status:
       namespace: test-infra
 ```
 
-For this example, health checks are exposed on the path `/health`. To ensure Application Gateway for Containers can validate the health of this application, define a HealthCheckPolicy resource for the HTTP path of `/health`.
+The echo server returns HTTP `200 OK` with a body of `OK` at `/health` on container port `3000`. Define a HealthCheckPolicy to probe this HTTP endpoint rather than the WebSocket endpoint.
 
 ```bash
 kubectl apply -f - <<EOF
@@ -236,14 +238,14 @@ spec:
     healthyThreshold: 1
     unhealthyThreshold: 1
     http:
-      path: /health 
+      path: /health
 EOF
 ```
 
 When the HealthCheckPolicy resource is created, ensure the HealthCheckPolicy resource shows *Accepted* and the Application Gateway for Containers resource is *Programmed*.
 
 ```bash
-kubectl get httproute websocket-example -n test-infra -o yaml
+kubectl get healthcheckpolicy websockets-backend-health-check-policy -n test-infra -o yaml
 ```
 
 Verify the Application Gateway for Containers HealthCheckPolicy is successfully updated.
@@ -275,15 +277,15 @@ wget -O ~/websocat https://github.com/vi/websocat/releases/latest/download/webso
 chmod a+x ~/websocat
 ```
 
-Call the websocket utility to make a websocket request. In this example, a chat application is exposed on the path `/chat`, where the application responds back with the text sent.
+Connect to the echo server's `/ws` endpoint. The following command connects to the frontend IP address while using `contoso.com` as the request hostname to match the HTTPRoute. Include an `Origin` header for the echo server's WebSocket handshake.
 
 ```bash
-./websocat -t - --ws-c-uri=ws://contoso.com/chat ws-c:tcp:$fqdnIp:80
+~/websocat -t --origin=http://contoso.com - --ws-c-uri=ws://contoso.com/ws ws-c:tcp:$fqdnIp:80
 ```
 
-Once connected, type `Hello world!!!`
+Once connected, type `Hello world!!!` and press Enter.
 
-Via the response we should see the same response:
+The server echoes the message back:
 
 ```
 Hello world!!!

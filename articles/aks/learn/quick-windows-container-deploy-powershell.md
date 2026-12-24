@@ -51,12 +51,12 @@ An [Azure resource group](/en-us/azure/azure-resource-manager/management/overvie
 In this section, we create an AKS cluster with the following configuration:
 
 - The cluster is configured with two nodes to ensure it operates reliably. A [node](../concepts-clusters-workloads#nodes) is an Azure virtual machine (VM) that runs the Kubernetes node components and container runtime.
-- The `-WindowsProfileAdminUserName` and `-WindowsProfileAdminUserPassword` parameters set the administrator credentials for any Windows Server nodes on the cluster and must meet the [Windows Server password complexity requirements](/en-us/windows/security/threat-protection/security-policy-settings/password-must-meet-complexity-requirements#reference).
+- The `-WindowsProfileAdminUserName` and `-WindowsProfileAdminUserPassword` parameters set the administrator credentials for any Windows Server nodes on the cluster and must meet the [Windows Server password complexity requirements](/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/security-policy-settings/password-must-meet-complexity-requirements#reference).
 - The node pool uses `VirtualMachineScaleSets`.
 
 Use the following steps to create the AKS cluster with Azure PowerShell:
 
-1. Create the administrator credentials for your Windows Server containers using the following command. This command prompts you to enter a `WindowsProfileAdminUserName` and `WindowsProfileAdminUserPassword`. The password must be a minimum of 14 characters and meet the [Windows Server password complexity requirements](/en-us/windows/security/threat-protection/security-policy-settings/password-must-meet-complexity-requirements#reference).
+1. Create the administrator credentials for your Windows Server containers using the following command. This command prompts you to enter a `WindowsProfileAdminUserName` and `WindowsProfileAdminUserPassword`. The password must be a minimum of 14 characters and meet the [Windows Server password complexity requirements](/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/security-policy-settings/password-must-meet-complexity-requirements#reference).
 
     ```azurepowershell
     $AdminCreds = Get-Credential `
