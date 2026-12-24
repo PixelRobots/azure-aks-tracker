@@ -156,7 +156,7 @@ The following Kubernetes distributions **have been validated in conformance test
 
 The following Kubernetes distributions **have NOT been validated in conformance testing**. This means Azure Policy extension installation is supported, but **there is no guarantee of full functionality** or behavioral consistency until conformance validation is complete.
 
-- **Supported distributions without conformance validation**: EKS (Amazon Elastic Kubernetes Service), GKE (Google Kubernetes Engine), RKE (Rancher Kubernetes Engine), Nexus Baremetal, kubeadm
+- **Supported distributions without conformance validation**: EKS (Amazon Elastic Kubernetes Service), GKE (Google Kubernetes Engine), RKE (Rancher Kubernetes Engine), Nexus Baremetal, Nexus AKS, kubeadm
 
 > 
 > RKE (Rancher Kubernetes Engine) is now deprecated. Please use Rancher Government (RKE2) instead.
