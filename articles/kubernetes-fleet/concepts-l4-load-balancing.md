@@ -23,3 +23,9 @@ For multi-cluster load balancing, Fleet Manager requires target clusters to be u
 The `ServiceExport` itself can be distributed from the Fleet Manager hub cluster to one or more member clusters using the Fleet Manager's [resource placement feature](concepts-resource-placement), or it can be created directly on the member cluster. Once the `ServiceExport` is created, it results in a `ServiceImport` being created on the Fleet Manager hub cluster, and all other member clusters to build the awareness of the service.
 
 The user can then create a `MultiClusterService` custom resource to indicate that they want to set up layer 4 multi-cluster load balancing. This `MultiClusterService` configures the Azure Load Balancer in each member cluster to distribute incoming layer 4 traffic across the service’s endpoints in multiple member clusters.
+
+Important
+
+Fleet Manager treats the member clusters of a fleet as mutually trusted for multi-cluster networking. By design, each member agent is authorized to create and update `EndpointSliceExport` resources on the hub to publish service endpoints. Because those endpoints are distributed to the members that consume a service, a member agent can change where the traffic of another member's multi-cluster service is sent. Only join clusters that you trust to the same fleet, and protect member agent credentials as you would cluster administrator credentials.
+
+Users who create a `MultiClusterService` don't need access to member agent credentials or permission to create or update Fleet networking resources on the hub, such as `InternalServiceImport` or `EndpointSliceExport`.

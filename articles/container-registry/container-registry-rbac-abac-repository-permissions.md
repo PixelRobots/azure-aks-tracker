@@ -26,7 +26,7 @@ To use Azure ABAC to manage repository permissions, set the **Role assignment pe
 
 You can configure the **Role assignment permissions mode** when creating your registry, or you can update the setting on any existing registry. You can set this configuration through the [Azure portal](container-registry-get-started-portal#create-a-container-registry) or the [Azure CLI](container-registry-get-started-azure-cli#configure-role-assignment-permissions-mode).
 
-If you change the setting for an existing registry, be sure to understand the effects on existing role assignments, tasks, and ACR Transfer as described in the following sections.
+If you change the setting for an existing registry, be sure to understand the effects on existing role assignments, tasks, ACR Transfer, and soft delete as described in the following sections.
 
 Note
 
@@ -59,6 +59,12 @@ In an ABAC-enabled registry:
 - You can still view and delete existing pipelines and pipeline runs.
 
 If you use ACR Transfer, keep your source and target registries in **RBAC Registry Permissions** mode.
+
+### Effect on soft delete
+
+The [soft delete policy (preview)](container-registry-soft-delete-policy) currently doesn't support registries that use **RBAC Registry + ABAC Repository Permissions**, because soft delete doesn't support repository-level permissions. Listing or restoring soft-deleted artifacts in these registries fails, even if you have the required permissions.
+
+If you use the soft delete policy, use the **RBAC Registry Permissions** mode for your registry.
 
 ### Create a registry with ABAC enabled
 

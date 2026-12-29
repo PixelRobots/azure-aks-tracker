@@ -33,6 +33,7 @@ Keep in mind the following current limitations:
 - Azure Container Registry doesn't support manually purging soft-deleted artifacts.
 - The soft delete policy doesn't support registries configured for geo-replication or artifact cache.
 - Azure Container Registry doesn't allow enabling both the [retention policy](container-registry-retention-policy) and the soft delete policy.
+- The soft delete policy doesn't support registries that use **RBAC Registry + ABAC Repository Permissions**. For details, see [Effect on soft delete](container-registry-rbac-abac-repository-permissions#effect-on-soft-delete).
 
 ## Prerequisites
 
