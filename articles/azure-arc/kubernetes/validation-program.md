@@ -20,20 +20,21 @@ The following Microsoft-provided Kubernetes distributions and infrastructure pro
 
 | Distribution and infrastructure provider | Version |
 | --- | --- |
-| Cluster API Provider on Azure | Release version: [1.20.1](https://github.com/kubernetes-sigs/cluster-api-provider-azure/releases/tag/v1.20.1); API version v1.10.4; Kubernetes version: [v1.33.1](https://github.com/kubernetes/kubernetes/releases/tag/v1.33.1) |
-| AKS Enabled by Azure Arc | Release version: [AKS on Azure Local version 2503](/en-us/azure/aks/aksarc/aks-whats-new-local#release-2503); Kubernetes version: [1.30.4](https://github.com/kubernetes/kubernetes/releases/tag/v1.30.4); [1.29.9](https://github.com/kubernetes/kubernetes/releases/tag/v1.29.9); [1.28.14](https://github.com/kubernetes/kubernetes/releases/tag/v1.28.14) |
+| Cluster API Provider on Azure | Release version: [1.21.1](https://github.com/kubernetes-sigs/cluster-api-provider-azure/releases/tag/v1.21.1); API version v1.13.2; Kubernetes version: [v1.36.x](https://github.com/kubernetes/kubernetes/releases/) |
+| AKS Enabled by Azure Arc | Release version: [AKS on Azure Local version 2602](/en-us/azure/aks/aksarc/aks-whats-new-local#release-2602); Kubernetes version: [1.33.5](https://github.com/kubernetes/kubernetes/releases/tag/v1.33.5); [1.32.9](https://github.com/kubernetes/kubernetes/releases/tag/v1.32.9); [1.31.13](https://github.com/kubernetes/kubernetes/releases/tag/v1.31.13) |
 | K8s on Azure Stack Edge | Release version: Azure Stack Edge 2501 (3.3.2501.1176); Kubernetes version: [1.29.4](https://github.com/kubernetes/kubernetes/releases/tag/v1.29.4) |
-| AKS Edge Essentials | Release version [1.10.868.0](https://github.com/Azure/AKS-Edge/releases); Kubernetes version [1.29.9](https://github.com/kubernetes/kubernetes/releases/tag/v1.29.9) |
+| AKS Edge Essentials | Release version [1.12.269.0](https://github.com/Azure/AKS-Edge/releases); Kubernetes version [1.33.5](https://github.com/kubernetes/kubernetes/releases/tag/v1.33.5) |
 
 The following providers and their corresponding Kubernetes distributions successfully passed the conformance tests for Azure Arc-enabled Kubernetes:
 
 | Provider name | Distribution name | Validated versions |
 | --- | --- | --- |
-| SUSE Rancher | [Rancher Kubernetes Engine (RKE/RKE2)](https://rke.docs.rancher.com/)/(https://docs.rke2.io/) | [v1.33.3-rc2+rke2r1](https://github.com/rancher/rke2/releases)v1.32.7-rc2+rke2r1v1.31.11-rc2+rke2r1 |
-| SUSE Rancher | [K3s](https://rancher.com/products/k3s/) | [K3S version v1.33.2+k3s1](https://github.com/k3s-io/k3s/releases/tag/v1.33.2%2Bk3s1)[K3S version v1.32.3+k3s1](https://github.com/k3s-io/k3s/releases/tag/v1.32.3%2Bk3s1)[K3S version v1.31.5+k3s1](https://github.com/k3s-io/k3s/releases/tag/v1.31.5%2Bk3s1) |
-| Red Hat | [OpenShift Container Platform](https://www.openshift.com/products/container-platform) | [4.19.4](https://docs.redhat.com/en/documentation/openshift_container_platform/4.19/html/release_notes/ocp-4-19-release-notes), [4.18.9](https://docs.redhat.com/en/documentation/openshift_container_platform/4.18/html/release_notes/ocp-4-18-release-notes), [4.17.5](https://docs.redhat.com/en/documentation/openshift_container_platform/4.17/html/release_notes/ocp-4-17-release-notes), |
-| VMware | [Tanzu Kubernetes Grid/vSphere Kubernetes Service](https://tanzu.vmware.com/kubernetes-grid) | VKS 3.3, TKr v1.32.0+vmware.6-fips, Upstream K8s 1.32VKS 3.3, TKr v1.31.4+vmware.1-fips, Upstream K8s 1.31 |
-| Canonical | [Charmed Kubernetes](https://ubuntu.com/kubernetes/charmed-k8s/docs) | [1.34](https://ubuntu.com/kubernetes/charmed-k8s/docs/1.34/components), [1.33](https://ubuntu.com/kubernetes/docs/1.33/components), [1.32](https://ubuntu.com/kubernetes/charmed-k8s/docs/1.32/components) |
+| SUSE Rancher | [Rancher Kubernetes Engine (RKE/RKE2)](https://docs.rke2.io/) | [v1.36.1+rke2r1](https://github.com/rancher/rke2/releases)v1.35.0+rke2r1v1.34.2+rke2r1 |
+| SUSE Rancher | [K3s](https://rancher.com/products/k3s/) | [K3S version v1.36.1+k3s1](https://github.com/k3s-io/k3s/releases/tag/v1.36.1%2Bk3s1)[K3S version v1.35.0+k3s1](https://github.com/k3s-io/k3s/releases/tag/v1.35.0%2Bk3s1)[K3S version v1.34.1+k3s1](https://github.com/k3s-io/k3s/releases/tag/v1.34.1%2Bk3s1) |
+| Red Hat | [OpenShift Container Platform](https://www.openshift.com/products/container-platform) | [4.22.8](https://docs.redhat.com/en/documentation/openshift_container_platform/4.22/html/release_notes/ocp-4-22-release-notes), [4.21.2](https://docs.redhat.com/en/documentation/openshift_container_platform/4.21/html/release_notes/ocp-4-21-release-notes), [4.20.8](https://docs.redhat.com/en/documentation/openshift_container_platform/4.20/html/release_notes/ocp-4-20-release-notes), |
+| VMware | [Tanzu Kubernetes Grid/vSphere Kubernetes Service](https://tanzu.vmware.com/kubernetes-grid) | v1.32.7+vmware.3-fips-vkr.1v1.31.11+vmware.3-fips-vkr.1 v1.30.14+vmware.1-fips-vkr.3 |
+| Canonical | [Charmed Kubernetes](https://ubuntu.com/kubernetes/charmed-k8s/docs) | [1.35](https://ubuntu.com/kubernetes/charmed-k8s/docs/1.35/components), [1.34](https://ubuntu.com/kubernetes/docs/1.34/components), [1.33](https://ubuntu.com/kubernetes/charmed-k8s/docs/1.33/components) |
+| Canonical | [Microk8s](https://canonical.com/microk8s/docs/getting-started) | 1.36; 1.35; 1.34 |
 | Wind River | [Wind River Cloud Platform](https://www.windriver.com/studio/operator/cloud-platform) | Wind River Cloud Platform 26.10; Upstream K8s version: 1.35.2 |
 
 ## Scenarios validated
