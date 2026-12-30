@@ -142,6 +142,10 @@ Changes to a task's source context can affect what the task builds and publishes
 
 By default, tasks authenticate to the registry with full permissions unless [Azure ABAC repository permissions](container-registry-rbac-abac-repository-permissions#effects-of-enabling-abac-on-acr-tasks-quick-tasks-quick-builds-and-quick-runs) are enabled. If a task doesn't need registry access, disable default login by passing `--auth-mode None` with [az acr task](/en-us/cli/azure/acr/task), [az acr build](/en-us/cli/azure/acr#az-acr-build), or [az acr run](/en-us/cli/azure/acr#az-acr-run), or by setting `credentials.sourceRegistry.loginMode` to `None`. To limit a task to specific repositories, enable Azure ABAC repository permissions and authenticate with a scoped identity.
 
+Note
+
+Starting **April 4, 2027**, `scheduleRun` API requests that specify `taskName` require the caller to have `Microsoft.ContainerRegistry/registries/tasks/write` permission on the referenced task. Callers using **Container Registry Tasks Contributor**, **Azure AI Administrator**, **Contributor**, or **Owner** don't need a permission change. To check custom roles and callers, see [Migrate ACR task scheduleRun permissions](tasks-schedule-run-permission-migration).
+
 You're responsible for keeping secrets out of your images. Use a [`.dockerignore` file](https://docs.docker.com/build/concepts/context/#dockerignore-files) at the root of the Docker build context to exclude sensitive files such as private keys. `az acr build` applies ignore rules before uploading a local directory. For Git sources, Docker applies the rules during the image build.
 
 ## Image platforms
