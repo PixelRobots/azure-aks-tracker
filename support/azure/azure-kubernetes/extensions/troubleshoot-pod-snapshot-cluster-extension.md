@@ -66,7 +66,7 @@ Installation or extension reconciliation didn't complete. A namespace or custom 
     ```
 
     Preserve the error, operation or correlation ID, and time of the failure before retrying. Don't share unfiltered `az k8s-extension show` output because it can contain protected configuration settings.
-3. For package, Helm, or extension deployment errors, follow the **Standard extension or Kubernetes application: Helm-based deployment** guidance in [Troubleshoot errors when deploying AKS cluster extensions](cluster-extension-deployment-errors#identifying-the-extension-category).
+3. For package, Helm, or extension deployment errors, follow the **Standard extension or Kubernetes application: Helm-based deployment** guidance in [Troubleshoot errors when deploying AKS cluster extensions](cluster-extension-deployment-errors#identify-the-extension-category).
 4. Set `EXTENSION_NAMESPACE` to the release namespace reported by the extension's `scope`. The default is `pod-snapshot-system`:
 
     ```bash

@@ -1,12 +1,12 @@
 ---
-title: Troubleshoot the application routing default domain feature in AKS - Azure | Microsoft Learn
+title: Troubleshoot application routing default domain feature in AKS - Azure | Microsoft Learn
 description: Learn how to troubleshoot the application routing default domain feature in AKS. Fix a certificate that isn't ready or a domain that doesn't resolve.
 canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/extensions/application-routing-default-domain
 platformId: 5d6c0020-92a6-c190-f836-a12d50b9de6c
 source_path: support/azure/azure-kubernetes/extensions/application-routing-default-domain.md
 ---
 
-# Troubleshoot the application routing default domain feature in AKS - Azure
+# Troubleshoot application routing default domain feature in AKS - Azure
 
 ## Summary
 
@@ -84,7 +84,7 @@ The `<target-secret>` value is the name in the `spec.target.secret` field of the
 
 ## Step 2: Check the default domain external-dns for DNS resolution issues
 
-The default domain DNS records are published by a managed `external-dns` instance. AKS defines it with a `ClusterExternalDNS` custom resource that's named `default-domain-dns` in the `app-routing-system` namespace. If this instance is unhealthy, the domain doesn't resolve, and new records aren't published.
+A managed `external-dns` instance publishes the default domain DNS records. AKS defines this instance with a `ClusterExternalDNS` custom resource named `default-domain-dns` in the `app-routing-system` namespace. If this instance is unhealthy, the domain doesn't resolve, and new records aren't published.
 
 ### Check the ClusterExternalDNS resource status
 

@@ -1,12 +1,12 @@
 ---
-title: Troubleshoot Azure Kubernetes Service cost analysis add-on issues - Azure | Microsoft Learn
+title: Troubleshoot AKS cost analysis add-on issues - Azure | Microsoft Learn
 description: Troubleshoot AKS cost analysis add-on errors during cluster creation or updates, and follow fixes to restore functionality quickly. Get started now.
 canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/extensions/aks-cost-analysis-add-on-issues
 platformId: f20cedfe-1961-eebd-0225-93a5a5e5c8ea
 source_path: support/azure/azure-kubernetes/extensions/aks-cost-analysis-add-on-issues.md
 ---
 
-# Troubleshoot Azure Kubernetes Service cost analysis add-on issues - Azure
+# Troubleshoot AKS cost analysis add-on issues - Azure
 
 ## Summary
 
@@ -14,9 +14,8 @@ This article discusses how to troubleshoot problems that you might experience wh
 
 ## Prerequisites
 
-Ensure you have [Azure CLI](/en-us/cli/azure/install-azure-cli) installed.
-
-Define environment variables for resource group and cluster name:
+- Ensure you have [Azure CLI](/en-us/cli/azure/install-azure-cli) installed.
+- Define the environment variables for resource group and cluster name. Run the following command.
 
 ```
 export RESOURCE_GROUP="<your-resource-group>" 
@@ -45,7 +44,7 @@ You can't enable the Cost Analysis add-on on a cluster in which the [Azure Disk 
 
 Run the [az aks update](/en-us/cli/azure/aks#az-aks-update) command, and specify the `--enable-disk-driver` parameter. This parameter enables the Azure Disk CSI driver in AKS.
 
-First, define the environment variables for your resource group and AKS cluster (See Prerequisites).
+First, define the environment variables for your resource group and AKS cluster (see Prerequisites).
 
 Use Azure CLI to run the following command.
 
@@ -124,7 +123,7 @@ If the pod is stuck in the Pending state with the FailedScheduling error, the no
 
 ### Solution: Ensure there's sufficient allocatable memory
 
-The current memory request of the `cost-analysis-agent` pod is set to 500 MB. Ensure that there's sufficient allocatable memory for the pod to be scheduled
+The current memory request of the `cost-analysis-agent` pod is set to 500 MB. Ensure that there's sufficient allocatable memory for the pod to be scheduled.
 
 ## Cause 7: The cost-analysis-agent pod is running but not all containers are ready
 

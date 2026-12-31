@@ -1,6 +1,6 @@
 ---
 title: AKS upgrade fails when using an Azure custom policy - Azure | Microsoft Learn
-description: Resolve AKS upgrade failures caused by Azure custom policies blocking upgrades. Learn how to fix this issue with the Azure Policy Add-on for AKS.
+description: Resolve AKS upgrade failures caused by Azure custom policies blocking upgrades. Learn how to fix this issue by starting the upgrade in the Azure portal.
 canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/extensions/custom-policy-prevents-aks-upgrade
 platformId: 1b7bdc08-260d-f876-079b-bfaceedabc93
 source_path: support/azure/azure-kubernetes/extensions/custom-policy-prevents-aks-upgrade.md
@@ -10,11 +10,11 @@ source_path: support/azure/azure-kubernetes/extensions/custom-policy-prevents-ak
 
 ## Summary
 
-This article explains how to resolve AKS upgrade failures that occur when an Azure custom policy blocks the upgrade. Learn the cause of this issue and how to apply the correct fix using the Azure Policy Add-on for Azure Kubernetes Service (AKS).
+This article explains how to resolve Azure Kubernetes Service (AKS) upgrade failures that occur when an Azure custom policy blocks the upgrade. Learn the cause of this issue and how to fix it by starting the upgrade in the Azure portal instead of Azure CLI.
 
 ## Symptoms
 
-You see a message in the Azure portal that indicates that your AKS cluster is compliant with your Azure custom policy. However, when you try to upgrade AKS, the custom policy blocks the upgrade attempt.
+You see a message in the [Azure portal](https://portal.azure.com) that indicates that your AKS cluster is compliant with your Azure custom policy. However, when you try to upgrade AKS, the custom policy blocks the upgrade attempt.
 
 ## Cause
 

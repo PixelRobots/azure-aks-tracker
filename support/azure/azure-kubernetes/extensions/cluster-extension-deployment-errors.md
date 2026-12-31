@@ -1,38 +1,39 @@
 ---
-title: Troubleshoot AKS cluster extension deployment errors - Azure | Microsoft Learn
+title: Troubleshoot AKS Cluster Extension Deployment Errors - Azure | Microsoft Learn
 description: Troubleshoot errors when deploying AKS cluster extensions. Learn how to diagnose and fix extension creation, Helm, and scheduling errors in AKS.
 canonicalUrl: https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/extensions/cluster-extension-deployment-errors
 platformId: 71852f19-7f6c-29e5-7394-6ae6e111f17d
 source_path: support/azure/azure-kubernetes/extensions/cluster-extension-deployment-errors.md
 ---
 
-# Troubleshoot AKS cluster extension deployment errors - Azure
+# Troubleshoot AKS Cluster Extension Deployment Errors - Azure
 
 ## Summary
 
-This article explains how to troubleshoot errors that occur when you deploy cluster extensions for Microsoft Azure Kubernetes Service (AKS), including extension creation failures, Helm errors, and scheduling problems.
+This article explains how to troubleshoot errors that occur when you deploy cluster extensions for Azure Kubernetes Service (AKS), including extension creation failures, Helm errors, and scheduling problems.
 
-## Identifying the extension category
+## Identify the extension category
 
-start by identifying the extension category, then choose the matching section in this article:
+Use the following guidance to identify the extension category and then choose the matching section in this article.
 
-- **Core extension: Azure Monitor extension**
+### Core extension - Azure Monitor extension
 
-    - Provisioning state is `Failed`: Problem 1: Extension provisioning state shows "Failed".
-    - Direct extension update is denied: Problem 2: Can't update or edit a monitoring extension.
-    - A lock blocks disabling the monitoring add-on: Problem 3: Resource locks prevent monitoring add-on disable operations.
-    - Azure Policy blocks enabling the monitoring add-on: Problem 4: Azure Policy blocks monitoring add-on enable operations.
-- **Standard extension or Kubernetes application: Helm-based deployment**
+- Provisioning state is `Failed`: Problem 1: Extension provisioning state shows "Failed".
+- Direct extension update is denied: Problem 2: Can't update or edit a monitoring extension.
+- A lock blocks disabling the monitoring add-on: Problem 3: Resource locks prevent monitoring add-on disable operations.
+- Azure Policy blocks enabling the monitoring add-on: Problem 4: Azure Policy blocks monitoring add-on enable operations.
 
-    - Resource readiness timeout or `BackoffLimitExceeded`: Error: Timed out waiting for resource readiness.
-    - Helm chart download failure: Error: Unable to download the Helm chart from the repo URL.
-    - Helm chart rendering failure: Error: Helm chart rendering failed with given values.
-    - Existing Kubernetes resource conflict: Error: Resource already exists in your cluster.
-    - Another Helm operation is in progress: Error: Operation is already in progress for Helm.
+### Standard extension or Kubernetes application - Helm-based deployment
+
+- Resource readiness timeout or `BackoffLimitExceeded`: Error: Timed out waiting for resource readiness.
+- Helm chart download failure: Error: Unable to download the Helm chart from the repo URL.
+- Helm chart rendering failure: Error: Helm chart rendering failed with given values.
+- Existing Kubernetes resource conflict: Error: Resource already exists in your cluster.
+- Another Helm operation is in progress: Error: Operation is already in progress for Helm.
 
 ## Add-on to core extension migration
 
-### Overview
+### Azure Monitor add-on migration overview
 
 [Azure Monitor](/en-us/azure/azure-monitor/containers/kubernetes-monitoring-overview) services, including [Container Insights](/en-us/azure/azure-monitor/containers/kubernetes-monitoring-enable?tabs=cli), [Managed Prometheus](/en-us/azure/azure-monitor/containers/kubernetes-monitoring-enable?tabs=cli), and [Application Insights](/en-us/azure/azure-monitor/containers/kubernetes-codeless?tabs=portal) are transitioning to a cluster extension-based backend model. This change updates AKS monitoring [add-ons](/en-us/azure/aks/integrations) to an extension-based management model, with no change to functionality or user experience.
 
@@ -45,12 +46,12 @@ Important
 
 For more information about types of extensions, see [Categories of cluster extensions](/en-us/azure/aks/cluster-extensions#categories-of-cluster-extensions).
 
-#### What's changing
+#### What's changing for AKS monitoring add-ons
 
 - Monitoring add-ons are now implemented and managed as AKS cluster extensions.
 - Each monitoring service is represented by its own extension.
 
-### Check the Monitoring solution migration
+### Check the monitoring solution migration
 
 If you migrated your Monitoring solution to the extension-based back end, Monitoring services appear as extensions. To check whether the solution is migrated, follow these steps:
 
@@ -70,7 +71,7 @@ Each Monitoring service is represented and managed by its own extension, as show
 | [Managed Prometheus](/en-us/azure/azure-monitor/containers/kubernetes-monitoring-enable?tabs=azure-cli#enable-prometheus-metrics-on-an-aks-cluster) | aks-managed-azure-monitor-metrics | microsoft.azuremonitor.containers.metrics |
 | [Application Insights](/en-us/azure/azure-monitor/containers/kubernetes-codeless?tabs=portal) | aks-managed-app-monitoring | microsoft.azuremonitor.appmonitoring |
 
-### Troubleshooting
+### Troubleshoot Azure Monitor extension problems
 
 ### Problem 1: Extension provisioning state shows "Failed"
 
@@ -157,7 +158,7 @@ az lock list
 
 Warning
 
-Make sure that you have appropriate permissions and authorization before you remove resource locks. Coordinate with your organization's security or compliance team as needed.
+Ensure that you have appropriate permissions and authorization before you remove resource locks. Coordinate with your organization's security or compliance team as needed.
 
 **Using Azure portal:**
 
@@ -219,7 +220,7 @@ Policy identifiers: '[{"policyAssignment":{"name":"Restrict Extensions","id":"/s
 Azure Policy is enforcing restrictions that prevent the creation or modification of cluster extensions. This action typically occurs when:
 
 - **Deny policies** restrict which extensions you can install on AKS clusters.
-- **Allowed extension types policies** don't include the Azure Monitor extensions in the allowlist.
+- **Allowed extension types policies** don't include the Azure Monitor extensions in the allow list.
 - **Naming convention policies** block resources that don't match specific naming patterns.
 - **Tag enforcement policies** require specific tags that don't exist on the extension resource.
 
@@ -284,7 +285,7 @@ Work with your Azure Policy administrator to update a custom policy or its assig
 
 For more information, see [Troubleshoot common errors in Azure Policy](/en-us/azure/governance/policy/troubleshoot/general) and [Azure Policy exemption structure](/en-us/azure/governance/policy/concepts/exemption-structure).
 
-## Extension creation errors
+## AKS cluster extension creation errors
 
 ### Helm errors
 
